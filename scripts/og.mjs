@@ -2,12 +2,11 @@ import { readFileSync } from "node:fs";
 import { chromium } from "playwright";
 import { parse } from "yaml";
 
-// The home page's link-preview card: title, tagline and the best-looking covers from each model.
 const games = parse(readFileSync("data/games.yaml", "utf8"));
 const ratings = parse(readFileSync("data/ratings.yaml", "utf8"));
 const beauty = (g) => (ratings[g.id]?.visuals ?? 0) * 1e6 + (g.post_likes ?? 0);
-const top = (m, n) => games.filter((g) => g.model === m && g.kind !== "film").sort((a, b) => beauty(b) - beauty(a)).slice(0, n);
-const covers = [...top("claude-opus-5.5", 3), ...top("gpt-6-astra", 3)];
+const playable = games.filter((g) => !g.kind && g.play_url).sort((a, b) => beauty(b) - beauty(a));
+const covers = Array.from(Map.groupBy(playable, (g) => g.model).values(), ([g]) => g).slice(0, 6);
 const img = (g) => `<img src="data:image/jpeg;base64,${readFileSync(`media/${g.id}/cover.jpg`).toString("base64")}">`;
 const html = `<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@600&display=swap" rel="stylesheet">
 <style>
@@ -19,9 +18,9 @@ b::before { content: ""; display: inline-block; width: 14px; height: 14px; margi
 .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 3px; min-height: 0; background: #2A1C13; }
 .grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
 </style>
-<header><h1>Frontier<br>Games</h1><p>${games.length} games and films made by<br><b style="--c:#D8742B">Claude Opus 5.5</b> and <b style="--c:#285F5D">GPT-6 Astra</b></p></header>
+<header><h1>Frontier<br>Games</h1><p>${games.length} games, demos and films made with<br><b style="--c:#925277">Fable</b>, <b style="--c:#D8742B">Opus</b>, <b style="--c:#285F5D">Astra</b> and <b style="--c:#395A9C">Neon</b></p></header>
 <div class="grid">${covers.map(img).join("")}</div>`;
-const browser = await chromium.launch();
+const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN });
 const page = await browser.newPage({ viewport: { width: 1200, height: 630 } });
 await page.setContent(html, { waitUntil: "networkidle" });
 await page.screenshot({ path: "og.jpg", type: "jpeg", quality: 88 });

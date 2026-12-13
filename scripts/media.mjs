@@ -23,7 +23,9 @@ for (const g of games.filter((g) => !only.length || only.includes(g.id))) {
   const dir = `media/${g.id}`;
   mkdirSync(dir, { recursive: true });
   let raw = null;
-  try { raw = await rawVideo(g, dir); } catch (e) { console.log(`video ${g.id}: ${e.message}`); }
+  if (g.post_video !== false) {
+    try { raw = await rawVideo(g, dir); } catch (e) { console.log(`video ${g.id}: ${e.message}`); }
+  }
   if (raw && !existsSync(`${dir}/creator.mp4`)) creatorVideo(raw, `${dir}/creator.mp4`);
   if (!existsSync(`${dir}/creator.mp4`)) {
     rmSync(raw ?? `${dir}/.raw.mp4`, { force: true });
@@ -42,8 +44,11 @@ for (const g of games.filter((g) => !only.length || only.includes(g.id))) {
   const clipCrop = borderCrop(source, start, 6);
   ff("-ss", String(at), "-i", source, "-frames:v", "1", "-vf", `${coverCrop},scale='min(1920,iw)':-2:flags=lanczos`, `${dir}/cover.png`);
   ff("-i", `${dir}/cover.png`, "-vf", "scale='min(1600,iw)':-2:flags=lanczos", "-q:v", "3", `${dir}/cover.jpg`);
+  ff("-i", `${dir}/cover.png`, "-vf", "scale='min(440,iw)':-2:flags=lanczos", "-quality", "79", `${dir}/thumb.webp`);
   ff("-ss", String(start), "-t", "6", "-i", source, "-vf", `${clipCrop},fps=10,scale=400:-2:flags=lanczos`, "-loop", "0", "-c:v", "libwebp", "-quality", "50", "-an", `${dir}/preview.webp`);
   loop(source, String(start), clipCrop, `${dir}/loop.mp4`);
+  ff("-i", `${dir}/loop.mp4`, "-vf", "scale=624:624:force_original_aspect_ratio=decrease:force_divisible_by=2,fps=18",
+    "-an", "-c:v", "libvpx-vp9", "-deadline", "realtime", "-cpu-used", "7", "-crf", "34", "-b:v", "510k", `${dir}/loop.webm`);
   rmSync(`${dir}/.raw.mp4`, { force: true });
   console.log(`ok ${g.id} ${raw ? "raw" : "creator"} cover@${at} clip@${start} preview=${kb(`${dir}/preview.webp`)}KB loop=${kb(`${dir}/loop.mp4`)}KB`);
 }

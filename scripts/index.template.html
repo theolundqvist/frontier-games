@@ -27,8 +27,8 @@ a { color: inherit; }
 button, input, textarea { font: inherit; color: inherit; }
 .wrap { max-width: 1376px; margin: 0 auto; padding: 0 var(--gutter); }
 
-.mast { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 28px; padding-block: 32px 22px; }
-h1 { font: 600 clamp(34px, 5vw, 56px)/1 var(--display); letter-spacing: -.035em; margin: 0; }
+.mast { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 28px; padding-block: 24px 18px; }
+h1 { font: 600 clamp(34px, 5vw, 48px)/1 var(--display); letter-spacing: -.035em; margin: 0; }
 h1 a { text-decoration: none; }
 .lede { margin: 0; font-size: 15px; color: var(--ink-soft); }
 .lede b { font-weight: 600; color: var(--ink); white-space: nowrap; }
@@ -47,12 +47,27 @@ h1 a { text-decoration: none; }
 .search::placeholder { color: var(--ink-faint); }
 .search:focus-visible, .chip:focus-visible, .vote:focus-visible, .btn:focus-visible, .link:focus-visible, .say textarea:focus-visible { outline: 2px solid var(--opus); outline-offset: 2px; }
 
-.sec { padding: 34px 0 12px; }
+.sec { padding: 26px 0 10px; }
 .sec-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 6px 16px; margin-bottom: 18px; }
 .sec-head h2 { font: 600 30px/1.1 var(--display); letter-spacing: -.02em; margin: 0; }
 .sec-head h2 span { font: 14px var(--sans); color: var(--ink-faint); margin-left: 10px; }
 .sec-head p { margin: 0; color: var(--ink-soft); font-size: 14px; }
-.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 36px var(--gap); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 290px), 1fr)); gap: 32px var(--gap); }
+.btn.more { display: flex; margin: 26px auto 0; }
+#picks .grid { grid-template-columns: 2.08fr repeat(2, 1fr); gap: 22px var(--gap); }
+#picks .card { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-rows: auto auto 1fr; align-content: start; column-gap: 8px; }
+#picks .card:first-child { grid-row: span 2; grid-template-rows: auto auto auto 1fr; }
+#picks .card:first-child .title { font-size: clamp(26px, 3vw, 40px); }
+#picks .card:first-child .desc { grid-column: 1 / -1; max-width: 62ch; font-size: 16px; line-height: 1.5; }
+#picks .card:first-child .foot { align-self: center; }
+#picks .card:not(:first-child) .desc { display: none; }
+#picks .card:not(:first-child) .title { font-size: 19px; margin-top: 10px; }
+#picks .card:not(:first-child) .foot .btn { min-width: 0; padding: 0 10px; min-height: 34px; font-size: 13px; }
+#picks .media { grid-column: 1 / -1; }
+#picks .foot { grid-area: 2 / 2 / 4; align-self: start; margin: 0; padding-top: 10px; }
+#picks .meta { margin-top: 3px; }
+#picks .sec-head { justify-content: space-between; align-items: center; }
+.fresh { font-size: 14px; font-weight: 600; text-underline-offset: 4px; }
 .card { display: flex; flex-direction: column; min-width: 0; }
 .media { position: relative; aspect-ratio: 16 / 9; background: var(--ink); border-radius: 7px; overflow: hidden; cursor: pointer; }
 .media img, .media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
@@ -62,6 +77,8 @@ h1 a { text-decoration: none; }
 .model { white-space: nowrap; }
 .opus { --m: var(--opus); --t: var(--opus-ink); }
 .astra { --m: var(--astra); --t: var(--astra-ink); }
+.fable { --m: #925277; --t: #fff; }
+.neon { --m: #395A9C; --t: #fff; }
 .title { margin-top: 14px; font: 600 24px/1.15 var(--display); letter-spacing: -.015em; text-decoration: none; overflow-wrap: anywhere; }
 .title:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1.5px; }
 .meta { margin: 5px 0 0; font-size: 13px; color: var(--ink-faint); overflow-wrap: anywhere; }
@@ -152,11 +169,15 @@ dialog::backdrop { background: rgb(22 14 9 / .78); }
 .signin + .err:empty { display: none; }
 .say .row { display: flex; justify-content: flex-end; }
 
-@media (max-width: 940px) {
+@media (max-width: 1090px) {
   .bar .wrap { display: grid; grid-template-columns: 1fr 1.1fr 1.2fr; gap: 8px; }
   .seg { grid-column: 1 / -1; width: 100%; }
   .chip { flex: 1; padding-inline: 5px; }
   .search { width: 100%; }
+}
+@media (max-width: 1000px) {
+  #picks .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  #picks .card:first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
   :root { --gutter: 16px; --gap: 16px; }
@@ -176,20 +197,26 @@ dialog::backdrop { background: rgb(22 14 9 / .78); }
   .sheet .lead-desc { font-size: 16px; line-height: 24px; }
   .specs { grid-template-columns: 96px 1fr; }
 }
-@media (max-width: 420px) {
+@media (max-width: 530px) {
   .chip .n { display: none; }
-  .bar .wrap { grid-template-columns: 1fr 1.1fr .95fr; }
+  .chip { font-size: 13px; padding-inline: 1px; }
+  .fresh { font-size: 12px; }
+  #picks .card:not(:first-child) { display: flex; }
+  #picks .card:not(:first-child) .foot { margin-top: auto; }
+  #picks .card:not(:first-child) .title { font-size: 18px; }
+  #picks .card:not(:first-child) .meta { font-size: 12px; }
+  .bar .wrap { grid-template-columns: 1.2fr 1fr 1fr; }
 }
 </style>
 </head>
 <body>
 <header class="wrap mast">
   <h1><a href="./">Frontier Games</a></h1>
-  <p class="lede">Games and films made with <b class="opus">Claude Opus 5.5</b> and <b class="astra">GPT-6 Astra</b></p>
+  <p class="lede">Made with <b class="fable">Fable</b>, <b class="opus">Opus</b>, <b class="astra">Astra</b> and <b class="neon">Neon</b></p>
 </header>
-<div class="bar"><div class="wrap"><div class="filters" id="filters"></div><input class="search" type="search" placeholder="Search" aria-label="Search games, films and creators"></div></div>
+<div class="bar"><div class="wrap"><div class="filters" id="filters"></div><input class="search" type="search" placeholder="Search" aria-label="Search games, demos, films, models and creators"></div></div>
 <main id="sections"></main>
-<footer><div class="wrap"><p>Games and films belong to their creators. Previews use creator footage and recordings from live builds. <a href="https://github.com/theolundqvist/frontier-games">Selection criteria and submissions</a></p></div></footer>
+<footer><div class="wrap"><p>All works belong to their creators. Previews use creator footage and recordings from live builds. <a href="https://github.com/theolundqvist/frontier-games">Selection criteria and submissions</a></p></div></footer>
 <dialog id="detail" aria-labelledby="detail-title"></dialog>
 <script type="module">
 const API = "https://frontier-games.lundqvistliss.com";
@@ -232,28 +259,36 @@ const api = published ? {
 const GAMES = (await import(new URL("data.js", document.baseURI).href)).default;
 const ROUTE = __ROUTE__;
 const SECTIONS = [
-  { key: "play", title: "Play in your browser", test: (g) => g.kind !== "film" && g.tier === "play" },
-  { key: "download", title: "Download or build", test: (g) => g.kind !== "film" && g.tier === "download" },
-  { key: "watch", title: "Game footage and stills", test: (g) => g.kind !== "film" && g.tier === "watch" },
+  { key: "play", title: "Play in your browser", test: (g) => !g.kind && g.tier === "play" },
+  { key: "demos", title: "Demos", test: (g) => g.kind === "demo" },
+  { key: "download", title: "Download or build", test: (g) => !g.kind && g.tier === "download" },
+  { key: "watch", title: "Game footage and stills", test: (g) => !g.kind && g.tier === "watch" },
   { key: "films", title: "Films and animations", test: (g) => g.kind === "film" && !g.made_with },
   { key: "runway", title: "Made with Runway", blurb: "The model directed every shot; Runway generated the footage.", test: (g) => g.kind === "film" && g.made_with === "runway" },
 ];
-const KINDS = [["all", "All"], ["play", "Play now"], ["games", "Games"], ["films", "Films"]];
-const MODELS = [["all", "All models"], ["claude-opus-5.5", "Opus 5.5"], ["gpt-6-astra", "Astra"]];
+const KINDS = [["all", "All"], ["play", "Play now"], ["games", "Games"], ["demos", "Demos"], ["films", "Films"]];
+const latest = GAMES.reduce((date, g) => g.added > date ? g.added : date, "");
+const additions = GAMES.filter((g) => g.added === latest);
+const fresh = new URLSearchParams(location.search).has("new");
+const catalog = fresh ? additions : GAMES;
+const shortModel = (name) => name.replace(/^Claude |^Gemini 4 (?=Neon)/, "").replace(/^GPT-([\d.]+) Astra$/, "Astra $1");
+const MODELS = [["all", "All models"], ...Object.entries(__MODELS__).map(([id, name]) => [id, shortModel(name)])];
 const RATED = { overall: "Overall", visuals: "Visuals", gameplay: "Gameplay", polish: "Polish", craft: "Craft", ambition: "Ambition", story: "Story" };
 const SORTS = [["picks", "Curated"], ["newest", "Newest"], ["liked", "X likes"], ["overall", "Overall"], ["visuals", "Visuals"], ["gameplay", "Gameplay"], ["story", "Story"], ["upvotes", "Upvotes"], ["played", "Most played"]];
 const savedSort = store.get("fg-sort");
 const state = { model: "all", kind: "all", q: "", creator: ROUTE?.creator ?? null, sort: "picks", voted: new Set(), online: api ? null : false, user: null };
-const availableSorts = () => state.online === false ? SORTS.filter(([key]) => key !== "upvotes" && key !== "played") : SORTS;
+const hasRatings = catalog.some((g) => g.rating);
+const availableSorts = () => SORTS.filter(([key]) =>
+  (hasRatings || !RATED[key]) && (state.online !== false || (key !== "upvotes" && key !== "played")));
 if (availableSorts().some(([key]) => key === savedSort)) state.sort = savedSort;
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const compact = (n) => n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n);
-const modelClass = (m) => m === "gpt-6-astra" ? "astra" : "opus";
-const shortModel = (g) => g.model === "gpt-6-astra" ? "GPT-6 Astra" : "Opus 5.5";
-const kindTest = { all: () => true, play: SECTIONS[0].test, games: (g) => g.kind !== "film", films: (g) => g.kind === "film" };
+const modelClass = (m) => m.match(/opus|astra|fable|neon/)[0];
+const kindTest = { all: () => true, play: (g) => g.kind !== "film" && g.tier === "play", games: (g) => !g.kind, demos: (g) => g.kind === "demo", films: (g) => g.kind === "film" };
 const ext = (label, url, cls = "btn", play) => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener"${play ? ` data-play="${esc(play)}"` : ""}>${label} <span aria-hidden="true">↗</span></a>` : "";
 const byline = (g) => `<a class="by" href="c/${esc(g.creator)}/" data-creator="${esc(g.creator)}">${esc(g.creator_handle ? "@" + g.creator_handle : g.creator_name)}</a>`;
-const posted = (g, opts) => new Date(g.date + "T12:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", ...opts });
+const shortDate = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", timeZone: "UTC" });
+const fullDate = new Intl.DateTimeFormat("en-GB", { dateStyle: "medium", timeZone: "UTC" });
 const ICON = {
   up: `<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 1.5 9 8.5H1Z"/></svg>`,
   talk: `<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 2.5h10v7H6.5L3.5 12V9.5H2Z"/></svg>`,
@@ -263,58 +298,97 @@ const ICON = {
 function matches(g) {
   if (state.creator && g.creator !== state.creator) return false;
   if (state.model !== "all" && g.model !== state.model) return false;
-  if (!kindTest[state.kind](g)) return false;
   if (!state.q) return true;
-  return [g.title, g.genre, g.engine, g.description, g.creator_name, g.creator_handle].join(" ").toLowerCase().includes(state.q);
+  return [g.title, g.genre, g.engine, g.description, g.creator_name, g.creator_handle, g.model_name, shortModel(g.model_name)].join(" ").toLowerCase().includes(state.q);
 }
 
 function renderFilters() {
   const select = (name, label, options) => `<select id="${name}" aria-label="${label}">${options.map(([k, l]) => `<option value="${k}"${state[name] === k ? " selected" : ""}>${l}</option>`).join("")}</select>`;
   document.getElementById("filters").innerHTML =
-    `<div class="seg" role="group" aria-label="Kind">${KINDS.map(([k, l]) => `<button class="chip" data-key="${k}" aria-pressed="${state.kind === k}">${l}<span class="n">${GAMES.filter(kindTest[k]).length}</span></button>`).join("")}</div>` +
+    `<div class="seg" role="group" aria-label="Kind">${KINDS.map(([k, l]) => `<button class="chip" data-key="${k}" aria-pressed="${state.kind === k}">${l}<span class="n"></span></button>`).join("")}</div>` +
     select("model", "Model", MODELS) + select("sort", "Sort by", availableSorts());
 }
 
 const voteButton = (g, label) => `<button class="vote" data-vote="${esc(g.id)}" aria-pressed="${state.voted.has(g.id)}" aria-label="Upvote">${ICON.up}${label ? "Upvote" : ""}<span data-votes="${esc(g.id)}">${g.votes}</span></button>`;
 const talkButton = (g) => `<button class="vote cmt" data-open="${esc(g.id)}" data-discuss aria-label="Comments">${ICON.talk}<span data-comments="${esc(g.id)}">${g.comments}</span></button>`;
 
+const playLink = (g) => ext(g.kind === "demo" ? "Explore" : "Play", g.play_url, "btn primary", g.id);
 function primary(g) {
-  const label = !g.video && !g.loop ? "View still" : g.kind === "film" ? "Watch" : "Footage";
-  return ext("Play", g.play_url, "btn primary", g.id) || ext("Download", g.download_url, "btn primary", g.id)
-    || (!g.video && ext("Watch", g.watch_url, "btn primary", g.id))
+  const label = fullVideo(g) ? (g.kind === "film" ? "Watch" : "Footage") : loopSource(g) ? "Preview" : "View still";
+  return playLink(g) || ext("Download", g.download_url, "btn primary", g.id)
+    || (!fullVideo(g) && ext("Watch", g.watch_url, "btn primary", g.id))
     || `<button class="btn primary" data-open="${esc(g.id)}">${label}</button>`;
 }
 
 const SPEC = { engine: "Engine", build: "How it was built", runtime: "Runtime", run: "Run it", controls: "Controls", model_evidence: "Model source" };
 const specRows = (g, keys) => keys.filter((k) => g[k]).map((k) => `<dt>${SPEC[k]}</dt><dd>${k === "run" ? `<code>${esc(g.run)}</code>` : esc(g[k])}</dd>`).join("");
 
-function card(g) {
+const formats = document.createElement("video");
+const h264 = !!formats.canPlayType('video/mp4; codecs="avc1.42E01E"');
+const vp9 = !!formats.canPlayType('video/webm; codecs="vp9"');
+const fullVideo = (g) => g.video && (h264 || g.video.includes("youtube.com/"));
+const loopSource = (g) => vp9 && g.webm ? `media/${g.id}/loop.webm` : h264 && g.mp4 ? `media/${g.id}/loop.mp4` : "";
+
+function card(g, featured = false) {
   const id = esc(g.id);
-  const video = g.loop && !still.matches ? `<video muted loop playsinline preload="none" data-src="${esc(g.loop)}"></video>` : "";
+  const lead = featured && g.pick === 1;
+  const poster = lead ? "cover.jpg" : g.thumb ? "thumb.webp" : "preview.webp";
+  const loop = loopSource(g);
+  const video = loop ? `<video muted loop playsinline preload="none" data-src="${esc(loop)}"></video>` : "";
   const score = g.rating?.[state.sort];
   const stat = score != null ? `${RATED[state.sort]} ${score.toFixed(1)}`
-    : state.sort === "played" && state.online ? `${g.plays} plays` : state.sort === "newest" ? posted(g)
+    : state.sort === "played" && state.online ? `${g.plays} plays` : state.sort === "newest" && g.date ? shortDate.format(Date.parse(g.date))
     : state.sort === "liked" && g.post_likes ? `${compact(g.post_likes)} likes` : "";
-  const meta = [`<span class="model ${modelClass(g.model)}">${shortModel(g)}</span>`, byline(g), ...[g.runtime, stat].filter(Boolean).map(esc)].join(" · ");
+  const meta = [`<span class="model ${modelClass(g.model)}">${shortModel(g.model_name)}</span>`, featured ? esc(g.genre) : byline(g), ...[g.runtime, stat].filter(Boolean).map(esc)].filter(Boolean).join(" · ");
   return `<article class="card">
-    <a class="media" href="g/${id}/" data-open="${id}" aria-label="Preview ${esc(g.title)}"><img src="media/${id}/cover.jpg" alt="" loading="lazy">${video}</a>
+    <a class="media" href="g/${id}/" data-open="${id}" aria-label="Preview ${esc(g.title)}"><img src="media/${id}/${poster}" alt="" ${lead ? 'fetchpriority="high"' : 'loading="lazy"'}>${video}</a>
     <a class="title" href="g/${id}/" data-open="${id}">${esc(g.title)}</a>
     <p class="meta">${meta}</p>
     <p class="desc">${esc(g.description)}</p>
-    <div class="foot">${primary(g)}${state.online ? voteButton(g) + talkButton(g) : ""}</div>
+    <div class="foot">${primary(g)}${!featured && state.online ? voteButton(g) + talkButton(g) : ""}</div>
   </article>`;
 }
 
 const still = matchMedia("(prefers-reduced-motion: reduce)");
-const looper = new IntersectionObserver((entries) => entries.forEach(({ target: v, isIntersecting }) => {
-  if (!isIntersecting || !v.isConnected) { v.pause(); return; }
-  if (!v.src) {
-    v.addEventListener("playing", () => v.classList.add("ready"));
-    v.addEventListener("error", () => { v.classList.remove("ready"); looper.unobserve(v); });
-    v.src = v.dataset.src;
+const detail = document.getElementById("detail");
+const visible = new Set();
+let revision = 0;
+async function playVisible() {
+  const batch = ++revision;
+  if (still.matches || detail.open || document.hidden) {
+    for (const img of visible) img.nextElementSibling?.pause();
+    return;
   }
-  v.play().catch(() => v.classList.remove("ready"));
-}));
+  // Give every visible poster, including partial rows without video, a frame before fetching loops.
+  await Promise.allSettled(Array.from(visible, (img) => img.decode()));
+  requestAnimationFrame(() => {
+    if (batch !== revision) return;
+    for (const img of visible) {
+      const v = img.nextElementSibling;
+      if (!v || !v.paused || v.error) continue;
+      if (!v.src) {
+        v.onplaying = () => v.classList.add("ready");
+        v.onerror = () => v.classList.remove("ready");
+        v.src = v.dataset.src;
+      }
+      v.play().catch(() => v.classList.remove("ready"));
+    }
+  });
+}
+const looper = new IntersectionObserver((entries) => {
+  for (const { target: img, isIntersecting } of entries) {
+    if (isIntersecting && img.isConnected) {
+      img.loading = "eager";
+      visible.add(img);
+    } else {
+      visible.delete(img);
+      img.nextElementSibling?.pause();
+    }
+  }
+  playVisible();
+});
+still.addEventListener("change", playVisible);
+document.addEventListener("visibilitychange", playVisible);
 
 function sortKey(g) {
   if (state.sort === "liked") return g.post_likes ?? 0;
@@ -324,20 +398,43 @@ function sortKey(g) {
   return g.rating?.[state.sort] ?? -Infinity;
 }
 
+const pageSize = 24;
+const remaining = new Map();
+const watchLoops = (root) => root.querySelectorAll(".media img").forEach((img) => looper.observe(img));
+const moreLabel = (n) => `Show ${Math.min(pageSize, n)} more · ${n} remaining`;
 function render() {
-  const list = GAMES.filter(matches);
+  const results = catalog.filter(matches);
+  document.querySelectorAll(".chip").forEach((el) => {
+    el.querySelector(".n").textContent = results.filter(kindTest[el.dataset.key]).length;
+  });
+  const list = results.filter(kindTest[state.kind]);
   if (state.sort !== "picks") list.sort((a, b) => sortKey(b) - sortKey(a) || (b.post_likes ?? 0) - (a.post_likes ?? 0));
-  const picks = state.sort === "picks" && state.kind === "all" && !state.creator && !state.q && state.model === "all";
-  const section = ({ key, title, blurb }, entries) => entries.length ? `<section class="sec" id="${key}"><div class="wrap">
-    <header class="sec-head"><h2>${title}<span>${entries.length}</span></h2>${blurb ? `<p>${blurb}</p>` : ""}</header>
-    <div class="grid">${entries.map(card).join("")}</div></div></section>` : "";
-  const html = (picks ? section({ key: "picks", title: "Editor’s picks" }, list.filter((g) => g.pick)) : "") +
-    SECTIONS.map((t) => section(t, list.filter((g) => (!picks || !g.pick) && t.test(g)))).join("");
+  const picks = !fresh && state.sort === "picks" && state.kind === "all" && !state.creator && !state.q && state.model === "all";
+  remaining.clear();
+  function section({ key, title, blurb }, entries) {
+    if (!entries.length) return "";
+    const featured = key === "picks";
+    const count = entries.length;
+    const batch = entries.splice(0, pageSize);
+    if (entries.length) remaining.set(key, entries);
+    const heading = featured ? `<h2>New arrivals</h2><a class="fresh" href="?new">See all ${additions.length} additions →</a>` : `<h2>${title}<span>${count}</span></h2>`;
+    return `<section class="sec" id="${key}"><div class="wrap">
+      <header class="sec-head">${heading}${blurb ? `<p>${blurb}</p>` : ""}</header>
+      <div class="grid">${batch.map((g) => card(g, featured)).join("")}</div>
+      ${entries.length ? `<button class="btn more" data-more="${key}">${moreLabel(entries.length)}</button>` : ""}</div></section>`;
+  }
+  const highlights = picks ? list.filter((g) => g.pick && g.added === latest).slice(0, 5) : [];
+  const html = (fresh ? `<div class="wrap creator-head"><h2>New arrivals<span>${list.length}</span></h2><a class="btn" href="./">Full catalog</a></div>` : "") +
+    section({ key: "picks" }, highlights.slice()) +
+    SECTIONS.map((t) => section(t, list.filter((g) => t.test(g) && !highlights.includes(g)))).join("");
   const who = state.creator && GAMES.find((g) => g.creator === state.creator);
   const head = who ? `<div class="wrap creator-head"><h2>${esc(who.creator_handle ? "@" + who.creator_handle : who.creator_name)}<span>${list.length}</span></h2>${who.creator_handle ? ext("Profile on X", `https://x.com/${who.creator_handle}`) : ""}<a class="btn" href="./" data-creator="">All creators</a></div>` : "";
-  document.getElementById("sections").innerHTML = head + (html || `<p class="wrap empty">Nothing matches. Clear a filter or the search.</p>`);
   looper.disconnect();
-  document.querySelectorAll(".media video").forEach((v) => looper.observe(v));
+  visible.clear();
+  revision++;
+  const root = document.getElementById("sections");
+  root.innerHTML = head + html + (list.length ? "" : `<p class="wrap empty">Nothing matches. Clear a filter or the search.</p>`);
+  watchLoops(root);
 }
 
 function paintCounts(g) {
@@ -445,12 +542,16 @@ function ratingBlock(g) {
 
 // X refuses video requests that carry our referrer, while Google sign-in needs it, so only the player drops it.
 const player = (g) => `<meta name="referrer" content="no-referrer"><style>html,body{margin:0;height:100%;background:#000}video{width:100%;height:100%;object-fit:contain}</style><video src="${esc(g.video)}" controls autoplay playsinline poster="media/${esc(g.id)}/cover.jpg"></video>`;
+function preview(g) {
+  const loop = loopSource(g);
+  if (loop) return `<video src="${esc(loop)}" poster="media/${esc(g.id)}/cover.jpg" controls muted loop playsinline${still.matches ? "" : " autoplay"} aria-label="Silent excerpt"></video>`;
+  return `<img src="media/${esc(g.id)}/cover.jpg" alt="">`;
+}
 function screen(g) {
   const yt = /youtube\.com\/watch\?v=([\w-]+)(?:&t=(\d+))?/.exec(g.video ?? "");
   if (yt) return `<iframe title="${esc(g.title)} video" src="https://www.youtube-nocookie.com/embed/${yt[1]}?autoplay=1&start=${yt[2] ?? 0}" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
-  if (g.video) return `<iframe title="${esc(g.title)} video" allow="autoplay; fullscreen" allowfullscreen srcdoc="${esc(player(g))}"></iframe>`;
-  if (g.loop) return `<video src="${esc(g.loop)}" poster="media/${esc(g.id)}/cover.jpg" controls muted loop playsinline${still.matches ? "" : " autoplay"} aria-label="${g.kind === "film" ? "Film excerpt" : "Gameplay recording"}"></video>`;
-  return `<img src="media/${esc(g.id)}/cover.jpg" alt="">`;
+  if (g.video && h264) return `<iframe title="${esc(g.title)} video" allow="autoplay; fullscreen" allowfullscreen srcdoc="${esc(player(g))}"></iframe>`;
+  return preview(g);
 }
 function discussion(d, g, discuss) {
   const talk = d.querySelector(".talk");
@@ -478,10 +579,11 @@ function openDetail(id, discuss) {
     <div class="screen">${screen(g)}</div>
     <div class="sheet ${modelClass(g.model)}">
       <div>
-        <div class="who"><span class="tag">${esc(g.model_name)}</span><span>by ${byline(g)}</span><span>${posted(g, { year: "numeric" })}</span>${g.genre ? `<span>${esc(g.genre)}</span>` : ""}${g.post_likes ? `<span>♥ ${compact(g.post_likes)} on X</span>` : ""}</div>
+        <div class="who"><span class="tag">${esc(g.model_name)}</span><span>by ${byline(g)}</span>${g.date ? `<span>${fullDate.format(Date.parse(g.date))}</span>` : ""}${g.genre ? `<span>${esc(g.genre)}</span>` : ""}${g.post_likes ? `<span>♥ ${compact(g.post_likes)} on X</span>` : ""}</div>
         <h2 id="detail-title">${esc(g.title)}</h2>
         <p class="lead-desc">${esc(g.description)}</p>
-        <div class="acts">${ext("Play", g.play_url, "btn primary", g.id)}${ext(g.video ? "Film page" : "Watch", g.watch_url, "btn primary", g.id)}${ext("Download", g.download_url, "btn primary", g.id)}${ext("Source", g.repo_url)}${ext("Original post", g.post_url)}</div>
+        ${g.video ? `<p class="unavailable"${fullVideo(g) ? " hidden" : ""}>${loopSource(g) ? "Silent excerpt." : "Still preview."} The full video can’t play here. <a href="${esc(g.video)}" target="_blank" rel="noreferrer">Open original video ↗</a></p>` : ""}
+        <div class="acts">${playLink(g)}${ext(g.video ? "Film page" : "Watch", g.watch_url, "btn primary", g.id)}${ext("Download", g.download_url, "btn primary", g.id)}${ext("Source", g.repo_url)}${ext("Original post", g.post_url)}</div>
         ${credits}
       </div>
       <aside class="spec"><h3>Details</h3><dl class="specs">
@@ -489,8 +591,19 @@ function openDetail(id, discuss) {
       </dl>${ratingBlock(g)}</aside>
       <section class="talk"></section>
     </div>`;
+  const frame = d.querySelector("iframe[srcdoc]");
+  if (frame) frame.onload = () => {
+    const video = frame.contentDocument.querySelector("video");
+    video.onerror = () => {
+      if (!frame.isConnected) return;
+      frame.parentElement.innerHTML = preview(g);
+      d.querySelector(".unavailable").hidden = false;
+    };
+    if (video.error) video.onerror();
+  };
   d.dataset.game = id;
   if (!d.open) d.showModal();
+  playVisible();
   d.scrollTop = 0;
   discussion(d, g, discuss);
   history.replaceState(null, "", `g/${id}/${location.search}`);
@@ -507,6 +620,19 @@ function showCreator(key) {
 }
 
 document.addEventListener("click", (e) => {
+  const more = e.target.closest("[data-more]");
+  if (more) {
+    const entries = remaining.get(more.dataset.more);
+    const batch = document.createElement("template");
+    batch.innerHTML = entries.splice(0, pageSize).map((g) => card(g)).join("");
+    const next = batch.content.firstElementChild;
+    watchLoops(batch.content);
+    more.previousElementSibling.append(batch.content);
+    if (e.detail === 0) next.querySelector("a").focus({ preventScroll: true });
+    if (entries.length) more.textContent = moreLabel(entries.length);
+    else more.remove();
+    return;
+  }
   const chip = e.target.closest(".chip");
   if (chip) {
     state.kind = chip.dataset.key;
@@ -527,7 +653,7 @@ document.addEventListener("click", (e) => {
   if (open) { e.preventDefault(); openDetail(open.dataset.open, open.hasAttribute("data-discuss")); }
 });
 document.addEventListener("submit", (e) => { e.preventDefault(); postComment(e.target); });
-document.getElementById("detail").addEventListener("close", (e) => { e.target.innerHTML = ""; history.replaceState(null, "", listUrl()); });
+detail.addEventListener("close", () => { detail.innerHTML = ""; history.replaceState(null, "", listUrl()); playVisible(); });
 document.getElementById("filters").addEventListener("change", ({ target }) => {
   state[target.id] = target.value;
   if (target.id === "sort") store.set("fg-sort", state.sort);

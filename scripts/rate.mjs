@@ -65,7 +65,7 @@ function finalize() {
     };
   }
   writeFileSync(RATINGS, stringify(out, { lineWidth: 0 }));
-  const missing = games.filter((g) => !out[g.id]).map((g) => g.id);
+  const missing = games.filter((g) => g.kind !== "demo" && !out[g.id]).map((g) => g.id);
   console.log(`${Object.keys(out).length} rated, ${missing.length} missing${missing.length ? `: ${missing.join(" ")}` : ""}`);
 }
 
@@ -75,7 +75,7 @@ const duration = (f) => Number(execFileSync("ffprobe", ["-v", "error", "-show_en
 function sheet(g, out) {
   const video = `media/${g.id}/creator.mp4`;
   if (!existsSync(video)) {
-    ff("-i", `media/${g.id}/cover.png`, "-vf", "scale=1600:-2:flags=lanczos", "-q:v", "3", out);
+    ff("-i", `media/${g.id}/cover.jpg`, "-vf", "scale=1600:-2:flags=lanczos", "-q:v", "3", out);
     return "one still screenshot";
   }
   const d = duration(video);
@@ -112,7 +112,7 @@ async function evidence() {
   const force = args.includes("--force");
   const only = args.filter((a) => !a.startsWith("--"));
   mkdirSync(OUT, { recursive: true });
-  const todo = games.filter((g) => (only.length ? only.includes(g.id) : force || !ratings[g.id]));
+  const todo = games.filter((g) => g.kind !== "demo" && (only.length ? only.includes(g.id) : force || !ratings[g.id]));
   for (const g of todo) {
     const frames = sheet(g, `${OUT}/${g.id}.jpg`);
     const fields = ["title", "kind", "tier", "genre", "engine", "runtime", "build", "description", "controls"];

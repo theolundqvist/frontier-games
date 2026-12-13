@@ -6,7 +6,7 @@ const only = process.argv.slice(2);
 const videos = parse(readFileSync("data/videos.yaml", "utf8")) ?? {};
 
 // X serves the original upload at every size; 1080p keeps the dialog sharp without 4K bitrates.
-for (const g of games.filter((g) => g.post_url?.includes("/status/") && (!only.length || only.includes(g.id)))) {
+for (const g of games.filter((g) => g.post_video !== false && g.post_url?.includes("/status/") && (!only.length || only.includes(g.id)))) {
   const id = g.post_url.split("/status/")[1].split(/[/?]/)[0];
   const tweet = (await (await fetch(`https://api.fxtwitter.com/i/status/${id}`)).json()).tweet;
   const video = [...(tweet?.media?.videos ?? []), ...(tweet?.quote?.media?.videos ?? [])][0];

@@ -2,13 +2,14 @@
 
 # Frontier Games
 
-Games and films made with **Claude Opus 5.5** and **GPT-6 Astra**.
+Games, interactive demos and films made with {{MODELS}}.
 
-**{{TOTAL}} games** ({{OPUS}} Opus 5.5, {{ASTRA}} Astra) and **{{FILMS}} films** (plus {{RUNWAY}} made with Runway) · [Browse, upvote and discuss in the gallery →](https://theolundqvist.github.io/frontier-games/)
+**{{TOTAL}} games**, **{{DEMOS}} demos** and **{{FILMS}} films** (plus {{RUNWAY}} made with Runway) · [Browse, upvote and discuss in the gallery →](https://theolundqvist.github.io/frontier-games/)
 
 | | |
 |---|---|
-| ▶ [**Play in your browser**](#play-in-your-browser-{{PLAY}}) | {{PLAY}} games, one click, no install |
+| ▶ [**Play in your browser**](#play-in-your-browser-{{PLAY}}) | {{PLAY}} games, no install |
+| [**Demos**](#demos-{{DEMOS}}) | {{DEMOS}} interactive worlds, simulations and prototypes |
 | ⬇ [**Download or build**](#download-or-build-{{DOWNLOAD}}) | {{DOWNLOAD}} games that need an install or a native engine |
 | 🎬 [**Watch only**](#watch-only-{{WATCH}}) | {{WATCH}} games shown through footage or stills |
 | 🎞 [**Films and animations**](#films-and-animations-{{FILMS}}) | {{FILMS}} music videos, short films and animations |
@@ -16,9 +17,9 @@ Games and films made with **Claude Opus 5.5** and **GPT-6 Astra**.
 
 ## What gets in
 
-1. **The model is named by the builder.** The creator's post, repo, or page says Opus 5.5 or GPT-6 Astra built it. Earlier models and mixed-model builds stay out.
+1. **The model is named by the builder.** Use the exact version credited in the creator’s post, repository or project page. GPT-6 Astra is distinct from 6.2 and 6.3. Mixed-model builds stay out.
 2. **It is impressive, and the model made the visuals.** Games need a real loop with polish: 3D worlds, physics, sound, AI opponents, progression. Every frame comes from code the model wrote or tools it drove, such as three.js, shaders or Blender. Art from image, video or 3D generators and third-party asset packs stay out; AI music is fine. The one exception is Runway: films the model directed end to end with Runway footage get their own section.
-3. **You can see it.** Every entry carries creator footage or a recording or still from the live page.
+3. **You can see it.** Every entry carries creator footage or a recording or still from the live page. For untitled clips, the gallery uses descriptive titles. Footage links show the creator’s recording, not necessarily a full playthrough.
 
 The film previews from [Lemo-Opuscar by Lemomo (LemoLab)](https://github.com/lemomo-ai/lemo-opuscar) are resized stills and silent excerpts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each film links to its full credits.
 
@@ -26,14 +27,14 @@ The film previews from [Lemo-Opuscar by Lemomo (LemoLab)](https://github.com/lem
 
 ## Add a game
 
-Open a pull request that adds one entry (films take `kind: film`) to [`data/games.yaml`](data/games.yaml) with the post that names the model. Then:
+Add one entry to [`data/games.yaml`](data/games.yaml) with the source that names the model. Use `kind: film` for films or `kind: demo` for demos. Set `added` to the catalog date and `date` to the original release date if known. If the post or its quote shows a different project, set `post_video: false` and use a screenshot of the build instead. Then open a pull request with the entry and its previews:
 
 ```sh
 npm install
-npm run media -- <id>       # fetches the creator's video from X and builds the preview
-npm run videos -- <id>      # records the full-length X video the gallery plays
-npm run screenshot -- <id>  # only for entries without a video: screenshots the live page
-npm run build             # regenerates README.md and index.html
+npm run screenshot -- <id>  # only for entries without a video: capture the live page
+npm run media -- <id>       # build previews from the creator's X video or the screenshot
+npm run videos -- <id>      # record the full-length X video the gallery plays
+npm run build               # regenerate README.md and the gallery
 ```
 
 The original work belongs to its creators. If you made something listed here and want it changed or removed, open an issue.

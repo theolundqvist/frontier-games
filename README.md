@@ -2,31 +2,654 @@
 
 # Frontier Games
 
-Games and films made with **Claude Opus 5.5** and **GPT-6 Astra**.
+Games, interactive demos and films made with Claude Fable 5.2, Claude Fable 5.1, Claude Opus 5.5, GPT-6.3 Astra, GPT-6.2 Astra, GPT-6 Astra, Gemini 4 Neon.
 
-**132 games** (72 Opus 5.5, 60 Astra) and **92 films** (plus 1 made with Runway) · [Browse, upvote and discuss in the gallery →](https://theolundqvist.github.io/frontier-games/)
+**635 games**, **102 demos** and **152 films** (plus 1 made with Runway) · [Browse, upvote and discuss in the gallery →](https://theolundqvist.github.io/frontier-games/)
 
 | | |
 |---|---|
-| ▶ [**Play in your browser**](#play-in-your-browser-100) | 100 games, one click, no install |
+| ▶ [**Play in your browser**](#play-in-your-browser-341) | 341 games, no install |
+| [**Demos**](#demos-102) | 102 interactive worlds, simulations and prototypes |
 | ⬇ [**Download or build**](#download-or-build-3) | 3 games that need an install or a native engine |
-| 🎬 [**Watch only**](#watch-only-29) | 29 games shown through footage or stills |
-| 🎞 [**Films and animations**](#films-and-animations-92) | 92 music videos, short films and animations |
+| 🎬 [**Watch only**](#watch-only-291) | 291 games shown through footage or stills |
+| 🎞 [**Films and animations**](#films-and-animations-152) | 152 music videos, short films and animations |
 | 🎥 [**Made with Runway**](#made-with-runway-1) | 1 films the model directed with Runway footage |
 
 ## What gets in
 
-1. **The model is named by the builder.** The creator's post, repo, or page says Opus 5.5 or GPT-6 Astra built it. Earlier models and mixed-model builds stay out.
+1. **The model is named by the builder.** Use the exact version credited in the creator’s post, repository or project page. GPT-6 Astra is distinct from 6.2 and 6.3. Mixed-model builds stay out.
 2. **It is impressive, and the model made the visuals.** Games need a real loop with polish: 3D worlds, physics, sound, AI opponents, progression. Every frame comes from code the model wrote or tools it drove, such as three.js, shaders or Blender. Art from image, video or 3D generators and third-party asset packs stay out; AI music is fine. The one exception is Runway: films the model directed end to end with Runway footage get their own section.
-3. **You can see it.** Every entry carries creator footage or a recording or still from the live page.
+3. **You can see it.** Every entry carries creator footage or a recording or still from the live page. For untitled clips, the gallery uses descriptive titles. Footage links show the creator’s recording, not necessarily a full playthrough.
 
 The film previews from [Lemo-Opuscar by Lemomo (LemoLab)](https://github.com/lemomo-ai/lemo-opuscar) are resized stills and silent excerpts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each film links to its full credits.
 
-## Play in your browser (100)
+## Play in your browser (341)
 
-One click, no install, no sign-in.
+Browser games with a public build. Some need a desktop GPU.
 
-### Claude Opus 5.5 (48)
+### Claude Fable 5.2 (88)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://kevintngo.github.io/cinderwatch/"><img src="media/cinderwatch/preview.webp" width="400" alt="Cinderwatch"></a><br>**Cinderwatch** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Tower defense</sub><br>Cover the bends in a winding road with towers, or hand the defense to the game’s automatic commander.<br>[**▶ Play**](https://kevintngo.github.io/cinderwatch/) · [Post · 2.5k ♥](https://x.com/kevin_t_ngo/status/2125119969109418333)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://loktar00.github.io/lanternfall/"><img src="media/lanternfall-into-the-wilds/preview.webp" width="400" alt="Lanternfall: Into the Wilds"></a><br>**Lanternfall: Into the Wilds** by [@loktar00](https://x.com/loktar00)<br><sub>Action RPG</sub><br>Lead a party of four across the Low Moor. The Warden holds the front line while the Lamplighter casts fire from the back.<br><sub>🎮 Use the speed buttons to slow a fight down or run it at up to four times normal speed.</sub><br>[**▶ Play**](https://loktar00.github.io/lanternfall/) · [Post · 1.4k ♥](https://x.com/loktar00/status/2120192761542615271)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://heat.pplx.app/"><img src="media/vice-86/preview.webp" width="400" alt="Vice ’86"></a><br>**Vice ’86** by [@AravSrinivas](https://x.com/AravSrinivas)<br><sub>Driving</sub><br>Choose a car and roam the neon streets of a 1986 Miami built in a custom WebGL renderer.<br><sub>🎮 First launch compiles shaders. Press Enter to play, W to accelerate, S to brake and Space for the handbrake.</sub><br>[**▶ Play**](https://heat.pplx.app/) · [Post · 1.3k ♥](https://x.com/AravSrinivas/status/2122338465648103676)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://kevintngo.github.io/voidlight/"><img src="media/voidlight-depths/preview.webp" width="400" alt="Voidlight Depths"></a><br>**Voidlight Depths** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Dungeon crawler</sub><br>Explore a space dungeon room by room. Pools of colored light reveal the machinery hidden in the dark.<br>[**▶ Play**](https://kevintngo.github.io/voidlight/) · [Post · 1.2k ♥](https://x.com/kevin_t_ngo/status/2125982976483975534)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://dread-and-district.netlify.app/"><img src="media/dread-district/preview.webp" width="400" alt="Dread & District"></a><br>**Dread & District** by [@emollick](https://x.com/emollick)<br><sub>Strategy</sub><br>Lay out transport routes for a fantasy kingdom where a good timetable matters as much as a good sword.<br>[**▶ Play**](https://dread-and-district.netlify.app/) · [Post · 300 ♥](https://x.com/emollick/status/2120248525254742318)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://kevintngo.github.io/lumenwake/"><img src="media/lumenwake/preview.webp" width="400" alt="Lumenwake"></a><br>**Lumenwake** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Action RPG</sub><br>Take on missions across a chain of floating islands in a world that fits in a single HTML file.<br>[**▶ Play**](https://kevintngo.github.io/lumenwake/) · [Post · 263 ♥](https://x.com/kevin_t_ngo/status/2126132754849120655)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://wquguru.github.io/fable52-fps-repro/demos/04-fps/"><img src="media/sublevel-07/preview.webp" width="400" alt="Sublevel 07"></a><br>**Sublevel 07** by [@wquguru](https://x.com/wquguru)<br><sub>Action</sub><br>Survive three waves of hovering drones in an underground substation. Watch the wet floor for reflections around the corner.<br><sub>🎮 Click Enter to start. WASD moves and Space jumps.</sub><br>[**▶ Play**](https://wquguru.github.io/fable52-fps-repro/demos/04-fps/) · [Source](https://github.com/wquguru/fable52-fps-repro) · [Post · 158 ♥](https://x.com/wquguru/status/2120383332722905400)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://loktar00.github.io/llm-test-pages/fable52-dino-chase/"><img src="media/thunder-valley/preview.webp" width="400" alt="Thunder Valley"></a><br>**Thunder Valley** by [@loktar00](https://x.com/loktar00)<br><sub>Chase</sub><br>Outrun dinosaurs through a forest built from stacked slices of pixel art.<br>[**▶ Play**](https://loktar00.github.io/llm-test-pages/fable52-dino-chase/) · [Post · 98 ♥](https://x.com/loktar00/status/2120905457380507991)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shubhu121.github.io/hitdude/play/"><img src="media/hitofude/preview.webp" width="400" alt="Hitofude"></a><br>**Hitofude** by [@positronx_](https://x.com/positronx_)<br><sub>Action</sub><br>Each stroke of your brush leaves ink on the paper. Fight a boss that erases the ground beneath your feet.<br><sub>🎮 Click Begin. A/D move, W jumps, S guards, J/K/L attack and Space dashes.</sub><br>[**▶ Play**](https://shubhu121.github.io/hitdude/play/) · [Post · 54 ♥](https://x.com/positronx_/status/2120374208043876422)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tetriss22.github.io/unwritten/"><img src="media/unwritten/preview.webp" width="400" alt="Unwritten"></a><br>**Unwritten** by [@Tetriss112](https://x.com/Tetriss112)<br><sub>Adventure</sub><br>A world of letters is disappearing one word at a time. As the last Scribe, you can write it back.<br>[**▶ Play**](https://tetriss22.github.io/unwritten/) · [Post · 49 ♥](https://x.com/Tetriss112/status/2125302656616849796)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://turbo-stack-nine.vercel.app/"><img src="media/turbo-stack/preview.webp" width="400" alt="Turbo Stack"></a><br>**Turbo Stack** by [@blueemi99](https://x.com/blueemi99)<br><sub>Racing</sub><br>Watch a pixel car turn in three dimensions as you race. Each car is a stack of flat sprites.<br>[**▶ Play**](https://turbo-stack-nine.vercel.app/) · [Post · 47 ♥](https://x.com/blueemi99/status/2124207899501101247)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://loktar00.github.io/llm-test-pages/fable52-hang-glider/"><img src="media/thermal/preview.webp" width="400" alt="Thermal"></a><br>**Thermal** by [@loktar00](https://x.com/loktar00)<br><sub>Gliding</sub><br>Circle in rising air to gain altitude, then trade height for distance on the way to the landing target.<br>[**▶ Play**](https://loktar00.github.io/llm-test-pages/fable52-hang-glider/) · [Post · 40 ♥](https://x.com/loktar00/status/2121005021131083851)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tetriss22.github.io/harbor-gp/"><img src="media/harbor-lights-grand-prix/preview.webp" width="400" alt="Harbor Lights Grand Prix"></a><br>**Harbor Lights Grand Prix** by [@Tetriss112](https://x.com/Tetriss112)<br><sub>Race simulation</sub><br>Pick a favorite with play money, then follow twenty tiny cars around a waterfront street circuit with twenty-two turns.<br>[**▶ Play**](https://tetriss22.github.io/harbor-gp/) · [Post · 33 ♥](https://x.com/Tetriss112/status/2120946576663134308)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://mikenevermiss.github.io/midnight-grid/"><img src="media/midnight-grid/preview.webp" width="400" alt="Midnight Grid"></a><br>**Midnight Grid** by [@mikenevermiss](https://x.com/mikenevermiss)<br><sub>Driving</sub><br>Weave between city blocks, crash into traffic and see how long you can shake the police.<br>[**▶ Play**](https://mikenevermiss.github.io/midnight-grid/) · [Post · 28 ♥](https://x.com/mikenevermiss/status/2121900977959612500)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://giant-leap.vercel.app/"><img src="media/giant-leap/preview.webp" width="400" alt="Giant Leap"></a><br>**Giant Leap** by [@handsher_NGU](https://x.com/handsher_NGU)<br><sub>Platformer</sub><br>The Moon is under your boots. Earth is overhead. Time your jump and try to get home.<br>[**▶ Play**](https://giant-leap.vercel.app/) · [Post · 21 ♥](https://x.com/handsher_NGU/status/2120287667141374212)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://cozybakery.vercel.app/"><img src="media/cozy-bakery/preview.webp" width="400" alt="Cozy Bakery"></a><br>**Cozy Bakery** by [@goncalo_canhoto](https://x.com/goncalo_canhoto)<br><sub>Cooking</sub><br>Fly across Portugal to pick a kitchen, then split the baking jobs with up to three friends.<br>[**▶ Play**](https://cozybakery.vercel.app/) · [Post · 20 ♥](https://x.com/goncalo_canhoto/status/2120530199649432063)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://silicon-seduction.vercel.app/"><img src="media/silicon-seduction/preview.webp" width="400" alt="Silicon Seduction"></a><br>**Silicon Seduction** by [@ZryMiller](https://x.com/ZryMiller)<br><sub>Escape</sub><br>Find a way out of seven rooms before you miss your flight home. Four secrets are hidden along the way.<br><sub>🎮 Choose Begin escape.</sub><br>[**▶ Play**](https://silicon-seduction.vercel.app/) · [Post · 12 ♥](https://x.com/ZryMiller/status/2119918766691954691)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://playgeopin.netlify.app/"><img src="media/geopin/preview.webp" width="400" alt="GeoPin"></a><br>**GeoPin** by [@devteamdrew](https://x.com/devteamdrew)<br><sub>Geography</sub><br>Place ten pins for cities and countries on a world map. The closer the guesses, the nearer you get to a perfect 10,000.<br>[**▶ Play**](https://playgeopin.netlify.app/) · [Post · 8 ♥](https://x.com/devteamdrew/status/2128545012103418067)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://clockendbader.github.io/fable-builds/go-for-launch/"><img src="media/go-for-launch/preview.webp" width="400" alt="Go for Launch"></a><br>**Go for Launch** by [@clockendbader](https://x.com/clockendbader)<br><sub>Space flight</sub><br>Fly a one-seat craft from Earth to the Moon. Listen for Mission Control and hit the right switch before the window closes.<br><sub>🎮 Choose a difficulty with the arrow keys and press Enter. Headphones recommended.</sub><br>[**▶ Play**](https://clockendbader.github.io/fable-builds/go-for-launch/) · [Post · 5 ♥](https://x.com/clockendbader/status/2121251400533631304)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://vippi.vercel.app/"><img src="media/vippi/preview.webp" width="400" alt="Vippi"></a><br>**Vippi** by [@Shrit1401](https://x.com/Shrit1401)<br><sub>Action</sub><br>Look for movement between buildings in a first-person match played on a small urban map.<br>[**▶ Play**](https://vippi.vercel.app/) · [Post · 2 ♥](https://x.com/Shrit1401/status/2120060593763926314)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game/index.html"><img src="media/sporelight-forest/preview.webp" width="400" alt="Sporelight Forest"></a><br>**Sporelight Forest** by shioa2006-game<br><sub>Physics puzzle</sub><br>Fling a spore into a dark forest. Each mushroom that grows becomes a springboard for the next shot.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game2/index.html"><img src="media/a-garden-in-a-grain/preview.webp" width="400" alt="A Garden in a Grain"></a><br>**A Garden in a Grain** by shioa2006-game<br><sub>Puzzle</sub><br>Pour water, seeds, fire and sand into a bottle. Find a balance that lets a little garden bloom through the night.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game2/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game3/index.html"><img src="media/emberdeep-the-lantern-keeper/preview.webp" width="400" alt="Emberdeep: The Lantern Keeper"></a><br>**Emberdeep: The Lantern Keeper** by shioa2006-game<br><sub>Action RPG</sub><br>Carry a lantern into a dark mine and light the braziers along the path to its deepest furnace.<br><sub>🎮 Keyboard and mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game3/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game4/index.html"><img src="media/lumen-reel/preview.webp" width="400" alt="Lumen Reel"></a><br>**Lumen Reel** by shioa2006-game<br><sub>Puzzle</sub><br>Spin the lighthouse reels and arrange the parts into a path for the light. Three ships need it to get home.<br><sub>🎮 Keyboard and mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game4/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game5/index.html"><img src="media/reel-delve/preview.webp" width="400" alt="Reel Delve"></a><br>**Reel Delve** by shioa2006-game<br><sub>Dungeon crawler</sub><br>Stop three spinning reels to lay out the next stretch of dungeon. Line up a route for three adventurers across twelve floors.<br><sub>🎮 Keyboard and mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game5/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game6/index.html"><img src="media/dont-look-at-the-haniwa/preview.webp" width="400" alt="Don’t Look at the Haniwa"></a><br>**Don’t Look at the Haniwa** by shioa2006-game<br><sub>Puzzle</sub><br>The clay figure moves only when your back is turned. Lead it through an ancient tomb and onto its pedestal.<br><sub>🎮 Keyboard. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game6/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game7/index.html"><img src="media/prune-for-spring/preview.webp" width="400" alt="Prune for Spring"></a><br>**Prune for Spring** by shioa2006-game<br><sub>Puzzle</sub><br>Every cut sends out two new shoots. Shape the tree so that a single spring bloom reaches the sun.<br><sub>🎮 Keyboard and mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game7/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game8/index.html"><img src="media/one-little-sheep/preview.webp" width="400" alt="One Little Sheep"></a><br>**One Little Sheep** by shioa2006-game<br><sub>Herding</sub><br>Lead a sheepdog through a meadow and steer a flock into its pen without letting the stragglers slip away.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game8/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html"><img src="media/dice-of-the-warring-states/preview.webp" width="400" alt="Dice of the Warring States"></a><br>**Dice of the Warring States** by shioa2006-game<br><sub>Strategy</sub><br>Choose a lord in 1560 Japan. Use the high side of a die to invade or the low side to strengthen a province.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game13/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html"><img src="media/realmforge-i-town/preview.webp" width="400" alt="Realmforge I: Town"></a><br>**Realmforge I: Town** by shioa2006-game<br><sub>City builder</sub><br>Grow a campfire settlement into a castle town. A forest suits a woodcutter, but a fishing hut needs a riverbank.<br><sub>🎮 Mouse and keyboard. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game23/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/paper/"><img src="media/paper-galaxy/preview.webp" width="400" alt="Paper Galaxy"></a><br>**Paper Galaxy** by zhgarylu<br><sub>Real-time strategy</sub><br>Pick a paper faction and unfold a base in a pop-up book. Color spreads over the pencil map as your scouts advance.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/paper/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/nian/"><img src="media/fireworks-for-nian/preview.webp" width="400" alt="Fireworks for Nian"></a><br>**Fireworks for Nian** by zhgarylu<br><sub>Arcade</sub><br>Launch fireworks from the rooftops on New Year’s Eve. Break twenty-five layers of scales before the beast appears.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/nian/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/wushu/"><img src="media/ten-forms/preview.webp" width="400" alt="Ten Forms"></a><br>**Ten Forms** by zhgarylu<br><sub>Beat ’em up</sub><br>Switch between ten martial arts styles on a journey from a bamboo town to a neon night market.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/wushu/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/merit/"><img src="media/spirit-reels/preview.webp" width="400" alt="Spirit Reels"></a><br>**Spirit Reels** by zhgarylu<br><sub>Tower defense</sub><br>Spin a grid of talismans to defend a shrine. Merge matching charms and change the odds after each wave.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/merit/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/gz/"><img src="media/guangzhou-drift/preview.webp" width="400" alt="Guangzhou Drift"></a><br>**Guangzhou Drift** by zhgarylu<br><sub>Driving</sub><br>Drift a delivery scooter through the rain. A clean corner earns a tip, but a collision spills the soup.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/gz/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/chip/"><img src="media/silicon-comeback/preview.webp" width="400" alt="Silicon Comeback"></a><br>**Silicon Comeback** by zhgarylu<br><sub>Strategy</sub><br>You have twelve quarters to turn a chip company around. Expand production, hire engineers and decide when to launch.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/chip/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/rider/"><img src="media/the-courier/preview.webp" width="400" alt="The Courier"></a><br>**The Courier** by zhgarylu<br><sub>Delivery</sub><br>Deliver meals from morning to midnight. The better you get, the tighter the deadlines become.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/rider/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/smash/"><img src="media/office-meltdown/preview.webp" width="400" alt="Office Meltdown"></a><br>**Office Meltdown** by zhgarylu<br><sub>Destruction</sub><br>Chain together as much damage as possible in an office before security makes it through the door.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/smash/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/match/"><img src="media/matchmaking-corner/preview.webp" width="400" alt="Matchmaking Corner"></a><br>**Matchmaking Corner** by zhgarylu<br><sub>Puzzle</sub><br>Listen to the requirements and swipe to accept or reject a match. The conditions get more complicated with every round.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/match/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/ring/"><img src="media/night-market-ring-toss/preview.webp" width="400" alt="Night Market Ring Toss"></a><br>**Night Market Ring Toss** by zhgarylu<br><sub>Skill</sub><br>You have twelve rings and a stall full of prizes. The goose is worth aiming for, but it won’t stay still.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/ring/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/pop/"><img src="media/bubble-wrap-rush/preview.webp" width="400" alt="Bubble Wrap Rush"></a><br>**Bubble Wrap Rush** by zhgarylu<br><sub>Arcade</sub><br>Sweep across sheets of bubble wrap to beat the clock. Golden bubbles add seconds and chain reactions clear a patch.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/pop/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/metro/"><img src="media/rush-hour-metro/preview.webp" width="400" alt="Rush Hour Metro"></a><br>**Rush Hour Metro** by zhgarylu<br><sub>Puzzle</sub><br>Let passengers off, then pack the carriage before the doors close. Repeat across thirty-three busy stations.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/metro/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/moyu/"><img src="media/looking-busy/preview.webp" width="400" alt="Looking Busy"></a><br>**Looking Busy** by zhgarylu<br><sub>Stealth</sub><br>Hold to slack off and let go to look busy. Keep an eye on the boss, the security camera and passing coworkers.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/moyu/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/scrub/"><img src="media/bathhouse-shift/preview.webp" width="400" alt="Bathhouse Shift"></a><br>**Bathhouse Shift** by zhgarylu<br><sub>Skill</sub><br>Scrub each customer clean against the clock. Go back over stubborn marks without touching a sore spot.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/scrub/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/eat/"><img src="media/snack-stampede/preview.webp" width="400" alt="Snack Stampede"></a><br>**Snack Stampede** by zhgarylu<br><sub>Arcade</sub><br>Feed a creature on the run. Peppers breathe fire, ice cream freezes pursuers and three matching snacks amplify the effect.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/eat/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://zhgarylu.github.io/everyday-game/td/"><img src="media/crystal-tower-guard/preview.webp" width="400" alt="Crystal Tower Guard"></a><br>**Crystal Tower Guard** by zhgarylu<br><sub>Tower defense</sub><br>Mix nine kinds of towers along winding paths. Save enough energy for a special attack when the line starts to break.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://zhgarylu.github.io/everyday-game/td/) · [Source](https://github.com/zhgarylu/everyday-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://last-light-arcade.2020124002.workers.dev/knee-down/"><img src="media/knee-down/preview.webp" width="400" alt="Knee Down"></a><br>**Knee Down** by LeeHongji<br><sub>Racing</sub><br>Lean into a motorcycle time trial on a mountain road, then join a crowded race along the coast.<br><sub>🎮 Move the mouse to lean, hold the left button to accelerate and press S to brake.</sub><br>[**▶ Play**](https://last-light-arcade.2020124002.workers.dev/knee-down/) · [Source](https://github.com/LeeHongji/last-light-arcade)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://last-light-arcade.2020124002.workers.dev/dusk-depths/"><img src="media/dusk-depths/preview.webp" width="400" alt="Dusk Depths"></a><br>**Dusk Depths** by LeeHongji<br><sub>Submarine simulation</sub><br>Track a carrier group from below the waves. Every search for the fleet gives its escorts another chance to find you.<br><sub>🎮 Move the mouse to begin. W/S change speed, A/D turn, Q/E adjust depth and Space switches views.</sub><br>[**▶ Play**](https://last-light-arcade.2020124002.workers.dev/dusk-depths/) · [Source](https://github.com/LeeHongji/last-light-arcade)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://ololo-dev.github.io/apex-lap-fable-5-2/"><img src="media/apex-lap/preview.webp" width="400" alt="Apex Lap"></a><br>**Apex Lap** by ololo-dev<br><sub>Racing</sub><br>Chase three rivals around Twelve Stones Ring. Let off the boost on the straights to save some for the next corner.<br>[**▶ Play**](https://ololo-dev.github.io/apex-lap-fable-5-2/) · [Source](https://github.com/ololo-dev/apex-lap-fable-5-2)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jjguai166.github.io/black-tide-planet/game/"><img src="media/black-tide-planet/preview.webp" width="400" alt="Black Tide Planet"></a><br>**Black Tide Planet** by jjguai166<br><sub>Strategy</sub><br>A black tide is eating a planet tile by tile. Slow it with silk and recover five missing parts of your ship.<br>[**▶ Play**](https://jjguai166.github.io/black-tide-planet/game/) · [Source](https://github.com/jjguai166/black-tide-planet)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://smashi.app/arcade/crash-quota-fable/"><img src="media/crash-quota/preview.webp" width="400" alt="Crash Quota"></a><br>**Crash Quota** by Mythfinity<br><sub>Driving</sub><br>Sixty seconds on the clock. Clear the track by hitting forty dummies, wrecking five runaway prototypes or finishing three laps.<br>[**▶ Play**](https://smashi.app/arcade/crash-quota-fable/) · [Source](https://github.com/Mythfinity/crash-quota-fable)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://s77ffy.github.io/daedalus/"><img src="media/daedalus/preview.webp" width="400" alt="Daedalus"></a><br>**Daedalus** by S77FFY<br><sub>Puzzle</sub><br>Rebuild the machines of Greek myth in thirty puzzles on the way from the bottom of the sea to Mount Olympus.<br>[**▶ Play**](https://s77ffy.github.io/daedalus/) · [Source](https://github.com/S77FFY/daedalus)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/"><img src="media/deep-court/preview.webp" width="400" alt="Deep Court"></a><br>**Deep Court** by OgrodMichal<br><sub>Fighting</sub><br>Pick one of eight philosophers for a very physical argument over the meaning of an inspirational quote.<br>[**▶ Play**](https://ogrodmichal.github.io/advent-of-slop-12-philosophers-fighting/) · [Source](https://github.com/OgrodMichal/advent-of-slop-12-philosophers-fighting)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://ai-gamez-r-funz.github.io/escape-the-fable/"><img src="media/escape-the-fable/preview.webp" width="400" alt="Escape the Fable"></a><br>**Escape the Fable** by ai-gamez-r-funz<br><sub>Puzzle</sub><br>Look for keys, turn the dials and crack a safe. The game builds a new mid-century escape room for each attempt.<br>[**▶ Play**](https://ai-gamez-r-funz.github.io/escape-the-fable/) · [Source](https://github.com/ai-gamez-r-funz/escape-the-fable)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/"><img src="media/feline-havoc/preview.webp" width="400" alt="Feline Havoc"></a><br>**Feline Havoc** by OgrodMichal<br><sub>Arcade</sub><br>Climb a Christmas tree and bat forty-three ornaments off the branches before the humans get home.<br><sub>🎮 Move with WASD or arrows. Press Space twice to double jump. E cuts an ornament free.</sub><br>[**▶ Play**](https://ogrodmichal.github.io/advent-of-slop-09-feline-havoc/) · [Source](https://github.com/OgrodMichal/advent-of-slop-09-feline-havoc)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://gkapusta.github.io/advent-of-slop-08-learning-languages/"><img src="media/ge-mig-sill/preview.webp" width="400" alt="Ge mig sill!"></a><br>**Ge mig sill!** by gkapusta<br><sub>Language game</sub><br>Help Älgot the moose prepare a Swedish Christmas dinner. Listen for the ingredient he wants and pick it from the table.<br>[**▶ Play**](https://gkapusta.github.io/advent-of-slop-08-learning-languages/) · [Source](https://github.com/gkapusta/advent-of-slop-08-learning-languages)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zombies.ethanplus.ai/"><img src="media/graveyard-shift/preview.webp" width="400" alt="Graveyard Shift"></a><br>**Graveyard Shift** by ethanplusai<br><sub>Survival</sub><br>Keep the last stop on the highway open through the night. The diner and gas station fill with zombies between rounds.<br>[**▶ Play**](https://zombies.ethanplus.ai/) · [Source](https://github.com/ethanplusai/zombies)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sashatchersunov6-rgb.github.io/lisenok-game/"><img src="media/the-fox-cub-and-the-fiery-acorn/preview.webp" width="400" alt="The Fox Cub and the Fiery Acorn"></a><br>**The Fox Cub and the Fiery Acorn** by sashatchersunov6-rgb<br><sub>Platformer</sub><br>Take a little fox across a sunny woodland of suspended platforms, following the glow of a fiery acorn.<br>[**▶ Play**](https://sashatchersunov6-rgb.github.io/lisenok-game/) · [Source](https://github.com/sashatchersunov6-rgb/lisenok-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://gkapusta.github.io/advent-of-slop-09-feline-havoc/"><img src="media/o-tannenbonk/preview.webp" width="400" alt="O Tannenbonk"></a><br>**O Tannenbonk** by gkapusta<br><sub>Arcade</sub><br>Reach up the branches of a Christmas tree made of text characters and send the ornaments tumbling down.<br>[**▶ Play**](https://gkapusta.github.io/advent-of-slop-09-feline-havoc/) · [Source](https://github.com/gkapusta/advent-of-slop-09-feline-havoc)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shaunprice.github.io/soccer-3d/"><img src="media/pocket-soccer-3d/preview.webp" width="400" alt="Pocket Soccer 3D"></a><br>**Pocket Soccer 3D** by ShaunPrice<br><sub>Sports</sub><br>Play seven a side under the floodlights. A referee keeps track of offsides, cards and penalties.<br>[**▶ Play**](https://shaunprice.github.io/soccer-3d/) · [Source](https://github.com/ShaunPrice/soccer-3d)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://bhoult.github.io/phone-games/rufus-crush/"><img src="media/rufus-crush/preview.webp" width="400" alt="Rufus Crush"></a><br>**Rufus Crush** by bhoult<br><sub>Matching</sub><br>Match three pieces at a time through the adventures of a black Labrador named Rufus.<br>[**▶ Play**](https://bhoult.github.io/phone-games/rufus-crush/) · [Source](https://github.com/bhoult/phone-games)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://dquanbui.github.io/shutterpine/"><img src="media/shutterpine/preview.webp" width="400" alt="Shutterpine"></a><br>**Shutterpine** by DQuanBui<br><sub>Mystery</sub><br>Search the woods for a missing photographer. What shows up in your pictures isn’t always visible between the trees.<br>[**▶ Play**](https://dquanbui.github.io/shutterpine/) · [Source](https://github.com/DQuanBui/shutterpine)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jakozaur.github.io/advent-of-slop-10-musical-instrument/"><img src="media/token-funk/preview.webp" width="400" alt="Token Funk"></a><br>**Token Funk** by jakozaur<br><sub>Rhythm</sub><br>Tap four keys as words reach the ends of their lanes. A robot choir sings each syllable you hit.<br>[**▶ Play**](https://jakozaur.github.io/advent-of-slop-10-musical-instrument/) · [Source](https://github.com/jakozaur/advent-of-slop-10-musical-instrument)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://basemazab.github.io/tuktuk/"><img src="media/tuktuk/preview.webp" width="400" alt="TukTuk"></a><br>**TukTuk** by basemazab<br><sub>Driving</sub><br>Weave a three-wheeler through a crowded Egyptian street. Watch for minibuses and the occasional speed bump.<br>[**▶ Play**](https://basemazab.github.io/tuktuk/) · [Source](https://github.com/basemazab/tuktuk)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://mrybok.github.io/SlopSweeper/"><img src="media/websweeper/preview.webp" width="400" alt="WebSweeper"></a><br>**WebSweeper** by mrybok<br><sub>Puzzle</sub><br>Uncover a minefield with a live probability map. Compare your next move with the solver’s odds for each square.<br>[**▶ Play**](https://mrybok.github.io/SlopSweeper/) · [Source](https://github.com/mrybok/SlopSweeper)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/"><img src="media/zoomie-dash-grand-prix/preview.webp" width="400" alt="Zoomie Dash Grand Prix"></a><br>**Zoomie Dash Grand Prix** by ModelBehaviorYT<br><sub>Racing</sub><br>Build up a boost as you drift and race seven other karts around a bright three-lap circuit.<br>[**▶ Play**](https://modelbehavioryt.github.io/claude-ai-kart-racer/10-minutes/) · [Source](https://github.com/ModelBehaviorYT/claude-ai-kart-racer)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://green-workshop.github.io/black-door/"><img src="media/black-door/preview.webp" width="400" alt="Black Door"></a><br>**Black Door** by green-workshop<br><sub>Team action</sub><br>Join a four-person team searching a London townhouse. The whole game takes place on one level.<br>[**▶ Play**](https://green-workshop.github.io/black-door/) · [Source](https://github.com/green-workshop/black-door)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://arjunreddy91100.github.io/bumblebee-echo-garden/"><img src="media/bumblebee-echo-garden/preview.webp" width="400" alt="Bumblebee: Echo Garden"></a><br>**Bumblebee: Echo Garden** by arjunreddy91100<br><sub>Racing</sub><br>Fly through garden gates alongside ghosts of your earlier runs. Each race leaves a mark on the garden itself.<br>[**▶ Play**](https://arjunreddy91100.github.io/bumblebee-echo-garden/) · [Source](https://github.com/arjunreddy91100/bumblebee-echo-garden)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://alexkli.github.io/toon-prix/"><img src="media/toon-prix/preview.webp" width="400" alt="Toon Prix"></a><br>**Toon Prix** by alexkli<br><sub>Racing</sub><br>Pick a driver and take a cartoon car through six rounds of a championship on winding circuits.<br>[**▶ Play**](https://alexkli.github.io/toon-prix/) · [Source](https://github.com/alexkli/toon-prix)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html"><img src="media/wobble-rush/preview.webp" width="400" alt="Wobble Rush"></a><br>**Wobble Rush** by stekhub<br><sub>Obstacle race</sub><br>Race your own ghost through Candy Dash, then try to keep your footing in Sky Scramble and Meltdown.<br><sub>🎮 Choose Solo Run. WASD moves, Space jumps and Shift dives.</sub><br>[**▶ Play**](https://stekhub.github.io/webrtc-games/wobble-rush/index-fable-5.2.html) · [Source](https://github.com/stekhub/webrtc-games)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://themizeguy.github.io/fable-5.2-potatobench/"><img src="media/the-county/preview.webp" width="400" alt="The County"></a><br>**The County** by TheMizeGuy<br><sub>Strategy</sub><br>Run a potato farm in northern Maine for five years. You can hire a crew and borrow money, but the harvest stays hidden until you dig.<br><sub>🎮 Press Enter to play, then 1 for the guided first year.</sub><br>[**▶ Play**](https://themizeguy.github.io/fable-5.2-potatobench/) · [Source](https://github.com/TheMizeGuy/fable-5.2-potatobench)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://games.gradedprompts.com/cogspire/"><img src="media/cogspire/preview.webp" width="400" alt="Cogspire"></a><br>**Cogspire** by gradedprompts<br><sub>Action</sub><br>Climb a clock tower guarded by five mechanical bosses. Three last-second dodges wind the key for a stronger counterattack.<br><sub>🎮 WASD moves, J strikes, Space rolls and Q uses a tonic. Also supports touch.</sub><br>[**▶ Play**](https://games.gradedprompts.com/cogspire/) · [Source](https://github.com/gradedprompts/cogspire)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://smashi.app/arcade/saltline-brawl-fable/"><img src="media/saltline-brawl/preview.webp" width="400" alt="Saltline Brawl"></a><br>**Saltline Brawl** by Mythfinity<br><sub>Beat ’em up</sub><br>A ferry mechanic comes up against a gang of smugglers on Pier Nine. Clear the waterfront one stretch of pier at a time.<br><sub>🎮 Enter starts. Arrows move, J attacks, K jumps and L triggers a special.</sub><br>[**▶ Play**](https://smashi.app/arcade/saltline-brawl-fable/) · [Source](https://github.com/Mythfinity/saltline-brawl-fable)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://bkotrys.github.io/advent-of-slop-09-feline-havoc/"><img src="media/seven-lives/preview.webp" width="400" alt="Seven Lives"></a><br>**Seven Lives** by bkotrys<br><sub>Physics</sub><br>Pick the cat’s next landing spot, then time the twist in midair. Break the room without landing on your back seven times.<br><sub>🎮 Click or tap to jump. Tap again or press Space to time the landing.</sub><br>[**▶ Play**](https://bkotrys.github.io/advent-of-slop-09-feline-havoc/) · [Source](https://github.com/bkotrys/advent-of-slop-09-feline-havoc)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/?mission=the-portal"><img src="media/boring-game-the-portal/preview.webp" width="400" alt="Boring Game: The Portal"></a><br>**Boring Game: The Portal** by jakozaur<br><sub>Strategy</sub><br>Connect two San Francisco stations under a real city. Choose an alignment, secure approval and work out how to pay for the tunnels.<br><sub>🎮 Click the map to plot a route. Drag to pan and use the wheel to zoom.</sub><br>[**▶ Play**](https://jakozaur.github.io/sf_bay_area_transit_fable_5_2_game/?mission=the-portal) · [Source](https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://ohylli.github.io/indys-adventure-3d/"><img src="media/indys-adventure-3d-nasinneula/preview.webp" width="400" alt="Indy’s Adventure 3D: Näsinneula"></a><br>**Indy’s Adventure 3D: Näsinneula** by Otto (ohylli)<br><sub>Platformer</sub><br>A cat takes on a Finnish observation tower. Climb past the festival rides and collect treats on the way up.<br><sub>🎮 Enter starts. WASD moves, Space jumps, X meows and R toggles retro mode.</sub><br>[**▶ Play**](https://ohylli.github.io/indys-adventure-3d/) · [Source](https://github.com/ohylli/indys-adventure-3d)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://gavilanbe.github.io/ceba/"><img src="media/ceba-the-world-of-seven-layers/preview.webp" width="400" alt="Ceba: The World of Seven Layers"></a><br>**Ceba: The World of Seven Layers** by gavilanbe<br><sub>Adventure</sub><br>A little onion can squeeze through a mouse hole by peeling off layers. Leave a skin on a pressure plate to open the way ahead.<br><sub>🎮 WASD moves, Space rolls and J swings the leaf. Spanish, with touch and controller support.</sub><br>[**▶ Play**](https://gavilanbe.github.io/ceba/) · [Source](https://github.com/gavilanbe/ceba)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://gavilanbe.github.io/makinamon-pulso/"><img src="media/makinamon-version-pulso/preview.webp" width="400" alt="Makinamon: Versión Pulso"></a><br>**Makinamon: Versión Pulso** by gavilanbe<br><sub>Role-playing</sub><br>Lightning has brought fifty little machines to life. Gather six fuses and reach the factory before the power company does.<br><sub>🎮 Arrows move, Z confirms, X goes back and Enter opens the menu. Spanish.</sub><br>[**▶ Play**](https://gavilanbe.github.io/makinamon-pulso/) · [Source](https://github.com/gavilanbe/makinamon-pulso)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://atharva-729.github.io/claude-makes-games/runs/L1/fable-careful/"><img src="media/sky-hop/preview.webp" width="400" alt="Sky Hop"></a><br>**Sky Hop** by atharva-729<br><sub>Platformer</sub><br>Fifty-three gold pieces stretch across a series of grassy ledges. Hold the jump a little longer to clear the wide gaps.<br><sub>🎮 Arrows move, Space jumps and R restarts.</sub><br>[**▶ Play**](https://atharva-729.github.io/claude-makes-games/runs/L1/fable-careful/) · [Source](https://github.com/atharva-729/claude-makes-games)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://atharva-729.github.io/claude-makes-games/runs/A1/fable-careful/"><img src="media/wickfall/preview.webp" width="400" alt="Wickfall"></a><br>**Wickfall** by atharva-729<br><sub>Platformer</sub><br>Carry a tiny flame into the Unlit Vale. Wall jumps and a dash help you reach the guardian beyond the dark platforms.<br><sub>🎮 Press Enter to begin. Keyboard controls.</sub><br>[**▶ Play**](https://atharva-729.github.io/claude-makes-games/runs/A1/fable-careful/) · [Source](https://github.com/atharva-729/claude-makes-games)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://yhy-coding.github.io/fable-works/simon/"><img src="media/nocturne-light-sequence/preview.webp" width="400" alt="Nocturne: Light Sequence"></a><br>**Nocturne: Light Sequence** by YHY-coding<br><sub>Memory</sub><br>Watch four colored pads play a tune. Tap the notes back in order as the sequence gets longer.<br><sub>🎮 Press 開始 to start, then tap the pads in order. Japanese interface.</sub><br>[**▶ Play**](https://yhy-coding.github.io/fable-works/simon/) · [Source](https://github.com/YHY-coding/fable-works)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/004-lighthouse-keeper-night-watch.html"><img src="media/night-watch-at-sorrow-rock/preview.webp" width="400" alt="Night Watch at Sorrow Rock"></a><br>**Night Watch at Sorrow Rock** by MiaAI-Lab<br><sub>Arcade</sub><br>Swing a lighthouse beam across the rocks ahead of approaching ships. Three wrecks end your watch.<br><sub>🎮 Light the lamp, then turn the beam with a mouse or finger.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/004-lighthouse-keeper-night-watch.html) · [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/016-vector-lunar-descent.html"><img src="media/descent-a-vector-lander/preview.webp" width="400" alt="Descent: A Vector Lander"></a><br>**Descent: A Vector Lander** by MiaAI-Lab<br><sub>Physics</sub><br>Bring a lunar lander down upright on a narrow pad. Firing the engine too late leaves a crater instead of a landing.<br><sub>🎮 Left and right rotate. Up or Space fires the engine.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/016-vector-lunar-descent.html) · [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/031-tangram-menagerie.html"><img src="media/tangram-menagerie/preview.webp" width="400" alt="Tangram Menagerie"></a><br>**Tangram Menagerie** by MiaAI-Lab<br><sub>Puzzle</sub><br>Turn the same seven shapes into a swan, a rabbit and six other silhouettes. Ask for a hint when the last piece won’t fit.<br><sub>🎮 Drag the pieces onto the work mat.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/031-tangram-menagerie.html) · [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/044-ariadnes-thread.html"><img src="media/ariadnes-thread/preview.webp" width="400" alt="Ariadne’s Thread"></a><br>**Ariadne’s Thread** by MiaAI-Lab<br><sub>Maze</sub><br>Pick one of three labyrinths. Walk in, wake the beast and follow the thread you laid on the way back out.<br><sub>🎮 Use arrows or WASD, swipe or tap a corridor.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/044-ariadnes-thread.html) · [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/056-the-combination.html"><img src="media/the-combination/preview.webp" width="400" alt="The Combination"></a><br>**The Combination** by MiaAI-Lab<br><sub>Sound puzzle</sub><br>A combination lock has three worn numbers. Listen for a tired click as you turn the dial and try the handle.<br><sub>🎮 Drag the dial or use the arrow keys. Watch the needle for visual clues if you play without sound.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/056-the-combination.html) · [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/068-gelato-tower.html"><img src="media/torre-di-gelato/preview.webp" width="400" alt="Torre di Gelato"></a><br>**Torre di Gelato** by MiaAI-Lab<br><sub>Physics</sub><br>Drop strawberry and chocolate scoops onto a single cone. A lean that starts at the bottom can tip the whole tower.<br><sub>🎮 Tap or press Space to drop a scoop.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Fable-5.2-HTML-Files/068-gelato-tower.html) · [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://blameless.petruha.ge/"><img src="media/blameless/preview.webp" width="400" alt="Blameless"></a><br>**Blameless** by Petyok<br><sub>Action</sub><br>At 3:07 a.m. the pager goes off. Chase runaway processes through four servers, then read a postmortem of your own mistakes.<br><sub>🎮 Press Enter to acknowledge the alert. Keyboard and mouse required. Phones can watch autopilot.</sub><br>[**▶ Play**](https://blameless.petruha.ge/) · [Source](https://github.com/Petyok/blameless)
+
+</td>
+</tr>
+</table>
+
+### Claude Fable 5.1 (13)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://sorrycc.github.io/fable-arcade/games/robot-tennis/"><img src="media/robo-tennis/preview.webp" width="400" alt="Robo Tennis"></a><br>**Robo Tennis** by sorrycc<br><sub>Tennis</sub><br>Play a best-of-three match on a pastel clay court. Hit flat down the line or lift a lob over your opponent.<br><sub>🎮 Space to serve.</sub><br>[**▶ Play**](https://sorrycc.github.io/fable-arcade/games/robot-tennis/) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sorrycc.github.io/fable-arcade/games/subway-runner/"><img src="media/rail-rush/preview.webp" width="400" alt="Rail Rush"></a><br>**Rail Rush** by sorrycc<br><sub>Runner</sub><br>Switch tracks, jump the barriers and roll beneath the signs. A hoverboard buys you one mistake.<br>[**▶ Play**](https://sorrycc.github.io/fable-arcade/games/subway-runner/) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/"><img src="media/crossy-farm/preview.webp" width="400" alt="Crossy Farm"></a><br>**Crossy Farm** by sorrycc<br><sub>Arcade</sub><br>You’re the car this time. Hop across country roads and squeeze between the herds before the clock runs out.<br>[**▶ Play**](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/"><img src="media/hollowmere/preview.webp" width="400" alt="Hollowmere"></a><br>**Hollowmere** by sorrycc<br><sub>Sandbox</sub><br>Dig beneath the wooded hills of a side-scrolling pixel world and build a shelter before night falls.<br>[**▶ Play**](https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://bridge-mind.github.io/turbo-kart-rush/"><img src="media/turbo-kart-rush/preview.webp" width="400" alt="Turbo Kart Rush"></a><br>**Turbo Kart Rush** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Racing</sub><br>Hold a drift until the sparks turn purple. Release it to chase down seven rivals on a sunlit circuit.<br><sub>🎮 Enter to start. WASD or arrows to steer, Space or Shift to drift and E to use an item.</sub><br>[**▶ Play**](https://bridge-mind.github.io/turbo-kart-rush/) · [Source](https://github.com/bridge-mind/turbo-kart-rush)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://bridge-mind.github.io/apex-formula/"><img src="media/apex-formula/preview.webp" width="400" alt="Apex Formula"></a><br>**Apex Formula** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Racing</sub><br>Take a seat on a twenty-car grid. Learn six circuits, qualify for pole and time a pit stop around the changing weather.<br><sub>🎮 Press Enter to start and confirm your choices. Keyboard or gamepad. Allow time for the circuit to load.</sub><br>[**▶ Play**](https://bridge-mind.github.io/apex-formula/) · [Source](https://github.com/bridge-mind/apex-formula)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://furkiozknn.github.io/ebru/?noassets"><img src="media/ebru/preview.webp" width="400" alt="Ebru"></a><br>**Ebru** by Furkiozknn<br><sub>Marbling</sub><br>Float drops of pigment on a tray of water. Draw a comb through the colors and lift the pattern onto paper.<br><sub>🎮 Choose Play for lessons or Free tray to experiment. This link uses the procedural version without mascot pictures.</sub><br>[**▶ Play**](https://furkiozknn.github.io/ebru/?noassets) · [Source](https://github.com/Furkiozknn/ebru)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://boom-brigade.vercel.app/"><img src="media/boom-brigade/preview.webp" width="400" alt="Boom Brigade"></a><br>**Boom Brigade** by abg5f<br><sub>Action</sub><br>Break through the scenery to free hostages. Each rescue adds another hero to the roster for the next mission.<br><sub>🎮 Arrows move, Space jumps. Touch controls and remappable keys.</sub><br>[**▶ Play**](https://boom-brigade.vercel.app/) · [Source](https://github.com/abg5f/boom-brigade)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://loco306.github.io/martian-shooter/"><img src="media/martian-shooter/preview.webp" width="400" alt="Martian Shooter"></a><br>**Martian Shooter** by loco306<br><sub>Arcade</sub><br>The first five levels are a test of reflexes against falling targets. On Mars, the targets start to dodge.<br><sub>🎮 Desktop browser. Choose a level and click Play.</sub><br>[**▶ Play**](https://loco306.github.io/martian-shooter/) · [Source](https://github.com/loco306/martian-shooter)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/"><img src="media/mini-open-world/preview.webp" width="400" alt="Mini Open World"></a><br>**Mini Open World** by Cryptopiy<br><sub>Driving</sub><br>Walk to the dispatch depot and pick up the orange van. A timed delivery gets harder if the police spot a collision.<br><sub>🎮 WASD or arrows to move and drive. E gets in or out, Space brakes.</sub><br>[**▶ Play**](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/) · [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/"><img src="media/echoes-below/preview.webp" width="400" alt="Echoes Below"></a><br>**Echoes Below** by Cryptopiy<br><sub>Sandbox</sub><br>Start in Pinewild with a pickaxe. Build a workbench, smelt iron and look for the moonstone that wakes the shrine.<br><sub>🎮 A/D move, Space jumps, click to mine and E opens your inventory.</sub><br>[**▶ Play**](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/) · [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/"><img src="media/sql-boss-battle/preview.webp" width="400" alt="SQL Boss Battle"></a><br>**SQL Boss Battle** by raishaldhawan23<br><sub>Puzzle</sub><br>Eight monsters lurk in an online shop’s database. Find the missing orders and fix double-counted sales to get past them.<br><sub>🎮 Choose Campaign for the puzzles or Warehouse Run for the lane-switching game.</sub><br>[**▶ Play**](https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/) · [Source](https://github.com/raishaldhawan23/SQL-Boss-Battle-Game-)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://inonono66.github.io/tarkov-customs/"><img src="media/customs-escape-raid/preview.webp" width="400" alt="Customs: Escape Raid"></a><br>**Customs: Escape Raid** by INONONO66<br><sub>Survival</sub><br>Search the dorms and rail yard, then find an exit before the raid clock runs out. Only what you bring home goes into your stash.<br><sub>🎮 WASD moves, F interacts and Tab opens the inventory.</sub><br>[**▶ Play**](https://inonono66.github.io/tarkov-customs/) · [Source](https://github.com/INONONO66/tarkov-customs)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### Claude Opus 5.5 (107)
 
 <table>
 <tr>
@@ -73,7 +696,19 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://rehan-remade.github.io/hollow-crown/"><img src="media/hollow-crown/preview.webp" width="400" alt="Hollow Crown"></a><br>**Hollow Crown** by [@rehan_shei](https://x.com/rehan_shei)<br><sub>Adventure</sub><br>Choose a character and set out from a little pixel town under the stars.<br>[**▶ Play**](https://rehan-remade.github.io/hollow-crown/) · [Post · 337 ♥](https://x.com/rehan_shei/status/2103755997533839416)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://bubucn.com/en/ai-model-evals/voxel-musou"><img src="media/voxel-musou/preview.webp" width="400" alt="Voxel Musou"></a><br>**Voxel Musou** by [@BubuStd](https://x.com/BubuStd)<br><sub>Hack and slash · Browser 3D, voxel</sub><br>Zhao Yun takes on 300 voxel soldiers with combos, dodges and Musou attacks in a Dynasty Warriors homage.<br>[**▶ Play**](https://bubucn.com/en/ai-model-evals/voxel-musou) · [Source](https://github.com/mike007jd/voxel-musou) · [Post · 255 ♥](https://x.com/BubuStd/status/2102991290568954264)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://skyhold.lol/"><img src="media/skyhold/preview.webp" width="400" alt="Skyhold"></a><br>**Skyhold** by [@bobaaa_ai](https://x.com/bobaaa_ai)<br><sub>Building</sub><br>Houses arrive by balloon, one at a time. Balance them across a floating island before the weight tips it over.<br>[**▶ Play**](https://skyhold.lol/) · [Post · 240 ♥](https://x.com/bobaaa_ai/status/2108495368585371666)
 
 </td>
 </tr>
@@ -97,6 +732,18 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://snakeboard.wasmer.app/"><img src="media/snakeboard/preview.webp" width="400" alt="Snakeboard"></a><br>**Snakeboard** by [@thebuggeddev](https://x.com/thebuggeddev)<br><sub>Arcade</sub><br>Guide a growing snake across sand and water, jumping and climbing around obstacles in a three-dimensional board game.<br><sub>🎮 Press Space to roll the dice.</sub><br>[**▶ Play**](https://snakeboard.wasmer.app/) · [Post · 114 ♥](https://x.com/thebuggeddev/status/2107106516918743153)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://hidden-lagoons.netlify.app/"><img src="media/hidden-lagoons/preview.webp" width="400" alt="Hidden Lagoons"></a><br>**Hidden Lagoons** by [@Aurelien_Gz](https://x.com/Aurelien_Gz)<br><sub>Adventure</sub><br>Deliver nine crates to stilt houses hidden in the jungle. Ease off the throttle to dock, or stop to feed the fish.<br><sub>🎮 Click to set sail. Use WASD, arrows or the mouse to steer. Space sends a sonar pulse and F feeds the fish.</sub><br>[**▶ Play**](https://hidden-lagoons.netlify.app/) · [Post · 64 ♥](https://x.com/Aurelien_Gz/status/2103506302693450100)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://www.spawn.co/@izkimar/dalaran/play"><img src="media/dalaran-reimagined/preview.webp" width="400" alt="Dalaran Reimagined"></a><br>**Dalaran Reimagined** by [@Izkimar](https://x.com/Izkimar)<br><sub>Explorable world · Spawn</sub><br>A walkable reimagining of World of Warcraft's floating mage city Dalaran, with sound.<br>[**▶ Play**](https://www.spawn.co/@izkimar/dalaran/play) · [Post · 46 ♥](https://x.com/Izkimar/status/2102965638293827698)
 
 </td>
@@ -105,6 +752,18 @@ One click, no install, no sign-in.
 <td width="50%" valign="top">
 
 <a href="https://play-de-claude.vercel.app/"><img src="media/play-de-claude/preview.webp" width="400" alt="Play De Claude"></a><br>**Play De Claude** by [@illscience](https://x.com/illscience)<br><sub>Isometric exploration · Browser, Blender-made assets</sub><br>Wander a Habbo-style isometric replica of a 1990s record store, dig through crates and preview real songs.<br><sub>🎮 Desktop</sub><br>[**▶ Play**](https://play-de-claude.vercel.app/) · [Post · 41 ♥](https://x.com/illscience/status/2102913284190220421)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://hoverslam.xyz/"><img src="media/hoverslam/preview.webp" width="400" alt="Hoverslam"></a><br>**Hoverslam** by [@milindlabs](https://x.com/milindlabs)<br><sub>Stunts</sub><br>Drive up a curved wall, let go upside down and land on a narrow pad. You have about five seconds of thrust to get it right.<br><sub>🎮 Select Start Run. W accelerates, A/D steer. Hold Space to stick to the wall, then release at the top.</sub><br>[**▶ Play**](https://hoverslam.xyz/) · [Post · 16 ♥](https://x.com/milindlabs/status/2111201458708504760)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://turbo-kart-gp-6e9.pages.dev/"><img src="media/turbo-kart-gp/preview.webp" width="400" alt="Turbo Kart GP"></a><br>**Turbo Kart GP** by [@EnvolDev](https://x.com/EnvolDev)<br><sub>Racing</sub><br>Drift past seven rivals and collect items on the way to a four-track Grand Prix trophy.<br>[**▶ Play**](https://turbo-kart-gp-6e9.pages.dev/) · [Post · 12 ♥](https://x.com/EnvolDev/status/2104947552328261810)
 
 </td>
 <td width="50%" valign="top">
@@ -133,193 +792,959 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://cahlik.net/palmera-bay/"><img src="media/palmera-bay/preview.webp" width="400" alt="Palmera Bay"></a><br>**Palmera Bay** by [@vojtechcahlik](https://x.com/vojtechcahlik)<br><sub>Free-roam driving · Three.js</sub><br>Cruise a convertible around a sunny coastal city with arcade drift, nitro flames, skid marks and several camera views.<br><sub>🎮 Arrow keys or WASD drive, nitro, camera toggle</sub><br>[**▶ Play**](https://cahlik.net/palmera-bay/) · [Source](https://github.com/vcahlik/palmera-bay) · [Post · 1 ♥](https://x.com/vojtechcahlik/status/2102859401011011953)
+<a href="https://minimart-lab.pages.dev/"><img src="media/mini-mart-lab/preview.webp" width="400" alt="Mini Mart Lab"></a><br>**Mini Mart Lab** by [@EdMo98078602](https://x.com/EdMo98078602)<br><sub>Management</sub><br>Stock the shelves, serve shoppers and expand a little supermarket one aisle at a time.<br><sub>🎮 Spanish menus.</sub><br>[**▶ Play**](https://minimart-lab.pages.dev/) · [Post · 2 ♥](https://x.com/EdMo98078602/status/2104428535620493402)
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://cahlik.net/palmera-bay/"><img src="media/palmera-bay/preview.webp" width="400" alt="Palmera Bay"></a><br>**Palmera Bay** by [@vojtechcahlik](https://x.com/vojtechcahlik)<br><sub>Free-roam driving · Three.js</sub><br>Cruise a convertible around a sunny coastal city with arcade drift, nitro flames, skid marks and several camera views.<br><sub>🎮 Arrow keys or WASD drive, nitro, camera toggle</sub><br>[**▶ Play**](https://cahlik.net/palmera-bay/) · [Source](https://github.com/vcahlik/palmera-bay) · [Post · 1 ♥](https://x.com/vojtechcahlik/status/2102859401011011953)
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://tanuu5.github.io/out-of-the-box/"><img src="media/out-of-the-box/preview.webp" width="400" alt="Out of the Box"></a><br>**Out of the Box** by tanuu5<br><sub>Stealth · Three.js</sub><br>Each time the lab catches you, a new agent wakes up with the route and notes you left behind.<br><sub>🎮 Boot a new agent. Move with WASD, hold Shift to sneak, Space to dash and E to read a checkpoint.</sub><br>[**▶ Play**](https://tanuu5.github.io/out-of-the-box/) · [Source](https://github.com/tanuu5/out-of-the-box)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://kylebuildsai.github.io/driftwing/?seed=D27TEH"><img src="media/driftwing/preview.webp" width="400" alt="Driftwing"></a><br>**Driftwing** by KyleBuildsAI<br><sub>Flight · Three.js</sub><br>Bank between snowy peaks at sunset, then trade the glider for a bush plane and look for a place to land.<br><sub>🎮 Steer with the mouse or arrows. Keys 1–6 switch aircraft in V2. A desktop GPU is recommended.</sub><br>[**▶ Play**](https://kylebuildsai.github.io/driftwing/?seed=D27TEH) · [Source](https://github.com/KyleBuildsAI/driftwing)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg"><img src="media/bubble-reef/preview.webp" width="400" alt="Bubble Reef"></a><br>**Bubble Reef** by OpenVGLab<br><sub>Puzzle · SVG</sub><br>Bank a starfish off the wall to pop a cluster. Clear the reef before the bubbles reach the crab.<br><sub>🎮 Press Enter twice for the first reef, click to aim and shoot, and press Up to swap bubbles. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg"><img src="media/pixel-quest/preview.webp" width="400" alt="Pixel Quest"></a><br>**Pixel Quest** by OpenVGLab<br><sub>Platformer · SVG</sub><br>Guide a little fox from the grasslands to the clouds. Knock fruit out of bricks to grow.<br><sub>🎮 Enter starts the run. Use the arrows to move, Space to jump and Shift to run. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg"><img src="media/fruit-slash/preview.webp" width="400" alt="Fruit Slash"></a><br>**Fruit Slash** by OpenVGLab<br><sub>Reflex · SVG</sub><br>Wait for two pieces of fruit to cross, then swipe through both. Leave the bombs alone.<br><sub>🎮 Enter starts a round. Drag across the fruit with a mouse or finger. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg"><img src="media/candy-breaker/preview.webp" width="400" alt="Candy Breaker"></a><br>**Candy Breaker** by OpenVGLab<br><sub>Brick breaker · SVG</sub><br>Crack a heart made of sweets and catch the falling bonuses. Keep the ball alive across eight boards.<br><sub>🎮 Enter to start, mouse or arrows to steer, Space or click to launch. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/"><img src="media/mole-rush/preview.webp" width="400" alt="Mole Rush"></a><br>**Mole Rush** by OpenVGLab<br><sub>Reflex · Lottie</sub><br>Defend the carrot patch for a minute. Golden moles buy time and the ice flower slows the whole garden.<br><sub>🎮 Press Enter to start. Tap a hole or use QWE, ASD and ZXC for the three rows. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://jerryliu369.github.io/noita-benchmark/opus55/"><img src="media/emberdeep/preview.webp" width="400" alt="EMBERDEEP"></a><br>**EMBERDEEP** by Noita AI Arena<br><sub>Falling-sand roguelike · Canvas 2D</sub><br>Dig through a cave where every grain falls on its own. Mix liquids and chain spells to carve a way down.<br><sub>🎮 Click 开始下潜 to begin. A/D to move, W to hover, click to cast and Tab to rearrange spells. Chinese menus.</sub><br>[**▶ Play**](https://jerryliu369.github.io/noita-benchmark/opus55/) · [Source](https://github.com/JerryLiu369/noita-benchmark)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://claude-opus-5-5-cf-transport-ship.pages.dev"><img src="media/crossfire-transport-ship/preview.webp" width="400" alt="CrossFire: Transport Ship"></a><br>**CrossFire: Transport Ship** by riba2534<br><sub>Team FPS · Three.js, single HTML file</sub><br>A fan remake of the classic CrossFire Transport Ship map with recoil, bot teams and procedural gunfire audio.<br><sub>🎮 WASD move, mouse aim and fire</sub><br>[**▶ Play**](https://claude-opus-5-5-cf-transport-ship.pages.dev) · [Source](https://github.com/riba2534/claude-opus-5-5-demo)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="media/qq-speed-drift/preview.webp" width="400" alt="QQ Speed Drift"></a><br>**QQ Speed Drift** by riba2534<br><sub>Drift racer · Three.js, single HTML file</sub><br>Drift through four tracks, from a night city circuit to a pyramid ramp finale, chaining boosts and nitro.<br><sub>🎮 Arrows steer, Shift drift, Ctrl nitro</sub><br>[**▶ Play**](https://claude-opus-5-5-qqfeiche3d.pages.dev/) · [Source](https://github.com/riba2534/claude-opus-5-5-demo)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://tanuu5.github.io/nova-lancer/"><img src="media/nova-lancer/preview.webp" width="400" alt="Nova Lancer"></a><br>**Nova Lancer** by tanuu5<br><sub>Rail shooter · Three.js</sub><br>Skim the sea at sunset, dive into a red canyon and face a mechanical sea dragon.<br><sub>🎮 WASD move, J or Space shoot (hold to lock on), K bomb, L boost, gamepad and touch work</sub><br>[**▶ Play**](https://tanuu5.github.io/nova-lancer/) · [Source](https://github.com/tanuu5/nova-lancer)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://juliusbrussee.github.io/jazz-jackrabbit-remastered/"><img src="media/jazz-jackrabbit-opus-edition/preview.webp" width="400" alt="Jazz Jackrabbit Opus Edition"></a><br>**Jazz Jackrabbit Opus Edition** by JuliusBrussee<br><sub>Platformer · Canvas 2D, single 180 KB HTML file</sub><br>A modern fan remake of the 1994 run-and-gun platformer with five worlds, two bosses and procedural art and music in one file.<br><sub>🎮 Keyboard or gamepad</sub><br>[**▶ Play**](https://juliusbrussee.github.io/jazz-jackrabbit-remastered/) · [Source](https://github.com/JuliusBrussee/jazz-jackrabbit-remastered)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/"><img src="media/fall-line/preview.webp" width="400" alt="Fall Line"></a><br>**Fall Line** by Nipale-ai<br><sub>Freeride snowboarding · Three.js</sub><br>Pick a line down Mont Vireaux. Pop off a ridge, hold a grab and land clean to keep the run going.<br><sub>🎮 Press any key to ride. Steer with A/D, hold and release Space to jump, then use the arrows to grab. T swaps skis and board.</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="media/game-center-nova/preview.webp" width="400" alt="Game Center NOVA"></a><br>**Game Center NOVA** by [@haruka_apps](https://x.com/haruka_apps)<br><sub>First-person pinball arcade · Three.js / WebGL</sub><br>Walk a neon late-night arcade in first person, change yen for tokens and play pinball tables from 1978, 1998 and 2099.<br><sub>🎮 PC only, WASD walk, flipper keys at each table</sub><br>[**▶ Play**](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova) · [Post](https://x.com/haruka_apps/status/2102703140080673090)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://aibengineering.github.io/sprout-quest/"><img src="media/sprout-quest/preview.webp" width="400" alt="Sprout Quest"></a><br>**Sprout Quest** by aibengineering<br><sub>Mobile action RPG · Canvas, Blender-rendered sprites, Bun</sub><br>Leave Sprout Village for real-time arena battles, level up, craft gear at the forge and push east to the dragon of Ember Peak.<br><sub>🎮 Touch, best on a phone in portrait</sub><br>[**▶ Play**](https://aibengineering.github.io/sprout-quest/) · [Source](https://github.com/aibengineering/sprout-quest)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://terrabrowser.vercel.app"><img src="media/terrabrowser/preview.webp" width="400" alt="Terrabrowser"></a><br>**Terrabrowser** by Wimmboo2<br><sub>Sandbox action-adventure · Canvas 2D, ES modules</sub><br>Dig for ore below the slimes. Bring it back up to craft tools and build a settlement.<br>[**▶ Play**](https://terrabrowser.vercel.app) · [Source](https://github.com/Wimmboo2/Terrabrowser)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://kjlkurt.github.io/waterslide-game-opus-5.5/"><img src="media/slide-rush/preview.webp" width="400" alt="Slide Rush"></a><br>**Slide Rush** by KJLKurt<br><sub>Waterslide racer · Three.js</sub><br>Race twelve swimmers down a twisting slide. The shortcut is a jump over open water.<br><sub>🎮 Steer and jump, mobile-first touch controls</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-opus-5.5/) · [Source](https://github.com/KJLKurt/waterslide-game-opus-5.5)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://onehundredapps.github.io/amar.io/"><img src="media/amar-io/preview.webp" width="400" alt="Galaxy Arena (AMAR.IO)"></a><br>**Galaxy Arena (AMAR.IO)** by onehundredapps<br><sub>3D multiplayer .io · Three.js, custom shaders, WebRTC</sub><br>Split your cell to catch smaller rivals. In this arena they can escape straight up or down.<br><sub>🎮 Arrow keys steer, Space split, F eject, touch stick on phones</sub><br>[**▶ Play**](https://onehundredapps.github.io/amar.io/) · [Source](https://github.com/onehundredapps/amar.io)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://promptengineer48.github.io/claude-opus-5.5-games/rooftop-sniper/offline/index.html"><img src="media/rooftop-sniper-last-light/preview.webp" width="400" alt="Rooftop Sniper: Last Light"></a><br>**Rooftop Sniper: Last Light** by PromptEngineer48<br><sub>First-person sniper · Three.js</sub><br>Hold a rooftop at dusk and pick off targets across a city with a scoped rifle.<br><sub>🎮 Mouse aim, right click scope, left click fire</sub><br>[**▶ Play**](https://promptengineer48.github.io/claude-opus-5.5-games/rooftop-sniper/offline/index.html) · [Source](https://github.com/PromptEngineer48/claude-opus-5.5-games)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/"><img src="media/neon-siege/preview.webp" width="400" alt="Neon Siege"></a><br>**Neon Siege** by PromptEngineer48<br><sub>Arena shooter · Three.js</sub><br>Fight waves of robots in a neon arena, dash through bots, reflect their bolts with a shield and face an Overseer boss every fifth wave.<br><sub>🎮 WASD move, mouse aim, hold left click fire</sub><br>[**▶ Play**](https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/) · [Source](https://github.com/PromptEngineer48/claude-opus-5.5-games)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://tanuu5.github.io/clawd-7-8/"><img src="media/clawd-7-8/preview.webp" width="400" alt="Clawd 7/8"></a><br>**Clawd 7/8** by tanuu5<br><sub>Rhythm game · Three.js, Web Audio</sub><br>Hit notes on a four-lane highway to a song in 7/8 time while Clawd dances beside the track.<br><sub>🎮 D F J K or arrow keys, multi-touch on phones</sub><br>[**▶ Play**](https://tanuu5.github.io/clawd-7-8/) · [Source](https://github.com/tanuu5/clawd-7-8)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://tanuu5.github.io/ink-arcade/"><img src="media/ink-arcade/preview.webp" width="400" alt="Ink Arcade"></a><br>**Ink Arcade** by tanuu5<br><sub>Rail shooting gallery · Three.js</sub><br>Paint the most ground in 90 seconds, or ride a rail and splatter targets in time with the music.<br><sub>🎮 Mouse or touch to aim</sub><br>[**▶ Play**](https://tanuu5.github.io/ink-arcade/) · [Source](https://github.com/tanuu5/ink-arcade)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://senko.net/vibecode-bench/2026/rts-opus-5.5.html"><img src="media/fogbound-frontier/preview.webp" width="400" alt="Fogbound Frontier"></a><br>**Fogbound Frontier** by senko<br><sub>Real-time strategy · Canvas, single HTML file</sub><br>Send scouts into the fog while your workers gather supplies for an army.<br>[**▶ Play**](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html) · [Source](https://gist.github.com/senko/0431525092b5af63618ab05666305e08) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html"><img src="media/over-the-lines/preview.webp" width="400" alt="Over the Lines"></a><br>**Over the Lines** by senko<br><sub>WW1 dogfight · Three.js, single HTML file</sub><br>Fly a biplane across a patchwork of fields and trenches. Look for scouts and balloons above the lines.<br>[**▶ Play**](https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html) · [Source](https://gist.github.com/senko/1dea1e984fdff2d3091dc9ff3a528a04) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg"><img src="media/kitchen-rush/preview.webp" width="400" alt="Kitchen Rush"></a><br>**Kitchen Rush** by OpenVGLab<br><sub>Co-op cooking · Single self-contained SVG</sub><br>One chef chops while the other minds the soup. Share a keyboard or switch between them yourself.<br><sub>🎮 Enter to start. In solo mode use WASD, Space to pick up, K to chop and Tab to switch chefs. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html"><img src="media/vibecode-voxelcraft/preview.webp" width="400" alt="Voxelcraft"></a><br>**Voxelcraft** by senko<br><sub>Voxel sandbox · WebGL</sub><br>A one-shot Minecraft-like with mining, crafting tables, furnaces, TNT and creepers, saved worlds and adjustable render distance.<br><sub>🎮 WASD move, mouse look, left click mine, right click place, E inventory</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/"><img src="media/operation-tidewater/preview.webp" width="400" alt="Operation Tidewater"></a><br>**Operation Tidewater** by Nipale-ai<br><sub>Voxel diorama · Three.js</sub><br>Follow the camera from snowy farms to a fleet offshore, or take over and explore the miniature coastline.<br><sub>🎮 Drag to explore, scroll to zoom</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/"><img src="media/chrono-city/preview.webp" width="400" alt="Chrono City"></a><br>**Chrono City** by Nipale-ai<br><sub>Time-lapse city · Three.js</sub><br>Scrub one Toronto block through five eras, from 1945 to a snowy blue-hour 2025, as buildings, streetcars and lights change around it.<br><sub>🎮 Drag to orbit, scroll to zoom or press 1-5 to jump between eras</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg"><img src="media/sunny-kart-svg/preview.webp" width="400" alt="Sunny Kart"></a><br>**Sunny Kart** by OpenVGLab<br><sub>Kart racer · Single SVG file</sub><br>Start eighth on the grid. Drift past seven animal drivers on a three-lap dash around the lighthouse.<br><sub>🎮 Enter to start, Up to accelerate, Left/Right to steer, Shift to drift and X to use an item. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg"><img src="media/sunny-kart-svg/preview.webp" width="400" alt="Sunny Kart"></a><br>**Sunny Kart** by OpenVGLab<br><sub>Kart racer · Single SVG file</sub><br>Start eighth on the grid. Drift past seven animal drivers on a three-lap dash around the lighthouse.<br><sub>🎮 Enter to start, Up to accelerate, Left/Right to steer, Shift to drift and X to use an item. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg"><img src="media/comic-starfighter-svg/preview.webp" width="400" alt="Comic Starfighter"></a><br>**Comic Starfighter** by OpenVGLab<br><sub>Vertical shmup · Single SVG file</sub><br>Fly through the middle panel of a comic while the pilot calls out from the margins.<br><sub>🎮 Arrows move, Z/Space fire, X bomb, C super, Shift focus</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg"><img src="media/comic-starfighter-svg/preview.webp" width="400" alt="Comic Starfighter"></a><br>**Comic Starfighter** by OpenVGLab<br><sub>Vertical shmup · Single SVG file</sub><br>Fly through the middle panel of a comic while the pilot calls out from the margins.<br><sub>🎮 Arrows move, Z/Space fire, X bomb, C super, Shift focus</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+<a href="https://the-most-annoying-game-ever.netlify.app/"><img src="media/the-most-annoying-game-ever/preview.webp" width="400" alt="The Most Annoying Game Ever"></a><br>**The Most Annoying Game Ever** by [@vdavi_d](https://x.com/vdavi_d)<br><sub>Puzzle</sub><br>Try to get past a deliberately uncooperative interface. Even the start screen looks suspicious.<br>[**▶ Play**](https://the-most-annoying-game-ever.netlify.app/) · [Post](https://x.com/vdavi_d/status/2104506292601794764)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://underwritten.netlify.app/"><img src="media/underwritten/preview.webp" width="400" alt="Underwritten"></a><br>**Underwritten** by [@Marcus_Rummler](https://x.com/Marcus_Rummler)<br><sub>Strategy</sub><br>Run an insurance company for three years. Set premiums, cover losses and see whether the risk was worth it.<br>[**▶ Play**](https://underwritten.netlify.app/) · [Post](https://x.com/Marcus_Rummler/status/2104858733750976881)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://ishtian-revee.github.io/zig-zag-dash/"><img src="media/zig-zag-dash/preview.webp" width="400" alt="Zig Zag Dash"></a><br>**Zig Zag Dash** by [@ishtianrev](https://x.com/ishtianrev)<br><sub>Runner</sub><br>Change direction to stay inside a narrow corridor of glowing pixels as it scrolls past.<br><sub>🎮 Tap to change direction.</sub><br>[**▶ Play**](https://ishtian-revee.github.io/zig-zag-dash/) · [Post](https://x.com/ishtianrev/status/2104034700771959210)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game9/index.html"><img src="media/out-of-the-well/preview.webp" width="400" alt="Out of the Well"></a><br>**Out of the Well** by shioa2006-game<br><sub>Puzzle</sub><br>Help a frog reach the sky. Knocking out a supporting rock can bring a whole stack of stones down on its head.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game9/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game10/index.html"><img src="media/lantern-festival-loop/preview.webp" width="400" alt="Lantern Festival Loop"></a><br>**Lantern Festival Loop** by shioa2006-game<br><sub>Matching</sub><br>Join matching beads into loops and surround spirits to persuade them to join a summer festival procession.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game10/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game11/index.html"><img src="media/a-tiny-whirlwind/preview.webp" width="400" alt="A Tiny Whirlwind"></a><br>**A Tiny Whirlwind** by shioa2006-game<br><sub>Arcade</sub><br>Sweep small objects into a growing whirlwind. When it’s big enough, scatter the collection to free a lost kite.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game11/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game12/index.html"><img src="media/railway-dice/preview.webp" width="400" alt="Railway Dice"></a><br>**Railway Dice** by shioa2006-game<br><sub>Strategy</sub><br>Roll the dice to travel across Japan. Arrive first to claim a region, then collect local specialties before the accounts are due.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game12/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game14/index.html"><img src="media/the-multiplication-shogun/preview.webp" width="400" alt="The Multiplication Shogun"></a><br>**The Multiplication Shogun** by shioa2006-game<br><sub>Strategy</sub><br>Use multiplication to issue orders across twenty-one provinces, racing nine rival lords to control the region in twenty seasons.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game14/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game15/index.html"><img src="media/march-of-the-dice/preview.webp" width="400" alt="March of the Dice"></a><br>**March of the Dice** by shioa2006-game<br><sub>Strategy</sub><br>Assign dice to your armies on a map of Japan. Surround a rival for an advantage or send a lone force on a surprise march.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game15/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game16/index.html"><img src="media/the-curse-reels/preview.webp" width="400" alt="The Curse Reels"></a><br>**The Curse Reels** by shioa2006-game<br><sub>Puzzle battle</sub><br>Stop a grid of spinning spells to lift a curse. Every rescued villager gives you another symbol for the reels.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game16/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game17/index.html"><img src="media/the-iron-road/preview.webp" width="400" alt="The Iron Road"></a><br>**The Iron Road** by shioa2006-game<br><sub>Word puzzle</sub><br>Arrange syllables on spinning reels to cast spells along two roads. Shift a single symbol to change where a spell lands.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game17/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game18/index.html"><img src="media/the-mapmakers-reels/preview.webp" width="400" alt="The Mapmaker’s Reels"></a><br>**The Mapmaker’s Reels** by shioa2006-game<br><sub>Dungeon puzzle</sub><br>Descend below the last known room on a map. The spells you cast carve new paths through rock, lava and water.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game18/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game19/index.html"><img src="media/to-the-stargazers-terrace/preview.webp" width="400" alt="To the Stargazer’s Terrace"></a><br>**To the Stargazer’s Terrace** by shioa2006-game<br><sub>Tactics</sub><br>Send three friends down a ravine. Combine a shield, a rope and a little ice magic to cross the gaps.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game19/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game20/index.html"><img src="media/stairward/preview.webp" width="400" alt="Stairward"></a><br>**Stairward** by shioa2006-game<br><sub>Tower defense</sub><br>Position three defenders around a hilltop tower. Hold the narrow stairs or let the crowd gather for one decisive spell.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game20/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game21/index.html"><img src="media/the-windcock-guild/preview.webp" width="400" alt="The Windcock Guild"></a><br>**The Windcock Guild** by shioa2006-game<br><sub>Tactics</sub><br>Choose two companions for each guild request. A shove, a gust of wind or a helping hand can open a different route.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game21/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game22/index.html"><img src="media/blades-at-the-bell-tower/preview.webp" width="400" alt="Blades at the Bell Tower"></a><br>**Blades at the Bell Tower** by shioa2006-game<br><sub>Dueling</sub><br>Watch your rival’s stance, step out of a feint and time a guard in a duel above the mountains.<br><sub>🎮 Keyboard or gamepad. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game22/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game25/index.html"><img src="media/realmforge-iii-growth/preview.webp" width="400" alt="Realmforge III: Growth"></a><br>**Realmforge III: Growth** by shioa2006-game<br><sub>City builder</sub><br>Connect wheat fields to a mill and trade with the mining towns. As the market grows, new parts of the valley open up.<br><sub>🎮 Mouse and keyboard. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game25/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game26/index.html"><img src="media/realmforge-iv-realms/preview.webp" width="400" alt="Realmforge IV: Realms"></a><br>**Realmforge IV: Realms** by shioa2006-game<br><sub>Diplomacy</sub><br>Try to unite a coastal region by trade, diplomacy or force. A war can change the price of goods halfway across the map.<br><sub>🎮 Mouse and keyboard. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game26/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game28/index.html"><img src="media/across-the-oceans-1565/preview.webp" width="400" alt="Across the Oceans: 1565"></a><br>**Across the Oceans: 1565** by shioa2006-game<br><sub>Strategy</sub><br>Choose a power in Japan or across Eurasia. Build trade routes over the sea while competing for ports and allies on land.<br><sub>🎮 Mouse and keyboard. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game28/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game31/index.html"><img src="media/pieces-of-a-town/preview.webp" width="400" alt="Pieces of a Town"></a><br>**Pieces of a Town** by shioa2006-game<br><sub>City puzzle</sub><br>Rotate whole clusters of buildings to fit a valley. Watch workers carry grain to mills and fresh bread back to houses.<br><sub>🎮 Mouse and keyboard. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game31/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jason-c-dev.github.io/backroad-rally/"><img src="media/backroad-rally/preview.webp" width="400" alt="Backroad Rally"></a><br>**Backroad Rally** by jason-c-dev<br><sub>Racing</sub><br>Take on six rally routes from above. Pick a career, start a quick stage or try to beat the clock.<br>[**▶ Play**](https://jason-c-dev.github.io/backroad-rally/) · [Source](https://github.com/jason-c-dev/backroad-rally)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/bunbetsu-beat/"><img src="media/bunbetsu-beat/preview.webp" width="400" alt="Bunbetsu Beat"></a><br>**Bunbetsu Beat** by tanuu5<br><sub>Rhythm</sub><br>Keep time with the conveyor belt as you toss the recycling into four different bins.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/bunbetsu-beat/) · [Source](https://github.com/tanuu5/bunbetsu-beat)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/dystopia-meshi/"><img src="media/dystopia-meshi/preview.webp" width="400" alt="Dystopia Meshi"></a><br>**Dystopia Meshi** by tanuu5<br><sub>Cooking</sub><br>Make dinner from the scraps of information in a citizen’s order. Choose ingredients and work through the recipe.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/dystopia-meshi/) · [Source](https://github.com/tanuu5/dystopia-meshi)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/fossil-horihori/"><img src="media/fossil-horihori/preview.webp" width="400" alt="Fossil Horihori"></a><br>**Fossil Horihori** by tanuu5<br><sub>Excavation</sub><br>Join Horibo at five dig sites. Switch to a finer tool as soon as the first edge of a fossil appears.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/fossil-horihori/) · [Source](https://github.com/tanuu5/fossil-horihori)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/hakobi-algorithm/"><img src="media/hakobi-algorithm/preview.webp" width="400" alt="Hakobi Algorithm"></a><br>**Hakobi Algorithm** by tanuu5<br><sub>Logistics</sub><br>Point belts, gates and robot arms in the right direction to get a warehouse of parcels to their destinations.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/hakobi-algorithm/) · [Source](https://github.com/tanuu5/hakobi-algorithm)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/ice-morimori/"><img src="media/ice-mori-mori/preview.webp" width="400" alt="Ice Mori-Mori"></a><br>**Ice Mori-Mori** by tanuu5<br><sub>Balancing</sub><br>Maru the robot runs an ice cream cart by the sea. Try to fit one more scoop on a wobbling cone.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/ice-morimori/) · [Source](https://github.com/tanuu5/ice-morimori)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/kaiju-dokan/"><img src="media/kaiju-dokan/preview.webp" width="400" alt="Kaiju Dokan!"></a><br>**Kaiju Dokan!** by tanuu5<br><sub>Destruction</sub><br>Take Dokagon through a city by the bay. Each building that comes down counts toward your score before time runs out.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/kaiju-dokan/) · [Source](https://github.com/tanuu5/kaiju-dokan)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/lantern-night/"><img src="media/lantern-night/preview.webp" width="400" alt="Lantern Night"></a><br>**Lantern Night** by tanuu5<br><sub>Collecting</sub><br>Guide a floating flame through a graveyard. Light all thirteen pumpkins to wake the Pumpkin King.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/lantern-night/) · [Source](https://github.com/tanuu5/lantern-night)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/last-courier/"><img src="media/last-courier/preview.webp" width="400" alt="Last Courier"></a><br>**Last Courier** by tanuu5<br><sub>Delivery</sub><br>Carry cargo across the wilderness as R-07, the robot reconnecting a network of seven isolated outposts.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/last-courier/) · [Source](https://github.com/tanuu5/last-courier)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://albertoit-23.github.io/meridian-line/"><img src="media/meridian-line/preview.webp" width="400" alt="Meridian Line"></a><br>**Meridian Line** by AlbertoIT-23<br><sub>Survival</sub><br>Try to hold a subway platform against a crowd of zombie commuters. Every arriving train brings more.<br>[**▶ Play**](https://albertoit-23.github.io/meridian-line/) · [Source](https://github.com/AlbertoIT-23/meridian-line)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/ponpoko-kart/"><img src="media/ponpoko-kart/preview.webp" width="400" alt="Ponpoko Kart"></a><br>**Ponpoko Kart** by tanuu5<br><sub>Racing</sub><br>Join eight racers for a tour of Japan. Glide over the course or slip between the torii gates in pursuit of the leader.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/ponpoko-kart/) · [Source](https://github.com/tanuu5/ponpoko-kart)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/signal-dilemma/"><img src="media/signal-dilemma/preview.webp" width="400" alt="Signal Dilemma"></a><br>**Signal Dilemma** by tanuu5<br><sub>Traffic management</sub><br>Work the signals across a Japanese neighborhood. Cars are piling up and pedestrians still need to cross.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/signal-dilemma/) · [Source](https://github.com/tanuu5/signal-dilemma)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/tanuki-rush/"><img src="media/tanuki-rush/preview.webp" width="400" alt="Tanuki Rush"></a><br>**Tanuki Rush** by tanuu5<br><sub>Racing</sub><br>Stand a tanuki on a leaf board and send it downhill through a city, scooping up leaves on the way.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/tanuki-rush/) · [Source](https://github.com/tanuu5/tanuki-rush)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://datoway.github.io/TheTerminal/"><img src="media/the-terminal/preview.webp" width="400" alt="The Terminal"></a><br>**The Terminal** by Datoway<br><sub>Logistics</sub><br>Decide which container ship gets the next berth at Port Mumbai. Keep the cranes moving as more ships arrive.<br>[**▶ Play**](https://datoway.github.io/TheTerminal/) · [Source](https://github.com/Datoway/TheTerminal)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/water-game/"><img src="media/water-ring-toss-3d/preview.webp" width="400" alt="Water Ring Toss 3D"></a><br>**Water Ring Toss 3D** by tanuu5<br><sub>Physics puzzle</sub><br>Tap either side of a pocket water toy. Small jets send the rings tumbling toward a line of pegs.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://tanuu5.github.io/water-game/) · [Source](https://github.com/tanuu5/water-game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://yarn.ynot.games/"><img src="media/yarn-planet/preview.webp" width="400" alt="Yarn Planet"></a><br>**Yarn Planet** by makerjackie<br><sub>Puzzle</sub><br>Unwind a spool across a tiny round world. Trace a path that connects the lighthouse, waterwheel and houses.<br>[**▶ Play**](https://yarn.ynot.games/) · [Source](https://github.com/makerjackie/yarn-planet)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://burakerdemci.com/kagit-kart/"><img src="media/kagit-kart-pop-up-racers/preview.webp" width="400" alt="Kâğıt Kart: Pop-Up Racers"></a><br>**Kâğıt Kart: Pop-Up Racers** by BurakErdemci<br><sub>Racing</sub><br>Race between folded trees and pop-up scenery. Four chapters of the paper world make up the championship.<br><sub>🎮 Enter selects a race. Esc goes back. Keyboard or touch.</sub><br>[**▶ Play**](https://burakerdemci.com/kagit-kart/) · [Source](https://github.com/BurakErdemci/kagit-kart)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=inch-of-shade"><img src="media/an-inch-of-shade/preview.webp" width="400" alt="An Inch of Shade"></a><br>**An Inch of Shade** by JerryLiu369<br><sub>Puzzle</sub><br>An orange cat will only walk in shade. Turn the sun and push flowerpots to make a cool path to a dried fish.<br><sub>🎮 Chinese interface. Move the sun to cast a path across the tiles.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=inch-of-shade) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=meridian-rails"><img src="media/meridian-rails/preview.webp" width="400" alt="Meridian Rails"></a><br>**Meridian Rails** by JerryLiu369<br><sub>Strategy</sub><br>Collect matching carriages to lay track across Europe. Will a tunnel or a ferry finish the route on your ticket?<br><sub>🎮 Chinese interface. Play against one to four computer opponents.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=meridian-rails) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=fangcun-realms"><img src="media/fangcun-realms/preview.webp" width="400" alt="Fangcun Realms"></a><br>**Fangcun Realms** by JerryLiu369<br><sub>Board game</sub><br>Fit fields, roads and cities together one tile at a time. Send out followers to claim a stretch of the growing map.<br><sub>🎮 Chinese interface. Two to six players, including computer rivals.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=fangcun-realms) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html"><img src="media/the-tallow-deep/preview.webp" width="400" alt="The Tallow Deep"></a><br>**The Tallow Deep** by chojondocho<br><sub>Survival horror</sub><br>Take a light into a dark, stone-lined dungeon. Try a fresh descent or see how far you get on the daily route.<br><sub>🎮 Press a key to open the menu. Contains flashing lights and sudden loud sounds.</sub><br>[**▶ Play**](https://chojondocho.github.io/single-html-game-bench/claudecode-opus-5-5-max.html) · [Source](https://github.com/chojondocho/single-html-game-bench)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://nablaone.github.io/advent-of-slop-09-feline-havoc/"><img src="media/feline-havoc-home-alone/preview.webp" width="400" alt="Feline Havoc: Home Alone"></a><br>**Feline Havoc: Home Alone** by nablaone<br><sub>Physics</sub><br>The humans have gone out. Send books, chairs and even the TV tumbling in quick succession to build a havoc combo.<br><sub>🎮 W runs, A/D turn, Shift sprints and Space jumps. Click to swat or use touch controls.</sub><br>[**▶ Play**](https://nablaone.github.io/advent-of-slop-09-feline-havoc/) · [Source](https://github.com/nablaone/advent-of-slop-09-feline-havoc)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/"><img src="media/serbian-for-philosophers/preview.webp" width="400" alt="Serbian for Philosophers"></a><br>**Serbian for Philosophers** by malgorzatapiotrowska-art<br><sub>Quiz</sub><br>A fictional professor teaches politics in Serbian. Pass a short exam after each of six lectures to earn a diploma in dialectics.<br><sub>🎮 Select a lecture, study its five words and take the exam.</sub><br>[**▶ Play**](https://malgorzatapiotrowska-art.github.io/advent-of-slop-08-learning-languages/) · [Source](https://github.com/malgorzatapiotrowska-art/advent-of-slop-08-learning-languages)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://opivankristovi.github.io/Claude_Code_Games/Space-Fodder/"><img src="media/space-fodder/preview.webp" width="400" alt="Space Fodder"></a><br>**Space Fodder** by opivankristovi<br><sub>Strategy</sub><br>Lead a squad through twelve missions on five worlds. Every recruit has a name, and the memorial keeps the ones you lose.<br><sub>🎮 Choose New Campaign. Click to move the squad.</sub><br>[**▶ Play**](https://opivankristovi.github.io/Claude_Code_Games/Space-Fodder/) · [Source](https://github.com/opivankristovi/Claude_Code_Games)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://pixelplays.games/balote/"><img src="media/balote/preview.webp" width="400" alt="Balote"></a><br>**Balote** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Bocce</sub><br>Roll a ball as close as possible to the jack on a sandy court. Beat the computer to five points.<br><sub>🎮 Drag back and release, or use the arrows and Space.</sub><br>[**▶ Play**](https://pixelplays.games/balote/) · [Source](https://x.com/AmirMushich/status/2116509069477621819)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://pixelplays.games/stari-most/"><img src="media/stari-most/preview.webp" width="400" alt="Stari Most"></a><br>**Stari Most** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Diving</sub><br>Take five dives from the old bridge at Mostar. Turn in the air and try to slip into the river feet or head first.<br><sub>🎮 Hold to wind up, then release to jump.</sub><br>[**▶ Play**](https://pixelplays.games/stari-most/) · [Source](https://x.com/AmirMushich/status/2116509069477621819)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://pixelplays.games/laundry/"><img src="media/rooftop-laundry/preview.webp" width="400" alt="Rooftop Laundry"></a><br>**Rooftop Laundry** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Arcade</sub><br>Rain is coming. Pull the washing off the lines on a rooftop and get it into the basket before the storm arrives.<br><sub>🎮 Drag the laundry or use Space.</sub><br>[**▶ Play**](https://pixelplays.games/laundry/) · [Source](https://x.com/AmirMushich/status/2116509069477621819)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://pixelplays.games/tie-break/"><img src="media/tie-break/preview.webp" width="400" alt="Tie-Break"></a><br>**Tie-Break** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Tennis</sub><br>Play out a tie-break on a tiny clay court. Hit a little early or late to change where the ball lands.<br><sub>🎮 Tap or press Space to return the ball.</sub><br>[**▶ Play**](https://pixelplays.games/tie-break/) · [Source](https://x.com/AmirMushich/status/2116509069477621819)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://pixelplays.games/mini-ramp/"><img src="media/mini-ramp/preview.webp" width="400" alt="Mini Ramp"></a><br>**Mini Ramp** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Skating</sub><br>Pump up the sides of a half-pipe between the palms. You have a minute to build height and land grabs.<br><sub>🎮 Hold and release Space or press the screen.</sub><br>[**▶ Play**](https://pixelplays.games/mini-ramp/) · [Source](https://x.com/AmirMushich/status/2116509069477621819)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/033-stone-labyrinth.html"><img src="media/labyrinthos/preview.webp" width="400" alt="Labyrinthos"></a><br>**Labyrinthos** by MiaAI-Lab<br><sub>Maze</sub><br>Guide a small flame through a stone maze to a golden spool. Most of the passages stay dark until you walk into them.<br><sub>🎮 Arrows move, Shift runs along a corridor and T reveals your path.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/033-stone-labyrinth.html) · [Source](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/038-neon-breakout.html"><img src="media/hyperbrick/preview.webp" width="400" alt="Hyperbrick"></a><br>**Hyperbrick** by MiaAI-Lab<br><sub>Arcade</sub><br>Knock holes in five walls of neon bricks. Catch a falling power-up to split the ball or widen the paddle.<br><sub>🎮 Move with the mouse, arrows or touch. Tap or press Space to launch.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/038-neon-breakout.html) · [Source](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/070-chess-study.html"><img src="media/grandmasters-study/preview.webp" width="400" alt="Grandmaster’s Study"></a><br>**Grandmaster’s Study** by MiaAI-Lab<br><sub>Chess</sub><br>Share a chessboard on one screen. Flip it between turns and watch the score sheet fill in as you play.<br><sub>🎮 Click or drag a piece. F flips the board and U takes back a move.</sub><br>[**▶ Play**](https://miaai-lab.github.io/Claude-Opus-5.5-100-HTML-Files/070-chess-study.html) · [Source](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+
 
 </td>
 </tr>
 </table>
 
-### GPT-6 Astra (52)
+### GPT-6.3 Astra (53)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/"><img src="media/black-rain-requiem/preview.webp" width="400" alt="Black Rain: Requiem"></a><br>**Black Rain: Requiem** by [@TokenGremlin](https://x.com/TokenGremlin)<br><sub>Action</sub><br>Survive the first wave of twelve infected as rain pours down on a burning city. A flash of lightning gives away their approach.<br><sub>🎮 Click Deploy to start the first wave.</sub><br>[**▶ Play**](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/) · [Post · 8.3k ♥](https://x.com/TokenGremlin/status/2131546330287784256)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://vespers-requiem.tokengremlin.chatgpt.site/"><img src="media/vespers-of-the-drowned/preview.webp" width="400" alt="Vespers of the Drowned"></a><br>**Vespers of the Drowned** by [@TokenGremlin](https://x.com/TokenGremlin)<br><sub>Action RPG</sub><br>Find and light three blue flames in a flooded cathedral. The Sunken Abbot waits on the far side of the courtyard.<br><sub>🎮 Press R to drink from the Vesper Flask. Desktop graphics recommended.</sub><br>[**▶ Play**](https://vespers-requiem.tokengremlin.chatgpt.site/) · [Post · 5.6k ♥](https://x.com/TokenGremlin/status/2131539183445446770)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://action-3d.cheekygleam4096.chatgpt.site/"><img src="media/break-rooftop-hunt/preview.webp" width="400" alt="Break: Rooftop Hunt"></a><br>**Break: Rooftop Hunt** by [@ice_n_game](https://x.com/ice_n_game)<br><sub>Arcade</sub><br>Dash between rooftops above the neon streets. Clear waves of scouts without falling from the towers.<br><sub>🎮 Shift to dash, J and K to attack, E for a special move.</sub><br>[**▶ Play**](https://action-3d.cheekygleam4096.chatgpt.site/) · [Post · 835 ♥](https://x.com/ice_n_game/status/2131776728871887106)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="media/emberfall-the-hollow-below/preview.webp" width="400" alt="Emberfall: The Hollow Below"></a><br>**Emberfall: The Hollow Below** by [@Dimillian](https://x.com/Dimillian)<br><sub>Action RPG</sub><br>Pick a warrior, wizard or ranger. Visit the blacksmith or fish off the pier before stepping through the blue gate into the Hollow.<br><sub>🎮 Name your character and select Enter World. Move with WASD and press E to interact.</sub><br>[**▶ Play**](https://emberfall-hollow-playtest.openai.chatgpt.site/) · [Post · 644 ♥](https://x.com/Dimillian/status/2131495034520297508)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://truco-argentino-pampa-arcade.firt.chatgpt.site/"><img src="media/truco-argentino/preview.webp" width="400" alt="Truco Argentino"></a><br>**Truco Argentino** by [@maxifirtman](https://x.com/maxifirtman)<br><sub>Cards</sub><br>Call a bluff in a round of Argentine Truco, presented like a cabinet from a 1980s arcade.<br>[**▶ Play**](https://truco-argentino-pampa-arcade.firt.chatgpt.site/) · [Post · 632 ♥](https://x.com/maxifirtman/status/2131502071002063281)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://www.bubbbly.com/games/konbini.html"><img src="media/konbini/preview.webp" width="400" alt="Konbini"></a><br>**Konbini** by [@ann_nnng](https://x.com/ann_nnng)<br><sub>Shop simulator</sub><br>Work a shift in a seaside convenience store, among bright drink fridges and tiny animated customers.<br><sub>🎮 WASD to move, E to enter the store and B for the basket.</sub><br>[**▶ Play**](https://www.bubbbly.com/games/konbini.html) · [Post · 266 ♥](https://x.com/ann_nnng/status/2131697001763148184)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/"><img src="media/pocket-qb/preview.webp" width="400" alt="Pocket QB"></a><br>**Pocket QB** by [@alexbbritton22](https://x.com/alexbbritton22)<br><sub>Sports</sub><br>Read the defense and choose a play for the next down in a pocket-sized football game.<br>[**▶ Play**](https://pocket-qb-game.weathered-boat-4f14.workers.dev/) · [Post · 237 ♥](https://x.com/alexbbritton22/status/2131802898938102259)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://kowloon-afterimage.vercel.app/"><img src="media/kowloon-afterimage/preview.webp" width="400" alt="Kowloon Afterimage"></a><br>**Kowloon Afterimage** by [@0xTanlang](https://x.com/0xTanlang)<br><sub>Action</sub><br>Photograph the figures that appear in a rain-soaked Kowloon. Keep an eye on how much film is left.<br>[**▶ Play**](https://kowloon-afterimage.vercel.app/) · [Post · 236 ♥](https://x.com/0xTanlang/status/2131690583085527332)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://play.blcnyy.dev/whisker-bay"><img src="media/whisker-bay/preview.webp" width="400" alt="Whisker Bay"></a><br>**Whisker Bay** by [@BLCNYY](https://x.com/BLCNYY)<br><sub>Adventure</sub><br>See a seaside market from a cat’s point of view. There’s a whole waterfront beyond the stalls.<br>[**▶ Play**](https://play.blcnyy.dev/whisker-bay) · [Post · 218 ♥](https://x.com/BLCNYY/status/2131511491702518091)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://www.playsummitvalley.com/"><img src="media/summit-valley/preview.webp" width="400" alt="Summit Valley"></a><br>**Summit Valley** by [@nateliason](https://x.com/nateliason)<br><sub>Management</sub><br>Design runs and connect them with lifts, then ski your own resort in first person. The first level is free.<br><sub>🎮 First level free. The full game costs $10.</sub><br>[**▶ Play**](https://www.playsummitvalley.com/) · [Post · 200 ♥](https://x.com/nateliason/status/2131740942574973122)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://lambent-frangollo-b5122a.netlify.app/"><img src="media/windloom-ridge/preview.webp" width="400" alt="Windloom Ridge"></a><br>**Windloom Ridge** by [@YFeng2022](https://x.com/YFeng2022)<br><sub>Cycling</sub><br>Ride along forest roads and past sunflower fields. Pick a line between the trees and keep your speed through the bends.<br><sub>🎮 W to pedal, A/D to steer, S to brake, Shift to boost. Chinese menus.</sub><br>[**▶ Play**](https://lambent-frangollo-b5122a.netlify.app/) · [Post · 127 ♥](https://x.com/YFeng2022/status/2131673569138479267)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://play-last-light.kumodeckreview.chatgpt.site/"><img src="media/last-light-manhattan/preview.webp" width="400" alt="Last Light: Manhattan"></a><br>**Last Light: Manhattan** by [@notf](https://x.com/notf)<br><sub>Survival</sub><br>Pick your way along an abandoned Manhattan avenue as zombies spill out between the parked cars.<br>[**▶ Play**](https://play-last-light.kumodeckreview.chatgpt.site/) · [Post · 113 ♥](https://x.com/notf/status/2131515537612214365)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://vertical-tower-rpn.rpn24.chatgpt.site/"><img src="media/vertical/preview.webp" width="400" alt="Vertical"></a><br>**Vertical** by [@rpnickson](https://x.com/rpnickson)<br><sub>Management</sub><br>Build thirty floors of offices and homes, collect rent and keep a growing tower moving.<br>[**▶ Play**](https://vertical-tower-rpn.rpn24.chatgpt.site/) · [Post · 86 ♥](https://x.com/rpnickson/status/2131504090370970072)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://iron-harbor-city.notf0208.chatgpt.site/"><img src="media/iron-harbor-city/preview.webp" width="400" alt="Iron Harbor City"></a><br>**Iron Harbor City** by [@notf](https://x.com/notf)<br><sub>Destruction</sub><br>Knock a building apart, pick up a chunk of rubble and throw it through the next one. Even the debris can shatter.<br><sub>🎮 WASD to move, drag to aim, Space to leap, E to grab or throw.</sub><br>[**▶ Play**](https://iron-harbor-city.notf0208.chatgpt.site/) · [Post · 68 ♥](https://x.com/notf/status/2131562506388955328)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://juanjosc.es/bajamar/Bajamar.html"><img src="media/bajamar-estacion-09/preview.webp" width="400" alt="Bajamar: Estación 09"></a><br>**Bajamar: Estación 09** by [@JuanjoSC](https://x.com/JuanjoSC)<br><sub>Action</sub><br>Explore a coastal industrial station at dusk, threading between freight containers and metal stairs.<br>[**▶ Play**](https://juanjosc.es/bajamar/Bajamar.html) · [Post · 41 ♥](https://x.com/JuanjoSC/status/2131678778355077358)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://pelicanrun.pages.dev/"><img src="media/pelican-run/preview.webp" width="400" alt="Pelican Run"></a><br>**Pelican Run** by [@MacArray](https://x.com/MacArray)<br><sub>Runner</sub><br>Help a pelican escape the lab where it’s spent years testing bicycles. There’s only one problem: the road never ends.<br>[**▶ Play**](https://pelicanrun.pages.dev/) · [Post · 34 ♥](https://x.com/MacArray/status/2131737379740496167)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://afterburn-racing.vercel.app/"><img src="media/afterburn-rocket-racing/preview.webp" width="400" alt="Afterburn: Rocket Racing"></a><br>**Afterburn: Rocket Racing** by [@akshdeeps_001](https://x.com/akshdeeps_001)<br><sub>Racing</sub><br>Pick one of five courses, from Azure Coast to Midnight Pass. A well-timed rocket boost can send the car into a flip.<br><sub>🎮 Use the arrow keys to select a course and Enter to start the race.</sub><br>[**▶ Play**](https://afterburn-racing.vercel.app/) · [Post · 31 ♥](https://x.com/akshdeeps_001/status/2131787642203451597)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://rs.devsecai.sh/"><img src="media/rogue-signal/preview.webp" width="400" alt="Rogue Signal"></a><br>**Rogue Signal** by [@devsec_ai](https://x.com/devsec_ai)<br><sub>Shooter</sub><br>Track down hostile machines in a first-person science-fiction arena built around a stark red glow.<br>[**▶ Play**](https://rs.devsecai.sh/) · [Post · 24 ♥](https://x.com/devsec_ai/status/2131572938478616877)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jazz-solo.vercel.app/"><img src="media/jazz-solo/preview.webp" width="400" alt="Jazz Solo"></a><br>**Jazz Solo** by [@gavinpurcell](https://x.com/gavinpurcell)<br><sub>Rhythm</sub><br>Play a solo with a jazz quartet. Follow the falling notes and listen for your place in the groove.<br>[**▶ Play**](https://jazz-solo.vercel.app/) · [Post · 14 ♥](https://x.com/gavinpurcell/status/2131652240817701081)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://pick-stars.shiningbanjo2.chatgpt.site/"><img src="media/pick-stars/preview.webp" width="400" alt="Pick Stars"></a><br>**Pick Stars** by [@pickstars123](https://x.com/pickstars123)<br><sub>Puzzle</sub><br>Slide two halves of a landscape together until the fragments of a star line up.<br><sub>🎮 Drag the two halves together. Chinese menus.</sub><br>[**▶ Play**](https://pick-stars.shiningbanjo2.chatgpt.site/) · [Post · 8 ♥](https://x.com/pickstars123/status/2131751687966831060)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://second-sun-play.jimalos.chatgpt.site/"><img src="media/second-sun-blackout-in-naples/preview.webp" width="400" alt="Second Sun: Blackout in Naples"></a><br>**Second Sun: Blackout in Naples** by [@TawohAwa](https://x.com/TawohAwa)<br><sub>Action</sub><br>Step into a narrow sunlit street with stone balconies overhead and opponents at the far end.<br>[**▶ Play**](https://second-sun-play.jimalos.chatgpt.site/) · [Post · 8 ♥](https://x.com/TawohAwa/status/2131726071565365317)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html"><img src="media/sunskip/preview.webp" width="400" alt="Sunskip"></a><br>**Sunskip** by [@JoshSeriesAI](https://x.com/JoshSeriesAI)<br><sub>Racing</sub><br>Thread an asteroid belt at racing speed, clearing rocks out of your flight path as you go.<br>[**▶ Play**](https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html) · [Post · 7 ♥](https://x.com/JoshSeriesAI/status/2131544352640122888)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://pelican-ride-3d-7rd.pages.dev/"><img src="media/pelican-ride/preview.webp" width="400" alt="Pelican Ride"></a><br>**Pelican Ride** by [@yangtingxiao](https://x.com/yangtingxiao)<br><sub>Cycling</sub><br>Pedal a pelican along the coast. Collect fish on the road and try to reach the next level.<br><sub>🎮 Chinese menus.</sub><br>[**▶ Play**](https://pelican-ride-3d-7rd.pages.dev/) · [Post · 6 ♥](https://x.com/yangtingxiao/status/2131608054420701636)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://tomlee2013.github.io/last-train-0317/"><img src="media/last-train-03-17/preview.webp" width="400" alt="Last Train 03:17"></a><br>**Last Train 03:17** by [@lixf888](https://x.com/lixf888)<br><sub>Survival</sub><br>The last train arrives at 03:27. You have ten minutes to restore power, send a distress call and survive the crowd on the platform.<br><sub>🎮 Press Enter to reach the station. Look for the yellow power box beneath a leaking pipe. Chinese interface, desktop recommended.</sub><br>[**▶ Play**](https://tomlee2013.github.io/last-train-0317/) · [Post · 6 ♥](https://x.com/lixf888/status/2132047471564206338)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://futsalife24-bot.github.io/echo-play/"><img src="media/echo-corridor-of-memory/preview.webp" width="400" alt="Echo: Corridor of Memory"></a><br>**Echo: Corridor of Memory** by [@futsalOORer](https://x.com/futsalOORer)<br><sub>Puzzle</sub><br>Record a minute of movement and rewind. Get your past self to help you through the gate.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://futsalife24-bot.github.io/echo-play/) · [Post · 5 ♥](https://x.com/futsalOORer/status/2131525983291478266)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://patrol-autumn-flight.pages.dev/"><img src="media/patrol-autumn-flight/preview.webp" width="400" alt="Patrol: Autumn Flight"></a><br>**Patrol: Autumn Flight** by [@dragono64v](https://x.com/dragono64v)<br><sub>Flight</sub><br>Bank a jet over a stretch of ocean framed by rocky islands and a shore lined with autumn trees.<br><sub>🎮 WASD to steer and R to roll.</sub><br>[**▶ Play**](https://patrol-autumn-flight.pages.dev/) · [Post · 5 ♥](https://x.com/dragono64v/status/2131658169990746173)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://orbital-meridian-expedition.jakob.chatgpt.site/"><img src="media/orbital-meridian-expedition/preview.webp" width="400" alt="Orbital: Meridian Expedition"></a><br>**Orbital: Meridian Expedition** by [@FeatureCrewPod](https://x.com/FeatureCrewPod)<br><sub>Space exploration</sub><br>Leave orbit in a small ship and explore the planets beyond the first blue world.<br>[**▶ Play**](https://orbital-meridian-expedition.jakob.chatgpt.site/) · [Post · 3 ♥](https://x.com/FeatureCrewPod/status/2131627833118134427)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://skybound-starwake.tinyrain33.chatgpt.site/"><img src="media/skybound-starwake/preview.webp" width="400" alt="Skybound: Starwake"></a><br>**Skybound: Starwake** by [@CyberSlopFM](https://x.com/CyberSlopFM)<br><sub>Arcade</sub><br>Dive through the rings of a collapsing star and steer past obstacles as the light closes in.<br>[**▶ Play**](https://skybound-starwake.tinyrain33.chatgpt.site/) · [Post · 3 ♥](https://x.com/CyberSlopFM/status/2131668538020794438)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://harbor-gt-production.up.railway.app/"><img src="media/harbor-gt/preview.webp" width="400" alt="Harbor GT"></a><br>**Harbor GT** by [@Famingg1](https://x.com/Famingg1)<br><sub>Racing</sub><br>Race the waterfront after dark, tracing a line between illuminated towers and the harbor.<br>[**▶ Play**](https://harbor-gt-production.up.railway.app/) · [Post · 2 ♥](https://x.com/Famingg1/status/2131559216179769812)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://moonpaws-northern-forest.alina3am.chatgpt.site/"><img src="media/moonpaws/preview.webp" width="400" alt="Moonpaws"></a><br>**Moonpaws** by [@alina_aalx](https://x.com/alina_aalx)<br><sub>Action RPG</sub><br>A wolf cub and a little robot called Chatty face waves of shadows beneath the northern lights.<br><sub>🎮 Russian menus.</sub><br>[**▶ Play**](https://moonpaws-northern-forest.alina3am.chatgpt.site/) · [Post · 2 ♥](https://x.com/alina_aalx/status/2131531872941355413)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://sunbreak-arcade.jay-2fd.workers.dev/ultra/"><img src="media/sunbreak-ultra/preview.webp" width="400" alt="Sunbreak Ultra"></a><br>**Sunbreak Ultra** by [@owendesign](https://x.com/owendesign)<br><sub>Action</sub><br>Run and jump across a tropical shoreline as the sun drops behind the palms.<br>[**▶ Play**](https://sunbreak-arcade.jay-2fd.workers.dev/ultra/) · [Post · 1 ♥](https://x.com/owendesign/status/2131575410236465263)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://keyfloow.netlify.app/"><img src="media/keyflow/preview.webp" width="400" alt="Keyflow"></a><br>**Keyflow** by [@hassanhorbane](https://x.com/hassanhorbane)<br><sub>Typing</sub><br>Catch letters as they cross a glowing line. Switch between seven modes, from rhythm challenges to touch-typing practice.<br><sub>🎮 Use the arrow keys and Enter to select a mode, then type the letters shown. Keyboard required.</sub><br>[**▶ Play**](https://keyfloow.netlify.app/) · [Post · 1 ♥](https://x.com/hassanhorbane/status/2131917626687336501)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://again-the-pelican-test.vercel.app/"><img src="media/again-the-pelican-test/preview.webp" width="400" alt="Again: The Pelican Test"></a><br>**Again: The Pelican Test** by [@PikoCosmicPanda](https://x.com/PikoCosmicPanda)<br><sub>Horror</sub><br>Something has gone wrong in the benchmark lab. Its long-suffering pelican has had enough.<br>[**▶ Play**](https://again-the-pelican-test.vercel.app/) · [Post](https://x.com/PikoCosmicPanda/status/2131619270828454092)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/"><img src="media/chicken-run-rooftop-rumble/preview.webp" width="400" alt="Chicken Run: Rooftop Rumble"></a><br>**Chicken Run: Rooftop Rumble** by [@essjaykay755](https://x.com/essjaykay755)<br><sub>Arena</sub><br>A rooftop full of chickens has room for only one winner. Stay on the tiles as the flock thins out.<br><sub>🎮 WASD to move, Space to jump.</sub><br>[**▶ Play**](https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/) · [Post](https://x.com/essjaykay755/status/2131683347063845322)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://paku-planet-8fq.steady-tick-1548.chatgpt.site/"><img src="media/paku-paku-planet/preview.webp" width="400" alt="Paku Paku Planet"></a><br>**Paku Paku Planet** by [@e1BUJFuLHs35830](https://x.com/e1BUJFuLHs35830)<br><sub>Arcade</sub><br>Start as a scrap of plankton and eat your way up the food chain until even Earth is on the menu.<br><sub>🎮 Japanese menus.</sub><br>[**▶ Play**](https://paku-planet-8fq.steady-tick-1548.chatgpt.site/) · [Post](https://x.com/e1BUJFuLHs35830/status/2131681116440719707)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://kizil-sancak.ozan.chatgpt.site/"><img src="media/kizil-sancak-yamanin-destani/preview.webp" width="400" alt="Kızıl Sancak: Yaman’ın Destanı"></a><br>**Kızıl Sancak: Yaman’ın Destanı** by [@sonic0828](https://x.com/sonic0828)<br><sub>Platformer</sub><br>Leap from rooftop to rooftop above a city of orange domes and dark red towers.<br>[**▶ Play**](https://kizil-sancak.ozan.chatgpt.site/) · [Post](https://x.com/sonic0828/status/2131722587638210725)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html"><img src="media/banners-of-1582/preview.webp" width="400" alt="Banners of 1582"></a><br>**Banners of 1582** by shioa2006-game<br><sub>Strategy</sub><br>Rewrite a year in which the fire at Honnō-ji never happened. Protect your castles and grow a trading power across the sea.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html"><img src="media/the-way-home/preview.webp" width="400" alt="The Way Home"></a><br>**The Way Home** by shioa2006-game<br><sub>Music puzzle</sub><br>Trace magic circles through a flooded ruin. On the way home, the melody plays backward and casts spells at your pursuer.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html"><img src="media/last-train/preview.webp" width="400" alt="Last Train"></a><br>**Last Train** by shioa2006-game<br><sub>Strategy</sub><br>Flip pairs of carriages to direct power through a steam train. What you assemble at the station has to survive the ride east.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html"><img src="media/the-starwhale-express/preview.webp" width="400" alt="The Starwhale Express"></a><br>**The Starwhale Express** by shioa2006-game<br><sub>Matching</sub><br>Feed matching ores into a flying locomotive on an eighteen-stop trip. Each new carriage changes which colors you need.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html"><img src="media/a-dragon-under-the-sky/preview.webp" width="400" alt="A Dragon Under the Sky"></a><br>**A Dragon Under the Sky** by shioa2006-game<br><sub>Adventure</sub><br>Take a little dragon through five underground skies. Smash golden fruit and follow the light as it travels along the vines.<br><sub>🎮 Keyboard and mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html"><img src="media/the-windborne-kingdom/preview.webp" width="400" alt="The Windborne Kingdom"></a><br>**The Windborne Kingdom** by shioa2006-game<br><sub>Management</sub><br>Start with six villagers on a floating island. Set the morning route and ring the bell to send everyone to work.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html"><img src="media/the-star-weaver/preview.webp" width="400" alt="The Star Weaver"></a><br>**The Star Weaver** by shioa2006-game<br><sub>Spellcraft</sub><br>Weave two symbols together above a tower. Reverse their order to discover a different spell and restore four constellations.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html"><img src="media/underwater-photo-studio/preview.webp" width="400" alt="Underwater Photo Studio"></a><br>**Underwater Photo Studio** by shioa2006-game<br><sub>Photography</sub><br>Ring a bell to attract striped fish and puff up a pufferfish. Help Milo the diving cat fill a photo album across five seas.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html"><img src="media/lieve-by-starlight/preview.webp" width="400" alt="Lieve by Starlight"></a><br>**Lieve by Starlight** by shioa2006-game<br><sub>City builder</sub><br>A baker wants flowers by the shop. Grant the townsfolk’s wishes, connect their homes and see who moves in next.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://joji228.github.io/SkyGlide/"><img src="media/skyglide/preview.webp" width="400" alt="SkyGlide"></a><br>**SkyGlide** by Joji228<br><sub>Flight</sub><br>Sprint off Mount Olympus. Open your parachute to earn a wingsuit, then skim the cliffs at Kestrel Pass.<br><sub>🎮 Hold Shift and W to launch, then press Space to deploy. WebGL 2, landscape on phones.</sub><br>[**▶ Play**](https://joji228.github.io/SkyGlide/) · [Source](https://github.com/Joji228/SkyGlide)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://skibitsky.github.io/normal-service/"><img src="media/normal-service/preview.webp" width="400" alt="Normal Service"></a><br>**Normal Service** by skibitsky<br><sub>Narrative</sub><br>A radio producer wants the sound of twelve people buying bread. It’s 1945 in northern Italy, and the bakery has no flour.<br><sub>🎮 Keyboard and mouse or gamepad. WebGL 2 required.</sub><br>[**▶ Play**](https://skibitsky.github.io/normal-service/) · [Source](https://github.com/skibitsky/normal-service)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://justaboringname.github.io/youyuan/"><img src="media/youyuan-suzhou-by-lantern/preview.webp" width="400" alt="Youyuan: Suzhou by Lantern"></a><br>**Youyuan: Suzhou by Lantern** by Justaboringname<br><sub>Exploration</sub><br>Carry a lantern through a moonlit garden. Light all fourteen stops, from the gatehouse to the pavilions across the pond.<br><sub>🎮 Enter the garden, then use WASD and drag to look. Chinese menus.</sub><br>[**▶ Play**](https://justaboringname.github.io/youyuan/) · [Source](https://github.com/Justaboringname/youyuan)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=boba-soda"><img src="media/boba-soda-factory/preview.webp" width="400" alt="Boba Soda Factory"></a><br>**Boba Soda Factory** by JerryLiu369<br><sub>Puzzle</sub><br>Connect matching bubbles to fill the order. Close a loop to clear an entire color, or build pressure for a burst of soda.<br><sub>🎮 Drag across three or more matching bubbles. Chinese interface.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=boba-soda) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=snow-rush"><img src="media/snow-rush/preview.webp" width="400" alt="Snow Rush"></a><br>**Snow Rush** by JerryLiu369<br><sub>Skiing</sub><br>Tuck into a dip, fly off the next crest and find a clean landing on the slope beyond. Chase your best time on three trails.<br><sub>🎮 Hold Space or press the screen to tuck. Release to jump. Chinese interface.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=snow-rush) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=ropebound"><img src="media/ropebound/preview.webp" width="400" alt="Ropebound"></a><br>**Ropebound** by JerryLiu369<br><sub>Arcade</sub><br>The creatures hunt you until you close the loop. Double back to your golden starting point to trap them in your trail.<br><sub>🎮 Arrows or WASD move. Drag on touchscreens. Chinese interface.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=ropebound) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://spring-flight.magnificentepoch810980.chatgpt.site/"><img src="media/through-the-old-station/preview.webp" width="400" alt="Through the Old Station"></a><br>**Through the Old Station** by [@Hugh96Mh](https://x.com/Hugh96Mh)<br><sub>Flying</sub><br>Fly a mechanical bee through a rainy city and an old station. Bring the last grain of pollen home to change the ending.<br><sub>🎮 Choose 开始飞行 and steer through the golden rings with the arrow keys. Chinese interface.</sub><br>[**▶ Play**](https://spring-flight.magnificentepoch810980.chatgpt.site/) · [Post](https://x.com/Hugh96Mh/status/2131730567721107938)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://hiloki.ai/fall/"><img src="media/twin-gravity/preview.webp" width="400" alt="Twin Gravity"></a><br>**Twin Gravity** by [@lokichris2046](https://x.com/lokichris2046)<br><sub>Arcade</sub><br>A pair of bright orbs pulls debris into a growing spiral. Build a chain of collisions and keep the system stable until the boss arrives.<br><sub>🎮 Select 开始游戏. Move with WASD, hold and release Space to charge gravity and use Shift to split. Chinese menus.</sub><br>[**▶ Play**](https://hiloki.ai/fall/) · [Post](https://x.com/lokichris2046/status/2131917015191560285)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### GPT-6.2 Astra (17)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://black-mass-survivor.openai.chatgpt.site/"><img src="media/black-mass/preview.webp" width="400" alt="Black Mass"></a><br>**Black Mass** by [@Dimillian](https://x.com/Dimillian)<br><sub>Action</sub><br>Step into a cathedral crawling with creatures. The flat sprites in this retro action game began as models in Blender.<br>[**▶ Play**](https://black-mass-survivor.openai.chatgpt.site/) · [Post · 509 ♥](https://x.com/Dimillian/status/2122920777276162489)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html"><img src="media/realmforge-ii-world/preview.webp" width="400" alt="Realmforge II: World"></a><br>**Realmforge II: World** by shioa2006-game<br><sub>Strategy</sub><br>Send tools to a neighboring chief and see what comes back. Five factions keep an eye on how you treat their neighbors.<br><sub>🎮 Mouse. Japanese menus.</sub><br>[**▶ Play**](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html) · [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html"><img src="media/saltwake-the-drowned-abbey/preview.webp" width="400" alt="Saltwake: The Drowned Abbey"></a><br>**Saltwake: The Drowned Abbey** by chojondocho<br><sub>Horror</sub><br>Descend into a drowned abbey and ring three bells as you search for your missing sister.<br>[**▶ Play**](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html) · [Source](https://github.com/chojondocho/single-html-game-bench)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://thestringtheories.github.io/Santa-Game/"><img src="media/santa-express-chimney-panic/preview.webp" width="400" alt="Santa Express: Chimney Panic!"></a><br>**Santa Express: Chimney Panic!** by thestringtheories<br><sub>Flying</sub><br>Steer a sleigh over a snowy village. Line up the glowing rings above the chimneys to deliver presents in sixty seconds.<br>[**▶ Play**](https://thestringtheories.github.io/Santa-Game/) · [Source](https://github.com/thestringtheories/Santa-Game)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/"><img src="media/ashfall-covenant/preview.webp" width="400" alt="Ashfall Covenant"></a><br>**Ashfall Covenant** by JamesTsetsekas<br><sub>Action RPG</sub><br>Cross the Soot March with two Wardens. Forge better equipment on the way to silence the Orison Engine.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/ashfall)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/"><img src="media/breachline/preview.webp" width="400" alt="Breachline"></a><br>**Breachline** by JamesTsetsekas<br><sub>Team action</sub><br>Two teams of six compete for control of a relay station in the shadow of a giant satellite dish.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/breachline)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/"><img src="media/crownfall-the-broken-diadem/preview.webp" width="400" alt="Crownfall: The Broken Diadem"></a><br>**Crownfall: The Broken Diadem** by JamesTsetsekas<br><sub>Strategy</sub><br>Take three champions across a pair of sky bridges. Protect your lanes while closing in on the rival Crown Engine.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/crownfall)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/"><img src="media/farestorm/preview.webp" width="400" alt="Farestorm"></a><br>**Farestorm** by JamesTsetsekas<br><sub>Driving</sub><br>Pick up fares along the Galeport waterfront and string together stylish maneuvers before your taxi shift ends.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/farestorm)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/"><img src="media/meridian-run/preview.webp" width="400" alt="Meridian Run"></a><br>**Meridian Run** by JamesTsetsekas<br><sub>Delivery</sub><br>Run a courier route through South Quay. Collect a grade for your shift, then take your time exploring the harbor.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/meridian)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/"><img src="media/last-protocol/preview.webp" width="400" alt="Last Protocol"></a><br>**Last Protocol** by JamesTsetsekas<br><sub>Team tactics</sub><br>Lead a squad of five through a contest over two vaults in a sprawling industrial annex. First team to three rounds wins.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/protocol)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/"><img src="media/shardfront/preview.webp" width="400" alt="Shardfront"></a><br>**Shardfront** by JamesTsetsekas<br><sub>Real-time strategy</sub><br>Choose between two factions and manage a pair of resources while fighting for the bridges over Glass Ravine.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/shardfront)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/"><img src="media/skybreak-the-highwake/preview.webp" width="400" alt="Skybreak: The Highwake"></a><br>**Skybreak: The Highwake** by JamesTsetsekas<br><sub>Survival</sub><br>Glide into a wind-powered abbey on a floating island. Find supplies and outlast twenty-three rivals as the safe area shrinks.<br>[**▶ Play**](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/) · [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/skybreak)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jakozaur.github.io/advent-of-slop-09-feline-havoc/"><img src="media/feline-havoc-tree-defense/preview.webp" width="400" alt="Feline Havoc: Tree Defense"></a><br>**Feline Havoc: Tree Defense** by jakozaur<br><sub>Arcade</sub><br>The cat is after twelve ornaments. Distract him with treats and catch falling baubles to save at least seven in a minute.<br><sub>🎮 Tap the cat twice to chase him off. Select Catch to rescue a falling ornament.</sub><br>[**▶ Play**](https://jakozaur.github.io/advent-of-slop-09-feline-havoc/) · [Source](https://github.com/jakozaur/advent-of-slop-09-feline-havoc)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://p.migdal.pl/advent-of-slop-08-learning-languages/"><img src="media/reverse-polish-notation/preview.webp" width="400" alt="Reverse Polish Notation"></a><br>**Reverse Polish Notation** by Piotr Migdał<br><sub>Word puzzle</sub><br>Arrange fridge magnets to change who eats the apple. The same trick turns a row of numbers into a working calculation.<br><sub>🎮 Drag or tap the magnets. Choose a numbered sticker to change puzzles.</sub><br>[**▶ Play**](https://p.migdal.pl/advent-of-slop-08-learning-languages/) · [Source](https://github.com/stared/advent-of-slop-08-learning-languages)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/"><img src="media/spillway-run/preview.webp" width="400" alt="Spillway Run"></a><br>**Spillway Run** by KostiKoNeuro<br><sub>Mini golf</sub><br>Bank a putt off the walls of a waterworks or take a chance on the moving drawbridge. A boost belt can send you past the cup.<br><sub>🎮 Drag to aim and release to putt.</sub><br>[**▶ Play**](https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/) · [Source](https://github.com/KostiKoNeuro/astra-6-2-solo)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html"><img src="media/the-chalk-yard/preview.webp" width="400" alt="The Chalk Yard"></a><br>**The Chalk Yard** by MiaAI-Lab<br><sub>Timing</sub><br>Drop a moving slab onto the stack. Anything that hangs over the edge shears off, leaving less room for the next delivery.<br><sub>🎮 Click Drop slab when the stone lines up.</sub><br>[**▶ Play**](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html) · [Source](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html"><img src="media/the-patient-egg/preview.webp" width="400" alt="The Patient Egg"></a><br>**The Patient Egg** by MiaAI-Lab<br><sub>Physics</sub><br>Tip a beam just far enough to roll an egg into its nest. Keep it there for two seconds without sending it over the edge.<br><sub>🎮 Use the left and right arrows to tilt the beam.</sub><br>[**▶ Play**](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html) · [Source](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### GPT-6 Astra (59)
 
 <table>
 <tr>
@@ -373,84 +1798,96 @@ One click, no install, no sign-in.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://hollow-resonance.shinada.chatgpt.site/"><img src="media/hollow-resonance/preview.webp" width="400" alt="Hollow Resonance"></a><br>**Hollow Resonance** by [@d_d_osorezan](https://x.com/d_d_osorezan)<br><sub>Puzzle platformer</sub><br>A tiny white figure wakes in a room with two windows. Find out what the eye reveals to make sense of the way out.<br><sub>🎮 Tap the play symbol, then use the on-screen arrows, jump and eye buttons.</sub><br>[**▶ Play**](https://hollow-resonance.shinada.chatgpt.site/) · [Post · 819 ♥](https://x.com/d_d_osorezan/status/2096390251656933779)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://satriodewantono.com/breakdance/"><img src="media/oz-breakdance/preview.webp" width="400" alt="Oz Breakdance"></a><br>**Oz Breakdance** by [@satrio_d](https://x.com/satrio_d)<br><sub>Timed dance/arcade · browser/ragdoll physics</sub><br>Land ragdoll breakdance moves and hit foot targets in a timed scoring arena.<br>[**▶ Play**](https://satriodewantono.com/breakdance/) · [Post · 609 ♥](https://x.com/satrio_d/status/2096022866097758500)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://bench-portal.pages.dev/games/voidrunner-astra/"><img src="media/voidrunner-orbital-combat-league/preview.webp" width="400" alt="VOIDRUNNER: Orbital Combat League"></a><br>**VOIDRUNNER: Orbital Combat League** by [@superalesha](https://x.com/superalesha)<br><sub>Anti-gravity combat racer · Three.js</sub><br>Race three Blender-authored hovercraft above a fractured ocean world, boosting, airbrake-drifting and fighting rivals with weapons and shields.<br>[**▶ Play**](https://bench-portal.pages.dev/games/voidrunner-astra/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/voidrunner-astra) · [Post · 588 ♥](https://x.com/superalesha/status/2095967568825582044)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://blackwater-roan.vercel.app/"><img src="media/blackwater/preview.webp" width="400" alt="BLACKWATER · Silent Harbor"></a><br>**BLACKWATER · Silent Harbor** by [@WoahWurdz](https://x.com/WoahWurdz)<br><sub>Tactical fps</sub><br>Infiltrate a rain-soaked freight terminal in a tactical FPS with a detailed carbine, combat HUD and nine hostiles.<br>[**▶ Play**](https://blackwater-roan.vercel.app/) · [Source](https://github.com/Hiraeth010/blackwater) · [Post · 342 ♥](https://x.com/WoahWurdz/status/2095958882732355908)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://gogh-strike.surge.sh/"><img src="media/gogh-strike/preview.webp" width="400" alt="Gogh Strike"></a><br>**Gogh Strike** by [@petergostev](https://x.com/petergostev)<br><sub>5v5 fps · Three.js/Blender</sub><br>Play a painter-themed 5v5 first-person shooter set in Van Gogh's town, with bot teammates and rivals.<br>[**▶ Play**](https://gogh-strike.surge.sh/) · [Source](https://github.com/petergpt/gogh-strike) · [Post · 166 ♥](https://x.com/petergostev/status/2096013280519016608)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://vale-dos-vinhedos.lucas579686.chatgpt.site/"><img src="media/the-free-game/preview.webp" width="400" alt="The Free Game"></a><br>**The Free Game** by [@LucasMarquesSv](https://x.com/LucasMarquesSv)<br><sub>Medieval village builder</sub><br>Lay roads between workshops and watch tiny villagers carry goods across a tabletop settlement.<br>[**▶ Play**](https://vale-dos-vinhedos.lucas579686.chatgpt.site/) · [Source](https://github.com/LucasMarquesShiva/the-free-game) · [Post · 144 ♥](https://x.com/LucasMarquesSv/status/2096772160404504583)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://no-moat.petergyang.chatgpt.site/"><img src="media/no-moat/preview.webp" width="400" alt="No Moat"></a><br>**No Moat** by [@petergyang](https://x.com/petergyang)<br><sub>Roguelike deckbuilder</sub><br>Build a startup one card at a time. Your enemies include copycats, software bugs and the cloud bill.<br>[**▶ Play**](https://no-moat.petergyang.chatgpt.site/) · [Post · 132 ♥](https://x.com/petergyang/status/2096297378584375672)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://bench-portal.pages.dev/games/breach-blacksite-astra/"><img src="media/breach/preview.webp" width="400" alt="BREACH — Blacksite"></a><br>**BREACH — Blacksite** by [@superalesha](https://x.com/superalesha)<br><sub>Horde-survival fps · Three.js</sub><br>Sprint and slide across a black site as each new wave crowds more enemies into the arena.<br>[**▶ Play**](https://bench-portal.pages.dev/games/breach-blacksite-astra/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/breach-blacksite-astra) · [Post · 113 ♥](https://x.com/superalesha/status/2096117875908235764)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://agiofempires.com/"><img src="media/agi-of-empires/preview.webp" width="400" alt="AGI of Empires — The Compute Wars"></a><br>**AGI of Empires — The Compute Wars** by [@timourxyz](https://x.com/timourxyz)<br><sub>Real-time strategy · browser 2D</sub><br>Command an AI lab racing rivals to superintelligence in an Age-of-Empires-inspired RTS satire.<br>[**▶ Play**](https://agiofempires.com/) · [Post · 82 ♥](https://x.com/timourxyz/status/2096662786692776293)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/"><img src="media/voidbound-the-choir-of-ash/preview.webp" width="400" alt="Voidbound: The Choir of Ash"></a><br>**Voidbound: The Choir of Ash** by [@superalesha](https://x.com/superalesha)<br><sub>Third-person hack-and-slash · Three.js/WebGL</sub><br>Fight demons with sword combat, dodging and area magic in a cathedral arena above a dead star.<br>[**▶ Play**](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/) · [Source](https://github.com/alesha-pro/bench-portal) · [Post · 71 ♥](https://x.com/superalesha/status/2095988972879335792)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://wesche.com/lab/astra/boat-explorer/"><img src="media/sundrift/preview.webp" width="400" alt="Sundrift"></a><br>**Sundrift** by [@WescheNex1q](https://x.com/WescheNex1q)<br><sub>Sailing exploration · Three.js</sub><br>Set sail without a race clock. Keep the shore in sight or head out and watch the nautical miles add up.<br>[**▶ Play**](https://wesche.com/lab/astra/boat-explorer/) · [Post · 68 ♥](https://x.com/WescheNex1q/status/2100043868565561533)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://www.spawn.co/@izkimar/the-crownless/play"><img src="media/the-crownless/preview.webp" width="400" alt="The Crownless"></a><br>**The Crownless** by [@Izkimar](https://x.com/Izkimar)<br><sub>Action roguelike · Spawn platform</sub><br>Roguelike action game on the Spawn platform: melee/jump combat through camps with leveling and soul upgrades.<br>[**▶ Play**](https://www.spawn.co/@izkimar/the-crownless/play) · [Post · 59 ♥](https://x.com/Izkimar/status/2100753871903855095)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://onemorevine.bennash.dev/"><img src="media/one-more-vine/preview.webp" width="400" alt="One More Vine — Into the Wild"></a><br>**One More Vine — Into the Wild** by [@bennash](https://x.com/bennash)<br><sub>Jungle platformer · browser 2D</sub><br>Swing on vines across four jungle platforming levels, dodging pits and crocodiles, Pitfall-style.<br>[**▶ Play**](https://onemorevine.bennash.dev/) · [Post · 54 ♥](https://x.com/bennash/status/2096282758930645170)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://gpt6astra-game.vercel.app/"><img src="media/harbor-skirmish/preview.webp" width="400" alt="Harbor Skirmish"></a><br>**Harbor Skirmish** by [@OpenDesignHQ](https://x.com/OpenDesignHQ)<br><sub>Harbor combat/arcade · Three.js</sub><br>A toy harbour town comes under attack from wave after wave of rabbits.<br>[**▶ Play**](https://gpt6astra-game.vercel.app/) · [Post · 52 ♥](https://x.com/OpenDesignHQ/status/2097635757917983223)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://gpt6astra-game.vercel.app/"><img src="media/harbor-skirmish/preview.webp" width="400" alt="Harbor Skirmish"></a><br>**Harbor Skirmish** by [@OpenDesignHQ](https://x.com/OpenDesignHQ)<br><sub>Harbor combat/arcade · Three.js</sub><br>A toy harbour town comes under attack from wave after wave of rabbits.<br>[**▶ Play**](https://gpt6astra-game.vercel.app/) · [Post · 52 ♥](https://x.com/OpenDesignHQ/status/2097635757917983223)
+<a href="https://fluffy-biscotti-dad318.netlify.app/"><img src="media/frontline-command/preview.webp" width="400" alt="前线指令 / Frontline Command"></a><br>**前线指令 / Frontline Command** by [@HDLhN783wtLkpPR](https://x.com/HDLhN783wtLkpPR)<br><sub>Modern-war rts</sub><br>Build a base, send spies across the lines and contest the resource zones that supply your army.<br>[**▶ Play**](https://fluffy-biscotti-dad318.netlify.app/) · [Post · 30 ♥](https://x.com/HDLhN783wtLkpPR/status/2097321360641122393)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://fluffy-biscotti-dad318.netlify.app/"><img src="media/frontline-command/preview.webp" width="400" alt="前线指令 / Frontline Command"></a><br>**前线指令 / Frontline Command** by [@HDLhN783wtLkpPR](https://x.com/HDLhN783wtLkpPR)<br><sub>Modern-war rts</sub><br>Build a base, send spies across the lines and contest the resource zones that supply your army.<br>[**▶ Play**](https://fluffy-biscotti-dad318.netlify.app/) · [Post · 30 ♥](https://x.com/HDLhN783wtLkpPR/status/2097321360641122393)
+<a href="https://neon-swarm-last-signal.sakugetu.chatgpt.site/"><img src="media/neon-swarm-last-signal/preview.webp" width="400" alt="Neon Swarm: Last Signal"></a><br>**Neon Swarm: Last Signal** by [@kiyoshi_shin](https://x.com/kiyoshi_shin)<br><sub>Arcade</sub><br>Escort a fleet out of lunar orbit and break into the enemy base. Five stages take the convoy all the way to the core.<br><sub>🎮 Press Enter to deploy. Choose Relax for an easier run. Supports keyboard, gamepad and touch.</sub><br>[**▶ Play**](https://neon-swarm-last-signal.sakugetu.chatgpt.site/) · [Post · 27 ♥](https://x.com/kiyoshi_shin/status/2096312253918421028)
 
 </td>
 </tr>
@@ -481,156 +1918,884 @@ One click, no install, no sign-in.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://nightshift-arena.vercel.app/"><img src="media/nightshift-the-last-drop/preview.webp" width="400" alt="Nightshift: The Last Drop"></a><br>**Nightshift: The Last Drop** by [@svector_eth](https://x.com/svector_eth)<br><sub>Driving</sub><br>The first problem on a night delivery shift is finding the car. Search the block on foot for an ivory coupe parked near a corner.<br><sub>🎮 Choose Step into the City. WASD to walk or drive, E to interact, Shift to sprint and Space to brake.</sub><br>[**▶ Play**](https://nightshift-arena.vercel.app/) · [Post · 16 ♥](https://x.com/svector_eth/status/2096182841813955029)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://mir176-dragon-warrior.geekcatxx.chatgpt.site/"><img src="media/mir176-dragon-warrior/preview.webp" width="400" alt="热血归来 · 八荒幻世 / Mir176 Dragon Warrior"></a><br>**热血归来 · 八荒幻世 / Mir176 Dragon Warrior** by [@GeekCatX](https://x.com/GeekCatX)<br><sub>Action rpg (legend of mir-inspired)</sub><br>A Legend-inspired action RPG with warrior, mage and taoist classes, equipment, dungeon combat and auto-battle.<br>[**▶ Play**](https://mir176-dragon-warrior.geekcatxx.chatgpt.site/) · [Post · 15 ♥](https://x.com/GeekCatX/status/2097530887558865115)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/"><img src="media/gpt-6-astra-11-09-2026/preview.webp" width="400" alt="Zero Mercy"></a><br>**Zero Mercy** by [@superalesha](https://x.com/superalesha)<br><sub>Arena-survival fps · Three.js</sub><br>Survive escalating hordes with three weapons, red-dot/iron sights, grenades, explosive barrels and ammo drops in a shader-lit arena.<br><sub>🎮 WASD move, mouse aim/fire, sprint-slide movement</sub><br>[**▶ Play**](https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/gpt-6-astra-2026-09-11) · [Post · 14 ♥](https://x.com/superalesha/status/2098501502583320955)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://neonwake.ethraship.com/"><img src="media/neon-wake/preview.webp" width="400" alt="Neon Wake — Dubai Coast"></a><br>**Neon Wake — Dubai Coast** by [@captain_m1k](https://x.com/captain_m1k)<br><sub>Boat racing · browser 3D</sub><br>Race a boat along a neon-lit Dubai coastline circuit, four boats over three laps.<br>[**▶ Play**](https://neonwake.ethraship.com/) · [Post · 13 ♥](https://x.com/captain_m1k/status/2098310479714369926)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://asteroids-deepfield-cockpit.dan200200.chatgpt.site/"><img src="media/asteroids/preview.webp" width="400" alt="ASTEROIDS · Deepfield"></a><br>**ASTEROIDS · Deepfield** by [@DantesClown](https://x.com/DantesClown)<br><sub>Space shooter cockpit sim</sub><br>Pilot an Asteroids-style cockpit with four camera views, radar, twin cannons and inertial flight.<br>[**▶ Play**](https://asteroids-deepfield-cockpit.dan200200.chatgpt.site/) · [Post · 4 ♥](https://x.com/DantesClown/status/2096085439052452064)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://knightmare-medusa-3d.robin-hwang.chatgpt.site/"><img src="media/knightmare/preview.webp" width="400" alt="Knightmare — Medusa’s Temple"></a><br>**Knightmare — Medusa’s Temple** by [@MinHoHwang1](https://x.com/MinHoHwang1)<br><sub>Boss-fight action</sub><br>3D boss-battle arena against Medusa with a purify special move and cooldown-based combat.<br>[**▶ Play**](https://knightmare-medusa-3d.robin-hwang.chatgpt.site/) · [Post · 1 ♥](https://x.com/MinHoHwang1/status/2096984386566815920)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://drone-io.vercel.app/"><img src="media/drone-io/preview.webp" width="400" alt="DRONE.IO — Proving Grounds"></a><br>**DRONE.IO — Proving Grounds** by [@OMASMohamad](https://x.com/OMASMohamad)<br><sub>Drone combat</sub><br>Drone combat arena against six AI opponents with radar scans and energy-managed abilities.<br>[**▶ Play**](https://drone-io.vercel.app/) · [Post · 1 ♥](https://x.com/OMASMohamad/status/2101830659358478516)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://threapchills.github.io/MagicCarpetWizard/"><img src="media/magic-carpet-wizard/preview.webp" width="400" alt="Magic Carpet Wizard"></a><br>**Magic Carpet Wizard** by [@threapchills](https://x.com/threapchills)<br><sub>3d arcade flying/combat · WebGL2</sub><br>Bend time as you fly a carpet over a desert city. Save some boost for the longer routes.<br>[**▶ Play**](https://threapchills.github.io/MagicCarpetWizard/) · [Source](https://github.com/threapchills/MagicCarpetWizard)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://bonkshot.com/"><img src="media/bonkshot/preview.webp" width="400" alt="Bonkshot"></a><br>**Bonkshot** by [@edmund5](https://x.com/edmund5)<br><sub>Physics destruction/puzzle · browser physics</sub><br>Aim, drag and launch characters to smash enemy structures and trigger chain-reaction explosions.<br><sub>🎮 drag to aim and release to launch</sub><br>[**▶ Play**](https://bonkshot.com/) · [Post](https://x.com/edmund5/status/2097603093819261002)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://jerryliu369.github.io/noita-benchmark/astra/"><img src="media/ember-deep/preview.webp" width="400" alt="EMBER DEEP"></a><br>**EMBER DEEP** by JerryLiu369<br><sub>Destructible pixel-physics roguelike (noita-style) · Canvas 2D (vanilla JS)</sub><br>Experiment with heat and alchemy deep underground. Blast away the wrong wall and the cave pours in.<br><sub>🎮 Use A/D to move, W to hover and the mouse to cast. Number keys switch wands. Chinese menus.</sub><br>[**▶ Play**](https://jerryliu369.github.io/noita-benchmark/astra/) · [Source](https://github.com/JerryLiu369/noita-benchmark/pull/3)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://astrafloor.berochlu.workers.dev/"><img src="media/astra-floor/preview.webp" width="400" alt="Astra Floor"></a><br>**Astra Floor** by BEROCHLU<br><sub>Fps zombie survival</sub><br>Survive escalating zombie waves in a 3D first-person shooter with recoil control, stamina management, katana attacks and a final boss.<br>[**▶ Play**](https://astrafloor.berochlu.workers.dev/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://iron-bastion.zecoba.workers.dev/"><img src="media/iron-bastion/preview.webp" width="400" alt="IRON BASTION / 钢铁防线"></a><br>**IRON BASTION / 钢铁防线** by chat01.ai<br><sub>3d tower defense</sub><br>Guard a beacon across six sectors. The brick walls between you and the tanks won’t last.<br>[**▶ Play**](https://iron-bastion.zecoba.workers.dev/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://dust-ii-map.yelin8130.chatgpt.site/"><img src="media/desert-operations/preview.webp" width="400" alt="DUST II · 沙漠行动 / Desert Operations"></a><br>**DUST II · 沙漠行动 / Desert Operations** by lin_ye / lin ye<br><sub>Fps (cs-style)</sub><br>Counter-Strike Dust II-style FPS with bots, weapon switching (AK-47/USP-S) and kill tracking.<br>[**▶ Play**](https://dust-ii-map.yelin8130.chatgpt.site/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://dave-2cm.pages.dev/"><img src="media/dave-the-diver/preview.webp" width="400" alt="潜水员戴夫 / Dave the Diver"></a><br>**潜水员戴夫 / Dave the Diver** by dudu<br><sub>Underwater sim + restaurant management</sub><br>A browser recreation of Dave the Diver combining underwater spearfishing, sushi-restaurant management and island farming.<br>[**▶ Play**](https://dave-2cm.pages.dev/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://landifyoucan.naylalabs.xyz/"><img src="media/land-if-you-can/preview.webp" width="400" alt="Land, If You Can"></a><br>**Land, If You Can** by Taniai_<br><sub>Flight sim</sub><br>Leave your seat in the cabin, call the tower and take the controls of a jet already in flight.<br><sub>🎮 E to stand, R to call tower, P to take manual control</sub><br>[**▶ Play**](https://landifyoucan.naylalabs.xyz/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://mindblown.ai/games/the-sunshard"><img src="media/the-sunshard/preview.webp" width="400" alt="The Sunshard"></a><br>**The Sunshard** by [@mindblown_ai](https://x.com/mindblown_ai)<br><sub>Voxel action rpg</sub><br>Explore a voxel-style action RPG, fight Hollowborn with Spark Bolt and Sunburst, blink away from danger and awaken the sun gate.<br>[**▶ Play**](https://mindblown.ai/games/the-sunshard)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://glider.game/"><img src="media/glider/preview.webp" width="400" alt="Glider"></a><br>**Glider** by mrtwizzles<br><sub>Paper-airplane flight sim</sub><br>How far can one throw carry a paper plane? Trade altitude for speed and see how far you can coast.<br><sub>🎮 Choose Fly now, hold Space to charge and release to throw. Use WASD or drag to steer through the rings.</sub><br>[**▶ Play**](https://glider.game/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://junk-run.pages.dev/"><img src="media/junk-run/preview.webp" width="400" alt="JUNK RUN"></a><br>**JUNK RUN** by [@hermesailab](https://x.com/hermesailab)<br><sub>Vehicle-building downhill racer</sub><br>Assemble a gravity-powered vehicle from scrapyard parts and send it downhill; starts in a first-person workshop.<br>[**▶ Play**](https://junk-run.pages.dev/) · [Post](https://x.com/hermesailab/status/2097508053901840850)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://apex-club-racing.vercel.app"><img src="media/apex-club/preview.webp" width="400" alt="APEX CLUB — Bay Kart Grand Prix"></a><br>**APEX CLUB — Bay Kart Grand Prix** by Ryan<br><sub>Kart racing · Three.js</sub><br>Race three laps around Bay Circuit, choose from six karts, and charge corner-exit mini turbos to climb the solo rankings or score for a 4v4 team.<br>[**▶ Play**](https://apex-club-racing.vercel.app)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://agentgames.dev/play/dropzone-royale"><img src="media/dropzone-royale/preview.webp" width="400" alt="Dropzone Royale"></a><br>**Dropzone Royale** by Drakoniux<br><sub>Battle royale · AgentGames</sub><br>Battle-royale shooter with a build/loot phase, ammo pickups and a shrinking player count.<br>[**▶ Play**](https://agentgames.dev/play/dropzone-royale)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://eight-fronts.vercel.app/"><img src="media/eight-fronts/preview.webp" width="400" alt="Eight Fronts"></a><br>**Eight Fronts** by [@BubuStd](https://x.com/BubuStd)<br><sub>Run-and-gun · Three.js</sub><br>Climb a waterfall and head inside the base as the view turns from side-on to head-on. A friend can join locally.<br><sub>🎮 A/D move, Space jump, J fire, keyboard and mouse</sub><br>[**▶ Play**](https://eight-fronts.vercel.app/) · [Source](https://github.com/mike007jd/eightfront-3d)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html"><img src="media/vibecode-dawn-patrol/preview.webp" width="400" alt="Dawn Patrol"></a><br>**Dawn Patrol** by senko<br><sub>WWI flight sim · WebGL</sub><br>Fly a Sopwith Camel over the Somme valley in 1917, hunting Albatros fighters with a full instrument strip and radar.<br><sub>🎮 W/S pitch, A/D roll, Shift/Ctrl throttle, Space fire</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html"><img src="media/vibecode-wilderland/preview.webp" width="400" alt="Wilderland"></a><br>**Wilderland** by senko<br><sub>RTS · WebGL</sub><br>A small isometric RTS with fog of war, workers, a town hall, barracks and sawmills, and a chaptered objective track.<br><sub>🎮 Click to select, right click to command, WASD pan</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html"><img src="media/vibecode-wildblock/preview.webp" width="400" alt="Wildblock"></a><br>**Wildblock** by senko<br><sub>Voxel sandbox · WebGL</sub><br>A one-shot block world with survival and creative modes, lakes, cliffs and roaming critters under soft daylight.<br><sub>🎮 WASD move, Space jump, mouse look, left/right click mine and place</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://agentgames.dev/play/dash-dinner"><img src="media/dash-dinner/preview.webp" width="400" alt="DASH / DINNER"></a><br>**DASH / DINNER** by Drakoniux<br><sub>Delivery sim · Three.js</sub><br>Deliver dinner by scooter, e-bike or a tuned Toyota Yaris. Remember the door code before the food goes cold.<br><sub>🎮 WASD move or steer, mouse look, Shift boost, E interact, F park or mount</sub><br>[**▶ Play**](https://agentgames.dev/play/dash-dinner)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://agentgames.dev/play/veilfall"><img src="media/veilfall/preview.webp" width="400" alt="Veilfall: The Hollow War"></a><br>**Veilfall: The Hollow War** by Drakoniux<br><sub>Action MOBA · Three.js</sub><br>Play the lantern mage in a five-a-side match. Leave your lane to raid a jungle camp or challenge the boss.<br><sub>🎮 WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop</sub><br>[**▶ Play**](https://agentgames.dev/play/veilfall)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://agentgames.dev/play/veilfall"><img src="media/veilfall/preview.webp" width="400" alt="Veilfall: The Hollow War"></a><br>**Veilfall: The Hollow War** by Drakoniux<br><sub>Action MOBA · Three.js</sub><br>Play the lantern mage in a five-a-side match. Leave your lane to raid a jungle camp or challenge the boss.<br><sub>🎮 WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop</sub><br>[**▶ Play**](https://agentgames.dev/play/veilfall)
+<a href="https://kjlkurt.github.io/waterslide-game-astra/"><img src="media/splashline/preview.webp" width="400" alt="Splashline"></a><br>**Splashline** by KJLKurt<br><sub>Waterslide racer · Three.js</sub><br>Stay in the fast lane on a 704-metre waterslide. Jump the banks to cut ahead of the pack.<br><sub>🎮 Left/right steer, Space jump</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-astra/) · [Source](https://github.com/KJLKurt/waterslide-game-astra)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://kjlkurt.github.io/waterslide-game-astra/"><img src="media/splashline/preview.webp" width="400" alt="Splashline"></a><br>**Splashline** by KJLKurt<br><sub>Waterslide racer · Three.js</sub><br>Stay in the fast lane on a 704-metre waterslide. Jump the banks to cut ahead of the pack.<br><sub>🎮 Left/right steer, Space jump</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-astra/) · [Source](https://github.com/KJLKurt/waterslide-game-astra)
+<a href="https://jerryliu369.github.io/43gg/?app=mistlight-voyage"><img src="media/mistlight-voyage/preview.webp" width="400" alt="Mistlight Voyage"></a><br>**Mistlight Voyage** by JerryLiu369<br><sub>Puzzle</sub><br>Turn a chain of mirrors to guide two colors of light through the islands. Each of twelve crossings ends at a lighthouse.<br><sub>🎮 Chinese interface. Click the mirror towers to turn them.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=mistlight-voyage) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/013-pixel-orchard.html"><img src="media/pixel-orchard/preview.webp" width="400" alt="Pixel Orchard"></a><br>**Pixel Orchard** by MiaAI-Lab<br><sub>Memory</sub><br>Turn over seed packets two at a time. Clear the garden in as few moves as possible by finding the six pairs.<br><sub>🎮 Click two packets to reveal them.</sub><br>[**▶ Play**](https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/013-pixel-orchard.html) · [Source](https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/066-knights-tour.html"><img src="media/knight-a-study-in-movement/preview.webp" width="400" alt="Knight: A Study in Movement"></a><br>**Knight: A Study in Movement** by MiaAI-Lab<br><sub>Puzzle</sub><br>A lone knight has a board to itself. Visit as many squares as you can without landing on one twice.<br><sub>🎮 Click a gold square to move.</sub><br>[**▶ Play**](https://miaai-lab.github.io/GPT-6-Astra-100-HTML-Files/066-knights-tour.html) · [Source](https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://ascii-district.vercel.app/"><img src="media/ascii-district/preview.webp" width="400" alt="ASCII District"></a><br>**ASCII District** by [@acker_code](https://x.com/acker_code)<br><sub>Arena</sub><br>Computer viruses swarm a courtyard drawn entirely in type. Slide through the gaps and see how many waves you can last.<br><sub>🎮 Press Enter to start, C to slide or ? for controls.</sub><br>[**▶ Play**](https://ascii-district.vercel.app/) · [Post](https://x.com/acker_code/status/2097542957070975286)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### Gemini 4 Neon (4)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://kevintngo.github.io/dungeon-game/"><img src="media/torchlight-depths/preview.webp" width="400" alt="Torchlight Depths"></a><br>**Torchlight Depths** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Dungeon crawler</sub><br>Explore a dimly lit dungeon one room at a time. Shaders draw the whole isometric world in a tiny HTML file.<br><sub>🎮 WASD or arrows to take over from automatic play.</sub><br>[**▶ Play**](https://kevintngo.github.io/dungeon-game/) · [Post · 605 ♥](https://x.com/kevin_t_ngo/status/2125001629850345678)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://shadow-war-1.cloud.run/"><img src="media/shadow-arena/preview.webp" width="400" alt="Shadow Arena"></a><br>**Shadow Arena** by [@KrivOnee](https://x.com/KrivOnee)<br><sub>Fighting</sub><br>Pick one of eight elemental fighters and face off in silhouette against the lights of the city.<br>[**▶ Play**](https://shadow-war-1.cloud.run/) · [Post · 3 ♥](https://x.com/KrivOnee/status/2127508106892755325)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/43gg/?app=ember-forge"><img src="media/ember-forge/preview.webp" width="400" alt="Ember Forge"></a><br>**Ember Forge** by JerryLiu369<br><sub>Pinball</sub><br>Bounce a hot metal ball through a forest of bronze pegs. Give it a magnetic shove in midair to extend a combo.<br><sub>🎮 Aim and click to launch. On phones, tap the launch button. Chinese interface.</sub><br>[**▶ Play**](https://jerryliu369.github.io/43gg/?app=ember-forge) · [Source](https://github.com/JerryLiu369/43gg)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://smashi.app/arcade/chrome-carnage-neon/"><img src="media/chrome-carnage/preview.webp" width="400" alt="Chrome Carnage"></a><br>**Chrome Carnage** by Mythfinity<br><sub>Driving</sub><br>Win by completing three laps, outlasting five rival cars or clearing every crash bot from an industrial district.<br><sub>🎮 WASD or arrows drive, Space drifts and Shift boosts. Touch controls available.</sub><br>[**▶ Play**](https://smashi.app/arcade/chrome-carnage-neon/) · [Source](https://github.com/Mythfinity/carmageddon-neon-4-extra)
+
+</td>
+</tr>
+</table>
+
+## Demos (102)
+
+Explore interactive scenes, simulations and prototypes, or watch their creators try them out.
+
+### Claude Fable 5.2 (32)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122010188265701376/vid/avc1/1080x1080/taw-77dO4r9w-El5.mp4"><img src="media/castle-valley/preview.webp" width="400" alt="Castle Valley"></a><br>**Castle Valley** by [@__morse](https://x.com/__morse)<br><sub>Interactive landscape</sub><br>Walk into a wooded ravine where the foliage and stone arches look like thick strokes of oil paint.<br>[Footage](https://video.twimg.com/amplify_video/2122010188265701376/vid/avc1/1080x1080/taw-77dO4r9w-El5.mp4) · [Post · 4.4k ♥](https://x.com/__morse/status/2122013410309153042)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120693488123871232/vid/avc1/1280x720/envL2yFzqJfhpwQZ.mp4"><img src="media/painted-valley/preview.webp" width="400" alt="Painted Valley"></a><br>**Painted Valley** by [@BlendiByl](https://x.com/BlendiByl)<br><sub>Landscape</sub><br>Walk across a bright green hillside under banks of towering clouds. The grass sways all the way to the horizon.<br>[Footage](https://video.twimg.com/amplify_video/2120693488123871232/vid/avc1/1280x720/envL2yFzqJfhpwQZ.mp4) · [Post · 1.8k ♥](https://x.com/BlendiByl/status/2120694003230560585)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120498139656286208/vid/avc1/1920x1080/cIuG9Eiu6uNTlvEm.mp4"><img src="media/under-the-canopy/preview.webp" width="400" alt="Under the Canopy"></a><br>**Under the Canopy** by [@RezAIT00](https://x.com/RezAIT00)<br><sub>Environment study</sub><br>Sunlight filters through a dense canopy onto a little patch of ferns modeled in Blender and lit in Unreal Engine.<br>[Footage](https://video.twimg.com/amplify_video/2120498139656286208/vid/avc1/1920x1080/cIuG9Eiu6uNTlvEm.mp4) · [Post · 1.4k ♥](https://x.com/RezAIT00/status/2120498246426706176)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119937544754188288/vid/avc1/1920x1080/ex6O3At3IefrU4kM.mp4"><img src="media/indiranagar/preview.webp" width="400" alt="Indiranagar"></a><br>**Indiranagar** by [@anshu4321](https://x.com/anshu4321)<br><sub>City model</sub><br>Explore one square kilometer of Bengaluru, where individual buildings and streets rise from a neighborhood map.<br>[Footage](https://video.twimg.com/amplify_video/2119937544754188288/vid/avc1/1920x1080/ex6O3At3IefrU4kM.mp4) · [Post · 1.2k ♥](https://x.com/anshu4321/status/2119938067758772403)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://littlecity.io/"><img src="media/little-city/preview.webp" width="400" alt="Little City"></a><br>**Little City** by [@sprezzyyy](https://x.com/sprezzyyy)<br><sub>City builder</sub><br>Place a few blocks by the sea. As they connect, walls sprout windows, roofs and whole streets.<br>[**Explore**](https://littlecity.io/) · [Post · 1.0k ♥](https://x.com/sprezzyyy/status/2125321545665192054)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/1720x1080/DPjLlq18mfjroHEp.mp4"><img src="media/rome-ad-320/preview.webp" width="400" alt="Rome, AD 320"></a><br>**Rome, AD 320** by [@petergostev](https://x.com/petergostev)<br><sub>History</sub><br>Look down on ancient Rome and follow its streets from the surrounding countryside into the heart of the city.<br>[Footage](https://video.twimg.com/amplify_video/2120166054257168384/vid/avc1/1720x1080/DPjLlq18mfjroHEp.mp4) · [Post · 974 ♥](https://x.com/petergostev/status/2120167560700383572)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://fable-rover.vercel.app/"><img src="media/er-6-terrain-explorer/preview.webp" width="400" alt="ER-6 Terrain Explorer"></a><br>**ER-6 Terrain Explorer** by [@DilumSanjaya](https://x.com/DilumSanjaya)<br><sub>Robotics</sub><br>Watch a self-driving rover work its way over uneven ground. Its linked suspension keeps the wheels in contact.<br>[**Explore**](https://fable-rover.vercel.app/) · [Post · 844 ♥](https://x.com/DilumSanjaya/status/2120561077385867663)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122671708192833536/vid/avc1/1280x720/fN-rBtTbB9OmeHnG.mp4"><img src="media/solar/preview.webp" width="400" alt="Solar"></a><br>**Solar** by [@BlendiByl](https://x.com/BlendiByl)<br><sub>Orbital sandbox</sub><br>Lift off from a tiny planet, slip into orbit and land on the next world without a cut.<br>[Footage](https://video.twimg.com/amplify_video/2122671708192833536/vid/avc1/1280x720/fN-rBtTbB9OmeHnG.mp4) · [Post · 800 ♥](https://x.com/BlendiByl/status/2122673770607591855)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://aureliengmz.github.io/cloud-surfing/"><img src="media/cloud-surfing/preview.webp" width="400" alt="Cloud Surfing"></a><br>**Cloud Surfing** by [@Aurelien_Gz](https://x.com/Aurelien_Gz)<br><sub>Flight</sub><br>Skim the tops of billowing pink clouds in the last light of day.<br><sub>🎮 Drag to steer. Tap to turn on sound.</sub><br>[**Explore**](https://aureliengmz.github.io/cloud-surfing/) · [Post · 557 ♥](https://x.com/Aurelien_Gz/status/2128890930107208027)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120804609598128128/vid/avc1/1436x1080/4BFK3aI71mCBIZPM.mp4"><img src="media/fire-in-ice/preview.webp" width="400" alt="Fire in Ice"></a><br>**Fire in Ice** by [@tkm_hmng8](https://x.com/tkm_hmng8)<br><sub>Materials</sub><br>Study the changing light of a flame burning inside a block of translucent ice. Requires WebGPU.<br>[Footage](https://video.twimg.com/amplify_video/2120804609598128128/vid/avc1/1436x1080/4BFK3aI71mCBIZPM.mp4) · [Post · 550 ♥](https://x.com/tkm_hmng8/status/2120813043101946324)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119862159303647232/vid/avc1/1920x1080/c93rtq4-OzfTurQa.mp4"><img src="media/dragon-rider/preview.webp" width="400" alt="Dragon Rider"></a><br>**Dragon Rider** by [@ForwardEditor](https://x.com/ForwardEditor)<br><sub>Flight</sub><br>Soar between steep walls of rock and out into a sea of clouds on the back of a dragon.<br>[Footage](https://video.twimg.com/amplify_video/2119862159303647232/vid/avc1/1920x1080/c93rtq4-OzfTurQa.mp4) · [Post · 458 ♥](https://x.com/ForwardEditor/status/2119867743965163994)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://bay.theojaffee.net/"><img src="media/bay-area-through-time/preview.webp" width="400" alt="Bay Area Through Time"></a><br>**Bay Area Through Time** by [@theojaffee](https://x.com/theojaffee)<br><sub>History</sub><br>Zoom into the San Francisco Bay Area and move through two and a half centuries of change on the map.<br>[**Explore**](https://bay.theojaffee.net/) · [Post · 388 ♥](https://x.com/theojaffee/status/2120312766544437738)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119927822403731456/vid/avc1/1920x1080/lLbNXswd4WBpeVVs.mp4"><img src="media/the-village-square/preview.webp" width="400" alt="The Village Square"></a><br>**The Village Square** by [@Izkimar](https://x.com/Izkimar)<br><sub>World demo</sub><br>Walk through a town of timber buildings and stone paths with a castle rising above the square.<br>[Footage](https://video.twimg.com/amplify_video/2119927822403731456/vid/avc1/1920x1080/lLbNXswd4WBpeVVs.mp4) · [Post · 368 ♥](https://x.com/Izkimar/status/2119931740940640542)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123331501844766720/vid/avc1/1920x1080/2G2H1Ve4G6fRU980.mp4"><img src="media/chongqing/preview.webp" width="400" alt="Chongqing"></a><br>**Chongqing** by [@GaryAIytb](https://x.com/GaryAIytb)<br><sub>Interactive city</sub><br>Ride a monorail through a hillside city of high-rises, bridges and stacked roads reconstructed building by building in Blender.<br>[Footage](https://video.twimg.com/amplify_video/2123331501844766720/vid/avc1/1920x1080/2G2H1Ve4G6fRU980.mp4) · [Post · 331 ♥](https://x.com/GaryAIytb/status/2123331645046714382)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120939442320121856/vid/avc1/1280x720/YiG_uXmT8swN6liQ.mp4"><img src="media/the-garden/preview.webp" width="400" alt="The Garden"></a><br>**The Garden** by [@SamGCoder](https://x.com/SamGCoder)<br><sub>Landscape</sub><br>Take a slow walk among paths and planting beds in a garden rendered with Rust and WebGPU.<br>[Footage](https://video.twimg.com/amplify_video/2120939442320121856/vid/avc1/1280x720/YiG_uXmT8swN6liQ.mp4) · [Post · 297 ♥](https://x.com/SamGCoder/status/2120943068321054975)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2125811291537510400/vid/avc1/1378x720/9Nlad_6Z2sL2Edab.mp4"><img src="media/light-debris/preview.webp" width="400" alt="Light & Debris"></a><br>**Light & Debris** by [@Nkondo_funtech](https://x.com/Nkondo_funtech)<br><sub>Particles</sub><br>Push a field of fragments apart and watch the pieces scatter. A WebGPU shader moves them all at once.<br>[Footage](https://video.twimg.com/amplify_video/2125811291537510400/vid/avc1/1378x720/9Nlad_6Z2sL2Edab.mp4) · [Post · 236 ♥](https://x.com/Nkondo_funtech/status/2125811742001541535)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://butterfly.kyzo.io/"><img src="media/hidden-layers/preview.webp" width="400" alt="Hidden Layers"></a><br>**Hidden Layers** by [@ky__zo](https://x.com/ky__zo)<br><sub>Natural history</sub><br>Look closely at the structure of a glasswing butterfly, from the veins to the clear panels between them.<br>[**Explore**](https://butterfly.kyzo.io/) · [Post · 230 ♥](https://x.com/ky__zo/status/2122274109795054036)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://cozylisbon.vercel.app/"><img src="media/cozy-lisbon/preview.webp" width="400" alt="Cozy Lisbon"></a><br>**Cozy Lisbon** by [@goncalo_canhoto](https://x.com/goncalo_canhoto)<br><sub>Flight</sub><br>Skim the river in a little red plane, then bank over the tiled roofs of Lisbon at sunset.<br>[**Explore**](https://cozylisbon.vercel.app/) · [Post · 174 ♥](https://x.com/goncalo_canhoto/status/2119932946346094690)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2125636372946132992/vid/avc1/1920x1080/I-n9pamHc8EdpAEL.mp4"><img src="media/sky-islands/preview.webp" width="400" alt="Sky Islands"></a><br>**Sky Islands** by [@prasenx](https://x.com/prasenx)<br><sub>Flight</sub><br>Fly over the edge of a floating island and follow its waterfalls down into a sea of clouds.<br>[Footage](https://video.twimg.com/amplify_video/2125636372946132992/vid/avc1/1920x1080/I-n9pamHc8EdpAEL.mp4) · [Post · 173 ♥](https://x.com/prasenx/status/2125637810011201981)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123460910543216640/vid/avc1/1920x1080/LZRrfaRTaGH5IWLZ.mp4"><img src="media/ink-flight/preview.webp" width="400" alt="Ink Flight"></a><br>**Ink Flight** by [@prasenx](https://x.com/prasenx)<br><sub>Flight</sub><br>A sheet of paper folds itself into a plane. Take the controls and fly through an ink landscape.<br>[Footage](https://video.twimg.com/amplify_video/2123460910543216640/vid/avc1/1920x1080/LZRrfaRTaGH5IWLZ.mp4) · [Post · 77 ♥](https://x.com/prasenx/status/2123467881170243808)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120055250589769728/vid/avc1/1920x1080/OfWGlaezenAoZWld.mp4"><img src="media/chinatown-after-rain/preview.webp" width="400" alt="Chinatown After Rain"></a><br>**Chinatown After Rain** by [@RJasonHA](https://x.com/RJasonHA)<br><sub>Interactive city</sub><br>Look down a lantern-lit street lined with more than forty buildings. The shop windows reflect in the wet road.<br>[Footage](https://video.twimg.com/amplify_video/2120055250589769728/vid/avc1/1920x1080/OfWGlaezenAoZWld.mp4) · [Post · 64 ♥](https://x.com/RJasonHA/status/2120075740222005569)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://starknightt.github.io/paper-snow/"><img src="media/paper-snow/preview.webp" width="400" alt="Paper Snow"></a><br>**Paper Snow** by [@prasenx](https://x.com/prasenx)<br><sub>Adventure</sub><br>Spend a snow day exploring a folded paper town, leaving tracks between the little houses.<br><sub>🎮 Click to start, WASD to walk and mouse to look.</sub><br>[**Explore**](https://starknightt.github.io/paper-snow/) · [Post · 51 ♥](https://x.com/prasenx/status/2126314965833560130)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://galaxy-dive.vercel.app/"><img src="media/galaxy-dive/preview.webp" width="400" alt="Galaxy Dive"></a><br>**Galaxy Dive** by [@handsher_NGU](https://x.com/handsher_NGU)<br><sub>Space</sub><br>Fly down toward a spinning galaxy and pass through the bright spiral arms on the way to its core.<br>[**Explore**](https://galaxy-dive.vercel.app/) · [Post · 24 ♥](https://x.com/handsher_NGU/status/2119910478025789655)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120080553789534209/vid/avc1/1428x720/5Db1FwyCN8XBsz8g.mp4"><img src="media/calibre-5-2/preview.webp" width="400" alt="Calibre 5.2"></a><br>**Calibre 5.2** by [@Andrew_Blumson](https://x.com/Andrew_Blumson)<br><sub>Mechanical model</sub><br>Examine a watch movement in motion. The gears and jewels are rendered in real time using WebGPU.<br>[Footage](https://video.twimg.com/amplify_video/2120080553789534209/vid/avc1/1428x720/5Db1FwyCN8XBsz8g.mp4) · [Post · 22 ♥](https://x.com/Andrew_Blumson/status/2120097749177606559)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://sf-js.webly.site/"><img src="media/san-francisco-at-golden-hour/preview.webp" width="400" alt="San Francisco at Golden Hour"></a><br>**San Francisco at Golden Hour** by [@tokifyi](https://x.com/tokifyi)<br><sub>Cityscape</sub><br>The Golden Gate Bridge and the city skyline catch the evening light in a panorama drawn on a JavaScript canvas.<br>[**Explore**](https://sf-js.webly.site/) · [Post · 22 ♥](https://x.com/tokifyi/status/2121367097972531412)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://glittery-stardust-885b97.netlify.app/"><img src="media/hx-6-hexapod/preview.webp" width="400" alt="HX-6 Hexapod"></a><br>**HX-6 Hexapod** by [@Acoramaa](https://x.com/Acoramaa)<br><sub>Robotics</sub><br>See how the same six-legged robot tackles three very different worlds, including the red terrain of Mars.<br>[**Explore**](https://glittery-stardust-885b97.netlify.app/) · [Post · 11 ♥](https://x.com/Acoramaa/status/2120839083895538093)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://davinci-mechanics.vercel.app/"><img src="media/da-vincis-living-codex/preview.webp" width="400" alt="Da Vinci’s Living Codex"></a><br>**Da Vinci’s Living Codex** by [@CoderRw11326](https://x.com/CoderRw11326)<br><sub>Mechanical model</sub><br>Turn the pages of a notebook where sketches of Leonardo’s inventions unfold into moving machines.<br>[**Explore**](https://davinci-mechanics.vercel.app/) · [Post · 6 ♥](https://x.com/CoderRw11326/status/2121286814103421012)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://last-light-arcade.2020124002.workers.dev/jet-arm/"><img src="media/jet-arm/preview.webp" width="400" alt="Jet Arm"></a><br>**Jet Arm** by LeeHongji<br><sub>Flight</sub><br>Bank a jet over a city drawn in bands of evening light. Switch to the cockpit view to follow the skyline upside down.<br><sub>🎮 Steer with the mouse, click to roll and press Space to change the view.</sub><br>[**Explore**](https://last-light-arcade.2020124002.workers.dev/jet-arm/) · [Source](https://github.com/LeeHongji/last-light-arcade)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://last-light-arcade.2020124002.workers.dev/dusk-rotor/"><img src="media/dusk-rotor/preview.webp" width="400" alt="Dusk Rotor"></a><br>**Dusk Rotor** by LeeHongji<br><sub>Flight</sub><br>Take a helicopter between skyscrapers at dusk. Keep it hovering or tip forward into a run down the avenue.<br><sub>🎮 Steer with the mouse. Return to the center to hover.</sub><br>[**Explore**](https://last-light-arcade.2020124002.workers.dev/dusk-rotor/) · [Source](https://github.com/LeeHongji/last-light-arcade)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sharminmz.github.io/pocket-universe/"><img src="media/pocket-universe/preview.webp" width="400" alt="Pocket Universe"></a><br>**Pocket Universe** by Sharmin Mojtahedzadeh<br><sub>Space</sub><br>Move from a nebula to the Solar System. Even the patterns on the surface of the Earth are drawn in code.<br><sub>🎮 Choose Begin. Use WASD to move, drag to look and press H for help.</sub><br>[**Explore**](https://sharminmz.github.io/pocket-universe/) · [Source](https://github.com/sharminmz/pocket-universe)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://gkapusta.github.io/advent-of-slop-11-building-monuments/"><img src="media/pomnik-przyrody/preview.webp" width="400" alt="Pomnik Przyrody"></a><br>**Pomnik Przyrody** by gkapusta<br><sub>Simulation</sub><br>Leave a stone temple alone for a century. Vines cross the walls, trees take root on the roof and the stone starts to crack.<br><sub>🎮 Change the speed to see years pass faster.</sub><br>[**Explore**](https://gkapusta.github.io/advent-of-slop-11-building-monuments/) · [Source](https://github.com/gkapusta/advent-of-slop-11-building-monuments)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://gkapusta.github.io/advent-of-slop-13-energy-sources/"><img src="media/mix-energetyczny/preview.webp" width="400" alt="Mix Energetyczny"></a><br>**Mix Energetyczny** by gkapusta<br><sub>Music</sub><br>Hear Poland’s power grid as a funk band. Sunshine brings up the keytar while the coal-powered bass holds down the beat.<br><sub>🎮 Turn sound on. The music follows hourly generation data from Energy-Charts.info, CC BY 4.0.</sub><br>[**Explore**](https://gkapusta.github.io/advent-of-slop-13-energy-sources/) · [Source](https://github.com/gkapusta/advent-of-slop-13-energy-sources)
+
+</td>
+</tr>
+</table>
+
+### Claude Fable 5.1 (2)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/"><img src="media/coastal-impact/preview.webp" width="400" alt="Coastal Impact"></a><br>**Coastal Impact** by Cryptopiy<br><sub>Flood simulation</sub><br>Raise a wave off the coast of an island. Follow it through the streets and see which neighborhoods stay above water.<br><sub>🎮 Set the wave height and start the simulation.</sub><br>[**Explore**](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/) · [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/"><img src="media/vector-crash-lab/preview.webp" width="400" alt="Vector Crash Lab"></a><br>**Vector Crash Lab** by Cryptopiy<br><sub>Physics</sub><br>Send a car into a wall, then change its mass, speed or angle and watch the collision again in slow motion.<br><sub>🎮 Choose a barrier and select Run Crash.</sub><br>[**Explore**](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/) · [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
+
+</td>
+</tr>
+</table>
+
+### Claude Opus 5.5 (20)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://karpathy.ai/usaciv/"><img src="media/usa-civ/preview.webp" width="400" alt="USA Civ"></a><br>**USA Civ** by [@karpathy](https://x.com/karpathy)<br><sub>Interactive map</sub><br>Explore the United States as a strategy board. Census figures, elevation and land use shape the tiles beneath each city.<br>[**Explore**](https://karpathy.ai/usaciv/) · [Post · 30k ♥](https://x.com/karpathy/status/2125779541952246039)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103820861769908224/vid/avc1/1898x990/d35DU0AuFbhKnQwX.mp4"><img src="media/airliner-simulator/preview.webp" width="400" alt="Airliner Simulator"></a><br>**Airliner Simulator** by [@karankendre](https://x.com/karankendre)<br><sub>Flight</sub><br>Look over the pilot’s shoulder at an airliner cockpit, with a bank of instruments below the windshield.<br>[Footage](https://video.twimg.com/amplify_video/2103820861769908224/vid/avc1/1898x990/d35DU0AuFbhKnQwX.mp4) · [Post · 5.4k ♥](https://x.com/karankendre/status/2103821040174698674)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2109033230540398592/vid/avc1/1202x720/4UfJbQOKqdxm64qw.mp4"><img src="media/rainy-night-at-the-konbini/preview.webp" width="400" alt="Rainy Night at the Konbini"></a><br>**Rainy Night at the Konbini** by [@NFT_Chen](https://x.com/NFT_Chen)<br><sub>Interactive scene</sub><br>Step out of a brightly lit convenience store under a transparent umbrella. The signs shine back from the puddles.<br>[Footage](https://video.twimg.com/amplify_video/2109033230540398592/vid/avc1/1202x720/4UfJbQOKqdxm64qw.mp4) · [Post · 3.5k ♥](https://x.com/NFT_Chen/status/2109034305968336929)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/ext_tw_video/2107804894509817856/pu/vid/avc1/1280x720/e1nUDpv5Gv4rhV-2.mp4"><img src="media/pixel-village/preview.webp" width="400" alt="Pixel Village"></a><br>**Pixel Village** by [@hakimieiqbal](https://x.com/hakimieiqbal)<br><sub>Adventure</sub><br>Follow pixel characters through a miniature three-dimensional village, with distant rooftops falling out of focus.<br>[Footage](https://video.twimg.com/ext_tw_video/2107804894509817856/pu/vid/avc1/1280x720/e1nUDpv5Gv4rhV-2.mp4) · [Post · 1.2k ♥](https://x.com/hakimieiqbal/status/2107804983416467598)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104002235269320704/vid/avc1/1280x720/HoKZH5wFBPoNcnrl.mp4"><img src="media/willowmere/preview.webp" width="400" alt="Willowmere"></a><br>**Willowmere** by [@jurlycat](https://x.com/jurlycat)<br><sub>Adventure</sub><br>Wander through a tiny riverside village at dusk. Every object is built from geometry, and the music is synthesized too.<br>[Footage](https://video.twimg.com/amplify_video/2104002235269320704/vid/avc1/1280x720/HoKZH5wFBPoNcnrl.mp4) · [Post · 845 ♥](https://x.com/jurlycat/status/2104002281641542008)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103193948256616448/vid/avc1/1920x1080/NM-EzFTCdg7c16fJ.mp4"><img src="media/monolith-wilds/preview.webp" width="400" alt="Monolith Wilds"></a><br>**Monolith Wilds** by [@LexnLin](https://x.com/LexnLin)<br><sub>Landscape</sub><br>Roam a mountain valley dotted with strange structures, from the water’s edge to the rocky ridges above.<br>[Footage](https://video.twimg.com/amplify_video/2103193948256616448/vid/avc1/1920x1080/NM-EzFTCdg7c16fJ.mp4) · [Post · 619 ♥](https://x.com/LexnLin/status/2103194052850241739)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2116913538212192256/vid/avc1/1920x1080/m_gLh_zy_5SdEq6f.mp4"><img src="media/shatter/preview.webp" width="400" alt="Shatter"></a><br>**Shatter** by [@prasenx](https://x.com/prasenx)<br><sub>Physics toy</sub><br>Break glass and listen to each impact. The sharp cracks and falling fragments are all synthesized in code.<br>[Footage](https://video.twimg.com/amplify_video/2116913538212192256/vid/avc1/1920x1080/m_gLh_zy_5SdEq6f.mp4) · [Post · 448 ♥](https://x.com/prasenx/status/2116914502390480919)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2113986909928099840/vid/avc1/1920x1080/YcynxhhBeKnSaUd9.mp4"><img src="media/the-pizza-counter/preview.webp" width="400" alt="The Pizza Counter"></a><br>**The Pizza Counter** by [@MrTacticalX](https://x.com/MrTacticalX)<br><sub>Cooking</sub><br>Spread a spiral of tomato sauce across the dough and choose from a row of toppings in this overhead kitchen prototype.<br>[Footage](https://video.twimg.com/amplify_video/2113986909928099840/vid/avc1/1920x1080/YcynxhhBeKnSaUd9.mp4) · [Post · 236 ♥](https://x.com/MrTacticalX/status/2113987724260872333)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2106445667245723648/vid/avc1/1392x720/OBcHtua02mmGX7vx.mp4"><img src="media/mars-gt/preview.webp" width="400" alt="Mars GT"></a><br>**Mars GT** by [@AndreiProvkin](https://x.com/AndreiProvkin)<br><sub>Driving</sub><br>Take a grand tourer down a winding road on a terraformed Mars, where green valleys cut through red rock.<br>[Footage](https://video.twimg.com/amplify_video/2106445667245723648/vid/avc1/1392x720/OBcHtua02mmGX7vx.mp4) · [Post · 130 ♥](https://x.com/AndreiProvkin/status/2106449409978626416)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2116850034566139904/vid/avc1/1920x1200/QZMQDUxclJ82Mtp_.mp4"><img src="media/title-night/preview.webp" width="400" alt="Title Night"></a><br>**Title Night** by [@N1njaCodex](https://x.com/N1njaCodex)<br><sub>Sports simulation</sub><br>A referee steps back and two blocky boxers trade blows. Switch from ringside to a bird’s-eye view as the stats roll in.<br>[Footage](https://video.twimg.com/amplify_video/2116850034566139904/vid/avc1/1920x1200/QZMQDUxclJ82Mtp_.mp4) · [Post · 64 ♥](https://x.com/N1njaCodex/status/2116850100068553136)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103737586066001920/vid/avc1/1080x640/Rsh93Qf84nQVP9lq.mp4"><img src="media/beyond-the-snow-line/preview.webp" width="400" alt="Beyond the Snow Line"></a><br>**Beyond the Snow Line** by [@cyrilXBT](https://x.com/cyrilXBT)<br><sub>Flight</sub><br>Bank low over a chain of lakes. New peaks, valleys and stands of pine grow into view as the plane approaches the horizon.<br>[Footage](https://video.twimg.com/amplify_video/2103737586066001920/vid/avc1/1080x640/Rsh93Qf84nQVP9lq.mp4) · [Post · 59 ♥](https://x.com/cyrilXBT/status/2103737605510836371)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2110901143614455808/vid/avc1/1920x1080/848S-TikhlfeEE2p.mp4"><img src="media/fleet-week/preview.webp" width="400" alt="Fleet Week"></a><br>**Fleet Week** by [@aniketjart](https://x.com/aniketjart)<br><sub>Flying</sub><br>Bank a jet over San Francisco Bay. The coastline makes a good marker as you come out of a roll.<br>[Footage](https://video.twimg.com/amplify_video/2110901143614455808/vid/avc1/1920x1080/848S-TikhlfeEE2p.mp4) · [Post · 50 ♥](https://x.com/aniketjart/status/2110902539453599928)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://paperplane.varunest.com/"><img src="media/paper-plane/preview.webp" width="400" alt="Paper Plane"></a><br>**Paper Plane** by [@varunest](https://x.com/varunest)<br><sub>Gliding</sub><br>Ride the wind between rooftops at sunset. Even the music comes from the same code that draws the city.<br><sub>🎮 Click to throw the plane.</sub><br>[**Explore**](https://paperplane.varunest.com/) · [Post · 31 ♥](https://x.com/varunest/status/2128700985010954388)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://odyssey-navy-seven.vercel.app/"><img src="media/odyssey-voyage-of-the-aegean/preview.webp" width="400" alt="Odyssey: Voyage of the Aegean"></a><br>**Odyssey: Voyage of the Aegean** by [@tanu_hehe](https://x.com/tanu_hehe)<br><sub>Sailing</sub><br>Set a square sail and steer between islands. As the wind turns, watch the compass and keep a tally of the landmarks you pass.<br><sub>🎮 Choose Start Voyage to set sail. The Controls menu explains how to steer.</sub><br>[**Explore**](https://odyssey-navy-seven.vercel.app/) · [Post · 24 ♥](https://x.com/tanu_hehe/status/2109918640300802093)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://particle-beach.vercel.app/"><img src="media/particle-beach/preview.webp" width="400" alt="Particle Beach"></a><br>**Particle Beach** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Cityscape</sub><br>See the Santa Monica shoreline redrawn in sparks and ribbons of light as the sun moves over the water.<br>[**Explore**](https://particle-beach.vercel.app/) · [Post · 19 ♥](https://x.com/ishuagra02/status/2102920408743678129)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2113962615898542081/vid/avc1/1920x1264/bk3LWTO4xm3TmGKE.mp4"><img src="media/floating-tennis-club/preview.webp" width="400" alt="Floating Tennis Club"></a><br>**Floating Tennis Club** by [@CultCabbage](https://x.com/CultCabbage)<br><sub>Simulation</sub><br>Players line up on a tiny island court. Switch on the rain and the whole crowd runs for cover while puddles spread.<br>[Footage](https://video.twimg.com/amplify_video/2113962615898542081/vid/avc1/1920x1264/bk3LWTO4xm3TmGKE.mp4) · [Post · 17 ♥](https://x.com/CultCabbage/status/2113964168801931763)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2115760209696264192/vid/avc1/1920x1080/NXMjfh8f3sTimTD0.mp4"><img src="media/last-top-spinning/preview.webp" width="400" alt="Last Top Spinning"></a><br>**Last Top Spinning** by [@lochan_twt](https://x.com/lochan_twt)<br><sub>Physics</sub><br>A handful of spinning tops bounce off the rim of a glowing bowl. Watch the pack break apart as they collide in the middle.<br>[Footage](https://video.twimg.com/amplify_video/2115760209696264192/vid/avc1/1920x1080/NXMjfh8f3sTimTD0.mp4) · [Post · 12 ♥](https://x.com/lochan_twt/status/2115760320232976839)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://concord-maxxing.vercel.app/"><img src="media/concorde-preview-flight-systems/preview.webp" width="400" alt="Concorde: Preview & Flight Systems"></a><br>**Concorde: Preview & Flight Systems** by [@Schneizellll](https://x.com/Schneizellll)<br><sub>Flight simulation</sub><br>Watch the nose lift from the runway, then switch from the flight deck to the cabin as the jet climbs toward Mach 2.<br><sub>🎮 Press O for automatic takeoff. Keys 1–6 switch cameras and ? opens help. WebGL required.</sub><br>[**Explore**](https://concord-maxxing.vercel.app/) · [Post · 8 ♥](https://x.com/Schneizellll/status/2110923986842595720)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://www.angiecarel.com/jiggle-buddies"><img src="media/jiggle-buddies/preview.webp" width="400" alt="Jiggle Buddies"></a><br>**Jiggle Buddies** by [@angie_carel](https://x.com/angie_carel)<br><sub>Physics toy</sub><br>A pair of translucent jelly figures wobble, stretch and bounce as you move them around the room.<br>[**Explore**](https://www.angiecarel.com/jiggle-buddies) · [Post · 3 ♥](https://x.com/angie_carel/status/2103876982819954689)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://az9713.github.io/opus-5.5-open-world-game/feltworld/"><img src="media/felt-world/preview.webp" width="400" alt="Felt World"></a><br>**Felt World** by az9713<br><sub>Exploration</sub><br>Leave your car behind, take off as a felt bird and dive beneath the surface as a sea turtle or a submarine.<br><sub>🎮 Press Start. H shows the controls and C changes the camera.</sub><br>[**Explore**](https://az9713.github.io/opus-5.5-open-world-game/feltworld/) · [Source](https://github.com/az9713/opus-5.5-open-world-game)
+
+</td>
+</tr>
+</table>
+
+### GPT-6.3 Astra (32)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4"><img src="media/city-traffic/preview.webp" width="400" alt="City Traffic"></a><br>**City Traffic** by [@kimmonismus](https://x.com/kimmonismus)<br><sub>Driving</sub><br>Cruise a sunlit grid of city streets. All thirty-five models were built from scratch with Python in Blender.<br>[Footage](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4) · [Post · 2.3k ♥](https://x.com/kimmonismus/status/2131522912675156443)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://cloud-lab-lovis.vercel.app/"><img src="media/cloud-lab/preview.webp" width="400" alt="Cloud Lab"></a><br>**Cloud Lab** by [@OdinLovis](https://x.com/OdinLovis)<br><sub>Weather</sub><br>Move the sun, slice a cloud open and fly through the gap to see how light scatters inside.<br>[**Explore**](https://cloud-lab-lovis.vercel.app/) · [Post · 1.1k ♥](https://x.com/OdinLovis/status/2131825651758125216)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://mossmere.netlify.app/"><img src="media/mossmere/preview.webp" width="400" alt="Mossmere"></a><br>**Mossmere** by [@emollick](https://x.com/emollick)<br><sub>Town simulation</sub><br>Follow individual residents through a miniature fantasy city that grows and trades as you watch.<br>[**Explore**](https://mossmere.netlify.app/) · [Post · 999 ♥](https://x.com/emollick/status/2131471744556802165)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4"><img src="media/the-wandering-house/preview.webp" width="400" alt="The Wandering House"></a><br>**The Wandering House** by [@BlendiByl](https://x.com/BlendiByl)<br><sub>Exploration</sub><br>Watch a red-roofed house pick its way across a grassy hillside on a set of spindly legs.<br>[Footage](https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4) · [Post · 874 ♥](https://x.com/BlendiByl/status/2131625330167402954)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4"><img src="media/the-long-walk-home/preview.webp" width="400" alt="The Long Walk Home"></a><br>**The Long Walk Home** by [@alexfredo87](https://x.com/alexfredo87)<br><sub>Adventure</sub><br>Walk the hillside streets of a small town drawn in the low-poly style of the Dreamcast era.<br>[Footage](https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4) · [Post · 635 ♥](https://x.com/alexfredo87/status/2131530143692636231)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131746620874133504/vid/avc1/1280x720/cZp1JlxEzJ7KpAYA.mp4"><img src="media/c172-first-departure/preview.webp" width="400" alt="C172: First Departure"></a><br>**C172: First Departure** by [@mert](https://x.com/mert)<br><sub>Flight simulation</sub><br>Follow a small plane from its takeoff roll into the sky in this trailer for a native Mac flight simulator.<br>[Footage](https://video.twimg.com/amplify_video/2131746620874133504/vid/avc1/1280x720/cZp1JlxEzJ7KpAYA.mp4) · [Post · 616 ♥](https://x.com/mert/status/2131746682681405691)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4"><img src="media/slipstream/preview.webp" width="400" alt="Slipstream"></a><br>**Slipstream** by [@reczko_konrad](https://x.com/reczko_konrad)<br><sub>Flight</sub><br>Fly low over a winding river. A phone acts as the flight stick while a second screen shows the cockpit.<br>[Footage](https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4) · [Post · 90 ♥](https://x.com/reczko_konrad/status/2131610510432842090)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4"><img src="media/hand-study/preview.webp" width="400" alt="Hand Study"></a><br>**Hand Study** by [@korodesign](https://x.com/korodesign)<br><sub>Anatomy</sub><br>Rotate a three-dimensional hand and inspect the way light catches the skin and the creases around each joint.<br>[Footage](https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4) · [Post · 78 ♥](https://x.com/korodesign/status/2131712937610154175)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4"><img src="media/starfall-vale/preview.webp" width="400" alt="Starfall Vale"></a><br>**Starfall Vale** by [@rehan_shei](https://x.com/rehan_shei)<br><sub>Exploration</sub><br>Walk across a wildflower meadow to a windmill and take a look through the portal nearby.<br>[Footage](https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4) · [Post · 54 ♥](https://x.com/rehan_shei/status/2131525096200437919)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4"><img src="media/winter-mech/preview.webp" width="400" alt="Winter Mech"></a><br>**Winter Mech** by [@op7418](https://x.com/op7418)<br><sub>Action</sub><br>A giant mechanical warrior crosses a snowy bridge over glowing red fissures in this Chinese fantasy prototype.<br>[Footage](https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4) · [Post · 37 ♥](https://x.com/op7418/status/2131779460785680877)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131504227729997825/vid/avc1/1440x810/72SaQgZD_j62sMee.mp4"><img src="media/pixel-spellbook/preview.webp" width="400" alt="Pixel Spellbook"></a><br>**Pixel Spellbook** by [@_mtrx_](https://x.com/_mtrx_)<br><sub>Effects demo</sub><br>A pixel figure casts a spell that bends a ribbon of purple light into a spinning vortex.<br>[Footage](https://video.twimg.com/amplify_video/2131504227729997825/vid/avc1/1440x810/72SaQgZD_j62sMee.mp4) · [Post · 34 ♥](https://x.com/_mtrx_/status/2131504916921225414)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131691789954260992/vid/avc1/1388x720/ZzBSpgvHp7S5Jcf1.mp4"><img src="media/oneill-cylinder/preview.webp" width="400" alt="O’Neill Cylinder"></a><br>**O’Neill Cylinder** by [@AndrewHart](https://x.com/AndrewHart)<br><sub>Space simulation</sub><br>Step into a rotating space habitat, where the ground curves up and around until it’s overhead.<br>[Footage](https://video.twimg.com/amplify_video/2131691789954260992/vid/avc1/1388x720/ZzBSpgvHp7S5Jcf1.mp4) · [Post · 27 ♥](https://x.com/AndrewHart/status/2131692248316473567)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://playkoharu.online/"><img src="media/koharu-village/preview.webp" width="400" alt="Koharu Village"></a><br>**Koharu Village** by [@paarangatrai](https://x.com/paarangatrai)<br><sub>Exploration</sub><br>Follow a path lined with cherry trees and timber houses through a small Japanese village.<br>[**Explore**](https://playkoharu.online/) · [Post · 27 ♥](https://x.com/paarangatrai/status/2131496015996019057)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4"><img src="media/kailasa-temple/preview.webp" width="400" alt="Kailasa Temple"></a><br>**Kailasa Temple** by [@sansynx](https://x.com/sansynx)<br><sub>History</sub><br>Explore how an entire temple complex at Ellora could be carved downward out of a single mass of rock.<br>[Footage](https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4) · [Post · 15 ♥](https://x.com/sansynx/status/2131654174882632118)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://skynet2000.github.io/shuiyue-garden/"><img src="media/shuiyue-garden/preview.webp" width="400" alt="Shuiyue Garden"></a><br>**Shuiyue Garden** by [@skynet_tiantian](https://x.com/skynet_tiantian)<br><sub>Landscape</sub><br>Follow a moonlit path through a Suzhou garden of arched bridges, pavilions and reflected lanterns.<br><sub>🎮 Drag to look around, scroll to zoom and click landmarks. Chinese menus.</sub><br>[**Explore**](https://skynet2000.github.io/shuiyue-garden/) · [Post · 14 ♥](https://x.com/skynet_tiantian/status/2131724497103556907)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4"><img src="media/biblioteca-vasconcelos/preview.webp" width="400" alt="Biblioteca Vasconcelos"></a><br>**Biblioteca Vasconcelos** by [@camilocbarrera](https://x.com/camilocbarrera)<br><sub>Architecture</sub><br>Walk between the suspended shelves and narrow bridges inside Mexico City’s monumental library.<br>[Footage](https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4) · [Post · 14 ♥](https://x.com/camilocbarrera/status/2131764168717975633)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/1246x720/rZBhIaKmf2FS0LU-.mp4"><img src="media/a-fleeting-dream/preview.webp" width="400" alt="A Fleeting Dream"></a><br>**A Fleeting Dream** by [@CommunismHaruh1](https://x.com/CommunismHaruh1)<br><sub>Interactive landscape</sub><br>Enter a landscape inspired by classical Chinese poetry. Follow a flowering branch into the mountains.<br>[Footage](https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/1246x720/rZBhIaKmf2FS0LU-.mp4) · [Post · 13 ♥](https://x.com/CommunismHaruh1/status/2131740688136155509)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4"><img src="media/five-times/preview.webp" width="400" alt="Five Times"></a><br>**Five Times** by [@Jessie19_0509](https://x.com/Jessie19_0509)<br><sub>Physics demo</sub><br>Move through five moments in the same study. Drop a book or send a Morse code message into the past.<br>[Footage](https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4) · [Post · 11 ♥](https://x.com/Jessie19_0509/status/2131753070132617564)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://greenland.imunclecow.com/"><img src="media/oasis-windrest-plains/preview.webp" width="400" alt="Oasis: Windrest Plains"></a><br>**Oasis: Windrest Plains** by [@WWTLitee](https://x.com/WWTLitee)<br><sub>Adventure</sub><br>Take a backpack into a grassy open world. Follow the little road toward the windmill.<br><sub>🎮 Chinese menus.</sub><br>[**Explore**](https://greenland.imunclecow.com/) · [Post · 9 ♥](https://x.com/WWTLitee/status/2131607577398300958)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://fire.bbshare.cc/"><img src="media/firework-sketchbook/preview.webp" width="400" alt="Firework Sketchbook"></a><br>**Firework Sketchbook** by [@shadouyoua](https://x.com/shadouyoua)<br><sub>Drawing toy</sub><br>Draw a trail across the night sky and watch it burst into a firework of your own design.<br>[**Explore**](https://fire.bbshare.cc/) · [Post · 6 ♥](https://x.com/shadouyoua/status/2131622226390843677)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://hyde-street-ball-lab.notf0208.chatgpt.site/"><img src="media/hyde-street-ball-lab/preview.webp" width="400" alt="Hyde Street Ball Lab"></a><br>**Hyde Street Ball Lab** by [@notf](https://x.com/notf)<br><sub>Physics toy</sub><br>Release a ball at the top of a steep San Francisco street and follow each bounce all the way downhill.<br>[**Explore**](https://hyde-street-ball-lab.notf0208.chatgpt.site/) · [Post · 5 ♥](https://x.com/notf/status/2131681866696835389)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4"><img src="media/duck-simulator/preview.webp" width="400" alt="Duck Simulator"></a><br>**Duck Simulator** by [@validatedev](https://x.com/validatedev)<br><sub>Simulation</sub><br>Pick up the phone and call another duck. It can quack back or just hang up on you.<br>[Footage](https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4) · [Post · 5 ♥](https://x.com/validatedev/status/2131542126462751098)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://jiegex.com/baoding/"><img src="media/baoding-1894/preview.webp" width="400" alt="Baoding, 1894"></a><br>**Baoding, 1894** by [@jev_chat](https://x.com/jev_chat)<br><sub>History</sub><br>An aerial view gives way to the streets, gates and courtyards of a reconstruction of the walled city.<br><sub>🎮 Chinese menus.</sub><br>[**Explore**](https://jiegex.com/baoding/) · [Post · 5 ♥](https://x.com/jev_chat/status/2131646467391832409)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4"><img src="media/mistcrown/preview.webp" width="400" alt="Mistcrown"></a><br>**Mistcrown** by [@blueskylh1](https://x.com/blueskylh1)<br><sub>Town simulation</sub><br>Watch a miniature castle town change with the seasons, from the stone bridges to the forest beyond its walls.<br>[Footage](https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4) · [Post · 4 ♥](https://x.com/blueskylh1/status/2131648594050765156)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://afterlight-and-torii.jack07240618.chatgpt.site/torii/"><img src="media/torii-the-forgotten-shrine/preview.webp" width="400" alt="Torii: The Forgotten Shrine"></a><br>**Torii: The Forgotten Shrine** by [@jackQwe0724](https://x.com/jackQwe0724)<br><sub>Exploration</sub><br>Climb a rain-soaked stairway beneath red gates. A gap in the cedar branches lets the sun through onto a mountain shrine.<br><sub>🎮 Click Explore. Move with WASD, look with the mouse and press F for a flashlight.</sub><br>[**Explore**](https://afterlight-and-torii.jack07240618.chatgpt.site/torii/) · [Post · 3 ♥](https://x.com/jackQwe0724/status/2131800456435552457)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://kowloon.dufengyun.xyz/"><img src="media/kowloon-rainy-night/preview.webp" width="400" alt="Kowloon: Rainy Night"></a><br>**Kowloon: Rainy Night** by [@agentyun](https://x.com/agentyun)<br><sub>Interactive city</sub><br>Walk through the alleys of Kowloon Walled City in 1994. The entire rainy neighborhood fits in one HTML file.<br>[**Explore**](https://kowloon.dufengyun.xyz/) · [Post · 2 ♥](https://x.com/agentyun/status/2131647357418889453)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131741584396017664/vid/avc1/1920x1080/n1aLrqX0L4yWAsCt.mp4"><img src="media/prism-fall/preview.webp" width="400" alt="Prism Fall"></a><br>**Prism Fall** by [@saitopatopo](https://x.com/saitopatopo)<br><sub>Graphics demo</sub><br>Switch between comic ink, halftone print and shaded metal as a car races past red gates.<br>[Footage](https://video.twimg.com/amplify_video/2131741584396017664/vid/avc1/1920x1080/n1aLrqX0L4yWAsCt.mp4) · [Post · 1 ♥](https://x.com/saitopatopo/status/2131741736406024237)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131767418003574784/vid/avc1/1280x720/H3l_qW4AlQaHvcKb.mp4"><img src="media/solar-observatory/preview.webp" width="400" alt="Solar Observatory"></a><br>**Solar Observatory** by [@VIX8795](https://x.com/VIX8795)<br><sub>Science</sub><br>Zoom in on a churning model of the Sun to see the corona, plasma and looping magnetic fields.<br>[Footage](https://video.twimg.com/amplify_video/2131767418003574784/vid/avc1/1280x720/H3l_qW4AlQaHvcKb.mp4) · [Post · 1 ♥](https://x.com/VIX8795/status/2131767838293827828)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131678597786296321/vid/avc1/1920x1080/a0_yy_40nli-H5Ss.mp4"><img src="media/abyssal-glow/preview.webp" width="400" alt="Abyssal Glow"></a><br>**Abyssal Glow** by [@oneruofeng](https://x.com/oneruofeng)<br><sub>Interactive aquarium</sub><br>Draw trails of light to lead a colony of jellyfish through the deep. Hold a spot to gather them around it.<br>[Footage](https://video.twimg.com/amplify_video/2131678597786296321/vid/avc1/1920x1080/a0_yy_40nli-H5Ss.mp4) · [Post](https://x.com/oneruofeng/status/2131678885054157310)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131735120436674560/vid/avc1/1600x900/cnz_aBDgAhgnRA6d.mp4"><img src="media/beyond-the-blue/preview.webp" width="400" alt="Beyond the Blue"></a><br>**Beyond the Blue** by [@LimdoJ40702](https://x.com/LimdoJ40702)<br><sub>Train ride</sub><br>Ride a train across the sea. Lean out of the window as daylight fades and the northern lights appear.<br>[Footage](https://video.twimg.com/amplify_video/2131735120436674560/vid/avc1/1600x900/cnz_aBDgAhgnRA6d.mp4) · [Post](https://x.com/LimdoJ40702/status/2131735537992278441)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131763521738231808/vid/avc1/1808x1208/hSN77G03lUBgRXhi.mp4"><img src="media/aether-the-celestial-leviathan/preview.webp" width="400" alt="Aether: The Celestial Leviathan"></a><br>**Aether: The Celestial Leviathan** by [@thatsavant](https://x.com/thatsavant)<br><sub>Exploration</sub><br>Follow a luminous creature through a sea of stars. The entire scene is drawn in a single HTML file.<br>[Footage](https://video.twimg.com/amplify_video/2131763521738231808/vid/avc1/1808x1208/hSN77G03lUBgRXhi.mp4) · [Post](https://x.com/thatsavant/status/2131765279717790060)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131760902231998464/vid/avc1/1280x720/dBr4p-7-23T4D6lb.mp4"><img src="media/genesis/preview.webp" width="400" alt="Genesis"></a><br>**Genesis** by [@_shinichikun_ai](https://x.com/_shinichikun_ai)<br><sub>Simulation</sub><br>Build a universe from a scattering of luminous particles and watch the stars gather into spirals.<br>[Footage](https://video.twimg.com/amplify_video/2131760902231998464/vid/avc1/1280x720/dBr4p-7-23T4D6lb.mp4) · [Post](https://x.com/_shinichikun_ai/status/2131760969638727887)
+
+</td>
+</tr>
+</table>
+
+### GPT-6.2 Astra (3)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122778960467734528/vid/avc1/1920x1080/TO9ZKLK99dUEIuKO.mp4"><img src="media/manhattan-brooklyn/preview.webp" width="400" alt="Manhattan & Brooklyn"></a><br>**Manhattan & Brooklyn** by [@DeryaTR_](https://x.com/DeryaTR_)<br><sub>Interactive map</sub><br>Explore New York in miniature, from the blocks of the Manhattan skyline to the streets on the other side of the river.<br>[Footage](https://video.twimg.com/amplify_video/2122778960467734528/vid/avc1/1920x1080/TO9ZKLK99dUEIuKO.mp4) · [Post · 120 ♥](https://x.com/DeryaTR_/status/2122779376769171510)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://forest-walks-at-dusk.openai.chatgpt.site/"><img src="media/forest-walks/preview.webp" width="400" alt="Forest Walks"></a><br>**Forest Walks** by Thomas Ricouard<br><sub>Interactive landscape</sub><br>Enter the same forest in three styles. Follow a woodland trail through evening light, chunky pixels or translucent glass.<br><sub>🎮 Choose Enter under one of the three forests. Open the trail guide for controls.</sub><br>[**Explore**](https://forest-walks-at-dusk.openai.chatgpt.site/) · [Source](https://developers.openai.com/showcase/forest-walks/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/"><img src="media/hamster-colony/preview.webp" width="400" alt="Hamster Colony"></a><br>**Hamster Colony** by KostiKoNeuro<br><sub>Simulation</sub><br>Follow the daily routines of a colony in a miniature cage, from a trip to the water bottle to a turn on the wheel.<br>[**Explore**](https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/) · [Source](https://github.com/KostiKoNeuro/astra-6-2-solo)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### GPT-6 Astra (8)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095984847248306178/vid/avc1/1280x720/CkJ8W9pWAh6V2lpy.mp4"><img src="media/titan-x/preview.webp" width="400" alt="Titan-X"></a><br>**Titan-X** by [@hakmgpt](https://x.com/hakmgpt)<br><sub>Exploration</sub><br>Land on a dusty planet, climb out of the spacecraft and explore on foot. The star chart has twenty destinations.<br>[Footage](https://video.twimg.com/amplify_video/2095984847248306178/vid/avc1/1280x720/CkJ8W9pWAh6V2lpy.mp4) · [Post · 467 ♥](https://x.com/hakmgpt/status/2095985014378778986)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096376002666713088/vid/avc1/1820x1080/tfboME9D99SG3FZH.mp4"><img src="media/aegean-regatta/preview.webp" width="400" alt="Aegean Regatta"></a><br>**Aegean Regatta** by [@tylercosgrove](https://x.com/tylercosgrove)<br><sub>Sailing</sub><br>Two sails cross paths in the last light of day. Follow a boat out onto the rolling swells of this multiplayer sailing simulation.<br>[Footage](https://video.twimg.com/amplify_video/2096376002666713088/vid/avc1/1820x1080/tfboME9D99SG3FZH.mp4) · [Post · 89 ♥](https://x.com/tylercosgrove/status/2096378275170054524)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://golden-hour-gp.mindblown.ai/"><img src="media/golden-hour-gp/preview.webp" width="400" alt="Golden Hour GP"></a><br>**Golden Hour GP** by [@mindblown_ai](https://x.com/mindblown_ai)<br><sub>Racing simulation</sub><br>Follow a kart from the chase camera, then switch to a helicopter view and watch the grandstands cast long shadows.<br><sub>🎮 The karts drive themselves. Adjust the clock and camera, or press Space to pause and drag to orbit a kart.</sub><br>[**Explore**](https://golden-hour-gp.mindblown.ai/) · [Post · 87 ♥](https://x.com/mindblown_ai/status/2097060846912565382)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096682363225075712/vid/avc1/1660x1080/DGPy0G7s5hvBqMrE.mp4"><img src="media/the-city-above/preview.webp" width="400" alt="The City Above"></a><br>**The City Above** by [@pankajkumar_dev](https://x.com/pankajkumar_dev)<br><sub>Exploration</sub><br>Walk down the avenue of one city while a second hangs upside down over its rooftops.<br>[Footage](https://video.twimg.com/amplify_video/2096682363225075712/vid/avc1/1660x1080/DGPy0G7s5hvBqMrE.mp4) · [Post · 29 ♥](https://x.com/pankajkumar_dev/status/2096795601828536826)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096101230464688128/vid/avc1/1532x720/zavjlqNZ-vs04v3N.mp4"><img src="media/departure-from-terra/preview.webp" width="400" alt="Departure from Terra"></a><br>**Departure from Terra** by [@AILogDev](https://x.com/AILogDev)<br><sub>Spaceflight</sub><br>Watch an automated launch from inside the cockpit. The view above the dashboard changes from runway buildings to open sky.<br>[Footage](https://video.twimg.com/amplify_video/2096101230464688128/vid/avc1/1532x720/zavjlqNZ-vs04v3N.mp4) · [Post · 26 ♥](https://x.com/AILogDev/status/2096101439336743159)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096098749303107584/vid/avc1/1866x1080/8hwMdiMr0n-zfKZf.mp4"><img src="media/neon-bout/preview.webp" width="400" alt="Neon Bout"></a><br>**Neon Bout** by [@alfredplpl](https://x.com/alfredplpl)<br><sub>Fighting</sub><br>Vector faces Cinder on a glowing square in Tokyo. A round lasts one minute unless someone goes down first.<br>[Footage](https://video.twimg.com/amplify_video/2096098749303107584/vid/avc1/1866x1080/8hwMdiMr0n-zfKZf.mp4) · [Post · 19 ♥](https://x.com/alfredplpl/status/2096098790986109047)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096453010536751104/vid/avc1/1330x720/nChgcBIaVJTeyjBA.mp4"><img src="media/persepolis-explorer/preview.webp" width="400" alt="Persepolis Explorer"></a><br>**Persepolis Explorer** by [@made_by_hossein](https://x.com/made_by_hossein)<br><sub>Interactive history</sub><br>Walk through ancient Persepolis and switch between daylight and night to see how the palace changes.<br>[Footage](https://video.twimg.com/amplify_video/2096453010536751104/vid/avc1/1330x720/nChgcBIaVJTeyjBA.mp4) · [Post · 3 ♥](https://x.com/made_by_hossein/status/2096454262817534111)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095809614973734912/vid/avc1/1158x720/2sML7XyhLEd6TVde.mp4"><img src="media/glass-habitat/preview.webp" width="400" alt="Glass Habitat"></a><br>**Glass Habitat** by [@naveedullah600](https://x.com/naveedullah600)<br><sub>Exploration</sub><br>Move through an underwater enclosure of glass and metal, with the seabed stretching away beyond the walls.<br>[Footage](https://video.twimg.com/amplify_video/2095809614973734912/vid/avc1/1158x720/2sML7XyhLEd6TVde.mp4) · [Post · 1 ♥](https://x.com/naveedullah600/status/2095809708712198478)
+
+</td>
+</tr>
+</table>
+
+### Gemini 4 Neon (5)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127595279046381568/vid/avc1/1920x1080/93mfDBwoL9cTOC2L.mp4"><img src="media/backwater/preview.webp" width="400" alt="Backwater"></a><br>**Backwater** by [@btn0s](https://x.com/btn0s)<br><sub>Interactive landscape</sub><br>A still stretch of water winds between weathered houses and trees in this browser landscape.<br>[Footage](https://video.twimg.com/amplify_video/2127595279046381568/vid/avc1/1920x1080/93mfDBwoL9cTOC2L.mp4) · [Post · 445 ♥](https://x.com/btn0s/status/2127595681909186616)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4"><img src="media/water-lilies/preview.webp" width="400" alt="Water Lilies"></a><br>**Water Lilies** by [@tigerjpeg](https://x.com/tigerjpeg)<br><sub>Interactive landscape</sub><br>Walk across Monet’s Japanese bridge and down to the edge of the pond. Code generates every brushstroke and sound.<br>[Footage](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4) · [Post · 141 ♥](https://x.com/tigerjpeg/status/2126614550221062304)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://endless-painted-world.georgekenwright.workers.dev/"><img src="media/endless-painted-world/preview.webp" width="400" alt="Endless Painted World"></a><br>**Endless Painted World** by [@GeokenAI](https://x.com/GeokenAI)<br><sub>Art exploration</sub><br>Step from a room into an endless landscape of thick brushstrokes and patches of color.<br>[**Explore**](https://endless-painted-world.georgekenwright.workers.dev/) · [Post · 75 ♥](https://x.com/GeokenAI/status/2123178088439959750)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124923168351817728/vid/avc1/1920x1080/3IMunl2jj2OmgNGn.mp4"><img src="media/breakout-on-silicon/preview.webp" width="400" alt="Breakout on Silicon"></a><br>**Breakout on Silicon** by [@caffine_code](https://x.com/caffine_code)<br><sub>Simulation</sub><br>Follow a bouncing ball down to the logic gates of the simulated computer running the game. Cut a trace and see what breaks.<br>[Footage](https://video.twimg.com/amplify_video/2124923168351817728/vid/avc1/1920x1080/3IMunl2jj2OmgNGn.mp4) · [Post · 52 ♥](https://x.com/caffine_code/status/2124923310597349627)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/"><img src="media/forest-combat/preview.webp" width="400" alt="Forest Combat"></a><br>**Forest Combat** by chan-yuu<br><sub>Action demo</sub><br>A shield fighter faces an ambush in the woods. Build up enough energy to use a spinning attack against the orc chief.<br><sub>🎮 WASD moves, Space dodges. Chinese interface.</sub><br>[**Explore**](https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/) · [Source](https://github.com/chan-yuu/orc-forest-combat-gemini-4-neon-xhigh)
+
+</td>
+<td width="50%" valign="top">
+
+
 
 </td>
 </tr>
@@ -669,11 +2834,364 @@ Playable, but needs a download, a build step, or a native engine.
 </tr>
 </table>
 
-## Watch only (29)
+## Watch only (291)
 
-Footage and stills from games without a working public build.
+Game footage and stills without a verified public build.
 
-### Claude Opus 5.5 (21)
+### Claude Fable 5.2 (57)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4"><img src="media/saltline/preview.webp" width="400" alt="Saltline"></a><br>**Saltline** by [@felixrieseberg](https://x.com/felixrieseberg)<br><sub>Shooter</sub><br>Push through dim corridors and look for movement between the concrete pillars. Even the textures and sound were built from scratch.<br>[Footage](https://video.twimg.com/amplify_video/2119919821538447360/vid/avc1/1298x720/mOFYQV7DCU4GR366.mp4) · [Post · 15k ♥](https://x.com/felixrieseberg/status/2119925633564463609)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122647285448200192/vid/avc1/1280x720/SGjYL-sbTzOD7y7M.mp4"><img src="media/uno-com-escada/preview.webp" width="400" alt="Uno com Escada"></a><br>**Uno com Escada** by [@ViktorKav](https://x.com/ViktorKav)<br><sub>Driving</sub><br>Take a little 1996 hatchback around a race circuit with a ladder strapped to the roof.<br>[Footage](https://video.twimg.com/amplify_video/2122647285448200192/vid/avc1/1280x720/SGjYL-sbTzOD7y7M.mp4) · [Post · 9.2k ♥](https://x.com/ViktorKav/status/2122647483281015155)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127828919042572288/vid/avc1/1920x1080/5x61g-eliLANbHHt.mp4"><img src="media/serpents-sun/preview.webp" width="400" alt="Serpent’s Sun"></a><br>**Serpent’s Sun** by [@Izkimar](https://x.com/Izkimar)<br><sub>Role-playing</sub><br>Look for settlements between the cliffs in a Bronze Age world with a long road between towns.<br>[Footage](https://video.twimg.com/amplify_video/2127828919042572288/vid/avc1/1920x1080/5x61g-eliLANbHHt.mp4) · [Post · 3.3k ♥](https://x.com/Izkimar/status/2127835103841681724)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122012845512744960/vid/avc1/1920x1080/Kklf6vtYJHDp1eJ3.mp4"><img src="media/getting-there/preview.webp" width="400" alt="Getting There"></a><br>**Getting There** by [@Rubzem](https://x.com/Rubzem)<br><sub>Adventure</sub><br>A child and a dog have fourteen chapters to get home by canoe, train, balloon, mine cart and even biplane.<br>[Footage](https://video.twimg.com/amplify_video/2122012845512744960/vid/avc1/1920x1080/Kklf6vtYJHDp1eJ3.mp4) · [Post · 2.7k ♥](https://x.com/Rubzem/status/2122013352755126431)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119935171541831680/vid/avc1/1280x720/xSA0i-YfHsQC-kLT.mp4"><img src="media/portal-arena/preview.webp" width="400" alt="Portal Arena"></a><br>**Portal Arena** by [@_sholtodouglas](https://x.com/_sholtodouglas)<br><sub>Arena</sub><br>Cut across a concrete arena through glowing doorways. A portal can turn a long detour into a single step.<br>[Footage](https://video.twimg.com/amplify_video/2119935171541831680/vid/avc1/1280x720/xSA0i-YfHsQC-kLT.mp4) · [Post · 2.0k ♥](https://x.com/_sholtodouglas/status/2119935331499925557)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120233931744391168/vid/avc1/1920x1080/qbytKTQjkq4MuaXz.mp4"><img src="media/evensong/preview.webp" width="400" alt="Evensong"></a><br>**Evensong** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Boss battle</sub><br>Face a dark fantasy boss in single combat. Read its movements and wait for an opening.<br>[Footage](https://video.twimg.com/amplify_video/2120233931744391168/vid/avc1/1920x1080/qbytKTQjkq4MuaXz.mp4) · [Post · 1.8k ♥](https://x.com/kevin_t_ngo/status/2120238844754923874)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122866687116472320/vid/avc1/1280x720/g0qx64nHBHW6u9p9.mp4"><img src="media/stranded-below/preview.webp" width="400" alt="Stranded Below"></a><br>**Stranded Below** by [@ChrisGPT](https://x.com/ChrisGPT)<br><sub>Survival</sub><br>Explore a reef beneath the waves in an early look at a survival game built around a stranded submarine.<br>[Footage](https://video.twimg.com/amplify_video/2122866687116472320/vid/avc1/1280x720/g0qx64nHBHW6u9p9.mp4) · [Post · 1.5k ♥](https://x.com/ChrisGPT/status/2122866766590173419)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120506152794382336/vid/avc1/1920x1080/lPZrKWBfMZJ25jP8.mp4"><img src="media/cordon-9/preview.webp" width="400" alt="Cordon 9"></a><br>**Cordon 9** by [@AravSrinivas](https://x.com/AravSrinivas)<br><sub>Survival</sub><br>Try to last another round as an endless stream of zombies fills the streets after dark.<br>[Footage](https://video.twimg.com/amplify_video/2120506152794382336/vid/avc1/1920x1080/lPZrKWBfMZJ25jP8.mp4) · [Post · 932 ♥](https://x.com/AravSrinivas/status/2120506245131977026)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120305794600124416/vid/avc1/1920x1080/C4Zgi10HepyStAQI.mp4"><img src="media/interior-lines/preview.webp" width="400" alt="Interior Lines"></a><br>**Interior Lines** by [@JaydenDavisNC](https://x.com/JaydenDavisNC)<br><sub>Arena</sub><br>Navigate a maze of orange rooms and narrow corridors. All of the models and movement come from code.<br>[Footage](https://video.twimg.com/amplify_video/2120305794600124416/vid/avc1/1920x1080/C4Zgi10HepyStAQI.mp4) · [Post · 732 ♥](https://x.com/JaydenDavisNC/status/2120306434575392793)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124050659196784640/vid/avc1/1920x1080/agic4UUkXjmbj_aX.mp4"><img src="media/ebb/preview.webp" width="400" alt="Ebb"></a><br>**Ebb** by [@Rubzem](https://x.com/Rubzem)<br><sub>Puzzle platformer</sub><br>Turn from a puddle into ice or vapor to cross a room. Each form changes which ledges you can reach.<br>[Footage](https://video.twimg.com/amplify_video/2124050659196784640/vid/avc1/1920x1080/agic4UUkXjmbj_aX.mp4) · [Post · 700 ♥](https://x.com/Rubzem/status/2124142554371502140)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120010868461129728/vid/avc1/1920x954/Lp_-sxC1qTlTrdou.mp4"><img src="media/vibes-vs-luddites/preview.webp" width="400" alt="Vibes vs. Luddites"></a><br>**Vibes vs. Luddites** by [@alightinastorm](https://x.com/alightinastorm)<br><sub>Basketball</sub><br>Take to the court in a basketball game with the Vibes and the Luddites playing in front of a packed crowd.<br>[Footage](https://video.twimg.com/amplify_video/2120010868461129728/vid/avc1/1920x954/Lp_-sxC1qTlTrdou.mp4) · [Post · 693 ♥](https://x.com/alightinastorm/status/2120010936584945922)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120221793906802688/vid/avc1/1920x1080/1WirKcpGY1wkUekj.mp4"><img src="media/siege-wing/preview.webp" width="400" alt="Siege Wing"></a><br>**Siege Wing** by [@builderjaydub](https://x.com/builderjaydub)<br><sub>Action</sub><br>Pilot a helicopter above a medieval battle. Dodge volleys from the ramparts as you circle the castle.<br>[Footage](https://video.twimg.com/amplify_video/2120221793906802688/vid/avc1/1920x1080/1WirKcpGY1wkUekj.mp4) · [Post · 576 ♥](https://x.com/builderjaydub/status/2120223731520040966)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121679674543890432/vid/avc1/1920x1080/BOfROoc3Hogm0aWs.mp4"><img src="media/valsera/preview.webp" width="400" alt="Valsera"></a><br>**Valsera** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Action RPG</sub><br>Walk through a side-scrolling world of fine pen lines and pale washes, drawn entirely by code.<br>[Footage](https://video.twimg.com/amplify_video/2121679674543890432/vid/avc1/1920x1080/BOfROoc3Hogm0aWs.mp4) · [Post · 515 ♥](https://x.com/kevin_t_ngo/status/2121701020598415465)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120197375226744832/vid/avc1/1920x1080/BVy5pLLc4Z9K9ucC.mp4"><img src="media/fieldwork/preview.webp" width="400" alt="Fieldwork"></a><br>**Fieldwork** by [@lucian__03](https://x.com/lucian__03)<br><sub>Farming</sub><br>Start from the dirt path outside a small farm and take a hoe into fields of tall grass.<br>[Footage](https://video.twimg.com/amplify_video/2120197375226744832/vid/avc1/1920x1080/BVy5pLLc4Z9K9ucC.mp4) · [Post · 489 ♥](https://x.com/lucian__03/status/2120197600255361025)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123185758286536704/vid/avc1/1920x1080/RbopnKWgJM_oYSaN.mp4"><img src="media/the-world-of-hoodcraft/preview.webp" width="400" alt="The World of Hoodcraft"></a><br>**The World of Hoodcraft** by [@Izkimar](https://x.com/Izkimar)<br><sub>Open world</sub><br>Hijack a wagon in a sprawling fantasy town. Cause enough trouble and the city’s battlemages turn you into a sheep.<br>[Footage](https://video.twimg.com/amplify_video/2123185758286536704/vid/avc1/1920x1080/RbopnKWgJM_oYSaN.mp4) · [Post · 471 ♥](https://x.com/Izkimar/status/2123188582836031910)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124667865123135488/vid/avc1/1920x1080/LyTZ-ND7ah1ZL80Q.mp4"><img src="media/ballpoint-dominion/preview.webp" width="400" alt="Ballpoint Dominion"></a><br>**Ballpoint Dominion** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Strategy</sub><br>Gather ink to draw an army on the page. Lead Sunrise or Dusk into battle against the other faction.<br>[Footage](https://video.twimg.com/amplify_video/2124667865123135488/vid/avc1/1920x1080/LyTZ-ND7ah1ZL80Q.mp4) · [Post · 407 ♥](https://x.com/kevin_t_ngo/status/2124669366512001493)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119977124497104896/vid/avc1/1080x1920/jzVgfbjmr-fAJvvn.mp4"><img src="media/cinderdeep/preview.webp" width="400" alt="CinderDeep"></a><br>**CinderDeep** by [@_nilni](https://x.com/_nilni)<br><sub>Roguelike</sub><br>Venture underground in a world that simulates each pixel. Wood catches fire and water puts it out.<br>[Footage](https://video.twimg.com/amplify_video/2119977124497104896/vid/avc1/1080x1920/jzVgfbjmr-fAJvvn.mp4) · [Post · 339 ♥](https://x.com/_nilni/status/2119977575053443467)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119899054520061952/vid/avc1/1920x1080/55el4aRKG9Ve_xhu.mp4"><img src="media/gilt-gutter/preview.webp" width="400" alt="Gilt & Gutter"></a><br>**Gilt & Gutter** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Arena</sub><br>Choose between two rivals for a first-person duel in a miniature fantasy town.<br>[Footage](https://video.twimg.com/amplify_video/2119899054520061952/vid/avc1/1920x1080/55el4aRKG9Ve_xhu.mp4) · [Post · 334 ♥](https://x.com/kevin_t_ngo/status/2119900487688622171)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121249406418595840/vid/avc1/1920x1080/MZXYzcW4p3Cxa-4t.mp4"><img src="media/unsung-vale/preview.webp" width="400" alt="Unsung Vale"></a><br>**Unsung Vale** by [@LexnLin](https://x.com/LexnLin)<br><sub>Action RPG</sub><br>Explore an open valley on foot, from carved stone terraces to a bridge high above the mist.<br>[Footage](https://video.twimg.com/amplify_video/2121249406418595840/vid/avc1/1920x1080/MZXYzcW4p3Cxa-4t.mp4) · [Post · 304 ♥](https://x.com/LexnLin/status/2121253191748669705)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123032785111621632/vid/avc1/1920x1080/BifYfdajfCo2p4Y0.mp4"><img src="media/fall-line-downhill-mtb/preview.webp" width="400" alt="Fall Line: Downhill MTB"></a><br>**Fall Line: Downhill MTB** by [@BananaOfMercy](https://x.com/BananaOfMercy)<br><sub>Cycling</sub><br>Thread a mountain bike between trees and rocks on a steep woodland descent.<br>[Footage](https://video.twimg.com/amplify_video/2123032785111621632/vid/avc1/1920x1080/BifYfdajfCo2p4Y0.mp4) · [Post · 293 ♥](https://x.com/BananaOfMercy/status/2123037856398733438)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119968397605634048/vid/avc1/1920x1080/TI9QjXg6yXyPzGfs.mp4"><img src="media/snow-shrine/preview.webp" width="400" alt="Snow Shrine"></a><br>**Snow Shrine** by [@EvanMilenko](https://x.com/EvanMilenko)<br><sub>Fighting</sub><br>Duel in the snow beneath a row of red gates. A trail in the white ground marks each exchange.<br>[Footage](https://video.twimg.com/amplify_video/2119968397605634048/vid/avc1/1920x1080/TI9QjXg6yXyPzGfs.mp4) · [Post · 287 ♥](https://x.com/EvanMilenko/status/2119969113762082931)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119991400083173376/vid/avc1/1080x1920/PWawsxKpcMFAtnR2.mp4"><img src="media/lawn-day/preview.webp" width="400" alt="Lawn Day"></a><br>**Lawn Day** by [@_MaxBlade](https://x.com/_MaxBlade)<br><sub>Simulation</sub><br>Cut the grass in long parallel strips, leaving a freshly mown path behind the machine.<br>[Footage](https://video.twimg.com/amplify_video/2119991400083173376/vid/avc1/1080x1920/PWawsxKpcMFAtnR2.mp4) · [Post · 261 ♥](https://x.com/_MaxBlade/status/2119992020076814436)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119936256498962432/vid/avc1/1920x1080/pYXo58uow7BeKq9v.mp4"><img src="media/worm-rider/preview.webp" width="400" alt="Worm Rider"></a><br>**Worm Rider** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Action</sub><br>Ride a giant segmented worm over the dunes, between rocky outcrops and through clouds of sand.<br>[Footage](https://video.twimg.com/amplify_video/2119936256498962432/vid/avc1/1920x1080/pYXo58uow7BeKq9v.mp4) · [Post · 257 ♥](https://x.com/AmirMushich/status/2119937977426338283)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120599444978626560/vid/avc1/1428x720/4-EKT4Gd3Q8m8_eC.mp4"><img src="media/maad-maxxing/preview.webp" width="400" alt="Maad Maxxing"></a><br>**Maad Maxxing** by [@Andrew_Blumson](https://x.com/Andrew_Blumson)<br><sub>Driving</sub><br>Bounce a buggy over the ridges of three desert stages. The dunes, wheels and flying dust are all drawn in code.<br>[Footage](https://video.twimg.com/amplify_video/2120599444978626560/vid/avc1/1428x720/4-EKT4Gd3Q8m8_eC.mp4) · [Post · 250 ♥](https://x.com/Andrew_Blumson/status/2120599812512833557)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119868302541586432/vid/avc1/1836x1080/Zq-BJh2HlX3h6lPZ.mp4"><img src="media/first-crush/preview.webp" width="400" alt="First Crush"></a><br>**First Crush** by [@kieranklaassen](https://x.com/kieranklaassen)<br><sub>Simulation</sub><br>Scrub a vat, crush the grapes and choose a yeast. The hydrometer tells you how your first batch is coming along.<br>[Footage](https://video.twimg.com/amplify_video/2119868302541586432/vid/avc1/1836x1080/Zq-BJh2HlX3h6lPZ.mp4) · [Post · 229 ♥](https://x.com/kieranklaassen/status/2119871673294037280)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119973140008726528/vid/avc1/1728x1002/cAU-dap7QOqUYxWD.mp4"><img src="media/bryceball/preview.webp" width="400" alt="Bryceball"></a><br>**Bryceball** by [@pleometric](https://x.com/pleometric)<br><sub>Arcade</sub><br>Follow a pixel ball over a checkerboard landscape drawn by a renderer repurposed as a game engine.<br>[Footage](https://video.twimg.com/amplify_video/2119973140008726528/vid/avc1/1728x1002/cAU-dap7QOqUYxWD.mp4) · [Post · 227 ♥](https://x.com/pleometric/status/2119973274402668852)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120322603168452608/vid/avc1/1264x624/k-tOmMOLG8Vr2Fn6.mp4"><img src="media/dragon-flight/preview.webp" width="400" alt="Dragon Flight"></a><br>**Dragon Flight** by [@EvanMilenko](https://x.com/EvanMilenko)<br><sub>Flight</sub><br>Take a dragon over a broad river valley and bank low over the hills beyond it.<br>[Footage](https://video.twimg.com/amplify_video/2120322603168452608/vid/avc1/1264x624/k-tOmMOLG8Vr2Fn6.mp4) · [Post · 159 ♥](https://x.com/EvanMilenko/status/2120322640048959503)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2126218996777353216/vid/avc1/1280x720/mCVx8N4UTrE-Ne3f.mp4"><img src="media/kickoff/preview.webp" width="400" alt="Kickoff"></a><br>**Kickoff** by [@BlendiByl](https://x.com/BlendiByl)<br><sub>Sports</sub><br>Drift a tiny car across the pitch and line up a shot at an oversized soccer ball.<br>[Footage](https://video.twimg.com/amplify_video/2126218996777353216/vid/avc1/1280x720/mCVx8N4UTrE-Ne3f.mp4) · [Post · 149 ♥](https://x.com/BlendiByl/status/2126219474768740761)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119901596008263680/vid/avc1/1920x1080/bZzGqWp4QvSXV_vV.mp4"><img src="media/turbo-tails/preview.webp" width="400" alt="Turbo Tails"></a><br>**Turbo Tails** by [@petergyang](https://x.com/petergyang)<br><sub>Racing</sub><br>Drift across ramps and grab items as a pack of six karts cuts through a bright seaside town.<br>[Footage](https://video.twimg.com/amplify_video/2119901596008263680/vid/avc1/1920x1080/bZzGqWp4QvSXV_vV.mp4) · [Post · 145 ♥](https://x.com/petergyang/status/2119901658394358005)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122419795689693184/vid/avc1/1920x1080/HfZvR5FruIVryLcI.mp4"><img src="media/fly-in-kit/preview.webp" width="400" alt="Fly-In Kit"></a><br>**Fly-In Kit** by [@AmirMushich](https://x.com/AmirMushich)<br><sub>Flying</sub><br>Collect five coffee beans above a miniature New York neighborhood, then try to land on the café roof.<br>[Footage](https://video.twimg.com/amplify_video/2122419795689693184/vid/avc1/1920x1080/HfZvR5FruIVryLcI.mp4) · [Post · 112 ♥](https://x.com/AmirMushich/status/2122421769462284615)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123706668718731264/vid/avc1/1920x1080/zijc4U1iulVo6qal.mp4"><img src="media/ashen-vigil/preview.webp" width="400" alt="Ashen Vigil"></a><br>**Ashen Vigil** by [@CapyCola](https://x.com/CapyCola)<br><sub>Survival</sub><br>Hold out for five minutes in a rain-soaked abbey, choosing upgrades as the ruins fill with enemies.<br>[Footage](https://video.twimg.com/amplify_video/2123706668718731264/vid/avc1/1920x1080/zijc4U1iulVo6qal.mp4) · [Post · 71 ♥](https://x.com/CapyCola/status/2123707546779451602)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121099817556512768/vid/avc1/1280x720/33q94N3cME9LONib.mp4"><img src="media/kumokiri/preview.webp" width="400" alt="Kumokiri"></a><br>**Kumokiri** by [@aniketjart](https://x.com/aniketjart)<br><sub>Adventure</sub><br>Follow a samurai past red temple roofs in a valley of tall rocks and washes of pastel color.<br>[Footage](https://video.twimg.com/amplify_video/2121099817556512768/vid/avc1/1280x720/33q94N3cME9LONib.mp4) · [Post · 71 ♥](https://x.com/aniketjart/status/2121101334900617631)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121341704405946368/vid/avc1/1920x1080/gp-Q0IWLTcHPGZfk.mp4"><img src="media/pogo-riot/preview.webp" width="400" alt="Pogo Riot"></a><br>**Pogo Riot** by [@Pumpnasterr](https://x.com/Pumpnasterr)<br><sub>Arcade</sub><br>Bounce across a scatter of bright floating platforms in a crowded obstacle race.<br>[Footage](https://video.twimg.com/amplify_video/2121341704405946368/vid/avc1/1920x1080/gp-Q0IWLTcHPGZfk.mp4) · [Post · 64 ♥](https://x.com/Pumpnasterr/status/2121343507885682917)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119993937079459841/vid/avc1/1920x1080/fAWNqiG-arDN9yBj.mp4"><img src="media/ringfall/preview.webp" width="400" alt="Ringfall"></a><br>**Ringfall** by [@rehan_shei](https://x.com/rehan_shei)<br><sub>Action</sub><br>Travel between the platforms of a futuristic outpost high in the clouds.<br>[Footage](https://video.twimg.com/amplify_video/2119993937079459841/vid/avc1/1920x1080/fAWNqiG-arDN9yBj.mp4) · [Post · 63 ♥](https://x.com/rehan_shei/status/2119994607291584962)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2130130680667418624/vid/avc1/1920x1080/H1_vwO0JVt71pe-_.mp4"><img src="media/skein/preview.webp" width="400" alt="Skein"></a><br>**Skein** by [@Pumpnasterr](https://x.com/Pumpnasterr)<br><sub>Action RPG</sub><br>Move between trees and falling spells in a multiplayer fantasy world, looking for the right moment to strike.<br>[Footage](https://video.twimg.com/amplify_video/2130130680667418624/vid/avc1/1920x1080/H1_vwO0JVt71pe-_.mp4) · [Post · 62 ♥](https://x.com/Pumpnasterr/status/2130134186958668208)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120552492211798016/vid/avc1/1906x914/uk8pU2gbQGt-VZoZ.mp4"><img src="media/chairmageddon/preview.webp" width="400" alt="Chairmageddon"></a><br>**Chairmageddon** by [@argofowl](https://x.com/argofowl)<br><sub>Destruction</sub><br>Send a vortex through a quiet town of blue chairs and see how much of the neighborhood you can pull into it.<br>[Footage](https://video.twimg.com/amplify_video/2120552492211798016/vid/avc1/1906x914/uk8pU2gbQGt-VZoZ.mp4) · [Post · 48 ♥](https://x.com/argofowl/status/2120568779537273263)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120666135850807296/vid/avc1/1280x720/yZt-5QglDwVBb2gg.mp4"><img src="media/midnight-pass/preview.webp" width="400" alt="Midnight Pass"></a><br>**Midnight Pass** by [@andreysuperior](https://x.com/andreysuperior)<br><sub>Drifting</sub><br>Swing the tail of a car around wet mountain bends. The road, headlights and engine note come from a single HTML file.<br>[Footage](https://video.twimg.com/amplify_video/2120666135850807296/vid/avc1/1280x720/yZt-5QglDwVBb2gg.mp4) · [Post · 48 ♥](https://x.com/andreysuperior/status/2120666660130746458)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120743805653749760/vid/avc1/1920x1080/jnzFLPVDJ9D5Fdme.mp4"><img src="media/lumenvale/preview.webp" width="400" alt="Lumenvale"></a><br>**Lumenvale** by [@sai0xgen](https://x.com/sai0xgen)<br><sub>Adventure</sub><br>Cross a quiet lake toward an island in a fantasy landscape drawn from a single file, music included.<br>[Footage](https://video.twimg.com/amplify_video/2120743805653749760/vid/avc1/1920x1080/jnzFLPVDJ9D5Fdme.mp4) · [Post · 44 ♥](https://x.com/sai0xgen/status/2120758436581589369)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121275750431232000/vid/avc1/1658x968/e2TdHDKE3E6YmcJF.mp4"><img src="media/knock-it-off/preview.webp" width="400" alt="Knock It Off"></a><br>**Knock It Off** by [@argofowl](https://x.com/argofowl)<br><sub>Stealth</sub><br>It’s three in the morning. Swat everything off the desk without waking your human.<br>[Footage](https://video.twimg.com/amplify_video/2121275750431232000/vid/avc1/1658x968/e2TdHDKE3E6YmcJF.mp4) · [Post · 43 ♥](https://x.com/argofowl/status/2121276206683410839)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120328679637299200/vid/avc1/1920x1080/IVVf4xv1KZWKaQ-7.mp4"><img src="media/survivors/preview.webp" width="400" alt="Survivors"></a><br>**Survivors** by [@BLACKST0CK](https://x.com/BLACKST0CK)<br><sub>Survival</sub><br>Cut a path through a growing crowd and level up your character. Up to four players can share the field.<br>[Footage](https://video.twimg.com/amplify_video/2120328679637299200/vid/avc1/1920x1080/IVVf4xv1KZWKaQ-7.mp4) · [Post · 40 ♥](https://x.com/BLACKST0CK/status/2120329788896498123)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120435922756104192/vid/avc1/1080x1920/U2up9P5JZH_efiDD.mp4"><img src="media/thimble-knights/preview.webp" width="400" alt="Thimble Knights"></a><br>**Thimble Knights** by [@_nilni](https://x.com/_nilni)<br><sub>Cards</sub><br>Play animal cards in real time to send a miniature army across a pair of bridges.<br>[Footage](https://video.twimg.com/amplify_video/2120435922756104192/vid/avc1/1080x1920/U2up9P5JZH_efiDD.mp4) · [Post · 35 ♥](https://x.com/_nilni/status/2120435983032447382)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120052612133539840/vid/avc1/1490x720/DaG_KLrmHTb-rwsF.mp4"><img src="media/tilt-labyrinth/preview.webp" width="400" alt="Tilt Labyrinth"></a><br>**Tilt Labyrinth** by [@mylifcc](https://x.com/mylifcc)<br><sub>Puzzle</sub><br>Guide a marble through a wooden maze by tilting the board. Too much speed and the ball drops through a hole.<br>[Footage](https://video.twimg.com/amplify_video/2120052612133539840/vid/avc1/1490x720/DaG_KLrmHTb-rwsF.mp4) · [Post · 32 ♥](https://x.com/mylifcc/status/2120054646282870910)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119893759680749568/vid/avc1/1920x1080/i-Pvhaojp1uGU1Cp.mp4"><img src="media/rifts/preview.webp" width="400" alt="Rifts"></a><br>**Rifts** by [@Pumpnasterr](https://x.com/Pumpnasterr)<br><sub>Team action</sub><br>Choose from twelve heroes for a three-on-three fight with another team and the creatures in the arena.<br>[Footage](https://video.twimg.com/amplify_video/2119893759680749568/vid/avc1/1920x1080/i-Pvhaojp1uGU1Cp.mp4) · [Post · 30 ♥](https://x.com/Pumpnasterr/status/2119895877250609238)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124563838624280576/vid/avc1/1920x1080/buRoIsg0utPKAzJW.mp4"><img src="media/shark-riders/preview.webp" width="400" alt="Shark Riders"></a><br>**Shark Riders** by [@Pumpnasterr](https://x.com/Pumpnasterr)<br><sub>Action</sub><br>Explore a flooded world where sharks swim through the shadows overhead.<br>[Footage](https://video.twimg.com/amplify_video/2124563838624280576/vid/avc1/1920x1080/buRoIsg0utPKAzJW.mp4) · [Post · 25 ♥](https://x.com/Pumpnasterr/status/2124565052766216236)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120377138251747328/vid/avc1/1340x720/Abt6n3NzrR7wChhM.mp4"><img src="media/open-road-kart/preview.webp" width="400" alt="Open Road Kart"></a><br>**Open Road Kart** by [@realWeZZard](https://x.com/realWeZZard)<br><sub>Racing</sub><br>Leave the circuit behind to chase other karts around a desert full of side roads and ramps.<br>[Footage](https://video.twimg.com/amplify_video/2120377138251747328/vid/avc1/1340x720/Abt6n3NzrR7wChhM.mp4) · [Post · 23 ♥](https://x.com/realWeZZard/status/2120379500492185939)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122453948560809984/vid/avc1/1644x1080/zVlQxyffWq8CPC3K.mp4"><img src="media/baseboard/preview.webp" width="400" alt="Baseboard"></a><br>**Baseboard** by [@chrisjdimarco](https://x.com/chrisjdimarco)<br><sub>Survival</sub><br>Play a mouse scavenging for supplies in a four-room apartment. A rival mouse is after the same food.<br>[Footage](https://video.twimg.com/amplify_video/2122453948560809984/vid/avc1/1644x1080/zVlQxyffWq8CPC3K.mp4) · [Post · 19 ♥](https://x.com/chrisjdimarco/status/2122455657034985828)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120714515193217024/vid/avc1/1920x1080/e7XDBnN2bioKNnLr.mp4"><img src="media/go-again/preview.webp" width="400" alt="Go Again"></a><br>**Go Again** by [@usecrayon](https://x.com/usecrayon)<br><sub>Survival</sub><br>Survive waves of alien creatures to complete a mission. Permanent upgrades carry over to the next attempt.<br>[Footage](https://video.twimg.com/amplify_video/2120714515193217024/vid/avc1/1920x1080/e7XDBnN2bioKNnLr.mp4) · [Post · 14 ♥](https://x.com/usecrayon/status/2120714883759247664)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127465485738381313/vid/avc1/1346x720/T_bF2zWfD2GAd125.mp4"><img src="media/last-light-lighthouse-storm/preview.webp" width="400" alt="Last Light: Lighthouse Storm"></a><br>**Last Light: Lighthouse Storm** by [@davidpwalter](https://x.com/davidpwalter)<br><sub>Adventure</sub><br>Climb through the dark interior of a storm-battered lighthouse in a single-file Godot game.<br>[Footage](https://video.twimg.com/amplify_video/2127465485738381313/vid/avc1/1346x720/T_bF2zWfD2GAd125.mp4) · [Post · 13 ♥](https://x.com/davidpwalter/status/2127466185021411421)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120639176567828480/vid/avc1/1080x1920/ONIGuGOabomLp6Fc.mp4"><img src="media/handful/preview.webp" width="400" alt="Handful"></a><br>**Handful** by [@_nilni](https://x.com/_nilni)<br><sub>Puzzle</sub><br>Reach into a tiny island world and help a crowd of wandering dots find their way to the light.<br>[Footage](https://video.twimg.com/amplify_video/2120639176567828480/vid/avc1/1080x1920/ONIGuGOabomLp6Fc.mp4) · [Post · 11 ♥](https://x.com/_nilni/status/2120639452146250153)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123043970074722304/vid/avc1/1920x1080/iuPVDCuabiTZGxeK.mp4"><img src="media/napolehim/preview.webp" width="400" alt="Napolehim"></a><br>**Napolehim** by [@lockeorca](https://x.com/lockeorca)<br><sub>Riding</sub><br>Ride Napoleon’s winged horse through scenes from his life, from Egypt and Italy to the island of Saint Helena.<br>[Footage](https://video.twimg.com/amplify_video/2123043970074722304/vid/avc1/1920x1080/iuPVDCuabiTZGxeK.mp4) · [Post · 9 ♥](https://x.com/lockeorca/status/2123044026152890803)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119890100733784064/vid/avc1/1720x1080/v26lWIoI7urj7TTx.mp4"><img src="media/neon-coast/preview.webp" width="400" alt="Neon Coast"></a><br>**Neon Coast** by [@ashwinntwt](https://x.com/ashwinntwt)<br><sub>Driving</sub><br>Cruise a palm-lined boulevard at sunset. Switch lanes to slip past traffic heading for the beach.<br>[Footage](https://video.twimg.com/amplify_video/2119890100733784064/vid/avc1/1720x1080/v26lWIoI7urj7TTx.mp4) · [Post · 8 ♥](https://x.com/ashwinntwt/status/2119890312382603459)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120797697074737152/vid/avc1/1920x1080/o_F19p_KGZgXzn8Z.mp4"><img src="media/the-great-wave/preview.webp" width="400" alt="The Great Wave"></a><br>**The Great Wave** by [@_nilni](https://x.com/_nilni)<br><sub>Surfing</sub><br>Row past the gods of wind and thunder and ride Hokusai’s curling waves toward Mount Fuji.<br>[Footage](https://video.twimg.com/amplify_video/2120797697074737152/vid/avc1/1920x1080/o_F19p_KGZgXzn8Z.mp4) · [Post · 7 ♥](https://x.com/_nilni/status/2120797996610994355)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120090652637888512/vid/avc1/1532x720/55uJDEN4B4SxHLru.mp4"><img src="media/roost/preview.webp" width="400" alt="Roost"></a><br>**Roost** by [@tejas3732](https://x.com/tejas3732)<br><sub>Racing</sub><br>Race dirt bikes across three courses. Switch to a view from the handlebars for the next jump.<br>[Footage](https://video.twimg.com/amplify_video/2120090652637888512/vid/avc1/1532x720/55uJDEN4B4SxHLru.mp4) · [Post · 6 ♥](https://x.com/tejas3732/status/2120091513657139549)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119880356325154816/vid/avc1/1772x720/3uIkeoK5kpl1x-NP.mp4"><img src="media/tokyo-night-gp/preview.webp" width="400" alt="Tokyo Night GP"></a><br>**Tokyo Night GP** by [@nikodemszymansk](https://x.com/nikodemszymansk)<br><sub>Racing</sub><br>Chase five rivals for three laps through Tokyo. The neon signs overhead double up in the rain on the road.<br>[Footage](https://video.twimg.com/amplify_video/2119880356325154816/vid/avc1/1772x720/3uIkeoK5kpl1x-NP.mp4) · [Post · 5 ♥](https://x.com/nikodemszymansk/status/2119880518875435022)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120084797410127872/vid/avc1/1920x1084/K18MLA0z8oid7Joj.mp4"><img src="media/courtyard-kings/preview.webp" width="400" alt="Courtyard Kings"></a><br>**Courtyard Kings** by [@promodenstudio](https://x.com/promodenstudio)<br><sub>Fighting</sub><br>Trade punches in a pixel courtyard. The same bout plays with simple beeps, then with a ringside announcer.<br>[Footage](https://video.twimg.com/amplify_video/2120084797410127872/vid/avc1/1920x1084/K18MLA0z8oid7Joj.mp4) · [Post · 4 ♥](https://x.com/promodenstudio/status/2120085977079107788)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119903779336118272/vid/avc1/1920x1080/ArLIv6GtbXBbhr7e.mp4"><img src="media/samurai-duel/preview.webp" width="400" alt="Samurai Duel"></a><br>**Samurai Duel** by [@tymarsha](https://x.com/tymarsha)<br><sub>Dueling</sub><br>Watch the figure across the lantern-lit courtyard. One quick exchange can put either fighter on the back foot.<br>[Footage](https://video.twimg.com/amplify_video/2119903779336118272/vid/avc1/1920x1080/ArLIv6GtbXBbhr7e.mp4) · [Post · 1 ♥](https://x.com/tymarsha/status/2119904015454810582)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120813123003437056/vid/avc1/1280x720/iA81WnzimOikdKAK.mp4"><img src="media/the-lost-storm/preview.webp" width="400" alt="The Lost Storm"></a><br>**The Lost Storm** by [@marginsystems](https://x.com/marginsystems)<br><sub>Adventure</sub><br>Head into the dark by the light of a torch. A circular map keeps track of the ground behind you.<br>[Footage](https://video.twimg.com/amplify_video/2120813123003437056/vid/avc1/1280x720/iA81WnzimOikdKAK.mp4) · [Post](https://x.com/marginsystems/status/2120813222098071936)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### Claude Opus 5.5 (87)
 
 <table>
 <tr>
@@ -684,7 +3202,43 @@ Footage and stills from games without a working public build.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2102641463335309312/vid/avc1/1280x720/xKoAZXQtNUqN7_Fr.mp4"><img src="media/the-trolley-problem-is-not-a-problem/preview.webp" width="400" alt="The Trolley Problem Is Not a Problem"></a><br>**The Trolley Problem Is Not a Problem** by [@soyukke_game](https://x.com/soyukke_game)<br><sub>Puzzle</sub><br>A track splits into two and there are people on both sides. Decide where the trolley goes.<br>[Footage](https://video.twimg.com/amplify_video/2102641463335309312/vid/avc1/1280x720/xKoAZXQtNUqN7_Fr.mp4) · [Post · 5.1k ♥](https://x.com/soyukke_game/status/2102641525071155565)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104215734662713344/vid/avc1/1920x1080/vSm_aKh4MXhe5YzC.mp4"><img src="media/wildbrush/preview.webp" width="400" alt="Wildbrush"></a><br>**Wildbrush** by [@DannyLimanseta](https://x.com/DannyLimanseta)<br><sub>Adventure</sub><br>Glide between floating islands, then head underground to solve dungeon puzzles in an open world designed by two kids.<br>[Footage](https://video.twimg.com/amplify_video/2104215734662713344/vid/avc1/1920x1080/vSm_aKh4MXhe5YzC.mp4) · [Post · 4.6k ♥](https://x.com/DannyLimanseta/status/2104215873120764032)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2107450773684826112/vid/avc1/1920x1080/ijKAjGsDtkwhWSmN.mp4"><img src="media/sunset-skimmer/preview.webp" width="400" alt="Sunset Skimmer"></a><br>**Sunset Skimmer** by [@prasenx](https://x.com/prasenx)<br><sub>Flight</sub><br>Keep a small aircraft just above the surface of the water as the sun drops toward the horizon.<br>[Footage](https://video.twimg.com/amplify_video/2107450773684826112/vid/avc1/1920x1080/ijKAjGsDtkwhWSmN.mp4) · [Post · 4.1k ♥](https://x.com/prasenx/status/2107451914954911838)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104252929427615744/vid/avc1/1892x1080/1psqb6WYj_iPEf_a.mp4"><img src="media/eighty-planets/preview.webp" width="400" alt="Eighty Planets"></a><br>**Eighty Planets** by [@Rubzem](https://x.com/Rubzem)<br><sub>Space exploration</sub><br>Fly from orbit to the surface without a cut. Land and explore planets with their own weather, minerals and wildlife.<br>[Footage](https://video.twimg.com/amplify_video/2104252929427615744/vid/avc1/1892x1080/1psqb6WYj_iPEf_a.mp4) · [Post · 4.0k ♥](https://x.com/Rubzem/status/2104253584737230926)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2112185328006045696/vid/avc1/1920x1080/tfysOwt6cjcioeHa.mp4"><img src="media/karen-warfare/preview.webp" width="400" alt="Karen Warfare"></a><br>**Karen Warfare** by [@KaladinOG](https://x.com/KaladinOG)<br><sub>Action</sub><br>A bright pink sight stands out against the pale corridors of a very ordinary shopping mall.<br>[Footage](https://video.twimg.com/amplify_video/2112185328006045696/vid/avc1/1920x1080/tfysOwt6cjcioeHa.mp4) · [Post · 3.5k ♥](https://x.com/KaladinOG/status/2112185653157118438)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2102461665086418944/vid/avc1/1350x1080/86T-JaewbcqfYnRH.mp4"><img src="media/antikythera/preview.webp" width="400" alt="Antikythera"></a><br>**Antikythera** by [@edwinarbus](https://x.com/edwinarbus)<br><sub>Exploration puzzle · Single HTML file, WebGL and Web Audio</sub><br>A game about the first computer, where every visual and every sound is generated live from code.<br>[Footage](https://video.twimg.com/amplify_video/2102461665086418944/vid/avc1/1350x1080/86T-JaewbcqfYnRH.mp4) · [Post · 3.2k ♥](https://x.com/edwinarbus/status/2102463453176979794)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2108316958999601152/vid/avc1/1920x1080/b_iP0OuLVrOZ2x4R.mp4"><img src="media/hurricane-flight/preview.webp" width="400" alt="Hurricane Flight"></a><br>**Hurricane Flight** by [@techartist_](https://x.com/techartist_)<br><sub>Flight</sub><br>Try to hold a small plane steady as it passes through the towering clouds of a hurricane.<br>[Footage](https://video.twimg.com/amplify_video/2108316958999601152/vid/avc1/1920x1080/b_iP0OuLVrOZ2x4R.mp4) · [Post · 2.5k ♥](https://x.com/techartist_/status/2108369354991759658)
 
 </td>
 </tr>
@@ -708,14 +3262,110 @@ Footage and stills from games without a working public build.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102587262928326656/vid/avc1/1920x1080/cBNmK6Awh4CoF4Ro.mp4"><img src="media/symbiote-city/preview.webp" width="400" alt="Symbiote City"></a><br>**Symbiote City** by [@xikhar](https://x.com/xikhar)<br><sub>Superhero action · Three.js and Blender</sub><br>A Spider-Man-style superhero game with web-swinging through a city and a symbiote suit.<br>[Footage](https://video.twimg.com/amplify_video/2102587262928326656/vid/avc1/1920x1080/cBNmK6Awh4CoF4Ro.mp4) · [Post · 1.1k ♥](https://x.com/xikhar/status/2102588571442188577)
+<a href="https://video.twimg.com/amplify_video/2103910116269408256/vid/avc1/1280x720/PnsA5SntF45Hfqba.mp4"><img src="media/island-fishing/preview.webp" width="400" alt="Island Fishing"></a><br>**Island Fishing** by [@ForkedPush](https://x.com/ForkedPush)<br><sub>Fishing</sub><br>Take a little boat out from the island jetty and look for fish in the shallows.<br>[Footage](https://video.twimg.com/amplify_video/2103910116269408256/vid/avc1/1280x720/PnsA5SntF45Hfqba.mp4) · [Post · 1.9k ♥](https://x.com/ForkedPush/status/2103911086541951003)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2110460690066747392/vid/avc1/1920x1080/sc0XW6dFsYD5RKXc.mp4"><img src="media/airport-ramp/preview.webp" width="400" alt="Airport Ramp"></a><br>**Airport Ramp** by [@anxuanng](https://x.com/anxuanng)<br><sub>Strategy</sub><br>Coordinate a busy airport apron, getting ground vehicles to the right aircraft without holding up departures.<br>[Footage](https://video.twimg.com/amplify_video/2110460690066747392/vid/avc1/1920x1080/sc0XW6dFsYD5RKXc.mp4) · [Post · 1.2k ♥](https://x.com/anxuanng/status/2110460775722852744)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103787183824048128/vid/avc1/1298x720/co_RSz7uHyoCWmwY.mp4"><img src="media/sunset-detector/preview.webp" width="400" alt="Sunset Detector"></a><br>**Sunset Detector** by [@zacxbt](https://x.com/zacxbt)<br><sub>Treasure hunt</sub><br>Comb the sand with a metal detector as the sun drops behind the pier.<br>[Footage](https://video.twimg.com/amplify_video/2103787183824048128/vid/avc1/1298x720/co_RSz7uHyoCWmwY.mp4) · [Post · 1.2k ♥](https://x.com/zacxbt/status/2103789882309234711)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102587262928326656/vid/avc1/1920x1080/cBNmK6Awh4CoF4Ro.mp4"><img src="media/symbiote-city/preview.webp" width="400" alt="Symbiote City"></a><br>**Symbiote City** by [@xikhar](https://x.com/xikhar)<br><sub>Superhero action · Three.js and Blender</sub><br>A Spider-Man-style superhero game with web-swinging through a city and a symbiote suit.<br>[Footage](https://video.twimg.com/amplify_video/2102587262928326656/vid/avc1/1920x1080/cBNmK6Awh4CoF4Ro.mp4) · [Post · 1.1k ♥](https://x.com/xikhar/status/2102588571442188577)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2102876576719536128/vid/avc1/1428x1080/0GJ8F9ZgLXMWugdV.mp4"><img src="media/fishslop-theo/preview.webp" width="400" alt="FishSlop"></a><br>**FishSlop** by [@theo](https://x.com/theo)<br><sub>Fishing · Browser 3D</sub><br>A fishing game with smooth animation, a functional in-game economy and unlocks.<br>[Footage](https://video.twimg.com/amplify_video/2102876576719536128/vid/avc1/1428x1080/0GJ8F9ZgLXMWugdV.mp4) · [Post · 1.0k ♥](https://x.com/theo/status/2102877145399975952)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2113674102238273537/vid/avc1/1920x1080/sxVyem1DLcmXZHX4.mp4"><img src="media/sector-control/preview.webp" width="400" alt="Sector Control"></a><br>**Sector Control** by [@Belbizaz](https://x.com/Belbizaz)<br><sub>Action</sub><br>Dash between concrete walls to reach the next capture zone. The score swings as control of the city changes hands.<br>[Footage](https://video.twimg.com/amplify_video/2113674102238273537/vid/avc1/1920x1080/sxVyem1DLcmXZHX4.mp4) · [Post · 944 ♥](https://x.com/Belbizaz/status/2113674457210556568)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2112707198799245312/vid/avc1/1920x1080/stj_6IUpySof9XYN.mp4"><img src="media/volcanic-siege/preview.webp" width="400" alt="Volcanic Siege"></a><br>**Volcanic Siege** by [@MrTacticalX](https://x.com/MrTacticalX)<br><sub>Tower defense</sub><br>Hold a winding road against crowds of tiny invaders. Fourteen towers have to cover five maps, including an erupting volcano.<br>[Footage](https://video.twimg.com/amplify_video/2112707198799245312/vid/avc1/1920x1080/stj_6IUpySof9XYN.mp4) · [Post · 841 ♥](https://x.com/MrTacticalX/status/2112708402367639740)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103590907983663104/vid/avc1/1920x1080/WcRtSrLoPeLAkKRX.mp4"><img src="media/iso-3d/preview.webp" width="400" alt="Iso 3D"></a><br>**Iso 3D** by [@databallr](https://x.com/databallr)<br><sub>Basketball</sub><br>Take turns attacking the basket in a one-on-one game under the lights. First to eleven wins.<br>[Footage](https://video.twimg.com/amplify_video/2103590907983663104/vid/avc1/1920x1080/WcRtSrLoPeLAkKRX.mp4) · [Post · 807 ♥](https://x.com/databallr/status/2103592504386101512)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2130577323279716352/vid/avc1/1280x720/kYGYyIyoUcEyRU_U.mp4"><img src="media/rat-on-the-rooftops/preview.webp" width="400" alt="Rat on the Rooftops"></a><br>**Rat on the Rooftops** by [@Remi_joel_](https://x.com/Remi_joel_)<br><sub>Action</sub><br>A rat takes on the neighborhood. The creator’s trailer follows the chase through thirteen areas, starting on the rooftops.<br>[Footage](https://video.twimg.com/amplify_video/2130577323279716352/vid/avc1/1280x720/kYGYyIyoUcEyRU_U.mp4) · [Post · 736 ♥](https://x.com/Remi_joel_/status/2130920106368831511)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103434761696165888/vid/avc1/1280x720/xcgHQHsCothBSqDl.mp4"><img src="media/vox-arcana/preview.webp" width="400" alt="Vox Arcana"></a><br>**Vox Arcana** by [@izumisatoshi05](https://x.com/izumisatoshi05)<br><sub>Action</sub><br>Speak a spell into the microphone and watch it take shape in a grassy valley. The creator recommends Edge for voice input.<br>[Footage](https://video.twimg.com/amplify_video/2103434761696165888/vid/avc1/1280x720/xcgHQHsCothBSqDl.mp4) · [Post · 715 ♥](https://x.com/izumisatoshi05/status/2103438227885703299)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104372925541609472/vid/avc1/1640x1080/8obWj3wI5DkvcK9M.mp4"><img src="media/silt-signal/preview.webp" width="400" alt="Silt & Signal"></a><br>**Silt & Signal** by [@aniketjart](https://x.com/aniketjart)<br><sub>Adventure</sub><br>Travel between settlements in a strange land of floating rocks, taking on quests along the way.<br>[Footage](https://video.twimg.com/amplify_video/2104372925541609472/vid/avc1/1640x1080/8obWj3wI5DkvcK9M.mp4) · [Post · 663 ♥](https://x.com/aniketjart/status/2104373368883662850)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103966442458640385/vid/avc1/1146x720/0JIQmK6UAmDXtmvM.mp4"><img src="media/forest-encounter/preview.webp" width="400" alt="Forest Encounter"></a><br>**Forest Encounter** by [@jorge_coder](https://x.com/jorge_coder)<br><sub>Action RPG</sub><br>Follow a small adventurer through a leafy green forest. Keep track of the creatures gathering under the trees.<br>[Footage](https://video.twimg.com/amplify_video/2103966442458640385/vid/avc1/1146x720/0JIQmK6UAmDXtmvM.mp4) · [Post · 650 ♥](https://x.com/jorge_coder/status/2103966645588984183)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102773165420331009/vid/avc1/1280x720/DDkzdh8FLFgVrB-A.mp4"><img src="media/mori-tsuki/preview.webp" width="400" alt="Mori-tsuki"></a><br>**Mori-tsuki** by [@nachat_dayo](https://x.com/nachat_dayo)<br><sub>Fishing</sub><br>Dive beneath the waves and search the seabed for fish before they vanish into the blue.<br>[Footage](https://video.twimg.com/amplify_video/2102773165420331009/vid/avc1/1280x720/DDkzdh8FLFgVrB-A.mp4) · [Post · 617 ♥](https://x.com/nachat_dayo/status/2102773498037023140)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103333745063567360/vid/avc1/1280x720/-HPruj8OY1AVaeau.mp4"><img src="media/emaki-kitan/preview.webp" width="400" alt="Emaki Kitan"></a><br>**Emaki Kitan** by [@KanaWorks_AI](https://x.com/KanaWorks_AI)<br><sub>Adventure</sub><br>Folded-paper figures come to life in a sunset landscape that looks like an illustrated scroll.<br>[Footage](https://video.twimg.com/amplify_video/2103333745063567360/vid/avc1/1280x720/-HPruj8OY1AVaeau.mp4) · [Post · 586 ♥](https://x.com/KanaWorks_AI/status/2103333960805908585)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103669372715958272/vid/avc1/1280x720/maIfFgpkfnhS-mH2.mp4"><img src="media/nachats-summer-vacation/preview.webp" width="400" alt="Nachat’s Summer Vacation"></a><br>**Nachat’s Summer Vacation** by [@nachat_dayo](https://x.com/nachat_dayo)<br><sub>Summer sports</sub><br>Take a break by the sea with five little games, including a trip beneath the waves.<br>[Footage](https://video.twimg.com/amplify_video/2103669372715958272/vid/avc1/1280x720/maIfFgpkfnhS-mH2.mp4) · [Post · 574 ♥](https://x.com/nachat_dayo/status/2103670680466366577)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2108528271029575680/vid/avc1/1920x1080/w0idEEjUaAnc9zud.mp4"><img src="media/castaway-hexes/preview.webp" width="400" alt="Castaway Hexes"></a><br>**Castaway Hexes** by [@hakimieiqbal](https://x.com/hakimieiqbal)<br><sub>Strategy</sub><br>Build an island one hexagon at a time. Gather enough resources to reach the lighthouse and a second castaway will join you.<br>[Footage](https://video.twimg.com/amplify_video/2108528271029575680/vid/avc1/1920x1080/w0idEEjUaAnc9zud.mp4) · [Post · 562 ♥](https://x.com/hakimieiqbal/status/2109267022865732000)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2108766717677871104/vid/avc1/1280x720/iooSwRKFPJz80mFL.mp4"><img src="media/drone-racing/preview.webp" width="400" alt="Drone Racing"></a><br>**Drone Racing** by [@ai_growth_avii](https://x.com/ai_growth_avii)<br><sub>Racing</sub><br>Fly low over a dirt circuit and line up the next gate from the drone’s point of view.<br>[Footage](https://video.twimg.com/amplify_video/2108766717677871104/vid/avc1/1280x720/iooSwRKFPJz80mFL.mp4) · [Post · 519 ♥](https://x.com/ai_growth_avii/status/2109296959236592127)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2109647504862072832/vid/avc1/1920x1080/K5cj-lf1YIn6E6ZI.mp4"><img src="media/overhead-pursuit/preview.webp" width="400" alt="Overhead Pursuit"></a><br>**Overhead Pursuit** by [@RisingSunInt_](https://x.com/RisingSunInt_)<br><sub>Driving</sub><br>Take over different vehicles during a police chase, with a news helicopter following every turn from above.<br>[Footage](https://video.twimg.com/amplify_video/2109647504862072832/vid/avc1/1920x1080/K5cj-lf1YIn6E6ZI.mp4) · [Post · 508 ♥](https://x.com/RisingSunInt_/status/2109647747607412834)
 
 </td>
 <td width="50%" valign="top">
@@ -727,12 +3377,48 @@ Footage and stills from games without a working public build.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102448437837090816/vid/avc1/1594x1080/G91X4KGDDEhMKyo_.mp4"><img src="media/doodle-shooter/preview.webp" width="400" alt="Doodle Shooter"></a><br>**Doodle Shooter** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Shooter · Browser</sub><br>A hand-drawn doodle-style shooter that ends in a boss fight.<br>[Footage](https://video.twimg.com/amplify_video/2102448437837090816/vid/avc1/1594x1080/G91X4KGDDEhMKyo_.mp4) · [Post · 396 ♥](https://x.com/cherry_mx_reds/status/2102449525944099320)
+<a href="https://video.twimg.com/amplify_video/2111986480507977728/vid/avc1/1784x1080/motK84O66WS-hdzn.mp4"><img src="media/roadster-hours/preview.webp" width="400" alt="Roadster Hours"></a><br>**Roadster Hours** by [@aniketjart](https://x.com/aniketjart)<br><sub>Stunts</sub><br>Launch a roadster off the coastal ramps and count the flips you can fit in before the wheels hit the ground.<br>[Footage](https://video.twimg.com/amplify_video/2111986480507977728/vid/avc1/1784x1080/motK84O66WS-hdzn.mp4) · [Post · 428 ♥](https://x.com/aniketjart/status/2111987727067652561)
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2102448437837090816/vid/avc1/1594x1080/G91X4KGDDEhMKyo_.mp4"><img src="media/doodle-shooter/preview.webp" width="400" alt="Doodle Shooter"></a><br>**Doodle Shooter** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Shooter · Browser</sub><br>A hand-drawn doodle-style shooter that ends in a boss fight.<br>[Footage](https://video.twimg.com/amplify_video/2102448437837090816/vid/avc1/1594x1080/G91X4KGDDEhMKyo_.mp4) · [Post · 396 ♥](https://x.com/cherry_mx_reds/status/2102449525944099320)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2108930839153164288/vid/avc1/1920x1080/XVBUVTbalYXoMpqr.mp4"><img src="media/aeloria/preview.webp" width="400" alt="Aeloria"></a><br>**Aeloria** by [@0xRhinoX](https://x.com/0xRhinoX)<br><sub>Flight</sub><br>Soar between floating mountains, race through rings and change course as a storm blows in.<br>[Footage](https://video.twimg.com/amplify_video/2108930839153164288/vid/avc1/1920x1080/XVBUVTbalYXoMpqr.mp4) · [Post · 395 ♥](https://x.com/0xRhinoX/status/2108931642542698801)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103085995549659136/vid/avc1/1916x986/oq9Ajd5aCaQTRIXT.mp4"><img src="media/voxel-wilderness/preview.webp" width="400" alt="Voxel Wilderness"></a><br>**Voxel Wilderness** by [@oviniciuslana](https://x.com/oviniciuslana)<br><sub>Sandbox</sub><br>Wade into a block-built lake and explore the wooded shore. The water, textures and sound all come from code.<br>[Footage](https://video.twimg.com/amplify_video/2103085995549659136/vid/avc1/1916x986/oq9Ajd5aCaQTRIXT.mp4) · [Post · 337 ♥](https://x.com/oviniciuslana/status/2103086714772463953)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2102672702205001728/vid/avc1/1920x1080/jFuBb2O5AgYhd8Cv.mp4"><img src="media/fortnite-replica/preview.webp" width="400" alt="Fortnite Replica"></a><br>**Fortnite Replica** by [@MiaAI_lab](https://x.com/MiaAI_lab)<br><sub>Battle royale · Browser 3D</sub><br>A Fortnite-style third-person battle royale with building and shooting.<br>[Footage](https://video.twimg.com/amplify_video/2102672702205001728/vid/avc1/1920x1080/jFuBb2O5AgYhd8Cv.mp4) · [Post · 307 ♥](https://x.com/MiaAI_lab/status/2102672873802363064)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102795730977193987/vid/avc1/720x1564/nR2fBCuOfcNybXYa.mp4"><img src="media/the-number-run/preview.webp" width="400" alt="The Number Run"></a><br>**The Number Run** by [@rsensui](https://x.com/rsensui)<br><sub>Runner</sub><br>Guide a crowd through numbered gates. Watch the size of your group change as the road narrows.<br>[Footage](https://video.twimg.com/amplify_video/2102795730977193987/vid/avc1/720x1564/nR2fBCuOfcNybXYa.mp4) · [Post · 266 ♥](https://x.com/rsensui/status/2102796039468253230)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2109510732161355776/vid/avc1/720x1562/uMySfJe48Ew7RzB4.mp4"><img src="media/the-business-district/preview.webp" width="400" alt="The Business District"></a><br>**The Business District** by [@alexcooldev](https://x.com/alexcooldev)<br><sub>Tycoon</sub><br>Start small on a street map and build a business empire. The creator shows how the neighborhood fills in as companies grow.<br>[Footage](https://video.twimg.com/amplify_video/2109510732161355776/vid/avc1/720x1562/uMySfJe48Ew7RzB4.mp4) · [Post · 266 ♥](https://x.com/alexcooldev/status/2109511085481197657)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2109106630130388992/vid/avc1/1574x720/fOWDB1V4_zAjk56P.mp4"><img src="media/dystopia-code-null/preview.webp" width="400" alt="Dystopia: Code Null"></a><br>**Dystopia: Code Null** by [@cryptomanavan](https://x.com/cryptomanavan)<br><sub>Open world</sub><br>Patrol a rain-soaked city by road and air. Send a drone into the gaps between the towers. Requires WebGPU.<br>[Footage](https://video.twimg.com/amplify_video/2109106630130388992/vid/avc1/1574x720/fOWDB1V4_zAjk56P.mp4) · [Post · 239 ♥](https://x.com/cryptomanavan/status/2109107708192284923)
 
 </td>
 </tr>
@@ -744,19 +3430,43 @@ Footage and stills from games without a working public build.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102441579005001728/vid/avc1/1582x1080/MgJc_Xk1AyAVayoS.mp4"><img src="media/cute-mario-kart/preview.webp" width="400" alt="Cute Mario Kart"></a><br>**Cute Mario Kart** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Kart racer · Browser 3D</sub><br>A cute kart racer in the style of Mario Kart.<br>[Footage](https://video.twimg.com/amplify_video/2102441579005001728/vid/avc1/1582x1080/MgJc_Xk1AyAVayoS.mp4) · [Post · 194 ♥](https://x.com/cherry_mx_reds/status/2102441942596366467)
+<a href="https://video.twimg.com/amplify_video/2103193751464157185/vid/avc1/1592x1080/srJz33_Utz5T9euk.mp4"><img src="media/canyon-boost/preview.webp" width="400" alt="Canyon Boost"></a><br>**Canyon Boost** by [@Aurelien_Gz](https://x.com/Aurelien_Gz)<br><sub>Racing</sub><br>Six pods, three laps and a tight loop through glowing orange tunnels. Hit the boost as the track straightens out.<br>[Footage](https://video.twimg.com/amplify_video/2103193751464157185/vid/avc1/1592x1080/srJz33_Utz5T9euk.mp4) · [Post · 211 ♥](https://x.com/Aurelien_Gz/status/2103195122422755563)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102444061429043200/vid/avc1/1594x1080/mqLXD0CyiTM1-is6.mp4"><img src="media/sonic-3d-opus/preview.webp" width="400" alt="Sonic 3D"></a><br>**Sonic 3D** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>3D platformer · Browser 3D</sub><br>A 3D Sonic platformer with high-speed running through loops.<br>[Footage](https://video.twimg.com/amplify_video/2102444061429043200/vid/avc1/1594x1080/mqLXD0CyiTM1-is6.mp4) · [Post · 193 ♥](https://x.com/cherry_mx_reds/status/2102444611776237697)
+<a href="https://video.twimg.com/amplify_video/2102441579005001728/vid/avc1/1582x1080/MgJc_Xk1AyAVayoS.mp4"><img src="media/cute-mario-kart/preview.webp" width="400" alt="Cute Mario Kart"></a><br>**Cute Mario Kart** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Kart racer · Browser 3D</sub><br>A cute kart racer in the style of Mario Kart.<br>[Footage](https://video.twimg.com/amplify_video/2102441579005001728/vid/avc1/1582x1080/MgJc_Xk1AyAVayoS.mp4) · [Post · 194 ♥](https://x.com/cherry_mx_reds/status/2102441942596366467)
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2102444061429043200/vid/avc1/1594x1080/mqLXD0CyiTM1-is6.mp4"><img src="media/sonic-3d-opus/preview.webp" width="400" alt="Sonic 3D"></a><br>**Sonic 3D** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>3D platformer · Browser 3D</sub><br>A 3D Sonic platformer with high-speed running through loops.<br>[Footage](https://video.twimg.com/amplify_video/2102444061429043200/vid/avc1/1594x1080/mqLXD0CyiTM1-is6.mp4) · [Post · 193 ♥](https://x.com/cherry_mx_reds/status/2102444611776237697)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104045254349557760/vid/avc1/1280x720/gtn3BLyEMyyndvg-.mp4"><img src="media/double-feature/preview.webp" width="400" alt="Double Feature"></a><br>**Double Feature** by [@SestinaTW](https://x.com/SestinaTW)<br><sub>Boss battle</sub><br>Dodge a cartoon giant’s attacks in a sepia world of thick outlines and flickering film grain.<br>[Footage](https://video.twimg.com/amplify_video/2104045254349557760/vid/avc1/1280x720/gtn3BLyEMyyndvg-.mp4) · [Post · 185 ♥](https://x.com/SestinaTW/status/2104045641706189192)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102545801369317376/vid/avc1/1686x1080/IGoCsgLVOJIc9U74.mp4"><img src="media/last-train-to-the-sea/preview.webp" width="400" alt="Last Train to the Sea"></a><br>**Last Train to the Sea** by [@aniketjart](https://x.com/aniketjart)<br><sub>Train simulator</sub><br>Drive a little train down a submerged railway, following the rails through schools of fish.<br>[Footage](https://video.twimg.com/amplify_video/2102545801369317376/vid/avc1/1686x1080/IGoCsgLVOJIc9U74.mp4) · [Post · 181 ♥](https://x.com/aniketjart/status/2102546641253478674)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2102439889090543618/vid/avc1/1296x720/CdZDJnyWy64dl6e8.mp4"><img src="media/the-alex-flight-simulator/preview.webp" width="400" alt="Flight Simulator"></a><br>**Flight Simulator** by [@The_Alex](https://x.com/The_Alex)<br><sub>Flight sim · Browser 3D</sub><br>A cockpit view of takeoff and flight along the coast, with ten aircraft to choose from.<br>[Footage](https://video.twimg.com/amplify_video/2102439889090543618/vid/avc1/1296x720/CdZDJnyWy64dl6e8.mp4) · [Post · 178 ♥](https://x.com/The_Alex/status/2102440680136310955)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2105345784371879936/vid/avc1/1546x720/6wkd0UoqYLloEal4.mp4"><img src="media/rainbow-rush/preview.webp" width="400" alt="Rainbow Rush"></a><br>**Rainbow Rush** by [@Rubzem](https://x.com/Rubzem)<br><sub>Racing</sub><br>Race through an asteroid field and skim Saturn’s rings on a glowing track for up to four players.<br>[Footage](https://video.twimg.com/amplify_video/2105345784371879936/vid/avc1/1546x720/6wkd0UoqYLloEal4.mp4) · [Post · 163 ♥](https://x.com/Rubzem/status/2105346334069063963)
 
 </td>
 </tr>
@@ -768,19 +3478,31 @@ Footage and stills from games without a working public build.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102529215698538497/vid/avc1/1492x1080/311SfQVSgiaUWpGj.mp4"><img src="media/geometry-wars-but-better/preview.webp" width="400" alt="Geometry Wars But Better"></a><br>**Geometry Wars But Better** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Twin-stick shooter · Claude artifact</sub><br>A neon twin-stick arena shooter in the style of Geometry Wars.<br>[Footage](https://video.twimg.com/amplify_video/2102529215698538497/vid/avc1/1492x1080/311SfQVSgiaUWpGj.mp4) · [Post · 141 ♥](https://x.com/cherry_mx_reds/status/2102529784131600745)
+<a href="https://video.twimg.com/amplify_video/2102830651376590848/vid/avc1/1920x1080/adsI_PxVaQzhXw_I.mp4"><img src="media/stickman-black-flash/preview.webp" width="400" alt="Stickman: Black Flash"></a><br>**Stickman: Black Flash** by [@notjazii](https://x.com/notjazii)<br><sub>Fighting</sub><br>Customize a stick figure and fight through waves of opponents. Long combos bring the whole paper backdrop to life.<br>[Footage](https://video.twimg.com/amplify_video/2102830651376590848/vid/avc1/1920x1080/adsI_PxVaQzhXw_I.mp4) · [Post · 156 ♥](https://x.com/notjazii/status/2102831012686573744)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102762277564825600/vid/avc1/1470x1080/jcKdHISmCMmT7lTf.mp4"><img src="media/jet-moto-opus/preview.webp" width="400" alt="Jet Moto"></a><br>**Jet Moto** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Racer · Claude artifact</sub><br>A Jet Moto-style hoverbike racer.<br>[Footage](https://video.twimg.com/amplify_video/2102762277564825600/vid/avc1/1470x1080/jcKdHISmCMmT7lTf.mp4) · [Post · 136 ♥](https://x.com/cherry_mx_reds/status/2102762471543144631)
+<a href="https://video.twimg.com/amplify_video/2102529215698538497/vid/avc1/1492x1080/311SfQVSgiaUWpGj.mp4"><img src="media/geometry-wars-but-better/preview.webp" width="400" alt="Geometry Wars But Better"></a><br>**Geometry Wars But Better** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Twin-stick shooter · Claude artifact</sub><br>A neon twin-stick arena shooter in the style of Geometry Wars.<br>[Footage](https://video.twimg.com/amplify_video/2102529215698538497/vid/avc1/1492x1080/311SfQVSgiaUWpGj.mp4) · [Post · 141 ♥](https://x.com/cherry_mx_reds/status/2102529784131600745)
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2102762277564825600/vid/avc1/1470x1080/jcKdHISmCMmT7lTf.mp4"><img src="media/jet-moto-opus/preview.webp" width="400" alt="Jet Moto"></a><br>**Jet Moto** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Racer · Claude artifact</sub><br>A Jet Moto-style hoverbike racer.<br>[Footage](https://video.twimg.com/amplify_video/2102762277564825600/vid/avc1/1470x1080/jcKdHISmCMmT7lTf.mp4) · [Post · 136 ♥](https://x.com/cherry_mx_reds/status/2102762471543144631)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2102440022297505796/vid/avc1/1904x1080/ABQCooOKDPIbJgUM.mp4"><img src="media/the-alex-mario-maker/preview.webp" width="400" alt="Mario Maker"></a><br>**Mario Maker** by [@The_Alex](https://x.com/The_Alex)<br><sub>Platformer / level editor · Browser</sub><br>A Mario Maker-style level editor and platformer.<br>[Footage](https://video.twimg.com/amplify_video/2102440022297505796/vid/avc1/1904x1080/ABQCooOKDPIbJgUM.mp4) · [Post · 132 ♥](https://x.com/The_Alex/status/2102440681914724748)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102804729915133952/vid/avc1/1920x1080/VM6tcvMe2PWAwI53.mp4"><img src="media/four-rapids/preview.webp" width="400" alt="Four Rapids"></a><br>**Four Rapids** by [@Tino_Xu_](https://x.com/Tino_Xu_)<br><sub>Rafting</sub><br>The river looks almost flat until it rounds a bend. Keep a little red raft on course through four stretches of white water.<br>[Footage](https://video.twimg.com/amplify_video/2102804729915133952/vid/avc1/1920x1080/VM6tcvMe2PWAwI53.mp4) · [Post · 127 ♥](https://x.com/Tino_Xu_/status/2102805556645990854)
 
 </td>
 </tr>
@@ -792,14 +3514,206 @@ Footage and stills from games without a working public build.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102791115027939328/vid/avc1/1280x720/ch8tZgjeh_Hl3MUO.mp4"><img src="media/ridge-racer-overnight/preview.webp" width="400" alt="Ridge Racer Overnight"></a><br>**Ridge Racer Overnight** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Arcade racer · Browser 3D</sub><br>A Ridge Racer-style arcade racer with 24 cars, tracks, music and a story mode.<br>[Footage](https://video.twimg.com/amplify_video/2102791115027939328/vid/avc1/1280x720/ch8tZgjeh_Hl3MUO.mp4) · [Post · 41 ♥](https://x.com/AndrewOnXYZ/status/2102791372440736155)
+<a href="https://video.twimg.com/amplify_video/2117041929737093120/vid/avc1/1920x1080/jUCfdW5_PT4vqWyq.mp4"><img src="media/harbourline/preview.webp" width="400" alt="HarbourLine"></a><br>**HarbourLine** by [@BenjaminDEKR](https://x.com/BenjaminDEKR)<br><sub>Management</sub><br>Start with a fishing wharf and a single crane. Lay roads and automate the docks as more ships come in.<br>[Footage](https://video.twimg.com/amplify_video/2117041929737093120/vid/avc1/1920x1080/jUCfdW5_PT4vqWyq.mp4) · [Post · 112 ♥](https://x.com/BenjaminDEKR/status/2117042700872802448)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2126828777225547776/vid/avc1/1920x1080/R788chWgF2lYPaZq.mp4"><img src="media/ten-thousand-bc/preview.webp" width="400" alt="Ten Thousand BC"></a><br>**Ten Thousand BC** by [@adocomplete](https://x.com/adocomplete)<br><sub>Strategy</sub><br>Guide a settlement from prehistory into the distant future, researching a path through more than five hundred technologies.<br>[Footage](https://video.twimg.com/amplify_video/2126828777225547776/vid/avc1/1920x1080/R788chWgF2lYPaZq.mp4) · [Post · 103 ♥](https://x.com/adocomplete/status/2126829660608819642)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103807715156123648/vid/avc1/1526x1202/AVuQPJuPUy_qLLb1.mp4"><img src="media/good-morning-moon/preview.webp" width="400" alt="Good Morning, Moon"></a><br>**Good Morning, Moon** by [@zacxbt](https://x.com/zacxbt)<br><sub>Arcade</sub><br>Send good mornings across a sleeping pixel town. The final greeting has to reach the Moon.<br>[Footage](https://video.twimg.com/amplify_video/2103807715156123648/vid/avc1/1526x1202/AVuQPJuPUy_qLLb1.mp4) · [Post · 85 ♥](https://x.com/zacxbt/status/2103808699466944604)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2110838351037444096/vid/avc1/1280x720/pIW4Gjj2udcdo6NA.mp4"><img src="media/matterhorn-at-dusk/preview.webp" width="400" alt="Matterhorn at Dusk"></a><br>**Matterhorn at Dusk** by [@techartist_](https://x.com/techartist_)<br><sub>Skiing</sub><br>Ski down the Matterhorn in first person, following neon markers over slopes shaped by real elevation data.<br>[Footage](https://video.twimg.com/amplify_video/2110838351037444096/vid/avc1/1280x720/pIW4Gjj2udcdo6NA.mp4) · [Post · 84 ♥](https://x.com/techartist_/status/2110906072022097996)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2111862710183010305/vid/avc1/1280x712/YZvC-jchD8qW3BNz.mp4"><img src="media/austin-rooftop-run/preview.webp" width="400" alt="Austin Rooftop Run"></a><br>**Austin Rooftop Run** by [@techartist_](https://x.com/techartist_)<br><sub>Flying</sub><br>Get a flying car to a downtown rooftop before time runs out. Six thousand bats stand between you and the far side of the lake.<br>[Footage](https://video.twimg.com/amplify_video/2111862710183010305/vid/avc1/1280x712/YZvC-jchD8qW3BNz.mp4) · [Post · 70 ♥](https://x.com/techartist_/status/2111863304050356644)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103564475345534976/vid/avc1/1652x1080/qBJErCkRAQJqsLzP.mp4"><img src="media/kerala-snake-boat-race/preview.webp" width="400" alt="Kerala Snake Boat Race"></a><br>**Kerala Snake Boat Race** by [@jessinvibe](https://x.com/jessinvibe)<br><sub>Racing</sub><br>Race a long boat through the Kuttanad canals and across Lake Vembanad in a monsoon.<br>[Footage](https://video.twimg.com/amplify_video/2103564475345534976/vid/avc1/1652x1080/qBJErCkRAQJqsLzP.mp4) · [Post · 68 ♥](https://x.com/jessinvibe/status/2103565292198838314)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124923441430065152/vid/avc1/1920x1080/OYujFhthGi74Sr-R.mp4"><img src="media/pengball/preview.webp" width="400" alt="Pengball"></a><br>**Pengball** by [@nowon_wtf](https://x.com/nowon_wtf)<br><sub>Team sports</sub><br>Two teams of four penguins throw snowballs across an ice rink. Whoever paints the most snow in their color wins.<br>[Footage](https://video.twimg.com/amplify_video/2124923441430065152/vid/avc1/1920x1080/OYujFhthGi74Sr-R.mp4) · [Post · 61 ♥](https://x.com/nowon_wtf/status/2124924059381272727)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102791115027939328/vid/avc1/1280x720/ch8tZgjeh_Hl3MUO.mp4"><img src="media/ridge-racer-overnight/preview.webp" width="400" alt="Ridge Racer Overnight"></a><br>**Ridge Racer Overnight** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Arcade racer · Browser 3D</sub><br>A Ridge Racer-style arcade racer with 24 cars, tracks, music and a story mode.<br>[Footage](https://video.twimg.com/amplify_video/2102791115027939328/vid/avc1/1280x720/ch8tZgjeh_Hl3MUO.mp4) · [Post · 41 ♥](https://x.com/AndrewOnXYZ/status/2102791372440736155)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2111401771801489409/vid/avc1/1920x1080/5S067LEMngUcakOb.mp4"><img src="media/canggu-by-numbers/preview.webp" width="400" alt="Canggu by Numbers"></a><br>**Canggu by Numbers** by [@sonnylazuardi](https://x.com/sonnylazuardi)<br><sub>Arcade</sub><br>Race along a beach in Bali. The license plates in your mirror are math problems, and the first rider to solve one wins the exchange.<br>[Footage](https://video.twimg.com/amplify_video/2111401771801489409/vid/avc1/1920x1080/5S067LEMngUcakOb.mp4) · [Post · 36 ♥](https://x.com/sonnylazuardi/status/2111403337841271042)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127158795612651520/vid/avc1/1920x1080/JiGvbWgNAdkw7NvO.mp4"><img src="media/nacre/preview.webp" width="400" alt="Nacre"></a><br>**Nacre** by [@Ainthropos](https://x.com/Ainthropos)<br><sub>Adventure</sub><br>Explore the first chapter of a dark adventure that fits into a single 700-kilobyte file.<br>[Footage](https://video.twimg.com/amplify_video/2127158795612651520/vid/avc1/1920x1080/JiGvbWgNAdkw7NvO.mp4) · [Post · 31 ♥](https://x.com/Ainthropos/status/2127159028333854824)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103590472900120576/vid/avc1/1280x720/lPqdDerKWOmRXWM4.mp4"><img src="media/starship-pursuit/preview.webp" width="400" alt="Starship Pursuit"></a><br>**Starship Pursuit** by [@0xChuckstock](https://x.com/0xChuckstock)<br><sub>Space flight</sub><br>Follow the bright trails of passing ships and weave through a star field in this Three.js flight game.<br>[Footage](https://video.twimg.com/amplify_video/2103590472900120576/vid/avc1/1280x720/lPqdDerKWOmRXWM4.mp4) · [Post · 18 ♥](https://x.com/0xChuckstock/status/2103804606794879327)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2108854237933486080/vid/avc1/1920x1080/unGyNeMcUuWrXjL6.mp4"><img src="media/chip-thief/preview.webp" width="400" alt="Chip Thief"></a><br>**Chip Thief** by [@comster](https://x.com/comster)<br><sub>Stealth</sub><br>A seagull with a full beak flies lower and slower. Risk one more chip, or carry the haul back to your lamppost?<br>[Footage](https://video.twimg.com/amplify_video/2108854237933486080/vid/avc1/1920x1080/unGyNeMcUuWrXjL6.mp4) · [Post · 18 ♥](https://x.com/comster/status/2108944897407377578)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2118309372153786369/vid/avc1/1920x1080/T_G5742WgCZsWjsd.mp4"><img src="media/mallow-catch/preview.webp" width="400" alt="Mallow Catch"></a><br>**Mallow Catch** by [@RenaRoze_doll](https://x.com/RenaRoze_doll)<br><sub>Arcade</sub><br>Guide a claw into a heap of fluffy toys. The hard part is keeping hold of the prize until it reaches the chute.<br>[Footage](https://video.twimg.com/amplify_video/2118309372153786369/vid/avc1/1920x1080/T_G5742WgCZsWjsd.mp4) · [Post · 13 ♥](https://x.com/RenaRoze_doll/status/2118310499213312478)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2109453787006111745/vid/avc1/1080x1920/j_4yOGePOoHxPgej.mp4"><img src="media/weak-days/preview.webp" width="400" alt="Weak Days"></a><br>**Weak Days** by [@comster](https://x.com/comster)<br><sub>Boss rush</sub><br>Monday is an alarm clock. Tuesday is an inbox that splits in two when you hit it. Sunday remembers the fights you skipped.<br>[Footage](https://video.twimg.com/amplify_video/2109453787006111745/vid/avc1/1080x1920/j_4yOGePOoHxPgej.mp4) · [Post · 12 ♥](https://x.com/comster/status/2109640479897702779)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2111607594968289280/vid/avc1/1280x720/6UNZAC6WiHA-KOki.mp4"><img src="media/pool-rooms-upside-down-dream/preview.webp" width="400" alt="Pool Rooms: Upside-Down Dream"></a><br>**Pool Rooms: Upside-Down Dream** by [@SharkDemonYa](https://x.com/SharkDemonYa)<br><sub>Exploration</sub><br>Wake up beside a pink swimming pool with a diary on the nightstand. There’s still something to do before you can leave this dream.<br>[Footage](https://video.twimg.com/amplify_video/2111607594968289280/vid/avc1/1280x720/6UNZAC6WiHA-KOki.mp4) · [Post · 12 ♥](https://x.com/SharkDemonYa/status/2111607702480973963)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104393088839892993/vid/avc1/1272x868/2BqGJhie75Cn2eET.mp4"><img src="media/asteroid-duel/preview.webp" width="400" alt="Asteroid Duel"></a><br>**Asteroid Duel** by [@lucataco](https://x.com/lucataco)<br><sub>Arcade</sub><br>Dodge tumbling rocks as two little ships duel in the dark between them.<br>[Footage](https://video.twimg.com/amplify_video/2104393088839892993/vid/avc1/1272x868/2BqGJhie75Cn2eET.mp4) · [Post · 11 ♥](https://x.com/lucataco/status/2104393224508882954)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104809082075086848/vid/avc1/1510x720/wJym9R9CmB2LqRnS.mp4"><img src="media/the-kite/preview.webp" width="400" alt="The Kite"></a><br>**The Kite** by [@madebyayush](https://x.com/madebyayush)<br><sub>Chase</sub><br>A child’s kite has blown away. Follow it across the rooftops before it slips out of sight.<br>[Footage](https://video.twimg.com/amplify_video/2104809082075086848/vid/avc1/1510x720/wJym9R9CmB2LqRnS.mp4) · [Post · 10 ♥](https://x.com/madebyayush/status/2104809870109311056)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2110125365943218176/vid/avc1/1280x720/_Q-vuK-9UH7UHvMC.mp4"><img src="media/canyon-flags/preview.webp" width="400" alt="Canyon Flags"></a><br>**Canyon Flags** by [@MrV_777](https://x.com/MrV_777)<br><sub>VR action</sub><br>Four friends share a canyon in a headset. Race for the other team’s flag or work together to hold off a wave of opponents.<br>[Footage](https://video.twimg.com/amplify_video/2110125365943218176/vid/avc1/1280x720/_Q-vuK-9UH7UHvMC.mp4) · [Post · 9 ♥](https://x.com/MrV_777/status/2110126040764883184)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2117090355955007488/vid/avc1/1920x1080/LO6c3xKrPbq7k1p5.mp4"><img src="media/asmr-ninja/preview.webp" width="400" alt="ASMR Ninja"></a><br>**ASMR Ninja** by [@opdgame](https://x.com/opdgame)<br><sub>Arcade</sub><br>A lime, a carton, a whole fruit bowl: everything is made of glass. Each slice sends little colored shards across the screen.<br>[Footage](https://video.twimg.com/amplify_video/2117090355955007488/vid/avc1/1920x1080/LO6c3xKrPbq7k1p5.mp4) · [Post · 9 ♥](https://x.com/opdgame/status/2117092484086149519)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2109687531923001344/vid/avc1/1920x1080/EmxBH_lmHmlliUOu.mp4"><img src="media/freeway-near-miss/preview.webp" width="400" alt="Freeway Near Miss"></a><br>**Freeway Near Miss** by [@Designer_Nuel](https://x.com/Designer_Nuel)<br><sub>Racing</sub><br>A clean pass is worth less than a close call. Weave through traffic at up to 260 km/h and collect cash for near misses.<br>[Footage](https://video.twimg.com/amplify_video/2109687531923001344/vid/avc1/1920x1080/EmxBH_lmHmlliUOu.mp4) · [Post · 7 ♥](https://x.com/Designer_Nuel/status/2109688361837576544)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104426417404653568/vid/avc1/1920x1080/JAJKr9Vfgy3uI-KZ.mp4"><img src="media/river-rush/preview.webp" width="400" alt="River Rush"></a><br>**River Rush** by [@phildani7](https://x.com/phildani7)<br><sub>Racing</sub><br>Push a little boat down a forest river and pick a path between the rocky banks.<br>[Footage](https://video.twimg.com/amplify_video/2104426417404653568/vid/avc1/1920x1080/JAJKr9Vfgy3uI-KZ.mp4) · [Post · 6 ♥](https://x.com/phildani7/status/2104426781923237926)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2105157107356258304/vid/avc1/720x1560/0Y3LVaO4zaKYaX_f.mp4"><img src="media/breakwater/preview.webp" width="400" alt="Breakwater"></a><br>**Breakwater** by [@_nilni](https://x.com/_nilni)<br><sub>Strategy</sub><br>Team up for a three-on-three battle down a single lane, designed for a phone held upright.<br>[Footage](https://video.twimg.com/amplify_video/2105157107356258304/vid/avc1/720x1560/0Y3LVaO4zaKYaX_f.mp4) · [Post · 5 ♥](https://x.com/_nilni/status/2105157614355268011)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104406190365249536/vid/avc1/1080x1920/ngmklZxKWpGXbTyu.mp4"><img src="media/clunk-games/preview.webp" width="400" alt="Clunk Games"></a><br>**Clunk Games** by [@clunk_games](https://x.com/clunk_games)<br><sub>Physics puzzles</sub><br>Stack blocks into a tall tower, knock them apart or puzzle out where each piece will fit.<br>[Footage](https://video.twimg.com/amplify_video/2104406190365249536/vid/avc1/1080x1920/ngmklZxKWpGXbTyu.mp4) · [Post · 5 ♥](https://x.com/clunk_games/status/2104406342643634376)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2111168231742337024/vid/avc1/1916x1080/pMlLhmp0GCNdWEVy.mp4"><img src="media/still-life/preview.webp" width="400" alt="Still Life"></a><br>**Still Life** by [@MeticulAi](https://x.com/MeticulAi)<br><sub>Action</sub><br>When you stop, time stops with you. Study the frozen room, then move just far enough to change what happens next.<br>[Footage](https://video.twimg.com/amplify_video/2111168231742337024/vid/avc1/1916x1080/pMlLhmp0GCNdWEVy.mp4) · [Post · 5 ♥](https://x.com/MeticulAi/status/2111168517546573904)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104721365320523776/vid/avc1/1920x1080/5gnPmfSDK39m8N0N.mp4"><img src="media/volley-rally/preview.webp" width="400" alt="Volley Rally"></a><br>**Volley Rally** by [@madbykai](https://x.com/madbykai)<br><sub>Sports</sub><br>Start with two a side on the beach or join a full six-player team in a packed arena. Bots fill the open spots.<br>[Footage](https://video.twimg.com/amplify_video/2104721365320523776/vid/avc1/1920x1080/5gnPmfSDK39m8N0N.mp4) · [Post · 4 ♥](https://x.com/madbykai/status/2104721555641270436)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2110514283591225344/vid/avc1/1920x1080/i5fFGaCpbOoz2az0.mp4"><img src="media/gravity-circuit/preview.webp" width="400" alt="Gravity Circuit"></a><br>**Gravity Circuit** by [@emad_alghamdi](https://x.com/emad_alghamdi)<br><sub>Racing</sub><br>Follow a narrow elevated track through twisting loops high above a city at dusk.<br>[Footage](https://video.twimg.com/amplify_video/2110514283591225344/vid/avc1/1920x1080/i5fFGaCpbOoz2az0.mp4) · [Post · 3 ♥](https://x.com/emad_alghamdi/status/2110514467029279139)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103761863293157376/vid/avc1/1280x720/DEoPW86Gd8pDPOW1.mp4"><img src="media/a-hand-of-pixels/preview.webp" width="400" alt="A Hand of Pixels"></a><br>**A Hand of Pixels** by [@aisongman](https://x.com/aisongman)<br><sub>Cards</sub><br>Choose from a hand of little pixel cards and send a team into the two rows of the arena.<br>[Footage](https://video.twimg.com/amplify_video/2103761863293157376/vid/avc1/1280x720/DEoPW86Gd8pDPOW1.mp4) · [Post · 3 ♥](https://x.com/aisongman/status/2103763192971461057)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2105044521876680704/vid/avc1/1920x1080/58FEaJGMVRXoKsKx.mp4"><img src="media/carbon-body/preview.webp" width="400" alt="Carbon Body"></a><br>**Carbon Body** by [@yelnur_k](https://x.com/yelnur_k)<br><sub>Mystery</sub><br>Five assistants have fired their boss. Search a fictional computer desktop for clues to what happened.<br>[Footage](https://video.twimg.com/amplify_video/2105044521876680704/vid/avc1/1920x1080/58FEaJGMVRXoKsKx.mp4) · [Post · 2 ♥](https://x.com/yelnur_k/status/2105046481136717901)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2117033516550459392/vid/avc1/1526x720/LstzyDqfsPy3axa6.mp4"><img src="media/pocket-99/preview.webp" width="400" alt="Pocket 99"></a><br>**Pocket 99** by [@CiprianiRanieri](https://x.com/CiprianiRanieri)<br><sub>Survival</sub><br>Switch between a fox, an eagle, a fish and a bear to survive inside a tiny handheld console.<br>[Footage](https://video.twimg.com/amplify_video/2117033516550459392/vid/avc1/1526x720/LstzyDqfsPy3axa6.mp4) · [Post · 2 ♥](https://x.com/CiprianiRanieri/status/2117033588466012346)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104710808924049410/vid/avc1/1280x720/4G0k58qbnOF_TJxp.mp4"><img src="media/rc30-rush/preview.webp" width="400" alt="RC30 Rush"></a><br>**RC30 Rush** by [@worldofray](https://x.com/worldofray)<br><sub>Racing</sub><br>Lean a racing bike through a highway bend and squeeze past traffic as the road narrows.<br>[Footage](https://video.twimg.com/amplify_video/2104710808924049410/vid/avc1/1280x720/4G0k58qbnOF_TJxp.mp4) · [Post · 1 ♥](https://x.com/worldofray/status/2104711402867105935)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2105173948791177216/vid/avc1/1920x1080/VHMMi8wStdCqWhHU.mp4"><img src="media/yoru-no-gakko/preview.webp" width="400" alt="Yoru no Gakko"></a><br>**Yoru no Gakko** by [@aisongman](https://x.com/aisongman)<br><sub>Horror</sub><br>Search the corridors of a Japanese school after dark. The trailer offers a glimpse of what’s still inside.<br>[Footage](https://video.twimg.com/amplify_video/2105173948791177216/vid/avc1/1920x1080/VHMMi8wStdCqWhHU.mp4) · [Post · 1 ♥](https://x.com/aisongman/status/2105174453818654723)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104338422353805312/vid/avc1/1920x1080/VhpTxVYu8E6CpEWY.mp4"><img src="media/operation-sunset/preview.webp" width="400" alt="Operation Sunset"></a><br>**Operation Sunset** by [@danielsapps](https://x.com/danielsapps)<br><sub>Action</sub><br>Keep moving through sunlit alleys as explosions throw long shadows across the walls.<br>[Footage](https://video.twimg.com/amplify_video/2104338422353805312/vid/avc1/1920x1080/VhpTxVYu8E6CpEWY.mp4) · [Post · 1 ♥](https://x.com/danielsapps/status/2104339627394085184)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="media/dragon-sail/cover.jpg"><img src="media/dragon-sail/preview.webp" width="400" alt="Dragon Sail"></a><br>**Dragon Sail** by siwo55<br><sub>Dragon flight racer · Three.js, single HTML file</sub><br>A storm chases a dragon through eleven gates on the way to the Sky Temple.<br>[View still](media/dragon-sail/cover.jpg)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2111253240977276929/vid/avc1/1280x720/O9JtP2hKSxXBMisv.mp4"><img src="media/hippo-heist/preview.webp" width="400" alt="Hippo Heist"></a><br>**Hippo Heist** by [@loneherd](https://x.com/loneherd)<br><sub>Stealth</sub><br>Slip through the grass beside a river without attracting a hippo’s attention. A shortcut through the water is a dangerous bet.<br>[Footage](https://video.twimg.com/amplify_video/2111253240977276929/vid/avc1/1280x720/O9JtP2hKSxXBMisv.mp4) · [Post](https://x.com/loneherd/status/2111253569802506746)
 
 </td>
 <td width="50%" valign="top">
@@ -810,7 +3724,497 @@ Footage and stills from games without a working public build.
 </tr>
 </table>
 
-### GPT-6 Astra (8)
+### GPT-6.3 Astra (68)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4"><img src="media/aftershock/preview.webp" width="400" alt="Aftershock"></a><br>**Aftershock** by [@mattshumer_](https://x.com/mattshumer_)<br><sub>Destruction</sub><br>Send cars and pieces of the street flying through the air as the buildings around you break apart.<br>[Footage](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4) · [Post · 16k ♥](https://x.com/mattshumer_/status/2131474253505573013)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4"><img src="media/sunwind-aurelia/preview.webp" width="400" alt="Sunwind: Aurelia"></a><br>**Sunwind: Aurelia** by [@TokenGremlin](https://x.com/TokenGremlin)<br><sub>Cycling</sub><br>Take a bicycle out into an open countryside of sunflower fields, lakes and winding tracks.<br>[Footage](https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4) · [Post · 9.3k ♥](https://x.com/TokenGremlin/status/2131553197080576035)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4"><img src="media/neon-gates/preview.webp" width="400" alt="Neon Gates"></a><br>**Neon Gates** by [@Avenoxai](https://x.com/Avenoxai)<br><sub>Flight</sub><br>Bank through glowing gates in a metallic canyon drawn entirely in Three.js.<br>[Footage](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4) · [Post · 2.4k ♥](https://x.com/Avenoxai/status/2131502600424149452)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4"><img src="media/farmstead/preview.webp" width="400" alt="Farmstead"></a><br>**Farmstead** by [@cagyjan1](https://x.com/cagyjan1)<br><sub>Farming</sub><br>Leave a little wooden cottage to tend the crops on a farm built from geometry generated in Blender.<br>[Footage](https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4) · [Post · 1.6k ♥](https://x.com/cagyjan1/status/2131612331314688254)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/1920x1080/tf4lQWd-QjsmPe36.mp4"><img src="media/subway-after-dark/preview.webp" width="400" alt="Subway After Dark"></a><br>**Subway After Dark** by [@bijanbowen](https://x.com/bijanbowen)<br><sub>Action</sub><br>Explore an underground station built from a single reference picture, with the trains just beyond the platform.<br>[Footage](https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/1920x1080/tf4lQWd-QjsmPe36.mp4) · [Post · 1.1k ♥](https://x.com/bijanbowen/status/2131609575136890897)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131887985255706624/vid/avc1/1080x1350/EE7mBxFI2ttlVOf7.mp4"><img src="media/tree-toppers/preview.webp" width="400" alt="Tree Toppers"></a><br>**Tree Toppers** by [@JoshDaws](https://x.com/JoshDaws)<br><sub>Platformer</sub><br>A toy soldier climbs a Christmas tree one ornament at a time. Bounce from a drum to a cable car on the way up.<br>[Footage](https://video.twimg.com/amplify_video/2131887985255706624/vid/avc1/1080x1350/EE7mBxFI2ttlVOf7.mp4) · [Post · 942 ♥](https://x.com/JoshDaws/status/2131888120065069135)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4"><img src="media/coastal-highway/preview.webp" width="400" alt="Coastal Highway"></a><br>**Coastal Highway** by [@SadAlbert10](https://x.com/SadAlbert10)<br><sub>Racing</sub><br>Follow a winding road in a sports car, with the sun hanging low over the guardrail.<br>[Footage](https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4) · [Post · 906 ♥](https://x.com/SadAlbert10/status/2131618042371354793)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4"><img src="media/sunflower-drive/preview.webp" width="400" alt="Sunflower Drive"></a><br>**Sunflower Drive** by [@looper_in_time](https://x.com/looper_in_time)<br><sub>Driving</sub><br>Take a red car along a narrow road through a landscape of thick, swirling brushstrokes.<br>[Footage](https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4) · [Post · 824 ♥](https://x.com/looper_in_time/status/2131687745214914763)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4"><img src="media/shibuya-after-rain/preview.webp" width="400" alt="Shibuya After Rain"></a><br>**Shibuya After Rain** by [@SuguruKun_ai](https://x.com/SuguruKun_ai)<br><sub>Driving</sub><br>Take a car from Shibuya Crossing up Dogenzaka. A pursuit winds through a rain-slick district populated by hundreds of vehicles.<br>[Footage](https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4) · [Post · 785 ♥](https://x.com/SuguruKun_ai/status/2131953259095204072)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/1920x1080/vP4FDEq--SZokysU.mp4"><img src="media/wasteland-convoy/preview.webp" width="400" alt="Wasteland Convoy"></a><br>**Wasteland Convoy** by [@kodavid](https://x.com/kodavid)<br><sub>Driving</sub><br>Follow a convoy across a dusty plain, steering by the black columns of smoke on the horizon.<br>[Footage](https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/1920x1080/vP4FDEq--SZokysU.mp4) · [Post · 691 ♥](https://x.com/kodavid/status/2131500124484653397)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/1920x1080/VUbP42iAN1z2c4gD.mp4"><img src="media/mount-royal-run/preview.webp" width="400" alt="Mount Royal Run"></a><br>**Mount Royal Run** by [@KrisLachance](https://x.com/KrisLachance)<br><sub>Snowboarding</sub><br>Drop in at the cross on Mount Royal, hop the lookout railing and ride down Peel Street into the middle of Montreal.<br>[Footage](https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/1920x1080/VUbP42iAN1z2c4gD.mp4) · [Post · 673 ♥](https://x.com/KrisLachance/status/2131879754135408709)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/1346x720/2cG6BYo9nt7YQNqM.mp4"><img src="media/the-occupied-village/preview.webp" width="400" alt="The Occupied Village"></a><br>**The Occupied Village** by [@MrTacticalX](https://x.com/MrTacticalX)<br><sub>Action</sub><br>A first-person trip through the streets of a village caught in the Second World War.<br>[Footage](https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/1346x720/2cG6BYo9nt7YQNqM.mp4) · [Post · 530 ♥](https://x.com/MrTacticalX/status/2131566945082163321)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4"><img src="media/corvin-56/preview.webp" width="400" alt="Corvin ’56"></a><br>**Corvin ’56** by [@bella_artur](https://x.com/bella_artur)<br><sub>Historical action</sub><br>Walk into the streets of Budapest during the Hungarian Revolution of 1956.<br>[Footage](https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4) · [Post · 465 ♥](https://x.com/bella_artur/status/2131719671632306414)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131711701128982528/vid/avc1/1920x1080/R1FyOJhMFu0Rvb2b.mp4"><img src="media/the-violet-vault/preview.webp" width="400" alt="The Violet Vault"></a><br>**The Violet Vault** by [@Qusai_Allaham](https://x.com/Qusai_Allaham)<br><sub>Dungeon crawler</sub><br>A tiny explorer picks a path through a crumbling maze. Spiders, broken pillars and purple light spill across the floor.<br>[Footage](https://video.twimg.com/amplify_video/2131711701128982528/vid/avc1/1920x1080/R1FyOJhMFu0Rvb2b.mp4) · [Post · 419 ♥](https://x.com/Qusai_Allaham/status/2131713794342621625)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/1392x720/CkQRz10foNpM22nv.mp4"><img src="media/xenoguard/preview.webp" width="400" alt="Xenoguard"></a><br>**Xenoguard** by [@alexcooldev](https://x.com/alexcooldev)<br><sub>Tower defense</sub><br>Two portals feed a figure-eight road. Place towers where their ranges overlap to keep ten waves away from the crystal.<br>[Footage](https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/1392x720/CkQRz10foNpM22nv.mp4) · [Post · 374 ♥](https://x.com/alexcooldev/status/2131840938893087001)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4"><img src="media/ion-ruins/preview.webp" width="400" alt="Ion Ruins"></a><br>**Ion Ruins** by [@DeryaTR_](https://x.com/DeryaTR_)<br><sub>Platformer</sub><br>Jump between moss-covered ledges above deep water in a side-scrolling alien landscape.<br>[Footage](https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4) · [Post · 337 ♥](https://x.com/DeryaTR_/status/2131516075418567002)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4"><img src="media/the-red-knight/preview.webp" width="400" alt="The Red Knight"></a><br>**The Red Knight** by [@intheworldofai](https://x.com/intheworldofai)<br><sub>Action RPG</sub><br>A knight in a red cloak crosses an autumn wood. Surviving the first phase of a boss fight only gets you halfway there.<br>[Footage](https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4) · [Post · 275 ♥](https://x.com/intheworldofai/status/2131610999903920218)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4"><img src="media/pocket-atlas/preview.webp" width="400" alt="Pocket Atlas"></a><br>**Pocket Atlas** by [@yorkeccak](https://x.com/yorkeccak)<br><sub>Pool</sub><br>Sink six balls on tables shaped like places. A bank shot that works in Texas is a different proposition in Vietnam.<br>[Footage](https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4) · [Post · 258 ♥](https://x.com/yorkeccak/status/2131731409853370508)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131500908701732864/vid/avc1/1664x1080/TxVaXZOKxM1trkqB.mp4"><img src="media/stormbreak-cove/preview.webp" width="400" alt="Stormbreak Cove"></a><br>**Stormbreak Cove** by [@johnfurr538500](https://x.com/johnfurr538500)<br><sub>Golf</sub><br>The first hole is a par three across a rocky inlet. A gust off the water can push a tee shot well off course.<br>[Footage](https://video.twimg.com/amplify_video/2131500908701732864/vid/avc1/1664x1080/TxVaXZOKxM1trkqB.mp4) · [Post · 220 ♥](https://x.com/johnfurr538500/status/2131501203842371800)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/1346x720/Rpdv9n688MyXvNWM.mp4"><img src="media/startup-kid-maple-lane/preview.webp" width="400" alt="Startup Kid: Maple Lane"></a><br>**Startup Kid: Maple Lane** by [@itsdavemartin](https://x.com/itsdavemartin)<br><sub>Management</sub><br>Try running a business in a neighborhood of market stalls, small shops and passing customers.<br>[Footage](https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/1346x720/Rpdv9n688MyXvNWM.mp4) · [Post · 188 ♥](https://x.com/itsdavemartin/status/2131731302869336080)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131719825776951296/vid/avc1/1274x716/9olcz4xHTkf7cfbn.mp4"><img src="media/le-epic-social-democracy-congress/preview.webp" width="400" alt="Le Epic Social Democracy Congress"></a><br>**Le Epic Social Democracy Congress** by [@misebo2001](https://x.com/misebo2001)<br><sub>Adventure</sub><br>Play as Ferdinand Lassalle and recruit new comrades among the delegates at a colorful political congress.<br>[Footage](https://video.twimg.com/amplify_video/2131719825776951296/vid/avc1/1274x716/9olcz4xHTkf7cfbn.mp4) · [Post · 184 ♥](https://x.com/misebo2001/status/2131720258503471555)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131693639139004416/vid/avc1/1280x720/7yhQga0DSLSEiNEY.mp4"><img src="media/warszawa-2047/preview.webp" width="400" alt="Warszawa 2047"></a><br>**Warszawa 2047** by [@Paul__Crow](https://x.com/Paul__Crow)<br><sub>Survival</sub><br>An alien invasion hits Warsaw. Rescue people on Marszałkowska Street as the city falls apart around you.<br>[Footage](https://video.twimg.com/amplify_video/2131693639139004416/vid/avc1/1280x720/7yhQga0DSLSEiNEY.mp4) · [Post · 162 ♥](https://x.com/Paul__Crow/status/2131694913859268853)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/1920x1080/Gu4rjqG5CYN9ZQc2.mp4"><img src="media/ink-blade/preview.webp" width="400" alt="Ink Blade"></a><br>**Ink Blade** by [@dynamicwangs](https://x.com/dynamicwangs)<br><sub>Roguelike</sub><br>Move through a bamboo grove painted in gray ink. Each swing leaves a different streak as leaves tumble across the path.<br>[Footage](https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/1920x1080/Gu4rjqG5CYN9ZQc2.mp4) · [Post · 162 ♥](https://x.com/dynamicwangs/status/2131907466749448477)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4"><img src="media/neon-heights-dead-air/preview.webp" width="400" alt="Neon Heights: Dead Air"></a><br>**Neon Heights: Dead Air** by [@DeryaTR_](https://x.com/DeryaTR_)<br><sub>Platformer</sub><br>A luminous fish glides through the skyline while a tiny runner jumps between rooftops and chains together relays.<br>[Footage](https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4) · [Post · 153 ♥](https://x.com/DeryaTR_/status/2131489960997916872)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131849892561883136/vid/avc1/1920x1080/CGfjoXOXrNymWPOF.mp4"><img src="media/shiftforge/preview.webp" width="400" alt="Shiftforge"></a><br>**Shiftforge** by [@AravSrinivas](https://x.com/AravSrinivas)<br><sub>Action</sub><br>Switch between a vehicle and a walking robot. Clear each planet to unlock the next of six worlds.<br>[Footage](https://video.twimg.com/amplify_video/2131849892561883136/vid/avc1/1920x1080/CGfjoXOXrNymWPOF.mp4) · [Post · 140 ♥](https://x.com/AravSrinivas/status/2131850007171244512)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131783850023952385/vid/avc1/720x1558/QAW4LrzvqDJjOcke.mp4"><img src="media/rift-circuit/preview.webp" width="400" alt="Rift Circuit"></a><br>**Rift Circuit** by [@MelihKarakelle](https://x.com/MelihKarakelle)<br><sub>Racing</sub><br>Thread a little pink pod through Scorch Pass. Colored rivals are real players, white ones are bots.<br>[Footage](https://video.twimg.com/amplify_video/2131783850023952385/vid/avc1/720x1558/QAW4LrzvqDJjOcke.mp4) · [Post · 140 ♥](https://x.com/MelihKarakelle/status/2131783967187890384)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/1468x720/pVxAKx835lxSE5B2.mp4"><img src="media/skyrift/preview.webp" width="400" alt="Skyrift"></a><br>**Skyrift** by [@lucian__03](https://x.com/lucian__03)<br><sub>Flight</sub><br>Pilot a small craft between the rock walls and glowing arches of a flooded canyon.<br>[Footage](https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/1468x720/pVxAKx835lxSE5B2.mp4) · [Post · 110 ♥](https://x.com/lucian__03/status/2131674140650426604)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131863265709899776/vid/avc1/1280x720/rCzmra4X2STh8ALf.mp4"><img src="media/dockyard-duel/preview.webp" width="400" alt="Dockyard Duel"></a><br>**Dockyard Duel** by [@random_9a3f2](https://x.com/random_9a3f2)<br><sub>Arena</sub><br>Two rivals dash between containers beneath a giant ring in the sky. The first player to five points takes the match.<br>[Footage](https://video.twimg.com/amplify_video/2131863265709899776/vid/avc1/1280x720/rCzmra4X2STh8ALf.mp4) · [Post · 99 ♥](https://x.com/random_9a3f2/status/2131863485554237772)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4"><img src="media/gilt-tide/preview.webp" width="400" alt="Gilt Tide"></a><br>**Gilt Tide** by [@shub0414](https://x.com/shub0414)<br><sub>Driving</sub><br>The first job is to lose a patrol on the beachfront. The city has 35 different models built with Python in Blender.<br>[Footage](https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4) · [Post · 92 ♥](https://x.com/shub0414/status/2131727201284571562)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4"><img src="media/ridge-07/preview.webp" width="400" alt="Ridge 07"></a><br>**Ridge 07** by [@fekdaoui](https://x.com/fekdaoui)<br><sub>Rally</sub><br>Race six pickups through a dusty pass. Squeeze between a rival and a row of power poles to take the lead.<br>[Footage](https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4) · [Post · 83 ♥](https://x.com/fekdaoui/status/2131727164479361045)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131821187252830208/vid/avc1/1280x720/vkQY03su_nVP89Ph.mp4"><img src="media/twisted-together-2/preview.webp" width="400" alt="Twisted Together 2"></a><br>**Twisted Together 2** by [@GameDevMicah](https://x.com/GameDevMicah)<br><sub>Co-op</sub><br>Steer two tornadoes through a town. The list of dares includes making three waterspouts and tossing seven sheep into the air.<br>[Footage](https://video.twimg.com/amplify_video/2131821187252830208/vid/avc1/1280x720/vkQY03su_nVP89Ph.mp4) · [Post · 69 ♥](https://x.com/GameDevMicah/status/2131821298028552269)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131833221826666496/vid/avc1/1920x1080/R_koVkJKoIyBcvj5.mp4"><img src="media/shiba-express/preview.webp" width="400" alt="Shiba Express"></a><br>**Shiba Express** by [@Smallzero](https://x.com/Smallzero)<br><sub>Racing</sub><br>Tune a coupe, then drive it through a city in changing weather. Keep an eye on how much damage the car takes.<br>[Footage](https://video.twimg.com/amplify_video/2131833221826666496/vid/avc1/1920x1080/R_koVkJKoIyBcvj5.mp4) · [Post · 68 ♥](https://x.com/Smallzero/status/2131834082359468240)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1146x720/tonYllggO-AjG59K.mp4"><img src="media/emergence/preview.webp" width="400" alt="Emergence"></a><br>**Emergence** by [@aiiii498](https://x.com/aiiii498)<br><sub>Adventure</sub><br>Gather fireflies beneath a golden tree to awaken five stone monuments. The lights reflect in the flooded temple floor.<br>[Footage](https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1146x720/tonYllggO-AjG59K.mp4) · [Post · 57 ♥](https://x.com/aiiii498/status/2131676905854353818)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/1280x720/-AL1IwxmrhAehYs2.mp4"><img src="media/the-arcades-night-sprint/preview.webp" width="400" alt="The Arcades: Night Sprint"></a><br>**The Arcades: Night Sprint** by [@vib3coded](https://x.com/vib3coded)<br><sub>Racing</sub><br>Slip into the draft of seven rivals on a rain-soaked street circuit. Pink and blue signs flash by as the pack spreads out.<br>[Footage](https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/1280x720/-AL1IwxmrhAehYs2.mp4) · [Post · 50 ♥](https://x.com/vib3coded/status/2131933685738016863)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131753846968053760/vid/avc1/1280x720/7NJWN-GEUM0X4ZfY.mp4"><img src="media/shibuya-after-the-fall/preview.webp" width="400" alt="Shibuya: After the Fall"></a><br>**Shibuya: After the Fall** by [@medal_kuro](https://x.com/medal_kuro)<br><sub>Survival</sub><br>Find your way through a ruined Shibuya. A street map of the station district gives way to a chase across the crossing.<br>[Footage](https://video.twimg.com/amplify_video/2131753846968053760/vid/avc1/1280x720/7NJWN-GEUM0X4ZfY.mp4) · [Post · 47 ♥](https://x.com/medal_kuro/status/2131753965520027709)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4"><img src="media/cloudcrown-valley/preview.webp" width="400" alt="Cloudcrown Valley"></a><br>**Cloudcrown Valley** by [@lanshu](https://x.com/lanshu)<br><sub>Adventure</sub><br>Cross a bright valley of orange trees, windmills and tiny roofs surrounded by snow-capped peaks.<br>[Footage](https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4) · [Post · 44 ♥](https://x.com/lanshu/status/2131520819851592024)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4"><img src="media/riftfall-the-last-beacon/preview.webp" width="400" alt="Riftfall: The Last Beacon"></a><br>**Riftfall: The Last Beacon** by [@Lummox_eth](https://x.com/Lummox_eth)<br><sub>Survival</sub><br>Four waves of alien invaders stand between you and the final boss. A black hole hangs over the battlefield.<br>[Footage](https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4) · [Post · 42 ♥](https://x.com/Lummox_eth/status/2131767529282376074)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131750444653551616/vid/avc1/1920x1080/PxDy4p8c0DAPb2Z5.mp4"><img src="media/grid-hour/preview.webp" width="400" alt="Grid Hour"></a><br>**Grid Hour** by [@_0xaryan](https://x.com/_0xaryan)<br><sub>Racing</sub><br>A pack of drivers gathers in the port district at dusk. The prize for winning the daily race is a gold finish for your car.<br>[Footage](https://video.twimg.com/amplify_video/2131750444653551616/vid/avc1/1920x1080/PxDy4p8c0DAPb2Z5.mp4) · [Post · 42 ♥](https://x.com/_0xaryan/status/2131764358275604868)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4"><img src="media/ember-moon/preview.webp" width="400" alt="Ember Moon"></a><br>**Ember Moon** by [@leo114119](https://x.com/leo114119)<br><sub>Roguelite</sub><br>Pick a fighting style and choose one of three upgrades after each stage. The bosses have a second phase.<br>[Footage](https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4) · [Post · 39 ♥](https://x.com/leo114119/status/2131731543391437207)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4"><img src="media/apex-postcard/preview.webp" width="400" alt="Apex Postcard"></a><br>**Apex Postcard** by [@PenguinWeb3](https://x.com/PenguinWeb3)<br><sub>Racing</sub><br>Tuck in behind another car for a burst of speed. Eight cars share a three-lap mountain circuit beneath hot-air balloons.<br>[Footage](https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4) · [Post · 35 ♥](https://x.com/PenguinWeb3/status/2131724115522531371)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4"><img src="media/nekomori-ice/preview.webp" width="400" alt="Nekomori Ice"></a><br>**Nekomori Ice** by [@OnwUh12](https://x.com/OnwUh12)<br><sub>Stacking</sub><br>Tap to stack cat-shaped scoops on a waffle cone. Build high enough and the northern lights come into view.<br>[Footage](https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4) · [Post · 35 ♥](https://x.com/OnwUh12/status/2131655096811622860)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131651880971546625/vid/avc1/1760x1080/7PYw83qdMwPA935c.mp4"><img src="media/apexwave/preview.webp" width="400" alt="Apexwave"></a><br>**Apexwave** by [@mylifcc](https://x.com/mylifcc)<br><sub>Racing</sub><br>Choose between the Vortex, Strada and Falcon. Three tracks and seven computer opponents fit in a single offline file.<br>[Footage](https://video.twimg.com/amplify_video/2131651880971546625/vid/avc1/1760x1080/7PYw83qdMwPA935c.mp4) · [Post · 33 ♥](https://x.com/mylifcc/status/2131669635221041653)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131695013574971392/vid/avc1/1920x1080/5ZcEqTzgKHzRkiTw.mp4"><img src="media/beachfront-sprint/preview.webp" width="400" alt="Beachfront Sprint"></a><br>**Beachfront Sprint** by [@Xiemaimai610](https://x.com/Xiemaimai610)<br><sub>Racing</sub><br>Palm trees and glass towers line the straight. The pack bunches up at the first corner of this seaside race.<br>[Footage](https://video.twimg.com/amplify_video/2131695013574971392/vid/avc1/1920x1080/5ZcEqTzgKHzRkiTw.mp4) · [Post · 32 ♥](https://x.com/Xiemaimai610/status/2131695133464973673)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4"><img src="media/last-train-out/preview.webp" width="400" alt="Last Train Out"></a><br>**Last Train Out** by [@0xTanlang](https://x.com/0xTanlang)<br><sub>Survival</sub><br>A rescue train is on the way. Make it through a storm and across a city full of zombies in time to board.<br>[Footage](https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4) · [Post · 21 ♥](https://x.com/0xTanlang/status/2131767279511805982)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4"><img src="media/breakridge/preview.webp" width="400" alt="Breakridge"></a><br>**Breakridge** by [@rehan_shei](https://x.com/rehan_shei)<br><sub>Destruction</sub><br>Punch holes in a neighborhood of blocky buildings. The upper stories come down with the ground floor.<br>[Footage](https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4) · [Post · 20 ♥](https://x.com/rehan_shei/status/2131575007763660863)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4"><img src="media/sunbreak-gt/preview.webp" width="400" alt="Sunbreak GT"></a><br>**Sunbreak GT** by [@0xTanlang](https://x.com/0xTanlang)<br><sub>Racing</sub><br>Chase the light at dusk, weaving through traffic in a sports car modeled in Blender.<br>[Footage](https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4) · [Post · 17 ♥](https://x.com/0xTanlang/status/2131751172973400122)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4"><img src="media/drift-park-pro-1/preview.webp" width="400" alt="Drift Park Pro-1"></a><br>**Drift Park Pro-1** by [@Ibrahim68824060](https://x.com/Ibrahim68824060)<br><sub>Driving</sub><br>Slide into tight parking spaces across thirty levels. Switch camera angles for a better look at the lines.<br>[Footage](https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4) · [Post · 15 ♥](https://x.com/Ibrahim68824060/status/2131731397744214426)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131749648427610112/vid/avc1/1920x1080/AVjz8y23LCfvpYES.mp4"><img src="media/kizil-hat/preview.webp" width="400" alt="Kızıl Hat"></a><br>**Kızıl Hat** by [@omercoskun_tech](https://x.com/omercoskun_tech)<br><sub>Action</sub><br>Cross an industrial skyline at sunset in a side-scrolling game with a palette of oranges and deep blues.<br>[Footage](https://video.twimg.com/amplify_video/2131749648427610112/vid/avc1/1920x1080/AVjz8y23LCfvpYES.mp4) · [Post · 13 ♥](https://x.com/omercoskun_tech/status/2131751163162661226)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4"><img src="media/ink-circuit/preview.webp" width="400" alt="Ink Circuit"></a><br>**Ink Circuit** by [@leo114119](https://x.com/leo114119)<br><sub>Racing</sub><br>Collect orbs to color a black-and-white city. Fold the highway into a flat comic panel and unfold it again mid-race.<br>[Footage](https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4) · [Post · 9 ♥](https://x.com/leo114119/status/2131720734309277794)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4"><img src="media/toyland-star-hunt/preview.webp" width="400" alt="Toyland: Star Hunt"></a><br>**Toyland: Star Hunt** by [@M_MasoodArain](https://x.com/M_MasoodArain)<br><sub>Collecting</sub><br>Search a toy box for twenty-four hidden stars. Try the four working rides or strap on a jetpack to reach the high shelves.<br>[Footage](https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4) · [Post · 7 ♥](https://x.com/M_MasoodArain/status/2131762455236018307)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/1768x1080/JDUK6zsBpZEV_dcR.mp4"><img src="media/pocket-fleet/preview.webp" width="400" alt="Pocket Fleet"></a><br>**Pocket Fleet** by [@FEIlXIE](https://x.com/FEIlXIE)<br><sub>Arcade</sub><br>An entire fleet fits in your hands. Send little vehicles bouncing across a field full of bright green opponents.<br>[Footage](https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/1768x1080/JDUK6zsBpZEV_dcR.mp4) · [Post · 6 ♥](https://x.com/FEIlXIE/status/2131706593469509779)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4"><img src="media/ares-mars-ride/preview.webp" width="400" alt="Ares: Mars Ride"></a><br>**Ares: Mars Ride** by [@DeaglePc](https://x.com/DeaglePc)<br><sub>Driving</sub><br>Ride a rover along a Martian obstacle course. Launch off a ramp, turn in midair and try to land upright.<br>[Footage](https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4) · [Post · 5 ♥](https://x.com/DeaglePc/status/2131727399922381299)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131674150368362496/vid/avc1/1080x1350/j1RBWVBYokNv4cJx.mp4"><img src="media/curling/preview.webp" width="400" alt="Curling"></a><br>**Curling** by [@fandaflames](https://x.com/fandaflames)<br><sub>Sports</sub><br>Place the broom, send a stone down the ice and try to finish closest to the center of the house.<br>[Footage](https://video.twimg.com/amplify_video/2131674150368362496/vid/avc1/1080x1350/j1RBWVBYokNv4cJx.mp4) · [Post · 5 ♥](https://x.com/fandaflames/status/2131674185399222742)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131556205323816960/vid/avc1/1080x1350/GwTCumX6wFlWU1vW.mp4"><img src="media/tidal-coil/preview.webp" width="400" alt="Tidal Coil"></a><br>**Tidal Coil** by [@_nilni](https://x.com/_nilni)<br><sub>Arcade</sub><br>Guide a glowing dragon around a reef, drawing loops as you swim past koi and larger foes.<br>[Footage](https://video.twimg.com/amplify_video/2131556205323816960/vid/avc1/1080x1350/GwTCumX6wFlWU1vW.mp4) · [Post · 5 ♥](https://x.com/_nilni/status/2131556607414976764)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131687790060732416/vid/avc1/1872x1118/ECIbyOtRJcMqPhRh.mp4"><img src="media/wildlands-the-lost-valley/preview.webp" width="400" alt="Wildlands: The Lost Valley"></a><br>**Wildlands: The Lost Valley** by [@Saurav_sah11](https://x.com/Saurav_sah11)<br><sub>Survival</sub><br>Create a wilderness world and explore its forests and valleys with up to three friends.<br>[Footage](https://video.twimg.com/amplify_video/2131687790060732416/vid/avc1/1872x1118/ECIbyOtRJcMqPhRh.mp4) · [Post · 2 ♥](https://x.com/Saurav_sah11/status/2131700115744469145)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131723800790351872/vid/avc1/1280x720/c6bNa_xOEBzeVX6M.mp4"><img src="media/eclipse-racing/preview.webp" width="400" alt="Eclipse Racing"></a><br>**Eclipse Racing** by [@themianoo](https://x.com/themianoo)<br><sub>Racing</sub><br>Race beneath a black sun on eight tracks, past floating buildings and ghost cars reflected in the wet road.<br>[Footage](https://video.twimg.com/amplify_video/2131723800790351872/vid/avc1/1280x720/c6bNa_xOEBzeVX6M.mp4) · [Post · 2 ♥](https://x.com/themianoo/status/2131724162859454897)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131715560606195712/vid/avc1/1280x720/0RVH47OnbD0lcYuH.mp4"><img src="media/windvale/preview.webp" width="400" alt="Windvale"></a><br>**Windvale** by [@xiaowo1800](https://x.com/xiaowo1800)<br><sub>Cycling</sub><br>Ride a country track through fields of sunflowers. Each bloom you pick up puts the wind at your back.<br>[Footage](https://video.twimg.com/amplify_video/2131715560606195712/vid/avc1/1280x720/0RVH47OnbD0lcYuH.mp4) · [Post · 1 ♥](https://x.com/xiaowo1800/status/2131716963684765983)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131724654310199296/vid/avc1/574x870/zHamUXYt09mWjXX8.mp4"><img src="media/cherry-drop/preview.webp" width="400" alt="Cherry Drop"></a><br>**Cherry Drop** by [@CharlieChow1999](https://x.com/CharlieChow1999)<br><sub>Arcade</sub><br>Drop a cherry into a field of pegs and watch its path zigzag toward the prizes below.<br>[Footage](https://video.twimg.com/amplify_video/2131724654310199296/vid/avc1/574x870/zHamUXYt09mWjXX8.mp4) · [Post · 1 ♥](https://x.com/CharlieChow1999/status/2131724824057979087)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131556846817456128/vid/avc1/1080x1350/jt2kfJAAcmbIvDOX.mp4"><img src="media/honeydrop/preview.webp" width="400" alt="Honeydrop"></a><br>**Honeydrop** by [@_nilni](https://x.com/_nilni)<br><sub>Pachinko</sub><br>Send bees bouncing through a field of flowers and pegs in a pocket-sized incremental game.<br>[Footage](https://video.twimg.com/amplify_video/2131556846817456128/vid/avc1/1080x1350/jt2kfJAAcmbIvDOX.mp4) · [Post · 1 ♥](https://x.com/_nilni/status/2131557232110404011)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131653763052228609/vid/avc1/1486x720/SKNgt0AkcJY08zUL.mp4"><img src="media/lantian-county/preview.webp" width="400" alt="Lantian County"></a><br>**Lantian County** by [@andau_l43816](https://x.com/andau_l43816)<br><sub>Driving</sub><br>Take a car down the broad avenues of a small Chinese city reconstructed from the creator’s memories of home.<br>[Footage](https://video.twimg.com/amplify_video/2131653763052228609/vid/avc1/1486x720/SKNgt0AkcJY08zUL.mp4) · [Post · 1 ♥](https://x.com/andau_l43816/status/2131656895698260212)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131696740474773504/vid/avc1/1920x1080/Mfvp1cC5E3spkXbV.mp4"><img src="media/shenzhen-defender/preview.webp" width="400" alt="Shenzhen Defender"></a><br>**Shenzhen Defender** by [@goodvbcode](https://x.com/goodvbcode)<br><sub>Action</sub><br>A giant robot towers over a rainy Shenzhen. Recognizable city landmarks become the backdrop to the battle.<br>[Footage](https://video.twimg.com/amplify_video/2131696740474773504/vid/avc1/1920x1080/Mfvp1cC5E3spkXbV.mp4) · [Post · 1 ♥](https://x.com/goodvbcode/status/2131697154767114269)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131755010794897408/vid/avc1/720x1564/p_NprM245JXzcvxi.mp4"><img src="media/velora-a-musical-odyssey/preview.webp" width="400" alt="Velora: A Musical Odyssey"></a><br>**Velora: A Musical Odyssey** by [@pulssart](https://x.com/pulssart)<br><sub>Music</sub><br>Follow a ribbon of light through a changing sky in a short musical flight.<br>[Footage](https://video.twimg.com/amplify_video/2131755010794897408/vid/avc1/720x1564/p_NprM245JXzcvxi.mp4) · [Post](https://x.com/pulssart/status/2131755294380159194)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131498434951589888/vid/avc1/1280x720/HlCvwvdVEcouOmsP.mp4"><img src="media/kestrel/preview.webp" width="400" alt="Kestrel"></a><br>**Kestrel** by [@RedcodeDream](https://x.com/RedcodeDream)<br><sub>Racing</sub><br>Choose a sleek hovercraft and race it around a banked futuristic circuit.<br>[Footage](https://video.twimg.com/amplify_video/2131498434951589888/vid/avc1/1280x720/HlCvwvdVEcouOmsP.mp4) · [Post](https://x.com/RedcodeDream/status/2131498459681497367)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4"><img src="media/volt-rush-pulse/preview.webp" width="400" alt="Volt Rush: Pulse"></a><br>**Volt Rush: Pulse** by [@DistinctLee](https://x.com/DistinctLee)<br><sub>Racing</sub><br>Pick an electric car and take it out onto a South African race course.<br>[Footage](https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4) · [Post](https://x.com/DistinctLee/status/2131723255769657829)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131742801117446145/vid/avc1/720x1280/RdoF0aSD9_IDTXNJ.mp4"><img src="media/novastrike/preview.webp" width="400" alt="Novastrike"></a><br>**Novastrike** by [@cuichunxue1984](https://x.com/cuichunxue1984)<br><sub>Space flight</sub><br>Leave a trail of light as you swing a small spacecraft past a ringed planet.<br>[Footage](https://video.twimg.com/amplify_video/2131742801117446145/vid/avc1/720x1280/RdoF0aSD9_IDTXNJ.mp4) · [Post](https://x.com/cuichunxue1984/status/2131742883409715683)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131756367015038976/vid/avc1/1920x1080/xpymPiHoNlReVgOU.mp4"><img src="media/mach-canyon/preview.webp" width="400" alt="Mach Canyon"></a><br>**Mach Canyon** by [@silencehui_ai](https://x.com/silencehui_ai)<br><sub>Flight</sub><br>Thread a jet through glowing rings in a narrow canyon while a synthesized engine rises in pitch.<br>[Footage](https://video.twimg.com/amplify_video/2131756367015038976/vid/avc1/1920x1080/xpymPiHoNlReVgOU.mp4) · [Post](https://x.com/silencehui_ai/status/2131756639518875713)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131763974026731521/vid/avc1/1246x720/G8O9EpIuCusjxEDv.mp4"><img src="media/wreckside/preview.webp" width="400" alt="Wreckside"></a><br>**Wreckside** by [@fuzzyxbt](https://x.com/fuzzyxbt)<br><sub>Destruction</sub><br>Tear through a city block by block. The streets have names, the bakeries have signs and almost everything breaks.<br>[Footage](https://video.twimg.com/amplify_video/2131763974026731521/vid/avc1/1246x720/G8O9EpIuCusjxEDv.mp4) · [Post](https://x.com/fuzzyxbt/status/2131764019664941193)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131764800954957825/vid/avc1/1080x1920/EdP728-vnI_qGQal.mp4"><img src="media/angkor-treasure-run/preview.webp" width="400" alt="Angkor Treasure Run"></a><br>**Angkor Treasure Run** by [@hinsopheap](https://x.com/hinsopheap)<br><sub>Runner</sub><br>Pick a line along a jungle trail, weaving through ruins and collecting treasure as the path narrows.<br>[Footage](https://video.twimg.com/amplify_video/2131764800954957825/vid/avc1/1080x1920/EdP728-vnI_qGQal.mp4) · [Post](https://x.com/hinsopheap/status/2131764899294449704)
+
+</td>
+</tr>
+</table>
+
+### GPT-6.2 Astra (12)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122800013923233792/vid/avc1/1728x1080/xliRfhn8xrpTnfd5.mp4"><img src="media/pixel-jet/preview.webp" width="400" alt="Pixel Jet"></a><br>**Pixel Jet** by [@vib3coded](https://x.com/vib3coded)<br><sub>Flight</sub><br>Barrel-roll over a lake, skim the clouds and switch to the cockpit view in a pixel-art flight game.<br>[Footage](https://video.twimg.com/amplify_video/2122800013923233792/vid/avc1/1728x1080/xliRfhn8xrpTnfd5.mp4) · [Post · 871 ♥](https://x.com/vib3coded/status/2122800268706259244)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2130249108564692993/vid/avc1/1920x1080/xZGE_ei_q6g_fet9.mp4"><img src="media/ascii-skate/preview.webp" width="400" alt="ASCII Skate"></a><br>**ASCII Skate** by [@bijanbowen](https://x.com/bijanbowen)<br><sub>Skating</sub><br>String tricks together on a neon half-pipe where every surface is made of colored text characters.<br>[Footage](https://video.twimg.com/amplify_video/2130249108564692993/vid/avc1/1920x1080/xZGE_ei_q6g_fet9.mp4) · [Post · 233 ♥](https://x.com/bijanbowen/status/2130249278014775351)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2126738548833312768/vid/avc1/1920x1080/5YuRnk5kXXfJqFX1.mp4"><img src="media/twin-suns/preview.webp" width="400" alt="Twin Suns"></a><br>**Twin Suns** by [@vib3coded](https://x.com/vib3coded)<br><sub>Racing</sub><br>Race a spaceship through a desert canyon under two suns, hugging the sand on the tight turns.<br>[Footage](https://video.twimg.com/amplify_video/2126738548833312768/vid/avc1/1920x1080/5YuRnk5kXXfJqFX1.mp4) · [Post · 228 ♥](https://x.com/vib3coded/status/2126738851066478899)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4"><img src="media/broken-streets/preview.webp" width="400" alt="Broken Streets"></a><br>**Broken Streets** by [@Im_IrushiK](https://x.com/Im_IrushiK)<br><sub>Action</sub><br>Move through a ruined city in a first-person simulation that runs from one HTML file.<br>[Footage](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4) · [Post · 99 ♥](https://x.com/Im_IrushiK/status/2127432701825491183)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4"><img src="media/moonlit-passage/preview.webp" width="400" alt="Moonlit Passage"></a><br>**Moonlit Passage** by [@Ananth7e](https://x.com/Ananth7e)<br><sub>Arcade</sub><br>Guide a tiny light between the dark silhouettes of a mountain range under a full moon.<br>[Footage](https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4) · [Post · 95 ♥](https://x.com/Ananth7e/status/2122764162124353906)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2116861535880667136/vid/avc1/1280x720/xF-gqvlXI8BYsvYu.mp4"><img src="media/the-forest-keep/preview.webp" width="400" alt="The Forest Keep"></a><br>**The Forest Keep** by [@karanC_12](https://x.com/karanC_12)<br><sub>RPG</sub><br>Follow a winding path between the pines toward the towers of a hilltop settlement.<br>[Footage](https://video.twimg.com/amplify_video/2116861535880667136/vid/avc1/1280x720/xF-gqvlXI8BYsvYu.mp4) · [Post · 93 ♥](https://x.com/karanC_12/status/2116895719248536032)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4"><img src="media/into-the-wilderness/preview.webp" width="400" alt="Into the Wilderness"></a><br>**Into the Wilderness** by [@xikhar](https://x.com/xikhar)<br><sub>Survival</sub><br>Fish in a mountain lake, gather wood and start a fire before night falls in the forest.<br>[Footage](https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4) · [Post · 90 ♥](https://x.com/xikhar/status/2123124656316219725)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127930269663371265/vid/avc1/1280x720/1-XFvzVNjS4HCOfQ.mp4"><img src="media/red-rock-pod-race/preview.webp" width="400" alt="Red Rock Pod Race"></a><br>**Red Rock Pod Race** by [@0xpeepai](https://x.com/0xpeepai)<br><sub>Racing</sub><br>Two engines tow a tiny cockpit between sandstone spires. An electric arc flashes across the gap as the pod takes a turn.<br>[Footage](https://video.twimg.com/amplify_video/2127930269663371265/vid/avc1/1280x720/1-XFvzVNjS4HCOfQ.mp4) · [Post · 35 ♥](https://x.com/0xpeepai/status/2127930347245449468)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122765139741212672/vid/avc1/1920x1080/dF5sC--NEGzovPX7.mp4"><img src="media/hover-racing/preview.webp" width="400" alt="Hover Racing"></a><br>**Hover Racing** by [@AnikaCodes](https://x.com/AnikaCodes)<br><sub>Racing</sub><br>Follow a red hovercraft along a night circuit as the city lights streak past.<br>[Footage](https://video.twimg.com/amplify_video/2122765139741212672/vid/avc1/1920x1080/dF5sC--NEGzovPX7.mp4) · [Post · 19 ♥](https://x.com/AnikaCodes/status/2122790120759980485)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124166804977131520/vid/avc1/1920x1440/g5iLSCSVSlsNahJi.mp4"><img src="media/neon-avenue/preview.webp" width="400" alt="Neon Avenue"></a><br>**Neon Avenue** by [@Catnologix](https://x.com/Catnologix)<br><sub>Driving</sub><br>Pick a driver and take a car onto the rain-slick streets of a city crowded with neon signs.<br>[Footage](https://video.twimg.com/amplify_video/2124166804977131520/vid/avc1/1920x1440/g5iLSCSVSlsNahJi.mp4) · [Post · 13 ♥](https://x.com/Catnologix/status/2124166941396873302)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2128290489875001344/vid/avc1/1280x720/GPRSWUzG_sgemnu0.mp4"><img src="media/lighthouse-tow/preview.webp" width="400" alt="Lighthouse Tow"></a><br>**Lighthouse Tow** by [@kaji0x](https://x.com/kaji0x)<br><sub>Simulation</sub><br>Take a four-story lighthouse through a drawbridge without losing it from the back of your tug.<br>[Footage](https://video.twimg.com/amplify_video/2128290489875001344/vid/avc1/1280x720/GPRSWUzG_sgemnu0.mp4) · [Post · 6 ♥](https://x.com/kaji0x/status/2128291240563089759)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127691157882732544/vid/avc1/1920x1080/6ftg9hxVjZavFQTn.mp4"><img src="media/through-the-pines/preview.webp" width="400" alt="Through the Pines"></a><br>**Through the Pines** by [@RealFedeURU](https://x.com/RealFedeURU)<br><sub>Platformer</sub><br>Keep your footing on the roof of a moving train as it winds through a forest of dark pines.<br>[Footage](https://video.twimg.com/amplify_video/2127691157882732544/vid/avc1/1920x1080/6ftg9hxVjZavFQTn.mp4) · [Post · 3 ♥](https://x.com/RealFedeURU/status/2127695413863923845)
+
+</td>
+</tr>
+</table>
+
+### GPT-6 Astra (54)
 
 <table>
 <tr>
@@ -840,12 +4244,36 @@ Footage and stills from games without a working public build.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2096382096415842304/vid/avc1/1918x1080/YaclAI-qnFQmPC3W.mp4"><img src="media/cross-town-boost/preview.webp" width="400" alt="Cross-Town Boost"></a><br>**Cross-Town Boost** by [@xikhar](https://x.com/xikhar)<br><sub>Driving</sub><br>A red coupe cuts through downtown traffic. Watch the rear wheels slide as the driver accelerates out of a turn.<br>[Footage](https://video.twimg.com/amplify_video/2096382096415842304/vid/avc1/1918x1080/YaclAI-qnFQmPC3W.mp4) · [Post · 2.8k ♥](https://x.com/xikhar/status/2096382232403603752)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096641556790841349/vid/avc1/1804x1080/tI6IrDZVecg4yO45.mp4"><img src="media/mix-the-swatch/preview.webp" width="400" alt="Mix the Swatch"></a><br>**Mix the Swatch** by [@0xCharlota](https://x.com/0xCharlota)<br><sub>Puzzle</sub><br>Start with a set of pigments and try to mix the exact shade shown on the swatch.<br>[Footage](https://video.twimg.com/amplify_video/2096641556790841349/vid/avc1/1804x1080/tI6IrDZVecg4yO45.mp4) · [Post · 1.8k ♥](https://x.com/0xCharlota/status/2096641816820957217)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2096494188548550656/vid/avc1/1916x1080/AijcYMKtIDFByzrb.mp4"><img src="media/a-godot-roguelike-level/preview.webp" width="400" alt="A Godot Roguelike Level"></a><br>**A Godot Roguelike Level** by [@op7418](https://x.com/op7418)<br><sub>Roguelike/action rpg · Godot</sub><br>Explore a 3D roguelike combat level with a day-night cycle, weather system, weapon switching, skills, and melee/ranged enemies.<br>[Footage](https://video.twimg.com/amplify_video/2096494188548550656/vid/avc1/1916x1080/AijcYMKtIDFByzrb.mp4) · [Post · 881 ♥](https://x.com/op7418/status/2096494840431386950)
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2096279923673690113/vid/avc1/1920x1080/b6_zzei2i2bVla8N.mp4"><img src="media/downhill-bmx/preview.webp" width="400" alt="Downhill BMX"></a><br>**Downhill BMX** by [@Im_IrushiK](https://x.com/Im_IrushiK)<br><sub>Cycling</sub><br>Take a bike over the crest of a hill and try to land each trick before the next bend. Watch for rain.<br>[Footage](https://video.twimg.com/amplify_video/2096279923673690113/vid/avc1/1920x1080/b6_zzei2i2bVla8N.mp4) · [Post · 806 ♥](https://x.com/Im_IrushiK/status/2096280064019353891)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2095597293734895622/vid/avc1/1694x720/xXrxQ1-SfY85sPjO.mp4"><img src="media/halo-inspired-tesana-fps/preview.webp" width="400" alt="Halo-Inspired Tesana FPS"></a><br>**Halo-Inspired Tesana FPS** by [@Thomas_jorgen](https://x.com/Thomas_jorgen)<br><sub>Fps · Tesana game maker</sub><br>A Halo-inspired 10v10 multiplayer FPS prototype built in one prompt via the Tesana game maker.<br>[Footage](https://video.twimg.com/amplify_video/2095597293734895622/vid/avc1/1694x720/xXrxQ1-SfY85sPjO.mp4) · [Post · 576 ♥](https://x.com/VikiingAI/status/2095598026916049024)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096198382159269888/vid/avc1/960x544/2rOcYFqUHpoc5iuX.mp4"><img src="media/gearbound/preview.webp" width="400" alt="Gearbound"></a><br>**Gearbound** by [@bunkaich](https://x.com/bunkaich)<br><sub>Mech action</sub><br>A blocky robot vaults over shipping containers to chase its rivals. This recording shows the desktop preview of a PSP game.<br>[Footage](https://video.twimg.com/amplify_video/2096198382159269888/vid/avc1/960x544/2rOcYFqUHpoc5iuX.mp4) · [Post · 445 ♥](https://x.com/bunkaich/status/2096198577546781153)
 
 </td>
 </tr>
@@ -857,17 +4285,423 @@ Footage and stills from games without a working public build.
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2095951001937162240/vid/avc1/1280x720/5iMjhtT0GmWLRudy.mp4"><img src="media/the-first-road/preview.webp" width="400" alt="The First Road"></a><br>**The First Road** by [@DeryaTR_](https://x.com/DeryaTR_)<br><sub>Action RPG</sub><br>Reopen a forest road guarded by the Rootbound Sentinel. Plant a bell and fight inside its circle to earn chimes.<br>[Footage](https://video.twimg.com/amplify_video/2095951001937162240/vid/avc1/1280x720/5iMjhtT0GmWLRudy.mp4) · [Post · 333 ♥](https://x.com/DeryaTR_/status/2095952101000016076)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097081448545370112/vid/avc1/1856x1380/pGy782cZWgVemM9S.mp4"><img src="media/aegis-sunken-sanctum/preview.webp" width="400" alt="Aegis: Sunken Sanctum"></a><br>**Aegis: Sunken Sanctum** by [@gigabit_million](https://x.com/gigabit_million)<br><sub>RPG</sub><br>Lead an eight-person party through a dungeon. Keep the monsters focused on you while your companions do their work.<br>[Footage](https://video.twimg.com/amplify_video/2097081448545370112/vid/avc1/1856x1380/pGy782cZWgVemM9S.mp4) · [Post · 248 ♥](https://x.com/gigabit_million/status/2097152946190663872)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096460762189565952/vid/avc1/1720x1080/-1VWdaJxv4HuQNCB.mp4"><img src="media/komorebi-a-forest-flight/preview.webp" width="400" alt="Komorebi: A Forest Flight"></a><br>**Komorebi: A Forest Flight** by [@thebuggeddev](https://x.com/thebuggeddev)<br><sub>Flying</sub><br>Fly the 1903 Wright Flyer through red gates in a pine forest. Skim the water to collect spirit lanterns on the way.<br>[Footage](https://video.twimg.com/amplify_video/2096460762189565952/vid/avc1/1720x1080/-1VWdaJxv4HuQNCB.mp4) · [Post · 230 ♥](https://x.com/thebuggeddev/status/2096467585785286808)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096372643100495872/vid/avc1/1596x1080/W6Q6hBsvhfJ8h4Oy.mp4"><img src="media/is-it-there-yet/preview.webp" width="400" alt="Is It There Yet?"></a><br>**Is It There Yet?** by [@artkorotkikh](https://x.com/artkorotkikh)<br><sub>Delivery</sub><br>Your app is a bus. Carry its parts to the right sockets, then get it to production without losing any cargo on the road.<br>[Footage](https://video.twimg.com/amplify_video/2096372643100495872/vid/avc1/1596x1080/W6Q6hBsvhfJ8h4Oy.mp4) · [Post · 205 ♥](https://x.com/artkorotkikh/status/2096373869879677250)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097889030277140480/vid/avc1/1280x720/4ndDRwl5D5rcAglc.mp4"><img src="media/life-inside-a-shell/preview.webp" width="400" alt="Life Inside a Shell"></a><br>**Life Inside a Shell** by [@Preda2005](https://x.com/Preda2005)<br><sub>Survival</sub><br>A flooded snail shell is an ocean to a tiny organism. What you eat determines whether you grow fins, spikes or a tail.<br>[Footage](https://video.twimg.com/amplify_video/2097889030277140480/vid/avc1/1280x720/4ndDRwl5D5rcAglc.mp4) · [Post · 183 ♥](https://x.com/Preda2005/status/2097954217180921928)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096014499044306944/vid/avc1/1844x912/MK3Y8udb38bcJBnM.mp4"><img src="media/the-high-garden/preview.webp" width="400" alt="The High Garden"></a><br>**The High Garden** by [@npaka123](https://x.com/npaka123)<br><sub>Fighting</sub><br>Ren and Kai face off on a platform high in the mountains. The camera swings around them as the clock runs down.<br>[Footage](https://video.twimg.com/amplify_video/2096014499044306944/vid/avc1/1844x912/MK3Y8udb38bcJBnM.mp4) · [Post · 176 ♥](https://x.com/npaka123/status/2096014561652666386)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096240961676623873/vid/avc1/1258x720/1d5QlaIXeaUdwoFy.mp4"><img src="media/patchwork-tactics/preview.webp" width="400" alt="Patchwork Tactics"></a><br>**Patchwork Tactics** by [@8co28](https://x.com/8co28)<br><sub>Turn-based strategy</sub><br>Rotate and raise whole pieces of the battlefield. Build a path for your team or remove the ground beneath a rival.<br>[Footage](https://video.twimg.com/amplify_video/2096240961676623873/vid/avc1/1258x720/1d5QlaIXeaUdwoFy.mp4) · [Post · 176 ♥](https://x.com/8co28/status/2096241280208810156)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096098577651220480/vid/avc1/1558x1118/s9vEq1iMo8kJpC3n.mp4"><img src="media/kodama-the-living-wilds/preview.webp" width="400" alt="Kodama: The Living Wilds"></a><br>**Kodama: The Living Wilds** by [@seki_anos](https://x.com/seki_anos)<br><sub>Adventure</sub><br>Approach three different animals in a meadow. Time a tap as the moving light crosses the center of the bar to befriend each one.<br>[Footage](https://video.twimg.com/amplify_video/2096098577651220480/vid/avc1/1558x1118/s9vEq1iMo8kJpC3n.mp4) · [Post · 158 ♥](https://x.com/seki_anos/status/2096099608531538303)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096307806748147712/vid/avc1/1280x836/CT1b4JQP62mw3N3l.mp4"><img src="media/the-broken-gate/preview.webp" width="400" alt="The Broken Gate"></a><br>**The Broken Gate** by [@techartist_](https://x.com/techartist_)<br><sub>Action</sub><br>Make it down a ruined city street past mechanical spiders and flying machines. A giant guardian blocks the last gate.<br>[Footage](https://video.twimg.com/amplify_video/2096307806748147712/vid/avc1/1280x836/CT1b4JQP62mw3N3l.mp4) · [Post · 113 ♥](https://x.com/techartist_/status/2096308761535394034)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096049607738576896/vid/avc1/1920x950/7IXt7fDcSuUMX6TL.mp4"><img src="media/sidewalk-survivor/preview.webp" width="400" alt="Sidewalk Survivor"></a><br>**Sidewalk Survivor** by [@AiFreak_tool](https://x.com/AiFreak_tool)<br><sub>Endless runner</sub><br>Make it home without losing your temper. Three collisions end the walk, but so do three punches.<br>[Footage](https://video.twimg.com/amplify_video/2096049607738576896/vid/avc1/1920x950/7IXt7fDcSuUMX6TL.mp4) · [Post · 105 ♥](https://x.com/AiFreak_tool/status/2096049700172648585)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096350182359105542/vid/avc1/1438x720/K3RkHvW4PaZE80OI.mp4"><img src="media/rocks-ahead/preview.webp" width="400" alt="Rocks Ahead"></a><br>**Rocks Ahead** by [@AIStockSavvy](https://x.com/AIStockSavvy)<br><sub>Arcade</sub><br>A small rocket flies through a field of tumbling rocks. Watch the pilot dodge between them as the score ticks up.<br>[Footage](https://video.twimg.com/amplify_video/2096350182359105542/vid/avc1/1438x720/K3RkHvW4PaZE80OI.mp4) · [Post · 86 ♥](https://x.com/AIStockSavvy/status/2096350330661335365)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096013641229447168/vid/avc1/1186x720/EuoHq56zx_j2yFq8.mp4"><img src="media/voidrun/preview.webp" width="400" alt="Voidrun"></a><br>**Voidrun** by [@npaka123](https://x.com/npaka123)<br><sub>Arcade</sub><br>Pilot a bright blue ship through a twisting tunnel. Dodge drifting spheres and keep the hull intact as the score climbs.<br>[Footage](https://video.twimg.com/amplify_video/2096013641229447168/vid/avc1/1186x720/EuoHq56zx_j2yFq8.mp4) · [Post · 72 ♥](https://x.com/npaka123/status/2096013842665124246)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096156662336032768/vid/avc1/1338x720/YJpVVHhQ07SZoEm2.mp4"><img src="media/a-familiar-tune/preview.webp" width="400" alt="A Familiar Tune"></a><br>**A Familiar Tune** by [@mindup_nari](https://x.com/mindup_nari)<br><sub>Rhythm</sub><br>Pick a track and try for a perfect streak as the notes fall. The creator dares players to try the hardest setting.<br>[Footage](https://video.twimg.com/amplify_video/2096156662336032768/vid/avc1/1338x720/YJpVVHhQ07SZoEm2.mp4) · [Post · 66 ♥](https://x.com/mindup_nari/status/2096156793902948369)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097124780038352896/vid/avc1/1544x1080/-pFtxANbLSo0xcuh.mp4"><img src="media/formula-racing/preview.webp" width="400" alt="Formula Racing"></a><br>**Formula Racing** by [@arrakis_ai](https://x.com/arrakis_ai)<br><sub>Racing</sub><br>Take an open-wheel car from the garage to the starting grid and chase a clean lap.<br>[Footage](https://video.twimg.com/amplify_video/2097124780038352896/vid/avc1/1544x1080/-pFtxANbLSo0xcuh.mp4) · [Post · 64 ♥](https://x.com/arrakis_ai/status/2097124880999481639)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096273283570180096/vid/avc1/1150x720/0yleDft1xERo3UVe.mp4"><img src="media/neighborhood-grand-prix/preview.webp" width="400" alt="Neighborhood Grand Prix"></a><br>**Neighborhood Grand Prix** by [@zaur_ibra](https://x.com/zaur_ibra)<br><sub>Racing</sub><br>Take a little white car around Maple Circuit. Four drivers have three laps to master the bends between the houses.<br>[Footage](https://video.twimg.com/amplify_video/2096273283570180096/vid/avc1/1150x720/0yleDft1xERo3UVe.mp4) · [Post · 62 ♥](https://x.com/zaur_ibra/status/2096273776996426055)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096003946649423872/vid/avc1/1920x1000/eW0CiiiXhXNIPaBh.mp4"><img src="media/vesper-the-hollow-sovereign/preview.webp" width="400" alt="Vesper: The Hollow Sovereign"></a><br>**Vesper: The Hollow Sovereign** by [@TimJayas](https://x.com/TimJayas)<br><sub>Action</sub><br>A traveler barely reaches the giant’s ankle. Follow the light up its body to reach three glowing seals.<br>[Footage](https://video.twimg.com/amplify_video/2096003946649423872/vid/avc1/1920x1000/eW0CiiiXhXNIPaBh.mp4) · [Post · 44 ♥](https://x.com/TimJayas/status/2096005792428437708)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096165089254748160/vid/avc1/1392x720/qiKChr3_1Rr-J1gh.mp4"><img src="media/the-next-train/preview.webp" width="400" alt="The Next Train"></a><br>**The Next Train** by [@TAbrodi](https://x.com/TAbrodi)<br><sub>City building</sub><br>A few houses, a station and a promise that the next train will bring more people. Grow a town along the railway.<br>[Footage](https://video.twimg.com/amplify_video/2096165089254748160/vid/avc1/1392x720/qiKChr3_1Rr-J1gh.mp4) · [Post · 37 ♥](https://x.com/TAbrodi/status/2096165309963206979)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2100206148838387713/vid/avc1/1080x1920/IlI5GB2IvP1DN2l4.mp4"><img src="media/canteen-crashers/preview.webp" width="400" alt="Canteen Crashers"></a><br>**Canteen Crashers** by [@chongdashu](https://x.com/chongdashu)<br><sub>Co-op</sub><br>Sneak into a kitchen, find the secret recipe and pass it to a teammate. Get out before the timer runs down.<br>[Footage](https://video.twimg.com/amplify_video/2100206148838387713/vid/avc1/1080x1920/IlI5GB2IvP1DN2l4.mp4) · [Post · 34 ♥](https://x.com/chongdashu/status/2100207494375285029)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096184658581127168/vid/avc1/1920x1080/SkIgqyjBHXRDdJWS.mp4"><img src="media/ruinwing/preview.webp" width="400" alt="Ruinwing"></a><br>**Ruinwing** by [@tetumemo](https://x.com/tetumemo)<br><sub>Flying</sub><br>A dragon spreads turquoise wings above a sea of sand. Fly through enormous rings suspended between ruined towers.<br>[Footage](https://video.twimg.com/amplify_video/2096184658581127168/vid/avc1/1920x1080/SkIgqyjBHXRDdJWS.mp4) · [Post · 33 ♥](https://x.com/tetumemo/status/2096195768726216992)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095972573964021769/vid/avc1/1292x720/JB1cWFpGdpLudiVk.mp4"><img src="media/suntrail/preview.webp" width="400" alt="Suntrail"></a><br>**Suntrail** by [@wieslawsoltes](https://x.com/wieslawsoltes)<br><sub>Platformer</sub><br>A little fox bounds between crystal spires, following a trail of gold sparks in search of the cathedral’s third relic.<br>[Footage](https://video.twimg.com/amplify_video/2095972573964021769/vid/avc1/1292x720/JB1cWFpGdpLudiVk.mp4) · [Post · 31 ♥](https://x.com/wieslawsoltes/status/2095973549118804080)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096098720324767744/vid/avc1/640x632/BGCDvc-YVShA_KB1.mp4"><img src="media/starlight-on-the-nes/preview.webp" width="400" alt="Starlight on the NES"></a><br>**Starlight on the NES** by [@bartaro](https://x.com/bartaro)<br><sub>Arcade</sub><br>Dodge waves of lights in a game built for the original NES. The developer used invincibility mode to record this run.<br>[Footage](https://video.twimg.com/amplify_video/2096098720324767744/vid/avc1/640x632/BGCDvc-YVShA_KB1.mp4) · [Post · 31 ♥](https://x.com/bartaro/status/2096099649275019512)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096376196288159745/vid/avc1/1280x706/m28YsaaArhjYvRur.mp4"><img src="media/machine-go/preview.webp" width="400" alt="Machine Go"></a><br>**Machine Go** by [@NicoSaraintaris](https://x.com/NicoSaraintaris)<br><sub>Arcade</sub><br>A game of Go played on several upright boards at once. Run between them placing stones as fast as you can, without taking turns.<br>[Footage](https://video.twimg.com/amplify_video/2096376196288159745/vid/avc1/1280x706/m28YsaaArhjYvRur.mp4) · [Post · 21 ♥](https://x.com/NicoSaraintaris/status/2096376258061803803)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096203279218917376/vid/avc1/1920x1080/myrIhG2RyV-xJR-n.mp4"><img src="media/60-second-survival/preview.webp" width="400" alt="60 Second Survival"></a><br>**60 Second Survival** by [@YugamiaLuna](https://x.com/YugamiaLuna)<br><sub>Arcade</sub><br>Stay alive for a minute without firing a shot. Skim past the lights for a multiplier and save the dash for a tight spot.<br>[Footage](https://video.twimg.com/amplify_video/2096203279218917376/vid/avc1/1920x1080/myrIhG2RyV-xJR-n.mp4) · [Post · 19 ♥](https://x.com/YugamiaLuna/status/2096206311629402253)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096265070141411330/vid/avc1/1918x914/oODxJZs0JGT5Gnaf.mp4"><img src="media/grand-theft-galaxy-neon-horizon/preview.webp" width="400" alt="Grand Theft Galaxy: Neon Horizon"></a><br>**Grand Theft Galaxy: Neon Horizon** by [@HexxRL](https://x.com/HexxRL)<br><sub>Open world</sub><br>Start on foot in a neon city, find a ship and fly straight into orbit. Chases follow you from the roads into space.<br>[Footage](https://video.twimg.com/amplify_video/2096265070141411330/vid/avc1/1918x914/oODxJZs0JGT5Gnaf.mp4) · [Post · 19 ♥](https://x.com/HexxRL/status/2096268813016646029)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096235513309229056/vid/avc1/1282x720/EgG-GbwYLFoErUeT.mp4"><img src="media/komorebi-river-run/preview.webp" width="400" alt="Komorebi: River Run!"></a><br>**Komorebi: River Run!** by [@ItsmeAjayKV](https://x.com/ItsmeAjayKV)<br><sub>Kayaking</sub><br>Alternate paddle strokes to steer around rocks. Flowering trees line a river that gets harder to read as the current picks up.<br>[Footage](https://video.twimg.com/amplify_video/2096235513309229056/vid/avc1/1282x720/EgG-GbwYLFoErUeT.mp4) · [Post · 18 ♥](https://x.com/ItsmeAjayKV/status/2096244208533455049)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096124581773783041/vid/avc1/1918x918/-RaDqWE1sprVkwla.mp4"><img src="media/crownfall-the-ashen-citadel/preview.webp" width="400" alt="Crownfall: The Ashen Citadel"></a><br>**Crownfall: The Ashen Citadel** by [@HexxRL](https://x.com/HexxRL)<br><sub>Arena</sub><br>Three waves stand between Kael and the far end of a vast hall. Stripes of light from the ceiling stretch across the floor.<br>[Footage](https://video.twimg.com/amplify_video/2096124581773783041/vid/avc1/1918x918/-RaDqWE1sprVkwla.mp4) · [Post · 16 ♥](https://x.com/HexxRL/status/2096126718930997609)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096207951782666240/vid/avc1/720x370/igFaDePFL7Iy8ZAn.mp4"><img src="media/in-the-margins/preview.webp" width="400" alt="In the Margins"></a><br>**In the Margins** by [@Aish2004Gupta](https://x.com/Aish2004Gupta)<br><sub>Action</sub><br>Blue pen lines on ruled paper turn into a three-dimensional construction site. Red figures are the only splash of color.<br>[Footage](https://video.twimg.com/amplify_video/2096207951782666240/vid/avc1/720x370/igFaDePFL7Iy8ZAn.mp4) · [Post · 14 ♥](https://x.com/Aish2004Gupta/status/2096207995076313162)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096214188750172161/vid/avc1/1320x720/kMKUv3TnUXLk9tq5.mp4"><img src="media/panda-picnic/preview.webp" width="400" alt="Panda Picnic"></a><br>**Panda Picnic** by [@Noni_Shehnoor](https://x.com/Noni_Shehnoor)<br><sub>Adventure</sub><br>The blanket is out, but lunch is missing. Search the meadow for four peaches, four bamboo shoots and four blossoms.<br>[Footage](https://video.twimg.com/amplify_video/2096214188750172161/vid/avc1/1320x720/kMKUv3TnUXLk9tq5.mp4) · [Post · 14 ♥](https://x.com/Noni_Shehnoor/status/2096215589190566035)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097002747883376640/vid/avc1/1920x1080/ZBLV10A-a3P4eFBG.mp4"><img src="media/robot-cat/preview.webp" width="400" alt="Robot Cat"></a><br>**Robot Cat** by [@zeuuss_01](https://x.com/zeuuss_01)<br><sub>Puzzle</sub><br>A small robot runs on five cells of charge. Collect the bolts a mechanical cat drops on the table and return to the charger.<br>[Footage](https://video.twimg.com/amplify_video/2097002747883376640/vid/avc1/1920x1080/ZBLV10A-a3P4eFBG.mp4) · [Post · 12 ♥](https://x.com/zeuuss_01/status/2097004192627933279)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/ext_tw_video/1972728418132221952/pu/vid/avc1/1280x720/7H940DpLtUFwgV1i.mp4"><img src="media/flashpoint-alley/preview.webp" width="400" alt="Flashpoint Alley"></a><br>**Flashpoint Alley** by [@DemetriusZhomir](https://x.com/DemetriusZhomir)<br><sub>Action</sub><br>Flames fill the passage between concrete buildings in a short first-person game built in Three.js.<br>[Footage](https://video.twimg.com/ext_tw_video/1972728418132221952/pu/vid/avc1/1280x720/7H940DpLtUFwgV1i.mp4) · [Post · 10 ♥](https://x.com/DemetriusZhomir/status/2096723280186986744)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096337699737350144/vid/avc1/1920x1080/kCxZ5Leeg7_wzH5p.mp4"><img src="media/coin-crab/preview.webp" width="400" alt="Coin Crab"></a><br>**Coin Crab** by [@zeuuss_01](https://x.com/zeuuss_01)<br><sub>Collecting</sub><br>Scuttle past palms on a tiny island. Nearby coins lift off the sand and fly toward the crab.<br>[Footage](https://video.twimg.com/amplify_video/2096337699737350144/vid/avc1/1920x1080/kCxZ5Leeg7_wzH5p.mp4) · [Post · 9 ♥](https://x.com/zeuuss_01/status/2096337879173591171)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097213647030509568/vid/avc1/1920x1080/0o1sWkEWqkPu0lz7.mp4"><img src="media/eight-ball/preview.webp" width="400" alt="Eight Ball"></a><br>**Eight Ball** by [@jackzhj](https://x.com/jackzhj)<br><sub>Pool</sub><br>Take a break from the action in a multiplayer game for a round of overhead pool, built with Unreal Engine and Blender.<br>[Footage](https://video.twimg.com/amplify_video/2097213647030509568/vid/avc1/1920x1080/0o1sWkEWqkPu0lz7.mp4) · [Post · 9 ♥](https://x.com/jackzhj/status/2097216210433880370)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096276969604153344/vid/avc1/1730x1080/FoIy96e4QEDa9JMx.mp4"><img src="media/parques/preview.webp" width="400" alt="Parqués"></a><br>**Parqués** by [@ninjaswebcom](https://x.com/ninjaswebcom)<br><sub>Board game</sub><br>Race your pieces around a four-color board in a digital adaptation of the Latin American dice game.<br>[Footage](https://video.twimg.com/amplify_video/2096276969604153344/vid/avc1/1730x1080/FoIy96e4QEDa9JMx.mp4) · [Post · 7 ♥](https://x.com/ninjaswebcom/status/2096277340418458014)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097071813130129409/vid/avc1/1440x1080/Mhs_carGLu5iLJgC.mp4"><img src="media/toronto-bmx/preview.webp" width="400" alt="Toronto BMX"></a><br>**Toronto BMX** by [@berman_to](https://x.com/berman_to)<br><sub>Cycling</sub><br>Ride a BMX bike across a reconstruction of Toronto’s Nathan Phillips Square built in Blender.<br>[Footage](https://video.twimg.com/amplify_video/2097071813130129409/vid/avc1/1440x1080/Mhs_carGLu5iLJgC.mp4) · [Post · 4 ♥](https://x.com/berman_to/status/2097071876015071676)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097064733929275392/vid/avc1/1366x720/mb35v5-MfB4TPRTi.mp4"><img src="media/slingshot-racing/preview.webp" width="400" alt="Slingshot Racing"></a><br>**Slingshot Racing** by [@JHereM](https://x.com/JHereM)<br><sub>Racing</sub><br>Swing a tiny racer around tight bends on a course seen from overhead.<br>[Footage](https://video.twimg.com/amplify_video/2097064733929275392/vid/avc1/1366x720/mb35v5-MfB4TPRTi.mp4) · [Post · 3 ♥](https://x.com/JHereM/status/2097064964859035759)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096201923280117760/vid/avc1/1912x1080/EV53js3rFCEQtUMu.mp4"><img src="media/little-digger/preview.webp" width="400" alt="Little Digger"></a><br>**Little Digger** by [@imoutoftokensFR](https://x.com/imoutoftokensFR)<br><sub>Driving</sub><br>Take a small yellow construction vehicle around a brightly colored island made for the creator’s child.<br>[Footage](https://video.twimg.com/amplify_video/2096201923280117760/vid/avc1/1912x1080/EV53js3rFCEQtUMu.mp4) · [Post · 2 ♥](https://x.com/imoutoftokensFR/status/2096202083561054342)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095522237709492225/vid/avc1/1720x1080/aU_Wa2IQtuhhdr4Z.mp4"><img src="media/atlantis/preview.webp" width="400" alt="Atlantis"></a><br>**Atlantis** by [@0x0SojalSec](https://x.com/0x0SojalSec)<br><sub>Exploration</sub><br>Swim among the columns of a submerged city and follow a sequence of objectives between the ruins.<br>[Footage](https://video.twimg.com/amplify_video/2095522237709492225/vid/avc1/1720x1080/aU_Wa2IQtuhhdr4Z.mp4) · [Post · 2 ♥](https://x.com/0x0SojalSec/status/2095642771193553000)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096155867003670528/vid/avc1/1920x1080/YfAF-QWqMj7RHGqR.mp4"><img src="media/small-fish-big-world/preview.webp" width="400" alt="Small Fish, Big World"></a><br>**Small Fish, Big World** by [@AVachaspat92841](https://x.com/AVachaspat92841)<br><sub>Survival</sub><br>Eat, grow and dodge predators across five habitats, from the safety of an aquarium to the open ocean.<br>[Footage](https://video.twimg.com/amplify_video/2096155867003670528/vid/avc1/1920x1080/YfAF-QWqMj7RHGqR.mp4) · [Post · 1 ♥](https://x.com/AVachaspat92841/status/2096156244180664627)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096137045815005186/vid/avc1/1280x720/YR-37oiCOftPzSC3.mp4"><img src="media/last-platform/preview.webp" width="400" alt="Last Platform"></a><br>**Last Platform** by [@gugufinalboss](https://x.com/gugufinalboss)<br><sub>Survival</sub><br>Try different combinations of upgrades while a swarm of zombies presses in from every side.<br>[Footage](https://video.twimg.com/amplify_video/2096137045815005186/vid/avc1/1280x720/YR-37oiCOftPzSC3.mp4) · [Post · 1 ♥](https://x.com/gugufinalboss/status/2096137313495478475)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 <a href="media/drift-snow-memory/cover.jpg"><img src="media/drift-snow-memory/preview.webp" width="400" alt="DRIFT × URSUS · Snow Memory"></a><br>**DRIFT × URSUS · Snow Memory** by [@BubuStd](https://x.com/BubuStd)<br><sub>Snow sandbox · Three.js</sub><br>A brown bear ploughs through fresh powder. The snow holds the shape of every paw print.<br>[View still](media/drift-snow-memory/cover.jpg)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2097143682646622209/vid/avc1/1280x720/d8BlXnZnjmOAKhBN.mp4"><img src="media/chase-kart/preview.webp" width="400" alt="Chase Kart"></a><br>**Chase Kart** by [@yusucase](https://x.com/yusucase)<br><sub>Racing</sub><br>Follow a kart around the seaside bends of a track that began life as a two-dimensional racer.<br>[Footage](https://video.twimg.com/amplify_video/2097143682646622209/vid/avc1/1280x720/d8BlXnZnjmOAKhBN.mp4) · [Post](https://x.com/yusucase/status/2097144156506525952)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2096116996102635520/vid/avc1/1510x720/uu3gRO5ZQ5iqu8zD.mp4"><img src="media/green-line/preview.webp" width="400" alt="Green Line"></a><br>**Green Line** by [@ASh466390](https://x.com/ASh466390)<br><sub>Train simulator</sub><br>Drive along a railway cutting across rolling green hills, past the scattered trees beside the track.<br>[Footage](https://video.twimg.com/amplify_video/2096116996102635520/vid/avc1/1510x720/uu3gRO5ZQ5iqu8zD.mp4) · [Post](https://x.com/ASh466390/status/2096117245131063809)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095772447970873344/vid/avc1/1280x720/BQO_wr2T5WSzKkHg.mp4"><img src="media/a-winter-in-turkey/preview.webp" width="400" alt="A Winter in Turkey"></a><br>**A Winter in Turkey** by [@bbfu0382](https://x.com/bbfu0382)<br><sub>Survival</sub><br>Set out along a deserted railway through snowy woods in a survival game set in Turkey.<br>[Footage](https://video.twimg.com/amplify_video/2095772447970873344/vid/avc1/1280x720/BQO_wr2T5WSzKkHg.mp4) · [Post](https://x.com/bbfu0382/status/2095772780692447578)
 
 </td>
 </tr>
 </table>
 
-## Films and animations (92)
+### Gemini 4 Neon (13)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123825579648516096/vid/avc1/1282x720/EoXIurm8Td5msgYZ.mp4"><img src="media/chamonix-ski-simulator/preview.webp" width="400" alt="Chamonix Ski Simulator"></a><br>**Chamonix Ski Simulator** by [@GoogleDeepMind](https://x.com/GoogleDeepMind)<br><sub>Skiing</sub><br>Carve tracks through the snow on real Mont Blanc terrain and watch for avalanches on the way down.<br>[Footage](https://video.twimg.com/amplify_video/2123825579648516096/vid/avc1/1282x720/EoXIurm8Td5msgYZ.mp4) · [Post · 4.1k ♥](https://x.com/GoogleDeepMind/status/2123826572385833119)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4"><img src="media/lumina-fighter-jets/preview.webp" width="400" alt="Lumina Fighter Jets"></a><br>**Lumina Fighter Jets** by [@LuminaBench](https://x.com/LuminaBench)<br><sub>Flight</sub><br>Leave the runway and take to the sky in a flight game drawn entirely with Three.js.<br>[Footage](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4) · [Post · 216 ♥](https://x.com/LuminaBench/status/2123778055860523447)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4"><img src="media/golden-gai/preview.webp" width="400" alt="Golden Gai"></a><br>**Golden Gai** by [@venturetwins](https://x.com/venturetwins)<br><sub>Mystery</sub><br>An art dealer is dead. Explore sixteen walkable locations in Tokyo’s Golden Gai to piece together the murder.<br>[Footage](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4) · [Post · 162 ♥](https://x.com/venturetwins/status/2124568183902449764)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4"><img src="media/bakery-towers/preview.webp" width="400" alt="Bakery Towers"></a><br>**Bakery Towers** by [@GlitterPixely](https://x.com/GlitterPixely)<br><sub>Platformer</sub><br>Jump between pastel pastries and climb four bakery towers made of tiny colored splats.<br>[Footage](https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4) · [Post · 136 ♥](https://x.com/GlitterPixely/status/2123235794747891968)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2125895890963689472/vid/avc1/1280x720/uz9TaEz8rZ4V-rli.mp4"><img src="media/tide-atlas/preview.webp" width="400" alt="Tide Atlas"></a><br>**Tide Atlas** by [@sonuv_dev](https://x.com/sonuv_dev)<br><sub>Exploration</sub><br>Cross a mirrored sea beneath a black hole. Three observatories hold puzzles about the alignment of the stars.<br>[Footage](https://video.twimg.com/amplify_video/2125895890963689472/vid/avc1/1280x720/uz9TaEz8rZ4V-rli.mp4) · [Post · 101 ♥](https://x.com/sonuv_dev/status/2125895935184240784)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4"><img src="media/torchlit-dungeon-explorer/preview.webp" width="400" alt="Torchlit Dungeon Explorer"></a><br>**Torchlit Dungeon Explorer** by [@MathiBarea](https://x.com/MathiBarea)<br><sub>Dungeon crawler</sub><br>Watch an explorer navigate an isometric dungeon by torchlight, then take over when the route gets tricky.<br>[Footage](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4) · [Post · 50 ♥](https://x.com/MathiBarea/status/2125016726224212386)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4"><img src="media/the-turning-stage/preview.webp" width="400" alt="The Turning Stage"></a><br>**The Turning Stage** by [@chongdashu](https://x.com/chongdashu)<br><sub>Action</sub><br>Follow a fight as the camera moves from a side view into the space behind the fighters.<br>[Footage](https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4) · [Post · 44 ♥](https://x.com/chongdashu/status/2124815129057611854)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4"><img src="media/the-green-arena/preview.webp" width="400" alt="The Green Arena"></a><br>**The Green Arena** by [@AdamHoltererer](https://x.com/AdamHoltererer)<br><sub>Survival</sub><br>Circle a grassy clearing as little creatures close in from every direction.<br>[Footage](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4) · [Post · 22 ♥](https://x.com/AdamHoltererer/status/2123189427249742292)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4"><img src="media/soluna/preview.webp" width="400" alt="Soluna"></a><br>**Soluna** by [@OzanTRAI](https://x.com/OzanTRAI)<br><sub>Platformer</sub><br>Each dash changes day into night or back again. Time the switch so the next platform is there when you land.<br>[Footage](https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4) · [Post · 18 ♥](https://x.com/OzanTRAI/status/2123169783038235033)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4"><img src="media/wolf-companion/preview.webp" width="400" alt="Wolf Companion"></a><br>**Wolf Companion** by [@defileo](https://x.com/defileo)<br><sub>Action RPG</sub><br>Follow a magical wolf into battle and face a boss whose attacks change as the fight progresses.<br>[Footage](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4) · [Post · 13 ♥](https://x.com/defileo/status/2125680336944402750)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4"><img src="media/five-planets/preview.webp" width="400" alt="Five Planets"></a><br>**Five Planets** by [@0xBakeer](https://x.com/0xBakeer)<br><sub>Simulation</sub><br>Look after five planets in a tiny solar system rendered with procedural shaders and synthesized sound.<br>[Footage](https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4) · [Post · 13 ♥](https://x.com/0xBakeer/status/2126341156888092678)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4"><img src="media/skyway-kart-grand-prix/preview.webp" width="400" alt="Skyway Kart Grand Prix"></a><br>**Skyway Kart Grand Prix** by [@wikiwayne](https://x.com/wikiwayne)<br><sub>Racing</sub><br>Eight karts race over a floating rainbow bridge. The winner gets a gold trophy under checkered fireworks.<br>[Footage](https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4) · [Post · 4 ♥](https://x.com/wikiwayne/status/2126753491762970628)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4"><img src="media/arctic-survival/preview.webp" width="400" alt="Arctic Survival"></a><br>**Arctic Survival** by [@jony_palino](https://x.com/jony_palino)<br><sub>Survival</sub><br>Build a camp around a generator and keep it running as the snow closes in.<br>[Footage](https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4) · [Post · 4 ♥](https://x.com/jony_palino/status/2127840024557195565)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+## Films and animations (152)
 
 Music videos, short films and animations where the model wrote the code or drove the tool behind every frame.
 
-### Claude Opus 5.5 (85)
+### Claude Fable 5.2 (9)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121175618289389568/vid/avc1/1310x720/TweAXvvXeyAzC1vR.mp4"><img src="media/crimson-loong/preview.webp" width="400" alt="Crimson Loong"></a><br>**Crimson Loong** by [@chetaslua](https://x.com/chetaslua)<br><sub>Fantasy · 1:25</sub><br>A red dragon threads its way around temple roofs and stone peaks. The mountain landscape is built in Three.js.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2121175618289389568/vid/avc1/1310x720/TweAXvvXeyAzC1vR.mp4) · [Post · 3.7k ♥](https://x.com/chetaslua/status/2121176151234330707)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2119916822719840256/vid/avc1/1280x720/lEbniPMiC8aWDbWF.mp4"><img src="media/portals/preview.webp" width="400" alt="Portals"></a><br>**Portals** by [@emollick](https://x.com/emollick)<br><sub>Animation · 1:11</sub><br>Drift through a doorway into another landscape. Hundreds of little worlds take turns on the other side.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2119916822719840256/vid/avc1/1280x720/lEbniPMiC8aWDbWF.mp4) · [Post · 2.0k ♥](https://x.com/emollick/status/2119918307457577163)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122309998470639616/vid/avc1/1920x1080/owvgO57-T0VvUrRF.mp4"><img src="media/cat-garden/preview.webp" width="400" alt="Cat Garden"></a><br>**Cat Garden** by [@BubbleBrain](https://x.com/BubbleBrain)<br><sub>Nature · 1:50</sub><br>A cat’s-eye trip through a botanical garden, with the camera skimming fallen leaves under a canopy of green.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2122309998470639616/vid/avc1/1920x1080/owvgO57-T0VvUrRF.mp4) · [Post · 1.4k ♥](https://x.com/BubbleBrain/status/2122313967473434639)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122700931510706176/vid/avc1/1920x1080/2iCasWjSqWc0f0AZ.mp4"><img src="media/robovac-pov/preview.webp" width="400" alt="Robovac POV"></a><br>**Robovac POV** by [@moritzkremb](https://x.com/moritzkremb)<br><sub>Animated short · 0:53</sub><br>See an ordinary apartment from the height of a robot vacuum. Sunlight spills across the floor as it makes its rounds.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2122700931510706176/vid/avc1/1920x1080/2iCasWjSqWc0f0AZ.mp4) · [Post · 464 ♥](https://x.com/moritzkremb/status/2122702891819377117)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2120434492984942592/vid/avc1/1310x720/kEVfBfdUTn8yZh5N.mp4"><img src="media/the-pelican-tired-of-the-road/preview.webp" width="400" alt="The Pelican, Tired of the Road"></a><br>**The Pelican, Tired of the Road** by [@chetaslua](https://x.com/chetaslua)<br><sub>Animated short · 0:56</sub><br>A bicycle rolls past a village in the hills. For once the story follows the pelican who always has to pedal it.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2120434492984942592/vid/avc1/1310x720/kEVfBfdUTn8yZh5N.mp4) · [Post · 361 ♥](https://x.com/chetaslua/status/2120438091647218025)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122821966499311616/vid/avc1/1920x1080/smDkdZ4qD-TB7W9B.mp4"><img src="media/mechanical-moon/preview.webp" width="400" alt="Mechanical Moon"></a><br>**Mechanical Moon** by [@LexnLin](https://x.com/LexnLin)<br><sub>Animation · 0:45</sub><br>An enormous clockwork moon hangs over the water. Light glints off the nested rings as they turn.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2122821966499311616/vid/avc1/1920x1080/smDkdZ4qD-TB7W9B.mp4) · [Post · 360 ♥](https://x.com/LexnLin/status/2122823164635881853)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2122110502281134081/vid/avc1/1920x1080/49Iu9i6gaHfpjZT1.mp4"><img src="media/castle-on-the-cliff/preview.webp" width="400" alt="Castle on the Cliff"></a><br>**Castle on the Cliff** by [@LexnLin](https://x.com/LexnLin)<br><sub>Landscape · 0:45</sub><br>The camera clears a bank of fog and finds a castle high above a valley at sunset.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2122110502281134081/vid/avc1/1920x1080/49Iu9i6gaHfpjZT1.mp4) · [Post · 329 ♥](https://x.com/LexnLin/status/2122112228522623459)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2121719863911596032/vid/avc1/1920x1080/gd-ZqTgNKu9M3l5W.mp4"><img src="media/dragon-of-a-thousand-peaks/preview.webp" width="400" alt="Dragon of a Thousand Peaks"></a><br>**Dragon of a Thousand Peaks** by [@0xMovez](https://x.com/0xMovez)<br><sub>Fantasy · 1:30</sub><br>Climb through the clouds between pillars of rock, following a dragon into the mountains.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2121719863911596032/vid/avc1/1920x1080/gd-ZqTgNKu9M3l5W.mp4) · [Post · 139 ♥](https://x.com/0xMovez/status/2121721290687983906)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123173961248772096/vid/avc1/1920x1080/fbSZ-p_9TO_bZB0-.mp4"><img src="media/koi-pond-keycap/preview.webp" width="400" alt="Koi Pond Keycap"></a><br>**Koi Pond Keycap** by [@LexnLin](https://x.com/LexnLin)<br><sub>Miniature · 0:45</sub><br>A single translucent keyboard key becomes a tiny pond, complete with plants and swimming koi.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2123173961248772096/vid/avc1/1920x1080/fbSZ-p_9TO_bZB0-.mp4) · [Post · 134 ♥](https://x.com/LexnLin/status/2123174205306908806)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### Claude Opus 5.5 (99)
 
 <table>
 <tr>
@@ -921,7 +4755,19 @@ Music videos, short films and animations where the model wrote the code or drove
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2105303139092148224/vid/avc1/1080x1080/a6QDg4GSKzlI7xid.mp4"><img src="media/piano-in-miniature/preview.webp" width="400" alt="Piano in Miniature"></a><br>**Piano in Miniature** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Music · 1:12</sub><br>A miniature three-dimensional scene unfolds to a piano score. Both the music and the animation began as Python code.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2105303139092148224/vid/avc1/1080x1080/a6QDg4GSKzlI7xid.mp4) · [Post · 2.9k ♥](https://x.com/kevin_t_ngo/status/2105304249060274631)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2103113452726140928/vid/avc1/1280x720/5hcy4_P8c101YYPS.mp4"><img src="media/austerlitz/preview.webp" width="400" alt="Austerlitz"></a><br>**Austerlitz** by [@WinterArc2125](https://x.com/WinterArc2125)<br><sub>History · 5:01</sub><br>A map of Austerlitz dissolves into the hills themselves as the sun rises on 2 December 1805.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103113452726140928/vid/avc1/1280x720/5hcy4_P8c101YYPS.mp4) · [Post · 2.6k ♥](https://x.com/WinterArc2125/status/2103116235009347650)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102476231740399616/vid/avc1/1080x890/8wOPIn__IAkbl9ho.mp4"><img src="media/moonlit-wizard/preview.webp" width="400" alt="Moonlit Wizard"></a><br>**Moonlit Wizard** by [@majidmanzarpour](https://x.com/majidmanzarpour)<br><sub>Pixel art · 0:11</sub><br>A tiny wizard in a red robe steps out beneath a full moon in a landscape drawn pixel by pixel.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102476231740399616/vid/avc1/1080x890/8wOPIn__IAkbl9ho.mp4) · [Post · 2.6k ♥](https://x.com/majidmanzarpour/status/2102476258948927543)
 
 </td>
 <td width="50%" valign="top">
@@ -1089,43 +4935,55 @@ Music videos, short films and animations where the model wrote the code or drove
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2127076863533002752/vid/avc1/1920x1080/-_0GW-InyHdPvpou.mp4"><img src="media/night-shift/preview.webp" width="400" alt="Night Shift"></a><br>**Night Shift** by [@Aygramm_](https://x.com/Aygramm_)<br><sub>Horror · 1:00</sub><br>Fluorescent light spills into a dark, empty room in a short horror film rendered entirely in Three.js.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2127076863533002752/vid/avc1/1920x1080/-_0GW-InyHdPvpou.mp4) · [Post · 750 ♥](https://x.com/Aygramm_/status/2127077001861406746)
+
+</td>
+<td width="50%" valign="top">
+
 <a href="https://video.twimg.com/amplify_video/2103472051088748544/vid/avc1/1920x1080/eLKqfJSm2hp7uWrj.mp4"><img src="media/llm-in-motion/preview.webp" width="400" alt="LLM in Motion"></a><br>**LLM in Motion** by [@wolfie_](https://x.com/wolfie_)<br><sub>Generative explainer · 2:25 · Code</sub><br>A sentence dissolves into a field of stars. Follow one token through a language model.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103472051088748544/vid/avc1/1920x1080/eLKqfJSm2hp7uWrj.mp4) · [Post · 738 ♥](https://x.com/wolfie_/status/2103472862757896486)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103534759116783616/vid/avc1/1208x1080/o9s1ZsB9Cdy9buN_.mp4"><img src="media/lento-con-dolore/preview.webp" width="400" alt="Lento, con Dolore"></a><br>**Lento, con Dolore** by [@Hesamation](https://x.com/Hesamation)<br><sub>Animated music piece · 1:02 · Code</sub><br>A tree grows and sheds its leaves in time with a violin. The last chord changes the light on the hill.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103534759116783616/vid/avc1/1208x1080/o9s1ZsB9Cdy9buN_.mp4) · [Post · 689 ♥](https://x.com/Hesamation/status/2103535326325055843)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102998055163441152/vid/avc1/1712x1080/L13QF5Jmm-HAMsST.mp4"><img src="media/foldline/preview.webp" width="400" alt="Foldline"></a><br>**Foldline** by [@chetanankola](https://x.com/chetanankola)<br><sub>Musical driving · Three.js</sub><br>A watercolour-and-ink road that folds up walls and across ceilings, then turns into sheet music you steer through to play each street's melody.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102998055163441152/vid/avc1/1712x1080/L13QF5Jmm-HAMsST.mp4) · [Post · 650 ♥](https://x.com/chetanankola/status/2103001194696458512)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103099085012209664/vid/avc1/1920x1080/lewbjh1AYir8Lc_P.mp4"><img src="media/pip-let-me-out/preview.webp" width="400" alt="Let Me Out"></a><br>**Let Me Out** by [@pradeepXkapoor](https://x.com/pradeepXkapoor)<br><sub>Animated short · 1:15 · Remotion / SVG / Canvas</sub><br>Pip rolls from pixel art to clay to pencil as the world redraws itself. Then he finds the prompt box.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103099085012209664/vid/avc1/1920x1080/lewbjh1AYir8Lc_P.mp4) · [Post · 596 ♥](https://x.com/pradeepXkapoor/status/2103099194693271874)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102779521451626496/vid/avc1/1920x1080/kPE0LWp3IOXiF9DS.mp4"><img src="media/lhc-proton-collision/preview.webp" width="400" alt="Proton Collision"></a><br>**Proton Collision** by [@superalesha](https://x.com/superalesha)<br><sub>3D science short · 0:34 · Blender</sub><br>Fly down the Large Hadron Collider’s beam pipe. Two bunches of protons meet and particle tracks curl away.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102779521451626496/vid/avc1/1920x1080/kPE0LWp3IOXiF9DS.mp4) · [Post · 589 ♥](https://x.com/superalesha/status/2102779758408774104)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102714444405231616/vid/avc1/1280x720/vH20dMHG_XGTiv3A.mp4"><img src="media/claudes-plan/preview.webp" width="400" alt="Claude's Plan"></a><br>**Claude's Plan** by [@chetaslua](https://x.com/chetaslua)<br><sub>Animated short · 3:18 · Code</sub><br>A three-minute tribute film about Claude's plan.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102714444405231616/vid/avc1/1280x720/vH20dMHG_XGTiv3A.mp4) · [Post · 516 ♥](https://x.com/chetaslua/status/2102717699600368045)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102511211120050176/vid/avc1/1920x1080/UUUe7w_J2OYfiPoO.mp4"><img src="media/opus-5-5-voxel-self-portrait/preview.webp" width="400" alt="Opus 5.5 Voxel Self-Portrait"></a><br>**Opus 5.5 Voxel Self-Portrait** by [@blueemi99](https://x.com/blueemi99)<br><sub>Animation · 0:15 · 3D / voxel modeling</sub><br>A short animated self-portrait of Claude rendered entirely in voxels, with its own idle animations and detailing, generated from a single prompt.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102511211120050176/vid/avc1/1920x1080/UUUe7w_J2OYfiPoO.mp4) · [Post · 492 ♥](https://x.com/blueemi99/status/2102511304456212763)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102511211120050176/vid/avc1/1920x1080/UUUe7w_J2OYfiPoO.mp4"><img src="media/opus-5-5-voxel-self-portrait/preview.webp" width="400" alt="Opus 5.5 Voxel Self-Portrait"></a><br>**Opus 5.5 Voxel Self-Portrait** by [@blueemi99](https://x.com/blueemi99)<br><sub>Animation · 0:15 · 3D / voxel modeling</sub><br>A short animated self-portrait of Claude rendered entirely in voxels, with its own idle animations and detailing, generated from a single prompt.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102511211120050176/vid/avc1/1920x1080/UUUe7w_J2OYfiPoO.mp4) · [Post · 492 ♥](https://x.com/blueemi99/status/2102511304456212763)
+<a href="https://video.twimg.com/amplify_video/2102545156721545216/vid/avc1/1280x720/tui6Zzc-HZGnDlxU.mp4"><img src="media/a-day-on-the-coral-reef/preview.webp" width="400" alt="A Day on the Coral Reef"></a><br>**A Day on the Coral Reef** by [@akiy_8](https://x.com/akiy_8)<br><sub>Pixel art · 0:20</sub><br>Follow a school of tiny fish around a coral reef. Each member can break away and find its way back to the group.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102545156721545216/vid/avc1/1280x720/tui6Zzc-HZGnDlxU.mp4) · [Post · 466 ♥](https://x.com/akiy_8/status/2102545213218803769)
 
 </td>
 <td width="50%" valign="top">
@@ -1166,139 +5024,199 @@ Music videos, short films and animations where the model wrote the code or drove
 </td>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102817295542194176/vid/avc1/1920x1080/bQcCD5u7YTgc0tVd.mp4"><img src="media/how-it-feels/preview.webp" width="400" alt="How It Feels"></a><br>**How It Feels** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Animated essay · 3:32 · Code</sub><br>Opus animates an explanation of how it feels.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102817295542194176/vid/avc1/1920x1080/bQcCD5u7YTgc0tVd.mp4) · [Post · 245 ♥](https://x.com/AndrewOnXYZ/status/2102817596009504849)
+<a href="https://video.twimg.com/amplify_video/2104231435817385984/vid/avc1/960x540/ox2qYSuCG1yX547E.mp4"><img src="media/voyager-1/preview.webp" width="400" alt="Voyager 1"></a><br>**Voyager 1** by [@thoughtcrime___](https://x.com/thoughtcrime___)<br><sub>Music · 3:36</sub><br>A music video for a spacecraft traveling so far away that its signal takes nearly a day to reach Earth.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2104231435817385984/vid/avc1/960x540/ox2qYSuCG1yX547E.mp4) · [Post · 254 ♥](https://x.com/thoughtcrime___/status/2104231930120249410)
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102817295542194176/vid/avc1/1920x1080/bQcCD5u7YTgc0tVd.mp4"><img src="media/how-it-feels/preview.webp" width="400" alt="How It Feels"></a><br>**How It Feels** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Animated essay · 3:32 · Code</sub><br>Opus animates an explanation of how it feels.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102817295542194176/vid/avc1/1920x1080/bQcCD5u7YTgc0tVd.mp4) · [Post · 245 ♥](https://x.com/AndrewOnXYZ/status/2102817596009504849)
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102787398966927360/vid/avc1/1920x1080/kMzgA81OlGP27eNo.mp4"><img src="media/claude-training-montage/preview.webp" width="400" alt="Training Montage"></a><br>**Training Montage** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Animated short · 0:30 · JavaScript</sub><br>A Kung Fu Panda-style training montage of the Claude mascot growing more capable.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102787398966927360/vid/avc1/1920x1080/kMzgA81OlGP27eNo.mp4) · [Post · 236 ♥](https://x.com/ishuagra02/status/2102788371114246177)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102918851176595456/vid/avc1/1920x1080/pVNnJ-PIDr0boVu6.mp4"><img src="media/second-reality-demo/preview.webp" width="400" alt="90s Demoscene Demo"></a><br>**90s Demoscene Demo** by [@gandamu_ml](https://x.com/gandamu_ml)<br><sub>Demoscene · 6:23 · C/C++ and OpenGL</sub><br>A 90s-style demoscene demo synced to Purple Motion's Second Reality soundtrack.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102918851176595456/vid/avc1/1920x1080/pVNnJ-PIDr0boVu6.mp4) · [Post · 236 ♥](https://x.com/gandamu_ml/status/2102919394775220530)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102883865547231232/vid/avc1/640x480/0voYSbyYlU2g5yA3.mp4"><img src="media/backrooms-found-footage/preview.webp" width="400" alt="Backrooms Found Footage"></a><br>**Backrooms Found Footage** by [@goodside](https://x.com/goodside)<br><sub>Horror short · 0:30 · Code</sub><br>Found footage from someone lost in the part of the Backrooms full of misshapen AI art test subjects.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102883865547231232/vid/avc1/640x480/0voYSbyYlU2g5yA3.mp4) · [Post · 212 ♥](https://x.com/goodside/status/2102884238576296179)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103711331203649537/vid/avc1/1920x1080/CH558cPldM5GGrT6.mp4"><img src="media/the-fire-never-went-out/preview.webp" width="400" alt="The Fire Never Went Out"></a><br>**The Fire Never Went Out** by [@yanhua1010](https://x.com/yanhua1010)<br><sub>History short · 2:15 · three.js / HyperFrames</sub><br>One ember crosses centuries of Chinese history, from the oracle-bone sign for fire to a rover on the Moon.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103711331203649537/vid/avc1/1920x1080/CH558cPldM5GGrT6.mp4) · [Post · 211 ♥](https://x.com/yanhua1010/status/2103712543168680363)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103480985669021696/vid/avc1/1920x1080/WXAhX0zLoxXkD7ik.mp4"><img src="media/steve-jobs-animated/preview.webp" width="400" alt="Steve Jobs, Animated"></a><br>**Steve Jobs, Animated** by [@oozn](https://x.com/oozn)<br><sub>Animated biography · 1:59 · Remotion + React + SVG</sub><br>A cartoon Steve Jobs walks a timeline from the blue box he built with Wozniak to his resignation letter.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103480985669021696/vid/avc1/1920x1080/WXAhX0zLoxXkD7ik.mp4) · [Post · 185 ♥](https://x.com/oozn/status/2103482545111232946)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103511425243357184/vid/avc1/1920x1080/d0RsBukRr-ESnQI-.mp4"><img src="media/indonesia-presidents/preview.webp" width="400" alt="Indonesia, 1945 to Now"></a><br>**Indonesia, 1945 to Now** by [@sonnylazuardi](https://x.com/sonnylazuardi)<br><sub>History short · 0:53 · Code</sub><br>A typewriter taps out Indonesia’s proclamation of independence. Eight presidencies unfold on a dotted map to a gamelan score.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103511425243357184/vid/avc1/1920x1080/d0RsBukRr-ESnQI-.mp4) · [Post · 167 ♥](https://x.com/sonnylazuardi/status/2103511590884815282)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103664903558942720/vid/avc1/1080x1080/dwkZpZgOsgdbDfnH.mp4"><img src="media/ultracode-take-one/preview.webp" width="400" alt="Ultracode: Take 1"></a><br>**Ultracode: Take 1** by [@daniel_mac8](https://x.com/daniel_mac8)<br><sub>Animated short · 0:29 · Code</sub><br>A film crew stages a motorbike stunt as the usage meter creeps up. The director wants another take.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103664903558942720/vid/avc1/1080x1080/dwkZpZgOsgdbDfnH.mp4) · [Post · 164 ♥](https://x.com/daniel_mac8/status/2103666105461924131)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103115407498641409/vid/avc1/1280x720/Md35ir-kTKy65BJ5.mp4"><img src="media/nightcall-pixel/preview.webp" width="400" alt="Nightcall, a Realtime Pixel Film"></a><br>**Nightcall, a Realtime Pixel Film** by [@gandamu_ml](https://x.com/gandamu_ml)<br><sub>Music video · 4:17 · Blender + pixel renderer</sub><br>A pixel-art drive through the rain to Kavinsky’s “Nightcall”, seen in flashes through the rear-view mirror.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103115407498641409/vid/avc1/1280x720/Md35ir-kTKy65BJ5.mp4) · [Post · 163 ♥](https://x.com/gandamu_ml/status/2103116003689550013)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103148308080525312/vid/avc1/1920x816/yqf83Ta510NPwfUA.mp4"><img src="media/block-brawl/preview.webp" width="400" alt="Block Brawl"></a><br>**Block Brawl** by [@akokoi1](https://x.com/akokoi1)<br><sub>3D fight animation · 1:00 · Three.js</sub><br>A brick fighter and a bubble robot keep sparring even as the tiled arena shatters beneath them.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103148308080525312/vid/avc1/1920x816/yqf83Ta510NPwfUA.mp4) · [Post · 157 ♥](https://x.com/akokoi1/status/2103149275945517546)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103464150324162560/vid/avc1/1920x1080/WU0GXXlnXb9s1j_R.mp4"><img src="media/lantern/preview.webp" width="400" alt="The Lantern"></a><br>**The Lantern** by [@mablesjoseph](https://x.com/mablesjoseph)<br><sub>Watercolour short · 0:46 · Code</sub><br>A flying paper lantern follows a woman on her walk home from work through a watercolour city.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103464150324162560/vid/avc1/1920x1080/WU0GXXlnXb9s1j_R.mp4) · [Post · 154 ♥](https://x.com/mablesjoseph/status/2103465246014746943)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102574478303625216/vid/avc1/1920x1080/P35kjnqvHFnRVWAg.mp4"><img src="media/little-sprout/preview.webp" width="400" alt="Little Sprout"></a><br>**Little Sprout** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Claymation · 0:30 · Blender</sub><br>A claymation short in which a small sprout comes to life.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102574478303625216/vid/avc1/1920x1080/P35kjnqvHFnRVWAg.mp4) · [Post · 153 ♥](https://x.com/cherry_mx_reds/status/2102574688769650976)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102787964413603840/vid/avc1/1280x720/FGCEMtM89GPvg0wl.mp4"><img src="media/pixar-90s-cartoon/preview.webp" width="400" alt="90s Cartoon"></a><br>**90s Cartoon** by [@scheemunai](https://x.com/scheemunai)<br><sub>Animated short · 3:50 · Three.js</sub><br>A four-minute, 90s-style Pixar-quality cartoon of a story Opus invented.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102787964413603840/vid/avc1/1280x720/FGCEMtM89GPvg0wl.mp4) · [Post · 149 ♥](https://x.com/scheemunai/status/2102788223835463902)
 
 </td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103308059628175360/vid/avc1/1920x1080/jgCOwgHGKZ1fsdcI.mp4"><img src="media/the-taoist-of-laoshan/preview.webp" width="400" alt="The Taoist of Laoshan"></a><br>**The Taoist of Laoshan** by [@wshuyi](https://x.com/wshuyi)<br><sub>Folklore · 5:59</sub><br>An illustrated retelling of the Chinese tale of a visitor who goes to the mountain to learn magic.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103308059628175360/vid/avc1/1920x1080/jgCOwgHGKZ1fsdcI.mp4) · [Post · 134 ♥](https://x.com/wshuyi/status/2103308292613345504)
+
+</td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102699399768109056/vid/avc1/1920x1080/WI225XeKPY969qPH.mp4"><img src="media/little-tadpoles-look-for-mother/preview.webp" width="400" alt="Little Tadpoles Look for Mother"></a><br>**Little Tadpoles Look for Mother** by [@akokoi1](https://x.com/akokoi1)<br><sub>Ink animation · 3:55</sub><br>A group of tadpoles sets out across pale washes of ink in search of their mother.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102699399768109056/vid/avc1/1920x1080/WI225XeKPY969qPH.mp4) · [Post · 119 ♥](https://x.com/akokoi1/status/2102699703309898026)
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102629756302655488/vid/avc1/1920x1080/egQCyCRcNlle_o7u.mp4"><img src="media/you-are-gaspode/preview.webp" width="400" alt="You Are Gaspode"></a><br>**You Are Gaspode** by [@Shoalst0ne](https://x.com/Shoalst0ne)<br><sub>Music video · 3:28 · Code</sub><br>A music video for a song about Gaspode.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102629756302655488/vid/avc1/1920x1080/egQCyCRcNlle_o7u.mp4) · [Post · 118 ♥](https://x.com/Shoalst0ne/status/2102640820776046818)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103770269558951936/vid/avc1/1080x1080/WYpDunA1fSRX9I3L.mp4"><img src="media/seed-to-stars/preview.webp" width="400" alt="Seed to Stars"></a><br>**Seed to Stars** by [@LexnLin](https://x.com/LexnLin)<br><sub>Generative nature short · 0:32 · Code</sub><br>The spiral in a sunflower reappears in a flock of birds and a galaxy before a sprout breaks the soil.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103770269558951936/vid/avc1/1080x1080/WYpDunA1fSRX9I3L.mp4) · [Post · 116 ♥](https://x.com/LexnLin/status/2103770311145431430)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103820253885079552/vid/avc1/1920x1080/UYXRBRxGBf7HOsM6.mp4"><img src="media/big-enough-to-see/preview.webp" width="400" alt="Big Enough to See"></a><br>**Big Enough to See** by [@icyklop1](https://x.com/icyklop1)<br><sub>Animated music video · 5:04 · Code</sub><br>Pencil sketches of the war in Ukraine move from the Mariupol theatre to Kramatorsk station and a list of names.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103820253885079552/vid/avc1/1920x1080/UYXRBRxGBf7HOsM6.mp4) · [Post · 115 ♥](https://x.com/icyklop1/status/2103821742682587327)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102697696884871168/vid/avc1/1920x1080/872AL-A-9wP3mf84.mp4"><img src="media/smile-counter/preview.webp" width="400" alt="Smile Counter"></a><br>**Smile Counter** by [@ctgptlb](https://x.com/ctgptlb)<br><sub>Animated short · 1:04 · Code</sub><br>A desk robot learns how to make its inventor smile, then makes enough copies to try it on the whole town.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102697696884871168/vid/avc1/1920x1080/872AL-A-9wP3mf84.mp4) · [Post · 96 ♥](https://x.com/ctgptlb/status/2102726428991373480)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103525483912499200/vid/avc1/1080x1920/3QzCdtrGiS63yKWw.mp4"><img src="media/dont-tell-her/preview.webp" width="400" alt="Don't Tell Her"></a><br>**Don't Tell Her** by [@jackfriks](https://x.com/jackfriks)<br><sub>Cartoon short · 0:35 · Code</sub><br>The cat is a nutritionist. As soon as she goes to bed, a pig, a pug and a duck raid the pantry.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103525483912499200/vid/avc1/1080x1920/3QzCdtrGiS63yKWw.mp4) · [Post · 65 ♥](https://x.com/jackfriks/status/2103525576912855363)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2102528232675307520/vid/avc1/1206x1500/NYV8GsYTvg_Nl_0w.mp4"><img src="media/pelican-seaside-ride/preview.webp" width="400" alt="Pelican Seaside Ride"></a><br>**Pelican Seaside Ride** by [@liu8in](https://x.com/liu8in)<br><sub>3D short · 0:27 · three.js / HyperFrames</sub><br>A white pelican pedals a blue cruiser down a beach road at sunset. Watch its shadow from above.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102528232675307520/vid/avc1/1206x1500/NYV8GsYTvg_Nl_0w.mp4) · [Post · 60 ♥](https://x.com/liu8in/status/2102528278732894667)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103245897890967552/vid/avc1/1920x1080/c9HLDZpJdk-jA_Hs.mp4"><img src="media/last-prompt/preview.webp" width="400" alt="The Last Prompt"></a><br>**The Last Prompt** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Anime trailer · 1:41 · JavaScript</sub><br>Claude and ChatGPT summon giant mechs above a neon city. Someone needs help with an email.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103245897890967552/vid/avc1/1920x1080/c9HLDZpJdk-jA_Hs.mp4) · [Post · 60 ♥](https://x.com/ishuagra02/status/2103247844542922825)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://video.twimg.com/amplify_video/2103170170252607488/vid/avc1/1920x1080/7BZtYkobr9-LtRvr.mp4"><img src="media/kitchen-light/preview.webp" width="400" alt="Leave the Kitchen Light On"></a><br>**Leave the Kitchen Light On** by [@johnknopf](https://x.com/johnknopf)<br><sub>Music video · 3:26 · Custom watercolour renderer</sub><br>A couple grow old in watercolour, from building a snowman together to waiting under the kitchen light.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103170170252607488/vid/avc1/1920x1080/7BZtYkobr9-LtRvr.mp4) · [Post · 46 ♥](https://x.com/johnknopf/status/2103170666187117006)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102597928284012547/vid/avc1/1920x1080/ExbgiEArMS29_EFT.mp4"><img src="media/live-forever/preview.webp" width="400" alt="We'll Live Forever (And Still Run Out of Time)"></a><br>**We'll Live Forever (And Still Run Out of Time)** by [@ExistentialEnso](https://x.com/ExistentialEnso)<br><sub>Music video · 5:40 · Code</sub><br>Follow a band from the car park to the stage and out under the northern lights. The lyrics move with them.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102597928284012547/vid/avc1/1920x1080/ExbgiEArMS29_EFT.mp4) · [Post · 42 ♥](https://x.com/ExistentialEnso/status/2102599211212554616)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2102597928284012547/vid/avc1/1920x1080/ExbgiEArMS29_EFT.mp4"><img src="media/live-forever/preview.webp" width="400" alt="We'll Live Forever (And Still Run Out of Time)"></a><br>**We'll Live Forever (And Still Run Out of Time)** by [@ExistentialEnso](https://x.com/ExistentialEnso)<br><sub>Music video · 5:40 · Code</sub><br>Follow a band from the car park to the stage and out under the northern lights. The lyrics move with them.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102597928284012547/vid/avc1/1920x1080/ExbgiEArMS29_EFT.mp4) · [Post · 42 ♥](https://x.com/ExistentialEnso/status/2102599211212554616)
+<a href="https://video.twimg.com/amplify_video/2103501360423649280/vid/avc1/1920x1080/xHpBd3vYcDleG3bO.mp4"><img src="media/frame-cant-hold-it/preview.webp" width="400" alt="The Frame Can't Hold It"></a><br>**The Frame Can't Hold It** by [@pankajkumar_dev](https://x.com/pankajkumar_dev)<br><sub>Kinetic typography · 0:30 · Code</sub><br>A Bauhaus poster tips forward. Red, yellow and blue shapes spill out of the grid and across the floor.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103501360423649280/vid/avc1/1920x1080/xHpBd3vYcDleG3bO.mp4) · [Post · 33 ♥](https://x.com/pankajkumar_dev/status/2103502614134718609)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://video.twimg.com/amplify_video/2103501360423649280/vid/avc1/1920x1080/xHpBd3vYcDleG3bO.mp4"><img src="media/frame-cant-hold-it/preview.webp" width="400" alt="The Frame Can't Hold It"></a><br>**The Frame Can't Hold It** by [@pankajkumar_dev](https://x.com/pankajkumar_dev)<br><sub>Kinetic typography · 0:30 · Code</sub><br>A Bauhaus poster tips forward. Red, yellow and blue shapes spill out of the grid and across the floor.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103501360423649280/vid/avc1/1920x1080/xHpBd3vYcDleG3bO.mp4) · [Post · 33 ♥](https://x.com/pankajkumar_dev/status/2103502614134718609)
+<a href="https://video.twimg.com/amplify_video/2104062629870522368/vid/avc1/1920x1080/Y-1VqqjsrudLnXEG.mp4"><img src="media/dial-up-the-future-online/preview.webp" width="400" alt="Dial Up the Future Online"></a><br>**Dial Up the Future Online** by [@amanojak2024](https://x.com/amanojak2024)<br><sub>Music · 1:00</sub><br>A green monochrome world flickers into life to the sound of a song about getting online.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2104062629870522368/vid/avc1/1920x1080/Y-1VqqjsrudLnXEG.mp4) · [Post · 6 ♥](https://x.com/amanojak2024/status/2104062837228212282)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103516527102410752/vid/avc1/1920x1080/lYb7U5pqddY-7cLU.mp4"><img src="media/tengwang-pavilion/preview.webp" width="400" alt="Tengwang Pavilion"></a><br>**Tengwang Pavilion** by [@DemitiyaGeekzen](https://x.com/DemitiyaGeekzen)<br><sub>Landscape · 0:30</sub><br>The sky turns pink over the river near Tengwang Pavilion on the night of the Mid-Autumn Festival.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103516527102410752/vid/avc1/1920x1080/lYb7U5pqddY-7cLU.mp4) · [Post · 5 ♥](https://x.com/DemitiyaGeekzen/status/2103517910274818523)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104013157593423872/vid/avc1/1280x720/eYrcazzeHxhlklXY.mp4"><img src="media/noise-canceller/preview.webp" width="400" alt="Noise Canceller"></a><br>**Noise Canceller** by [@nakaaki04](https://x.com/nakaaki04)<br><sub>Music · 0:58</sub><br>City lights and lines of type pulse to the rhythm. The same code drives the animation and the song.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2104013157593423872/vid/avc1/1280x720/eYrcazzeHxhlklXY.mp4) · [Post · 3 ♥](https://x.com/nakaaki04/status/2104013220231118861)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103997352675618816/vid/avc1/1080x1920/otrvBrn2jxArtHrk.mp4"><img src="media/paper-lanterns/preview.webp" width="400" alt="Paper Lanterns"></a><br>**Paper Lanterns** by [@gobluehims](https://x.com/gobluehims)<br><sub>Music · 0:20</sub><br>A paper puppet walks through a world of cutouts and grains of rice as the lyrics appear word by word.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103997352675618816/vid/avc1/1080x1920/otrvBrn2jxArtHrk.mp4) · [Post · 3 ♥](https://x.com/gobluehims/status/2103997920068469090)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103145494377848833/vid/avc1/1080x1920/tu7J83z_HEbeJN_z.mp4"><img src="media/yohaku/preview.webp" width="400" alt="Yohaku"></a><br>**Yohaku** by [@AGIOyaZ](https://x.com/AGIOyaZ)<br><sub>Animated short · 0:37</sub><br>Light pours through a tall window in a story about making room for the moments that efficiency leaves out.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103145494377848833/vid/avc1/1080x1920/tu7J83z_HEbeJN_z.mp4) · [Post · 3 ♥](https://x.com/AGIOyaZ/status/2103145567945986461)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103981310930812928/vid/avc1/1920x1080/8-PB1h3DTreJU-1k.mp4"><img src="media/prometheus-unbound/preview.webp" width="400" alt="Prometheus Unbound"></a><br>**Prometheus Unbound** by [@IliaReingold](https://x.com/IliaReingold)<br><sub>Mythology · 3:14</sub><br>Prometheus steals fire for humanity. Heracles is the one who can put an end to his punishment.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103981310930812928/vid/avc1/1920x1080/8-PB1h3DTreJU-1k.mp4) · [Post · 2 ♥](https://x.com/IliaReingold/status/2103988928621486492)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2104055806211878912/vid/avc1/1920x1080/q34Mo1DU3r2kDmjB.mp4"><img src="media/resonal-dive-reflex/preview.webp" width="400" alt="Resonal: Dive Reflex"></a><br>**Resonal: Dive Reflex** by [@apopotoapoto](https://x.com/apopotoapoto)<br><sub>Music · 2:18</sub><br>Slip beneath a sunset reflection and follow shafts of sunlight all the way down to the rippling patterns on the seabed.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2104055806211878912/vid/avc1/1920x1080/q34Mo1DU3r2kDmjB.mp4) · [Post · 1 ♥](https://x.com/apopotoapoto/status/2104056030254792818)
 
 </td>
 </tr>
@@ -1388,7 +5306,233 @@ Music videos, short films and animations where the model wrote the code or drove
 </tr>
 </table>
 
-### GPT-6 Astra (7)
+### GPT-6.3 Astra (33)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4"><img src="media/free-and-easy-wandering/preview.webp" width="400" alt="Free and Easy Wandering"></a><br>**Free and Easy Wandering** by [@lanshu](https://x.com/lanshu)<br><sub>Mythology · 0:58</sub><br>Zhuangzi’s tale of a great fish and a giant bird moves from deep water into towering clouds.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4) · [Post · 878 ♥](https://x.com/lanshu/status/2131498828822085869)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/1920x1080/YxZ4xH2bn4LVjHS_.mp4"><img src="media/yuanmingyuan/preview.webp" width="400" alt="Yuanmingyuan"></a><br>**Yuanmingyuan** by [@Delroy715](https://x.com/Delroy715)<br><sub>History · 7:00</sub><br>A walk through a reconstruction of Beijing’s Old Summer Palace before its destruction, based on historical paintings.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/1920x1080/YxZ4xH2bn4LVjHS_.mp4) · [Post · 500 ♥](https://x.com/Delroy715/status/2131678339857625329)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4"><img src="media/the-sea-next-door/preview.webp" width="400" alt="The Sea Next Door"></a><br>**The Sea Next Door** by [@gengdaJ](https://x.com/gengdaJ)<br><sub>Science fiction · 1:30</sub><br>A view of what comes after humanity reaches the limits of technology, seen across vast, storm-dark structures.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4) · [Post · 412 ♥](https://x.com/gengdaJ/status/2131622534596718738)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4"><img src="media/lanternfall/preview.webp" width="400" alt="Lanternfall"></a><br>**Lanternfall** by [@RezAIT00](https://x.com/RezAIT00)<br><sub>Science fiction · 0:48</sub><br>An interplanetary journey through clouds of luminous debris, rendered in JavaScript and WebGL.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4) · [Post · 242 ♥](https://x.com/RezAIT00/status/2131537596882825381)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131839052340973568/vid/avc1/1920x1080/5KFpEqxXUPCqUU1y.mp4"><img src="media/reverse-engineering-life/preview.webp" width="400" alt="Reverse Engineering Life"></a><br>**Reverse Engineering Life** by [@gokayfem](https://x.com/gokayfem)<br><sub>Science fiction · 10:00</sub><br>A sweep through the darkness of space opens a search for the underlying rules of life.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131839052340973568/vid/avc1/1920x1080/5KFpEqxXUPCqUU1y.mp4) · [Post · 122 ♥](https://x.com/gokayfem/status/2131840435026821544)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131738575826026496/vid/avc1/1280x720/nDqRuFo3pexf0098.mp4"><img src="media/humanitys-last-fleet/preview.webp" width="400" alt="Humanity’s Last Fleet"></a><br>**Humanity’s Last Fleet** by [@qtdevlop](https://x.com/qtdevlop)<br><sub>Science fiction · 0:30</sub><br>The camera follows the last human fleet through space in a single unbroken shot.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131738575826026496/vid/avc1/1280x720/nDqRuFo3pexf0098.mp4) · [Post · 23 ♥](https://x.com/qtdevlop/status/2131739713346380252)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131698912176033792/vid/avc1/1080x1920/Tu552RcqWpZvpiPg.mp4"><img src="media/hush-winter-wind/preview.webp" width="400" alt="Hush, Winter Wind"></a><br>**Hush, Winter Wind** by [@alexgetmancom](https://x.com/alexgetmancom)<br><sub>Fairy tale · 0:55</sub><br>Three voices tell a winter story. Each one comes from a speech synthesizer written specifically for the film.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131698912176033792/vid/avc1/1080x1920/Tu552RcqWpZvpiPg.mp4) · [Post · 12 ♥](https://x.com/alexgetmancom/status/2131699074248097877)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131763742782492672/vid/avc1/1280x720/4ZZmRlttPiIEunb_.mp4"><img src="media/folding-city/preview.webp" width="400" alt="Folding City"></a><br>**Folding City** by [@Densitylucky](https://x.com/Densitylucky)<br><sub>Animation · 0:50</sub><br>A paper plane glides toward a city that folds back on itself, with buildings curving over the horizon.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131763742782492672/vid/avc1/1280x720/4ZZmRlttPiIEunb_.mp4) · [Post · 8 ♥](https://x.com/Densitylucky/status/2131765101678190801)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4"><img src="media/the-noon-train/preview.webp" width="400" alt="The Noon Train"></a><br>**The Noon Train** by [@jev_chat](https://x.com/jev_chat)<br><sub>Science fiction · 0:30</sub><br>A last train races along the rails against a blazing sun. Even the clatter of the machinery comes from code.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4) · [Post · 7 ♥](https://x.com/jev_chat/status/2131624944245301251)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4"><img src="media/christmas-train/preview.webp" width="400" alt="Christmas Train"></a><br>**Christmas Train** by [@Nik7517](https://x.com/Nik7517)<br><sub>Animation · 0:33</sub><br>A decorated train rolls past under the northern lights. The whole scene glows with the colors of the garlands.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4) · [Post · 6 ♥](https://x.com/Nik7517/status/2131529372188434932)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131754479339044864/vid/avc1/1280x720/WHaurAV11OFLZDri.mp4"><img src="media/dawnbreak/preview.webp" width="400" alt="Dawnbreak"></a><br>**Dawnbreak** by [@JasonWahr](https://x.com/JasonWahr)<br><sub>Science fiction · 1:30</sub><br>From daybreak over a planet to a busy street at night, a science-fiction short rendered in Blender.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131754479339044864/vid/avc1/1280x720/WHaurAV11OFLZDri.mp4) · [Post · 6 ♥](https://x.com/JasonWahr/status/2131754568598114600)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131685113159458816/vid/avc1/1920x1080/s1YKDRJ3yRTqyhDZ.mp4"><img src="media/the-tortoise-and-the-hare/preview.webp" width="400" alt="The Tortoise and the Hare"></a><br>**The Tortoise and the Hare** by [@ZhengHaoQVQ](https://x.com/ZhengHaoQVQ)<br><sub>Fable · 0:42</sub><br>Two unlikely opponents line up to race in a picture-book landscape drawn as a continuous SVG animation.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131685113159458816/vid/avc1/1920x1080/s1YKDRJ3yRTqyhDZ.mp4) · [Post · 4 ♥](https://x.com/ZhengHaoQVQ/status/2131686733419003982)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131599928946520064/vid/avc1/1920x1080/nYcwhiFknSlYQ1CY.mp4"><img src="media/the-last-bug/preview.webp" width="400" alt="The Last Bug"></a><br>**The Last Bug** by [@egao_dene](https://x.com/egao_dene)<br><sub>Comedy · 0:24</sub><br>It’s 5:59 in the office. What could possibly go wrong when there’s only one last bug to fix?<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131599928946520064/vid/avc1/1920x1080/nYcwhiFknSlYQ1CY.mp4) · [Post · 4 ♥](https://x.com/egao_dene/status/2131690271704539207)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131725455896223744/vid/avc1/1280x600/C91IaQDCr_TPekJY.mp4"><img src="media/mountains-and-rivers-in-one-stroke/preview.webp" width="400" alt="Mountains and Rivers in One Stroke"></a><br>**Mountains and Rivers in One Stroke** by [@sunnyfionac](https://x.com/sunnyfionac)<br><sub>Landscape · 0:20</sub><br>A brushstroke becomes a journey over layered peaks and winding waterways in a Chinese landscape.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131725455896223744/vid/avc1/1280x600/C91IaQDCr_TPekJY.mp4) · [Post · 3 ♥](https://x.com/sunnyfionac/status/2131726049620992476)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131674291251113984/vid/avc1/1728x720/STAqZcqcvzoO0INE.mp4"><img src="media/a-universe-in-particles/preview.webp" width="400" alt="A Universe in Particles"></a><br>**A Universe in Particles** by [@HoweOnAlpha](https://x.com/HoweOnAlpha)<br><sub>Space · 2:00</sub><br>Millions of moving points come together to form a universe of glowing nebulae and black holes.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131674291251113984/vid/avc1/1728x720/STAqZcqcvzoO0INE.mp4) · [Post · 1 ♥](https://x.com/HoweOnAlpha/status/2131675122142773367)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4"><img src="media/the-birth-of-a-cloud/preview.webp" width="400" alt="The Birth of a Cloud"></a><br>**The Birth of a Cloud** by [@xlcchun114zp114](https://x.com/xlcchun114zp114)<br><sub>Science · 1:00</sub><br>Follow water from a mountain lake into the sky in a short animated science lesson.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4) · [Post · 1 ♥](https://x.com/xlcchun114zp114/status/2131687729834647844)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131707989056995328/vid/avc1/720x1280/3333ISfUOyNKROZ1.mp4"><img src="media/the-moon-loop-line/preview.webp" width="400" alt="The Moon Loop Line"></a><br>**The Moon Loop Line** by [@urea](https://x.com/urea)<br><sub>Animated short · 0:24</sub><br>A short train journey under the moon, scored with music and the rhythm of wheels on the track.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131707989056995328/vid/avc1/720x1280/3333ISfUOyNKROZ1.mp4) · [Post · 1 ♥](https://x.com/urea/status/2131708205416014165)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131719211559120896/vid/avc1/1718x720/T9Z1bDWdbFsSSkTr.mp4"><img src="media/sunmaker/preview.webp" width="400" alt="Sunmaker"></a><br>**Sunmaker** by [@LatentCut](https://x.com/LatentCut)<br><sub>Science fiction · 0:30</sub><br>A flight through the crowded machinery of a vast structure in space, modeled and rendered in Blender.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131719211559120896/vid/avc1/1718x720/T9Z1bDWdbFsSSkTr.mp4) · [Post · 1 ♥](https://x.com/LatentCut/status/2131719770147885432)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/ext_tw_video/2131686455235809280/pu/vid/avc1/1280x720/ieqM759P_tx85Nbd.mp4"><img src="media/a-pelicans-life/preview.webp" width="400" alt="A Pelican’s Life"></a><br>**A Pelican’s Life** by [@origincoderaiai](https://x.com/origincoderaiai)<br><sub>Animation · 0:56</sub><br>A pelican hatches, grows up and rides into the future as its world changes from flat drawings into three dimensions.<br>[**▶ Watch**](https://video.twimg.com/ext_tw_video/2131686455235809280/pu/vid/avc1/1280x720/ieqM759P_tx85Nbd.mp4) · [Post](https://x.com/origincoderaiai/status/2131686679882719614)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131707082554638336/vid/avc1/1280x720/pbh4EjLmhiSt_fd7.mp4"><img src="media/coastline-63/preview.webp" width="400" alt="Coastline 63"></a><br>**Coastline 63** by [@kinginet88](https://x.com/kinginet88)<br><sub>Racing film · 0:46</sub><br>A little red rally car takes the long way around a sunlit coast, with the sea just beyond the barriers.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131707082554638336/vid/avc1/1280x720/pbh4EjLmhiSt_fd7.mp4) · [Post](https://x.com/kinginet88/status/2131707310502457821)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131712227472535552/vid/avc1/720x1280/rmosRyr6kNFGqjUS.mp4"><img src="media/whales-eye/preview.webp" width="400" alt="Whale’s Eye"></a><br>**Whale’s Eye** by [@lyzbcy](https://x.com/lyzbcy)<br><sub>Science fiction · 0:15</sub><br>The motion of a whale and the pull of a black hole meet in a film built around a repeating image.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131712227472535552/vid/avc1/720x1280/rmosRyr6kNFGqjUS.mp4) · [Post](https://x.com/lyzbcy/status/2131712399581610044)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131724549968596992/vid/avc1/1920x810/P7Q0lVDCrvHlx6Sy.mp4"><img src="media/home-at-nightfall/preview.webp" width="400" alt="Home at Nightfall"></a><br>**Home at Nightfall** by [@suandao_island](https://x.com/suandao_island)<br><sub>Architecture · 0:24</sub><br>Walk through the entrance of a Fujian tulou and follow the circular courtyard of this traditional earthen home.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131724549968596992/vid/avc1/1920x810/P7Q0lVDCrvHlx6Sy.mp4) · [Post](https://x.com/suandao_island/status/2131724839719411738)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131724962428071936/vid/avc1/1920x810/rboBHi1WtGF_zWSq.mp4"><img src="media/yingxian-wooden-pagoda/preview.webp" width="400" alt="Yingxian Wooden Pagoda"></a><br>**Yingxian Wooden Pagoda** by [@suandao_island](https://x.com/suandao_island)<br><sub>Architecture · 0:36</sub><br>A continuous camera move takes in the timber joinery and Buddhist sculpture of the centuries-old pagoda.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131724962428071936/vid/avc1/1920x810/rboBHi1WtGF_zWSq.mp4) · [Post](https://x.com/suandao_island/status/2131725341609898210)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131717001945206785/vid/avc1/1280x720/dW-sg5OGfkp-3kYx.mp4"><img src="media/sanxingdui-the-gaze-of-ancient-shu/preview.webp" width="400" alt="Sanxingdui: The Gaze of Ancient Shu"></a><br>**Sanxingdui: The Gaze of Ancient Shu** by [@fengxia17063046](https://x.com/fengxia17063046)<br><sub>History · 0:48</sub><br>A close look at the bronze faces and elaborate forms of the ancient Shu civilization.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131717001945206785/vid/avc1/1280x720/dW-sg5OGfkp-3kYx.mp4) · [Post](https://x.com/fengxia17063046/status/2131727481707373048)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131728727197593600/vid/avc1/1920x1080/MWTfaEoWgoyClFnX.mp4"><img src="media/the-colosseum/preview.webp" width="400" alt="The Colosseum"></a><br>**The Colosseum** by [@MasonMosen](https://x.com/MasonMosen)<br><sub>Architecture · 0:30</sub><br>Circle the tiers of arches on a reconstruction of Rome’s amphitheater, modeled in Blender.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131728727197593600/vid/avc1/1920x1080/MWTfaEoWgoyClFnX.mp4) · [Post](https://x.com/MasonMosen/status/2131729151136809313)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131737697660317696/vid/avc1/1706x720/wzQTqWUm8-ydLwoT.mp4"><img src="media/dawnline/preview.webp" width="400" alt="Dawnline"></a><br>**Dawnline** by [@Boris01315514](https://x.com/Boris01315514)<br><sub>Science fiction · 0:30</sub><br>A fleet moves into formation above the curve of a planet. The orchestral score and engine sounds were composed for the film.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131737697660317696/vid/avc1/1706x720/wzQTqWUm8-ydLwoT.mp4) · [Post](https://x.com/Boris01315514/status/2131741714360811980)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131742454315675649/vid/avc1/1280x720/DUG4IP7F318OTNDg.mp4"><img src="media/midnight-laundry/preview.webp" width="400" alt="Midnight Laundry"></a><br>**Midnight Laundry** by [@221222taexe](https://x.com/221222taexe)<br><sub>Music · 0:24</sub><br>A row of washing machines turns beneath a pink neon sign in a laundromat after dark.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131742454315675649/vid/avc1/1280x720/DUG4IP7F318OTNDg.mp4) · [Post](https://x.com/221222taexe/status/2131742536721166525)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131742747757555712/vid/avc1/1280x720/1jZ0T4NiuxM12CW8.mp4"><img src="media/orbital-jazz/preview.webp" width="400" alt="Orbital Jazz"></a><br>**Orbital Jazz** by [@221222taexe](https://x.com/221222taexe)<br><sub>Music · 0:20</sub><br>The planets play a jazz session, spinning along colored orbits to a score composed in Python.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131742747757555712/vid/avc1/1280x720/1jZ0T4NiuxM12CW8.mp4) · [Post](https://x.com/221222taexe/status/2131742861037338890)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131742938447437824/vid/avc1/1280x720/mgEvsMouki_wE5uY.mp4"><img src="media/machine-dreams/preview.webp" width="400" alt="Machine Dreams"></a><br>**Machine Dreams** by [@221222taexe](https://x.com/221222taexe)<br><sub>Music · 0:25</sub><br>Glowing gears and mechanical arms move to the beat in an imagined night inside a machine.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131742938447437824/vid/avc1/1280x720/mgEvsMouki_wE5uY.mp4) · [Post](https://x.com/221222taexe/status/2131743008567779529)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131745865153089536/vid/avc1/1280x720/0YtRneOZG9u20VlA.mp4"><img src="media/gravity-is-a-lie/preview.webp" width="400" alt="Gravity Is a Lie"></a><br>**Gravity Is a Lie** by [@221222taexe](https://x.com/221222taexe)<br><sub>Illusion · 0:48</sub><br>A red ball keeps rolling down a staircase that never ends, accompanied by a scale that always seems to fall.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131745865153089536/vid/avc1/1280x720/0YtRneOZG9u20VlA.mp4) · [Post](https://x.com/221222taexe/status/2131745976893497667)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131747039033864192/vid/avc1/1280x720/NInhB34aLk7OHFzQ.mp4"><img src="media/a-flowers-flight/preview.webp" width="400" alt="A Flower’s Flight"></a><br>**A Flower’s Flight** by [@CHONGGUANG01](https://x.com/CHONGGUANG01)<br><sub>Animation · 1:21</sub><br>Follow a flower in flight, from a close view of its intricate petals to the world beyond.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131747039033864192/vid/avc1/1280x720/NInhB34aLk7OHFzQ.mp4) · [Post](https://x.com/CHONGGUANG01/status/2131748112586907739)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131764836807712768/vid/avc1/1280x720/ZCEJKqPfRDAwaSVu.mp4"><img src="media/harbor-of-stars/preview.webp" width="400" alt="Harbor of Stars"></a><br>**Harbor of Stars** by [@abhi81i](https://x.com/abhi81i)<br><sub>Science fiction · 2:00</sub><br>Leave a planet behind for a tour of an entire civilization built in orbit.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131764836807712768/vid/avc1/1280x720/ZCEJKqPfRDAwaSVu.mp4) · [Post](https://x.com/abhi81i/status/2131764868399161784)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2131767599847403520/vid/avc1/1920x1080/fAvhG6sN_aVHGWM7.mp4"><img src="media/firefly-express-moon-crossing/preview.webp" width="400" alt="Firefly Express: Moon Crossing"></a><br>**Firefly Express: Moon Crossing** by [@LanzhiAI](https://x.com/LanzhiAI)<br><sub>Fantasy · 0:36</sub><br>A nighttime journey through a forest lit by fireflies, rendered shot by shot in C++.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2131767599847403520/vid/avc1/1920x1080/fAvhG6sN_aVHGWM7.mp4) · [Post](https://x.com/LanzhiAI/status/2131767998960546229)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### GPT-6.2 Astra (1)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2126085143211266048/vid/avc1/1920x1080/3ltjnEAd2pPFBZus.mp4"><img src="media/the-critical-line/preview.webp" width="400" alt="The Critical Line"></a><br>**The Critical Line** by [@aiwithadb](https://x.com/aiwithadb)<br><sub>Mathematics · 1:30</sub><br>A visual journey into the Riemann hypothesis, using moving three-dimensional diagrams to explore a problem about prime numbers.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2126085143211266048/vid/avc1/1920x1080/3ltjnEAd2pPFBZus.mp4) · [Post · 5 ♥](https://x.com/aiwithadb/status/2126327434790215961)
+
+</td>
+<td width="50%" valign="top">
+
+
+
+</td>
+</tr>
+</table>
+
+### GPT-6 Astra (8)
 
 <table>
 <tr>
@@ -1430,12 +5574,29 @@ Music videos, short films and animations where the model wrote the code or drove
 <tr>
 <td width="50%" valign="top">
 
-<a href="media/three-dragons/cover.jpg"><img src="media/three-dragons/preview.webp" width="400" alt="Three Dragons"></a><br>**Three Dragons** by [@BubuStd](https://x.com/BubuStd)<br><sub>Animated comedy · 0:15 · Pure SVG (SMIL)</sub><br>Three golden dragons try to breathe fire. One blows bubbles instead. Only a still survives here.<br>[View still](media/three-dragons/cover.jpg)
+<a href="https://video.twimg.com/amplify_video/2096265115247251456/vid/avc1/1920x1080/N2p6IGu2xJFim6o1.mp4"><img src="media/les-invalides/preview.webp" width="400" alt="Les Invalides"></a><br>**Les Invalides** by [@emmanuelguillo](https://x.com/emmanuelguillo)<br><sub>Animation · 0:06</sub><br>Fly over the dome and courtyards of Les Invalides in Paris, modeled in Blender and filmed in Unreal Engine.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2096265115247251456/vid/avc1/1920x1080/N2p6IGu2xJFim6o1.mp4) · [Post · 4 ♥](https://x.com/emmanuelguillo/status/2096265936294584788)
 
 </td>
 <td width="50%" valign="top">
 
+<a href="media/three-dragons/cover.jpg"><img src="media/three-dragons/preview.webp" width="400" alt="Three Dragons"></a><br>**Three Dragons** by [@BubuStd](https://x.com/BubuStd)<br><sub>Animated comedy · 0:15 · Pure SVG (SMIL)</sub><br>Three golden dragons try to breathe fire. One blows bubbles instead. Only a still survives here.<br>[View still](media/three-dragons/cover.jpg)
 
+</td>
+</tr>
+</table>
+
+### Gemini 4 Neon (2)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2123256738065547264/vid/avc1/1280x720/Z30OW83l6WNOhj9y.mp4"><img src="media/sculpted-shaders/preview.webp" width="400" alt="Sculpted Shaders"></a><br>**Sculpted Shaders** by [@IshanJX](https://x.com/IshanJX)<br><sub>Motion graphics · 0:42</sub><br>Type and light sweep through a series of rapid camera moves, rendered in a single HTML file.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2123256738065547264/vid/avc1/1280x720/Z30OW83l6WNOhj9y.mp4) · [Post · 13 ♥](https://x.com/IshanJX/status/2123256843313270910)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2125601707652419584/vid/avc1/1920x1080/hKUd5G-ZgpnLQrSl.mp4"><img src="media/from-a-dot/preview.webp" width="400" alt="From a Dot"></a><br>**From a Dot** by [@ediz_mercan](https://x.com/ediz_mercan)<br><sub>Animation · 0:20</sub><br>A lone dot sets an entire system of spinning, intersecting rings in motion.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2125601707652419584/vid/avc1/1920x1080/hKUd5G-ZgpnLQrSl.mp4) · [Post · 5 ♥](https://x.com/ediz_mercan/status/2125602472022393242)
 
 </td>
 </tr>
@@ -1464,14 +5625,14 @@ Films the model directed end to end, with Runway generating the footage.
 
 ## Add a game
 
-Open a pull request that adds one entry (films take `kind: film`) to [`data/games.yaml`](data/games.yaml) with the post that names the model. Then:
+Add one entry to [`data/games.yaml`](data/games.yaml) with the source that names the model. Use `kind: film` for films or `kind: demo` for demos. Set `added` to the catalog date and `date` to the original release date if known. If the post or its quote shows a different project, set `post_video: false` and use a screenshot of the build instead. Then open a pull request with the entry and its previews:
 
 ```sh
 npm install
-npm run media -- <id>       # fetches the creator's video from X and builds the preview
-npm run videos -- <id>      # records the full-length X video the gallery plays
-npm run screenshot -- <id>  # only for entries without a video: screenshots the live page
-npm run build             # regenerates README.md and index.html
+npm run screenshot -- <id>  # only for entries without a video: capture the live page
+npm run media -- <id>       # build previews from the creator's X video or the screenshot
+npm run videos -- <id>      # record the full-length X video the gallery plays
+npm run build               # regenerate README.md and the gallery
 ```
 
 The original work belongs to its creators. If you made something listed here and want it changed or removed, open an issue.
