@@ -4,7 +4,12 @@
 
 **[341 browser games and 40 interactive demos](https://theolundqvist.github.io/frontier-games/?kind=play)** made with Claude, GPT and Gemini. Click a preview to play or watch.
 
-[![Hitofude, Windloom Ridge, Piano in Miniature, Turbo Kart Rush, Water Lilies, Splashline, Forest Walks and Snow Rush](og.jpg)](https://theolundqvist.github.io/frontier-games/)
+<a href="https://theolundqvist.github.io/frontier-games/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="og.jpg">
+    <img src="catalog/previews/gallery.webp" alt="Hitofude, Windloom Ridge, Piano in Miniature, Turbo Kart Rush, Water Lilies, Splashline, Forest Walks and Snow Rush">
+  </picture>
+</a>
 
 [**Browse all 890**](https://theolundqvist.github.io/frontier-games/) · [By genre](#browser-games) · [Creator prompts](#creator-prompts) · [All titles and credits](catalog/README.md) · [Submit a project](https://github.com/theolundqvist/frontier-games/issues/new?template=submit.yml)
 

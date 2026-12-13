@@ -4,7 +4,12 @@
 
 **[{{play}} browser games and {{explore}} interactive demos]({{site}}?kind=play)** made with Claude, GPT and Gemini. Click a preview to play or watch.
 
-[![Hitofude, Windloom Ridge, Piano in Miniature, Turbo Kart Rush, Water Lilies, Splashline, Forest Walks and Snow Rush](og.jpg)]({{site}})
+<a href="{{site}}">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="og.jpg">
+    <img src="catalog/previews/gallery.webp" alt="Hitofude, Windloom Ridge, Piano in Miniature, Turbo Kart Rush, Water Lilies, Splashline, Forest Walks and Snow Rush">
+  </picture>
+</a>
 
 [**Browse all {{total}}**]({{site}}) · [By genre](#browser-games) · [Creator prompts](#creator-prompts) · [All titles and credits](catalog/README.md) · [Submit a project]({{submit}})
 
