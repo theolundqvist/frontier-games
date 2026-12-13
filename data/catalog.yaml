@@ -1,0 +1,43 @@
+browser:
+  action:
+    title: Action and combat
+    genres: [Action, Action MOBA, Action roguelike, Arena, Arena shooter, Arena-survival fps, Battle royale, Battle royale and zombie survival, Beat ’em up, Boss fight, Boss-fight action, Bullet-hell survival, Drone combat, Dueling, Fighting, First-person sniper, Fps (cs-style), Fps zombie survival, Hack and slash, Harbor combat/arcade, Horde FPS, Horde-survival fps, Multiplayer heist, Rail shooter, Rail shooting gallery, Robot combat, Run-and-gun, Shooter, Side-scrolling action, Stealth, Tactical fps, Team action, Team FPS, Third-person hack-and-slash, Vertical shmup, 3D multiplayer .io, 5v5 fps]
+  racing:
+    title: Racing and driving
+    genres: [Anti-gravity combat racer, Boat racing, Coastal cycling, Cycling, Delivery/driving, Drift racer, Driving, Free-roam driving, Kart racer, Kart racing, Mini 4wd racing, Obstacle race, Open-world driving/mission, Race simulation, Racing, Street racing, Vehicle-building downhill racer, Waterslide racer]
+  adventure:
+    title: Adventure and RPGs
+    genres: [Action RPG, Action rpg (legend of mir-inspired), Adventure, Destructible pixel-physics roguelike (noita-style), Dungeon crawler, Explorable world, Exploration, Falling-sand roguelike, Fishing, Horror, Island fishing, Isometric exploration, Mobile action RPG, Mystery, Narrative, Open world, Open-world action, Photography, Role-playing, Sailing exploration, Sandbox action-adventure, Space exploration, Spellcraft, Submarine aquarium sim, Submarine simulation, Survival, Survival horror, Voxel action rpg, Voxel diorama, 3d action-adventure]
+  puzzles:
+    title: Puzzles and words
+    genres: [City puzzle, Dungeon puzzle, Escape, Geography, Language game, Matching, Maze, Memory, Music puzzle, Physics destruction/puzzle, Physics puzzle, Puzzle, Puzzle battle, Puzzle platformer, Quiz, Sound puzzle, Typing, Word puzzle]
+  strategy:
+    title: Strategy and building
+    genres: [Board game, Building, Cards, Chess, City builder, Co-op cooking, Cooking, Delivery, Delivery sim, Diplomacy, Logistics, Management, Medieval village builder, Modern-war rts, Multiplayer simulator, Real-time strategy, Roguelike deckbuilder, RTS, Sandbox, Shop simulator, Single-player rts, Strategy, Tactics, Team tactics, Time-lapse city, Tower defense, Traffic management, Underwater sim + restaurant management, Voxel sandbox, 3d tower defense]
+  sports:
+    title: Flight and sports
+    genres: [Bocce, Diving, Diving/trick sports, Flight, Flight sim, Flying, Freeride snowboarding, Gliding, Mini golf, Paper-airplane flight sim, Skating, Skiing, Space flight, Space shooter cockpit sim, Sports, Stunts, Tennis, WW1 dogfight, WWI flight sim, 3d arcade flying/combat, 3d football/soccer]
+  arcade:
+    title: Arcade and platformers
+    genres: [Arcade, Balancing, Brick breaker, Chase, Collecting, Destruction, Excavation, First-person pinball arcade, Herding, Jungle platformer, Marbling, Physics, Pinball, Platformer, Reflex, Rhythm, Rhythm game, Runner, Skill, Timed dance/arcade, Timing]
+
+credits:
+  forest-walks: { url: https://developers.openai.com/showcase/forest-walks/ }
+  ozymandias: { url: https://github.com/echohive42 }
+  vibecode-wildblock: &senko { url: https://senko.net/ }
+  vibecode-dawn-patrol: *senko
+  vibecode-voxelcraft: *senko
+  vibecode-wilderland: *senko
+  dragon-sail: { url: https://github.com/siwo55 }
+  dash-dinner: &drakoniux { url: https://agentgames.dev/u/Drakoniux }
+  dropzone-royale: *drakoniux
+  veilfall: { name: aronewshop, url: https://agentgames.dev/u/aronewshop }
+  dave-the-diver: { url: https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/41 }
+  iron-bastion: { url: https://linux.do/u/bandaot }
+  land-if-you-can: { url: https://www.reddit.com/user/Taniai_/ }
+  glider: { url: https://www.reddit.com/user/mrtwizzles/ }
+  apex-club:
+    url: https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/apex-club/CREATION.md
+    note: Codex build. The exact model is unconfirmed.
+  desert-operations: { url: https://linux.do/u/lin_ye }
+  astra-floor: { url: https://github.com/BEROCHLU }

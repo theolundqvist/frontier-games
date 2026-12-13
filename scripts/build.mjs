@@ -1,5 +1,6 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { parse } from "yaml";
+import { writeCatalog } from "./catalog.mjs";
 
 const games = parse(readFileSync("data/games.yaml", "utf8"));
 const ratings = parse(readFileSync("data/ratings.yaml", "utf8"));
@@ -23,72 +24,7 @@ const picks = [
   "normal-service", "twin-gravity", "nightshift-the-last-drop", "ember-forge", "through-the-old-station",
   "fall-line", "city-lights-1987", "splashline", "the-last-night-train", "out-of-the-box",
 ];
-const SECTIONS = [
-  { key: "play", title: "Play in your browser", blurb: "Browser games with a public build. Some need a desktop GPU.", test: (g) => !g.kind && g.tier === "play" },
-  { key: "demos", title: "Demos", blurb: "Explore interactive scenes, simulations and prototypes, or watch their creators try them out.", test: (g) => g.kind === "demo" },
-  { key: "download", title: "Download or build", blurb: "Playable, but needs a download, a build step, or a native engine.", test: (g) => !g.kind && g.tier === "download" },
-  { key: "watch", title: "Watch only", blurb: "Game footage and stills without a verified public build.", test: (g) => !g.kind && g.tier === "watch" },
-  { key: "films", title: "Films and animations", blurb: "Music videos, short films and animations where the model wrote the code or drove the tool behind every frame.", test: (g) => g.kind === "film" && !g.made_with },
-  { key: "runway", title: "Made with Runway", blurb: "Films the model directed end to end, with Runway generating the footage.", test: (g) => g.kind === "film" && g.made_with === "runway" },
-];
-
-const compact = (n) => (n >= 1000 ? `${(n / 1000).toFixed(n >= 10000 ? 0 : 1)}k` : String(n ?? ""));
 const byLikes = (a, b) => (b.post_likes ?? 0) - (a.post_likes ?? 0);
-const link = (label, url) => (url ? `[${label}](${url})` : null);
-
-function cell(g) {
-  const watch = g.watch_url ?? (g.kind === "film" ? videos[g.id] : null);
-  const footage = g.kind !== "film" && !g.play_url && !g.download_url && videos[g.id];
-  const target = g.play_url ?? watch ?? g.download_url ?? (footage || g.post_url || `media/${g.id}/cover.jpg`);
-  const links = [
-    link(g.kind === "demo" ? "**Explore**" : "**▶ Play**", g.play_url), link("**▶ Watch**", watch), link("Download", g.download_url), link("Source", g.repo_url),
-    link("Footage", footage),
-    !g.play_url && !watch && !g.download_url && !footage && link("View still", `media/${g.id}/cover.jpg`),
-    link("Credits", g.credits_url),
-    link(`Post${g.post_likes ? ` · ${compact(g.post_likes)} ♥` : ""}`, g.post_url),
-  ].filter(Boolean).join(" · ");
-  const meta = [g.genre, g.runtime, g.engine].filter(Boolean).join(" · ");
-  const creator = g.creator_handle ? `[@${g.creator_handle}](https://x.com/${g.creator_handle})` : g.creator_name;
-  return [
-    `<a href="${target}"><img src="media/${g.id}/preview.webp" width="400" alt="${g.title}"></a><br>`,
-    `**${g.title}** by ${creator}<br>`,
-    `<sub>${meta}</sub><br>`,
-    `${g.description}<br>`,
-    g.controls ? `<sub>🎮 ${g.controls}</sub><br>` : "",
-    g.run ? `<sub><code>${g.run}</code></sub><br>` : "",
-    links,
-  ].join("");
-}
-
-function grid(list) {
-  const rows = [];
-  for (let i = 0; i < list.length; i += 2) {
-    rows.push(`<tr>\n<td width="50%" valign="top">\n\n${cell(list[i])}\n\n</td>\n<td width="50%" valign="top">\n\n${list[i + 1] ? cell(list[i + 1]) : ""}\n\n</td>\n</tr>`);
-  }
-  return `<table>\n${rows.join("\n")}\n</table>`;
-}
-
-const counts = Object.fromEntries(SECTIONS.map((t) => [t.key, games.filter(t.test).length]));
-const sections = SECTIONS.filter((t) => counts[t.key]).map((t) => {
-  const inTier = games.filter(t.test);
-  const perModel = Object.entries(MODELS).map(([m, name]) => {
-    const list = inTier.filter((g) => g.model === m).sort(byLikes);
-    return list.length ? `### ${name} (${list.length})\n\n${grid(list)}` : "";
-  }).filter(Boolean).join("\n\n");
-  return `## ${t.title} (${counts[t.key]})\n\n${t.blurb}\n\n${perModel}`;
-}).join("\n\n");
-
-const readme = readFileSync("scripts/README.template.md", "utf8")
-  .replaceAll("{{TOTAL}}", String(counts.play + counts.download + counts.watch))
-  .replaceAll("{{DEMOS}}", String(counts.demos))
-  .replaceAll("{{MODELS}}", Object.values(MODELS).join(", "))
-  .replaceAll("{{FILMS}}", String(counts.films))
-  .replaceAll("{{RUNWAY}}", String(counts.runway))
-  .replaceAll("{{PLAY}}", String(counts.play ?? 0))
-  .replaceAll("{{DOWNLOAD}}", String(counts.download ?? 0))
-  .replaceAll("{{WATCH}}", String(counts.watch ?? 0))
-  .replace("{{SECTIONS}}", sections);
-writeFileSync("README.md", readme);
 
 const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9_]+/g, "-").replace(/^-|-$/g, "");
 const site = games.map((g) => ({
@@ -106,6 +42,7 @@ const site = games.map((g) => ({
   cover_at: undefined,
 }));
 site.sort((a, b) => (a.pick ?? Infinity) - (b.pick ?? Infinity) || (b.rating?.overall ?? 0) - (a.rating?.overall ?? 0) || byLikes(a, b));
+const counts = writeCatalog(site, MODELS);
 writeFileSync("games.json", JSON.stringify(games.map((g) => g.id)));
 writeFileSync("data.js", `export default ${JSON.stringify(site)};\n`);
 
