@@ -1,6 +1,6 @@
 # Action and combat (53)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (10)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (15)](#claude-opus-55) · [GPT-6.3 Astra (7)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [GPT-6 Astra (17)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
 
@@ -118,7 +118,7 @@ At 3:07 a.m. the pager goes off. Chase runaway processes through four servers, t
 
 **Controls:** Press Enter to acknowledge the alert. Keyboard and mouse required. Phones can watch autopilot.
 
-[Source](https://github.com/Petyok/blameless)
+[Creator prompt](https://github.com/Petyok/blameless#blameless) · [Source](https://github.com/Petyok/blameless)
 
 ## Claude Fable 5.1
 
@@ -148,6 +148,28 @@ Each time the lab catches you, a new agent wakes up with the route and notes you
 
 [Clip](../media/out-of-the-box/preview.webp) · [Source](https://github.com/tanuu5/out-of-the-box)
 
+### <a name="work-voxel-musou"></a>[Play Voxel Musou](https://bubucn.com/en/ai-model-evals/voxel-musou)
+
+By [@BubuStd](https://x.com/BubuStd) · Claude Opus 5.5 · Hack and slash · Browser 3D, voxel
+
+[![Voxel Musou](../media/voxel-musou/thumb.webp)](https://bubucn.com/en/ai-model-evals/voxel-musou)
+
+Zhao Yun takes on 300 voxel soldiers with combos, dodges and Musou attacks in a Dynasty Warriors homage.
+
+[Clip](../media/voxel-musou/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102990909264789504/vid/avc1/1280x720/cCIMOZpspmGnmFIH.mp4) · [Source](https://github.com/mike007jd/voxel-musou) · [Post](https://x.com/BubuStd/status/2102991290568954264)
+
+### <a name="work-portal-heist"></a>[Play Portal Heist](https://spawn.co/@j/portal-heist/play)
+
+By [@jsnnsa](https://x.com/jsnnsa) · Claude Opus 5.5 · Multiplayer heist · Spawn
+
+[![Portal Heist](../media/portal-heist/thumb.webp)](https://spawn.co/@j/portal-heist/play)
+
+Race a kart across a giant’s kitchen table. There are five worlds to rob, and your friends can rob you.
+
+**Controls:** Phone or computer, no account
+
+[Clip](../media/portal-heist/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102860515211149312/vid/avc1/1920x1080/nHqaby9bjzIvklvD.mp4) · [Post](https://x.com/jsnnsa/status/2102862008467194151)
+
 ### <a name="work-nova-lancer"></a>[Play Nova Lancer](https://tanuu5.github.io/nova-lancer/)
 
 By [tanuu5](https://github.com/tanuu5) · Claude Opus 5.5 · Rail shooter · Three.js
@@ -170,7 +192,7 @@ Fly through the middle panel of a comic while the pilot calls out from the margi
 
 **Controls:** Arrows move, Z/Space fire, X bomb, C super, Shift focus
 
-[Clip](../media/comic-starfighter-svg/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+[Clip](../media/comic-starfighter-svg/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-8-漫画星舰-comic-starfighter) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-neon-siege"></a>[Play Neon Siege](https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/)
 
@@ -183,28 +205,6 @@ Fight waves of robots in a neon arena, dash through bots, reflect their bolts wi
 **Controls:** WASD move, mouse aim, hold left click fire
 
 [Footage](https://www.youtube.com/watch?v=NuH85n0NKsM) · [Source](https://github.com/PromptEngineer48/claude-opus-5.5-games)
-
-### <a name="work-portal-heist"></a>[Play Portal Heist](https://spawn.co/@j/portal-heist/play)
-
-By [@jsnnsa](https://x.com/jsnnsa) · Claude Opus 5.5 · Multiplayer heist · Spawn
-
-[![Portal Heist](../media/portal-heist/thumb.webp)](https://spawn.co/@j/portal-heist/play)
-
-Race a kart across a giant’s kitchen table. There are five worlds to rob, and your friends can rob you.
-
-**Controls:** Phone or computer, no account
-
-[Clip](../media/portal-heist/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102860515211149312/vid/avc1/1920x1080/nHqaby9bjzIvklvD.mp4) · [Post](https://x.com/jsnnsa/status/2102862008467194151)
-
-### <a name="work-voxel-musou"></a>[Play Voxel Musou](https://bubucn.com/en/ai-model-evals/voxel-musou)
-
-By [@BubuStd](https://x.com/BubuStd) · Claude Opus 5.5 · Hack and slash · Browser 3D, voxel
-
-[![Voxel Musou](../media/voxel-musou/thumb.webp)](https://bubucn.com/en/ai-model-evals/voxel-musou)
-
-Zhao Yun takes on 300 voxel soldiers with combos, dodges and Musou attacks in a Dynasty Warriors homage.
-
-[Clip](../media/voxel-musou/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102990909264789504/vid/avc1/1280x720/cCIMOZpspmGnmFIH.mp4) · [Source](https://github.com/mike007jd/voxel-musou) · [Post](https://x.com/BubuStd/status/2102991290568954264)
 
 ### <a name="work-lastfall"></a>[Play LASTFALL](https://haruka-apps-games.itch.io/lastfall-3d-battle-royale-zombie-survival)
 
@@ -410,6 +410,16 @@ Two teams of six compete for control of a relay station in the shadow of a giant
 
 ## GPT-6 Astra
 
+### <a name="work-universe-duel"></a>[Play Universe Duel](https://universe-duel.vercel.app)
+
+By [@hayashimon1](https://x.com/hayashimon1) · GPT-6 Astra · Robot combat · browser/WebGL
+
+[![Universe Duel](../media/universe-duel/thumb.webp)](https://universe-duel.vercel.app)
+
+Fight another robot with dashes, homing attacks and laser-blade combat.
+
+[Clip](../media/universe-duel/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096254500579540993/vid/avc1/1414x720/qoWyIzla6FOlMlpl.mp4) · [Post](https://x.com/hayashimon1/status/2096255665778069957)
+
 ### <a name="work-eight-fronts"></a>[Play Eight Fronts](https://eight-fronts.vercel.app/)
 
 By [@BubuStd](https://x.com/BubuStd) · GPT-6 Astra · Run-and-gun · Three.js
@@ -422,15 +432,15 @@ Climb a waterfall and head inside the base as the view turns from side-on to hea
 
 [Source](https://github.com/mike007jd/eightfront-3d)
 
-### <a name="work-veilfall"></a>[Play Veilfall: The Hollow War](https://agentgames.dev/play/veilfall)
+### <a name="work-voidbound-the-choir-of-ash"></a>[Play Voidbound: The Choir of Ash](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/)
 
-By [aronewshop](https://agentgames.dev/u/aronewshop) · GPT-6 Astra · Action MOBA · Three.js
+By [@superalesha](https://x.com/superalesha) · GPT-6 Astra · Third-person hack-and-slash · Three.js/WebGL
 
-[![Veilfall: The Hollow War](../media/veilfall/preview.webp)](https://agentgames.dev/play/veilfall)
+[![Voidbound: The Choir of Ash](../media/voidbound-the-choir-of-ash/thumb.webp)](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/)
 
-Play the lantern mage in a five-a-side match. Leave your lane to raid a jungle camp or challenge the boss.
+Fight demons with sword combat, dodging and area magic in a cathedral arena above a dead star.
 
-**Controls:** WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop
+[Clip](../media/voidbound-the-choir-of-ash/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2095988588534272001/vid/avc1/1444x720/8SGw2P_ibmwGfDIj.mp4) · [Source](https://github.com/alesha-pro/bench-portal) · [Post](https://x.com/superalesha/status/2095988972879335792)
 
 ### <a name="work-gogh-strike"></a>[Play Gogh Strike](https://gogh-strike.surge.sh/)
 
@@ -442,16 +452,6 @@ Play a painter-themed 5v5 first-person shooter set in Van Gogh's town, with bot 
 
 [Clip](../media/gogh-strike/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096012866734501888/vid/avc1/1442x720/sK5Ak9QyZDuDE71P.mp4) · [Source](https://github.com/petergpt/gogh-strike) · [Post](https://x.com/petergostev/status/2096013280519016608)
 
-### <a name="work-voidbound-the-choir-of-ash"></a>[Play Voidbound: The Choir of Ash](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/)
-
-By [@superalesha](https://x.com/superalesha) · GPT-6 Astra · Third-person hack-and-slash · Three.js/WebGL
-
-[![Voidbound: The Choir of Ash](../media/voidbound-the-choir-of-ash/thumb.webp)](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/)
-
-Fight demons with sword combat, dodging and area magic in a cathedral arena above a dead star.
-
-[Clip](../media/voidbound-the-choir-of-ash/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2095988588534272001/vid/avc1/1444x720/8SGw2P_ibmwGfDIj.mp4) · [Source](https://github.com/alesha-pro/bench-portal) · [Post](https://x.com/superalesha/status/2095988972879335792)
-
 ### <a name="work-the-crownless"></a>[Play The Crownless](https://www.spawn.co/@izkimar/the-crownless/play)
 
 By [@Izkimar](https://x.com/Izkimar) · GPT-6 Astra · Action roguelike · Spawn platform
@@ -462,15 +462,15 @@ Roguelike action game on the Spawn platform: melee/jump combat through camps wit
 
 [Clip](../media/the-crownless/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2100753501940809729/vid/avc1/1920x1080/mktKRL7gzxhNh-4A.mp4) · [Post](https://x.com/Izkimar/status/2100753871903855095)
 
-### <a name="work-universe-duel"></a>[Play Universe Duel](https://universe-duel.vercel.app)
+### <a name="work-veilfall"></a>[Play Veilfall: The Hollow War](https://agentgames.dev/play/veilfall)
 
-By [@hayashimon1](https://x.com/hayashimon1) · GPT-6 Astra · Robot combat · browser/WebGL
+By [aronewshop](https://agentgames.dev/u/aronewshop) · GPT-6 Astra · Action MOBA · Three.js
 
-[![Universe Duel](../media/universe-duel/thumb.webp)](https://universe-duel.vercel.app)
+[![Veilfall: The Hollow War](../media/veilfall/preview.webp)](https://agentgames.dev/play/veilfall)
 
-Fight another robot with dashes, homing attacks and laser-blade combat.
+Play the lantern mage in a five-a-side match. Leave your lane to raid a jungle camp or challenge the boss.
 
-[Clip](../media/universe-duel/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096254500579540993/vid/avc1/1414x720/qoWyIzla6FOlMlpl.mp4) · [Post](https://x.com/hayashimon1/status/2096255665778069957)
+**Controls:** WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop
 
 ### <a name="work-knightmare"></a>[Play Knightmare — Medusa’s Temple](https://knightmare-medusa-3d.robin-hwang.chatgpt.site/)
 
@@ -592,4 +592,4 @@ Pick one of eight elemental fighters and face off in silhouette against the ligh
 
 [Footage](https://video.twimg.com/amplify_video/2127505180531023872/vid/avc1/1488x720/MLIINKset8MH8cCn.mp4) · [Post](https://x.com/KrivOnee/status/2127508106892755325)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

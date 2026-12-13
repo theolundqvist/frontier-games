@@ -33,6 +33,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-6-泡泡海-bubble-reef
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   genre: Puzzle
   engine: SVG
@@ -47,6 +48,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-3-像素大冒险-pixel-quest
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   genre: Platformer
   engine: SVG
@@ -61,6 +63,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-4-水果刀客-fruit-slash
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   genre: Reflex
   engine: SVG
@@ -75,6 +78,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-7-糖果砖块-candy-breaker
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   genre: Brick breaker
   engine: SVG
@@ -592,6 +596,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-1-厨房大作战-kitchen-rush
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   engine: Single self-contained SVG
   genre: Co-op cooking
@@ -1865,7 +1870,7 @@
   engine: Three.js
   genre: Kart racing
   description: Race three laps around Bay Circuit, choose from six karts, and charge corner-exit mini turbos to climb the solo rankings or score for a 4v4 team.
-  model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README
+  model_evidence: "Codex build. The creator hasn’t confirmed the exact model. https://github.com/MartinDelophy/awesome-gpt-6-astra/blob/main/works/apex-club/CREATION.md"
   date: 2026-09-23
 
 - id: knightmare
@@ -2824,7 +2829,7 @@
   title: 'Veilfall: The Hollow War'
   model: gpt-6-astra
   tier: play
-  creator_name: Drakoniux
+  creator_name: aronewshop
   date: '2026-09-24'
   play_url: https://agentgames.dev/play/veilfall
   engine: Three.js
@@ -2885,6 +2890,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-2-阳光卡丁车-sunny-kart
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   engine: Single SVG file
   genre: Kart racer
@@ -2900,6 +2906,7 @@
   creator_name: OpenVGLab
   date: '2026-09-24'
   play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg
+  prompt_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-8-漫画星舰-comic-starfighter
   repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
   engine: Single SVG file
   genre: Vertical shmup
@@ -8868,6 +8875,7 @@
   added: '2026-12-13'
   play_url: https://sorrycc.github.io/fable-arcade/games/robot-tennis/
   repo_url: https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis
+  prompt_url: https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis#prompt
   genre: Tennis
   description: Play a best-of-three match on a pastel clay court. Hit flat down the line or lift a lob over your opponent.
   controls: Space to serve.
@@ -8882,6 +8890,7 @@
   added: '2026-12-13'
   play_url: https://sorrycc.github.io/fable-arcade/games/subway-runner/
   repo_url: https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner
+  prompt_url: https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner#prompt
   genre: Runner
   description: Switch tracks, jump the barriers and roll beneath the signs. A hoverboard buys you one mistake.
   model_evidence: The developer publishes the prompt and identifies this single-file build as a Claude Fable 5.1 response.
@@ -8895,6 +8904,7 @@
   added: '2026-12-13'
   play_url: https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/
   repo_url: https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car
+  prompt_url: https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car#prompt
   genre: Arcade
   description: You’re the car this time. Hop across country roads and squeeze between the herds before the clock runs out.
   model_evidence: The developer publishes the prompt and identifies this single-file build as a Claude Fable 5.1 response.
@@ -8908,6 +8918,7 @@
   added: '2026-12-13'
   play_url: https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/
   repo_url: https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox
+  prompt_url: https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox#prompt
   genre: Sandbox
   description: Dig beneath the wooded hills of a side-scrolling pixel world and build a shelter before night falls.
   model_evidence: The developer publishes the prompt and identifies this single-file build as a Claude Fable 5.1 response.
@@ -8950,7 +8961,7 @@
   creator_name: Thomas Ricouard
   added: '2026-12-13'
   play_url: https://forest-walks-at-dusk.openai.chatgpt.site/
-  repo_url: https://developers.openai.com/showcase/forest-walks/
+  prompt_url: https://developers.openai.com/showcase/forest-walks/
   genre: Interactive landscape
   description: Enter the same forest in three styles. Follow a woodland trail through evening light, chunky pixels or translucent glass.
   controls: Choose Enter under one of the three forests. Open the trail guide for controls.
@@ -9603,6 +9614,7 @@
   added: '2026-12-13'
   play_url: https://furkiozknn.github.io/ebru/?noassets
   repo_url: https://github.com/Furkiozknn/ebru
+  prompt_url: https://github.com/Furkiozknn/ebru#made-with-claude-code
   genre: Marbling
   description: Float drops of pigment on a tray of water. Draw a comb through the colors and lift the pattern onto paper.
   controls: Choose Play for lessons or Free tray to experiment. This link uses the procedural version without mascot pictures.
@@ -11735,6 +11747,7 @@
   added: '2026-12-13'
   play_url: https://blameless.petruha.ge/
   repo_url: https://github.com/Petyok/blameless
+  prompt_url: https://github.com/Petyok/blameless#blameless
   genre: Action
   description: At 3:07 a.m. the pager goes off. Chase runaway processes through four servers, then read a postmortem of your own mistakes.
   controls: Press Enter to acknowledge the alert. Keyboard and mouse required. Phones can watch autopilot.

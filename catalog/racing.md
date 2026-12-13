@@ -1,6 +1,6 @@
 # Racing and driving (46)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Fable 5.1 (3)](#claude-fable-51) · [Claude Opus 5.5 (11)](#claude-opus-55) · [GPT-6.3 Astra (5)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (12)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
 
@@ -184,18 +184,6 @@ Walk to the dispatch depot and pick up the orange van. A timed delivery gets har
 
 ## Claude Opus 5.5
 
-### <a name="work-slide-rush"></a>[Play Slide Rush](https://kjlkurt.github.io/waterslide-game-opus-5.5/)
-
-By [KJLKurt](https://github.com/KJLKurt) · Claude Opus 5.5 · Waterslide racer · Three.js
-
-[![Slide Rush](../media/slide-rush/thumb.webp)](https://kjlkurt.github.io/waterslide-game-opus-5.5/)
-
-Race twelve swimmers down a twisting slide. The shortcut is a jump over open water.
-
-**Controls:** Steer and jump, mobile-first touch controls
-
-[Clip](../media/slide-rush/preview.webp) · [Source](https://github.com/KJLKurt/waterslide-game-opus-5.5)
-
 ### <a name="work-turbo-kart-rally"></a>[Play Turbo Kart Rally](https://bridge-mind.github.io/turbo-kart-rally/)
 
 By [@bridgemindai](https://x.com/bridgemindai) · Claude Opus 5.5 · Kart racer · Three.js
@@ -208,18 +196,6 @@ Drift through Palm Cove to charge a boost. Save a banana for the driver on your 
 
 [Clip](../media/turbo-kart-rally/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102451221483180032/vid/avc1/1398x720/5Xh2PKPUuP9SRmq0.mp4) · [Source](https://github.com/bridge-mind/turbo-kart-rally) · [Post](https://x.com/bridgemindai/status/2102451997395866021)
 
-### <a name="work-sunny-kart-svg"></a>[Play Sunny Kart](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg)
-
-By [OpenVGLab](https://github.com/OpenVGLab) · Claude Opus 5.5 · Kart racer · Single SVG file
-
-[![Sunny Kart](../media/sunny-kart-svg/thumb.webp)](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg)
-
-Start eighth on the grid. Drift past seven animal drivers on a three-lap dash around the lighthouse.
-
-**Controls:** Enter to start, Up to accelerate, Left/Right to steer, Shift to drift and X to use an item. Chinese menus.
-
-[Clip](../media/sunny-kart-svg/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
-
 ### <a name="work-palmera-bay"></a>[Play Palmera Bay](https://cahlik.net/palmera-bay/)
 
 By [@vojtechcahlik](https://x.com/vojtechcahlik) · Claude Opus 5.5 · Free-roam driving · Three.js
@@ -231,6 +207,30 @@ Cruise a convertible around a sunny coastal city with arcade drift, nitro flames
 **Controls:** Arrow keys or WASD drive, nitro, camera toggle
 
 [Source](https://github.com/vcahlik/palmera-bay) · [Post](https://x.com/vojtechcahlik/status/2102859401011011953)
+
+### <a name="work-slide-rush"></a>[Play Slide Rush](https://kjlkurt.github.io/waterslide-game-opus-5.5/)
+
+By [KJLKurt](https://github.com/KJLKurt) · Claude Opus 5.5 · Waterslide racer · Three.js
+
+[![Slide Rush](../media/slide-rush/thumb.webp)](https://kjlkurt.github.io/waterslide-game-opus-5.5/)
+
+Race twelve swimmers down a twisting slide. The shortcut is a jump over open water.
+
+**Controls:** Steer and jump, mobile-first touch controls
+
+[Clip](../media/slide-rush/preview.webp) · [Source](https://github.com/KJLKurt/waterslide-game-opus-5.5)
+
+### <a name="work-sunny-kart-svg"></a>[Play Sunny Kart](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg)
+
+By [OpenVGLab](https://github.com/OpenVGLab) · Claude Opus 5.5 · Kart racer · Single SVG file
+
+[![Sunny Kart](../media/sunny-kart-svg/thumb.webp)](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg)
+
+Start eighth on the grid. Drift past seven animal drivers on a three-lap dash around the lighthouse.
+
+**Controls:** Enter to start, Up to accelerate, Left/Right to steer, Shift to drift and X to use an item. Chinese menus.
+
+[Clip](../media/sunny-kart-svg/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-2-阳光卡丁车-sunny-kart) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-qq-speed-drift"></a>[Play QQ Speed Drift](https://claude-opus-5-5-qqfeiche3d.pages.dev/)
 
@@ -388,7 +388,7 @@ Pick up fares along the Galeport waterfront and string together stylish maneuver
 
 By [@svector\_eth](https://x.com/svector_eth) · GPT-6 Astra · Driving
 
-[![Nightshift: The Last Drop](../media/nightshift-the-last-drop/preview.webp)](https://nightshift-arena.vercel.app/)
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/nightshift-the-last-drop/preview.webp">![Nightshift: The Last Drop](previews/nightshift-the-last-drop.webp)</picture>](https://nightshift-arena.vercel.app/)
 
 The first problem on a night delivery shift is finding the car. Search the block on foot for an ivory coupe parked near a corner.
 
@@ -408,6 +408,16 @@ Stay in the fast lane on a 704-metre waterslide. Jump the banks to cut ahead of 
 
 [Clip](../media/splashline/preview.webp) · [Source](https://github.com/KJLKurt/waterslide-game-astra)
 
+### <a name="work-paperboy-browser-remake"></a>[Play Paper Route](https://www.paperroute.lol/)
+
+By [@builtbysketch](https://x.com/builtbysketch) · GPT-6 Astra · Delivery/driving · Blender/WebGL
+
+[![Paper Route](../media/paperboy-browser-remake/thumb.webp)](https://www.paperroute.lol/)
+
+Dodge traffic on a suburban paper round in this unofficial Paperboy remake.
+
+[Clip](../media/paperboy-browser-remake/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2098775794281828352/vid/avc1/1920x1080/7AqcREYhApPw2Lpa.mp4) · [Post](https://x.com/builtbysketch/status/2098777028078211283)
+
 ### <a name="work-storm-race"></a>[Play STORM RACE](https://storm-race.vercel.app/)
 
 By [@BubuStd](https://x.com/BubuStd) · GPT-6 Astra · Mini 4wd racing
@@ -418,15 +428,15 @@ Take a miniature car apart in the garage, then see how it holds up when a storm 
 
 [Clip](../media/storm-race/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096586972567646209/vid/avc1/1920x1080/RabBv3UNIGc7UmTt.mp4) · [Post](https://x.com/BubuStd/status/2096587056755638553)
 
-### <a name="work-paperboy-browser-remake"></a>[Play Paper Route](https://www.paperroute.lol/)
+### <a name="work-tidal-rush"></a>[Play TIDAL RUSH — Paradise GP](https://tidal-rush-paradise-gp.skirano.chatgpt.site/)
 
-By [@builtbysketch](https://x.com/builtbysketch) · GPT-6 Astra · Delivery/driving · Blender/WebGL
+By [@alexgetmancom](https://x.com/alexgetmancom) · GPT-6 Astra · Kart racer · browser 3D
 
-[![Paper Route](../media/paperboy-browser-remake/thumb.webp)](https://www.paperroute.lol/)
+[![TIDAL RUSH — Paradise GP](../media/tidal-rush/preview.webp)](https://tidal-rush-paradise-gp.skirano.chatgpt.site/)
 
-Dodge traffic on a suburban paper round in this unofficial Paperboy remake.
+Race a kart through a tropical circuit with drifting.
 
-[Clip](../media/paperboy-browser-remake/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2098775794281828352/vid/avc1/1920x1080/7AqcREYhApPw2Lpa.mp4) · [Post](https://x.com/builtbysketch/status/2098777028078211283)
+[Post](https://x.com/alexgetmancom/status/2095598460921614825)
 
 ### <a name="work-apex-club"></a>[Play APEX CLUB — Bay Kart Grand Prix](https://apex-club-racing.vercel.app)
 
@@ -467,16 +477,6 @@ Collect pearls for extra speed on a track suspended above Pearldrift Atoll. Fini
 **Controls:** Steer with the arrows, drift with Shift and use a gadget with Space. R puts you back on the road.
 
 [Footage](https://video.twimg.com/amplify_video/2099833723273330688/vid/avc1/1280x720/ZSqLkDWIintjJ3iF.mp4) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/kart-astra-solo) · [Post](https://x.com/superalesha/status/2099836448044175427)
-
-### <a name="work-tidal-rush"></a>[Play TIDAL RUSH — Paradise GP](https://tidal-rush-paradise-gp.skirano.chatgpt.site/)
-
-By [@alexgetmancom](https://x.com/alexgetmancom) · GPT-6 Astra · Kart racer · browser 3D
-
-[![TIDAL RUSH — Paradise GP](../media/tidal-rush/preview.webp)](https://tidal-rush-paradise-gp.skirano.chatgpt.site/)
-
-Race a kart through a tropical circuit with drifting.
-
-[Post](https://x.com/alexgetmancom/status/2095598460921614825)
 
 ### <a name="work-neon-wake"></a>[Play Neon Wake — Dubai Coast](https://neonwake.ethraship.com/)
 
@@ -522,4 +522,4 @@ Win by completing three laps, outlasting five rival cars or clearing every crash
 
 [Source](https://github.com/Mythfinity/carmageddon-neon-4-extra)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

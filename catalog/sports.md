@@ -1,6 +1,6 @@
 # Flight and sports (26)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (3)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (8)](#claude-opus-55) · [GPT-6.3 Astra (5)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [GPT-6 Astra (7)](#gpt-6-astra)
 
@@ -50,7 +50,7 @@ Play a best-of-three match on a pastel clay court. Hit flat down the line or lif
 
 **Controls:** Space to serve.
 
-[Source](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis)
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis)
 
 ## Claude Opus 5.5
 
@@ -234,18 +234,6 @@ Bank a putt off the walls of a waterworks or take a chance on the moving drawbri
 
 ## GPT-6 Astra
 
-### <a name="work-vibecode-dawn-patrol"></a>[Play Dawn Patrol](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html)
-
-By [senko](https://senko.net/) · GPT-6 Astra · WWI flight sim · WebGL
-
-[![Dawn Patrol](../media/vibecode-dawn-patrol/preview.webp)](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html)
-
-Fly a Sopwith Camel over the Somme valley in 1917, hunting Albatros fighters with a full instrument strip and radar.
-
-**Controls:** W/S pitch, A/D roll, Shift/Ctrl throttle, Space fire
-
-[Post](https://senko.net/vibecode-bench/)
-
 ### <a name="work-magic-carpet-wizard"></a>[Play Magic Carpet Wizard](https://threapchills.github.io/MagicCarpetWizard/)
 
 By [@threapchills](https://x.com/threapchills) · GPT-6 Astra · 3d arcade flying/combat · WebGL2
@@ -256,15 +244,15 @@ Bend time as you fly a carpet over a desert city. Save some boost for the longer
 
 [Source](https://github.com/threapchills/MagicCarpetWizard)
 
-### <a name="work-land-if-you-can"></a>[Play Land, If You Can](https://landifyoucan.naylalabs.xyz/)
+### <a name="work-flop-club"></a>[Play FLOP CLUB](https://bubucn.com/ai-model-evals/flop-club/game/index.html)
 
-By [Taniai\_](https://www.reddit.com/user/Taniai_/) · GPT-6 Astra · Flight sim
+By [@BubuStd](https://x.com/BubuStd) · GPT-6 Astra · Diving/trick sports · browser 3D
 
-[![Land, If You Can](../media/land-if-you-can/preview.webp)](https://landifyoucan.naylalabs.xyz/)
+[![FLOP CLUB](../media/flop-club/thumb.webp)](https://bubucn.com/ai-model-evals/flop-club/game/index.html)
 
-Leave your seat in the cabin, call the tower and take the controls of a jet already in flight.
+Tuck into a flip off the high board. Open up in time to land inside the ring.
 
-**Controls:** E to stand, R to call tower, P to take manual control
+[Clip](../media/flop-club/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096402388928339968/vid/avc1/1920x1080/FTP_LNKAlisPqDCm.mp4) · [Post](https://x.com/BubuStd/status/2096402783805354091)
 
 ### <a name="work-glider"></a>[Play Glider](https://glider.game/)
 
@@ -278,15 +266,27 @@ How far can one throw carry a paper plane? Trade altitude for speed and see how 
 
 [Clip](../media/glider/preview.webp)
 
-### <a name="work-flop-club"></a>[Play FLOP CLUB](https://bubucn.com/ai-model-evals/flop-club/game/index.html)
+### <a name="work-vibecode-dawn-patrol"></a>[Play Dawn Patrol](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html)
 
-By [@BubuStd](https://x.com/BubuStd) · GPT-6 Astra · Diving/trick sports · browser 3D
+By [senko](https://senko.net/) · GPT-6 Astra · WWI flight sim · WebGL
 
-[![FLOP CLUB](../media/flop-club/thumb.webp)](https://bubucn.com/ai-model-evals/flop-club/game/index.html)
+[![Dawn Patrol](../media/vibecode-dawn-patrol/preview.webp)](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html)
 
-Tuck into a flip off the high board. Open up in time to land inside the ring.
+Fly a Sopwith Camel over the Somme valley in 1917, hunting Albatros fighters with a full instrument strip and radar.
 
-[Clip](../media/flop-club/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096402388928339968/vid/avc1/1920x1080/FTP_LNKAlisPqDCm.mp4) · [Post](https://x.com/BubuStd/status/2096402783805354091)
+**Controls:** W/S pitch, A/D roll, Shift/Ctrl throttle, Space fire
+
+[Post](https://senko.net/vibecode-bench/)
+
+### <a name="work-land-if-you-can"></a>[Play Land, If You Can](https://landifyoucan.naylalabs.xyz/)
+
+By [Taniai\_](https://www.reddit.com/user/Taniai_/) · GPT-6 Astra · Flight sim
+
+[![Land, If You Can](../media/land-if-you-can/preview.webp)](https://landifyoucan.naylalabs.xyz/)
+
+Leave your seat in the cabin, call the tower and take the controls of a jet already in flight.
+
+**Controls:** E to stand, R to call tower, P to take manual control
 
 ### <a name="work-stadium-elite"></a>[Play Stadium Elite — El Clásico](https://stadium-elite.mindblown.ai/)
 
@@ -308,4 +308,4 @@ Pilot an Asteroids-style cockpit with four camera views, radar, twin cannons and
 
 [Post](https://x.com/DantesClown/status/2096085439052452064)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

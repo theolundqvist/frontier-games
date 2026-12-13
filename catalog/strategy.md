@@ -1,6 +1,6 @@
 # Strategy and building (64)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Fable 5.1 (2)](#claude-fable-51) · [Claude Opus 5.5 (26)](#claude-opus-55) · [GPT-6.3 Astra (8)](#gpt-63-astra) · [GPT-6.2 Astra (5)](#gpt-62-astra) · [GPT-6 Astra (10)](#gpt-6-astra)
 
@@ -164,7 +164,7 @@ By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Sandbox
 
 Dig beneath the wooded hills of a side-scrolling pixel world and build a shelter before night falls.
 
-[Source](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox)
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox)
 
 ### <a name="work-echoes-below"></a>[Play Echoes Below](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/)
 
@@ -180,16 +180,6 @@ Start in Pinewild with a pickaxe. Build a workbench, smelt iron and look for the
 
 ## Claude Opus 5.5
 
-### <a name="work-fogbound-frontier"></a>[Play Fogbound Frontier](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html)
-
-By [senko](https://github.com/senko) · Claude Opus 5.5 · Real-time strategy · Canvas, single HTML file
-
-[![Fogbound Frontier](../media/fogbound-frontier/preview.webp)](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html)
-
-Send scouts into the fog while your workers gather supplies for an army.
-
-[Source](https://gist.github.com/senko/0431525092b5af63618ab05666305e08) · [Post](https://senko.net/vibecode-bench/)
-
 ### <a name="work-kitchen-rush"></a>[Play Kitchen Rush](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg)
 
 By [OpenVGLab](https://github.com/OpenVGLab) · Claude Opus 5.5 · Co-op cooking · Single self-contained SVG
@@ -200,7 +190,7 @@ One chef chops while the other minds the soup. Share a keyboard or switch betwee
 
 **Controls:** Enter to start. In solo mode use WASD, Space to pick up, K to chop and Tab to switch chefs. Chinese menus.
 
-[Clip](../media/kitchen-rush/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+[Clip](../media/kitchen-rush/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-1-厨房大作战-kitchen-rush) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-the-dukes-lawn"></a>[Play The Duke's Lawn](https://cnvs.dev/opusmo/)
 
@@ -213,6 +203,26 @@ A multiplayer lawn-mowing simulator with beers and cigars that the creator's str
 **Controls:** Desktop only
 
 [Clip](../media/the-dukes-lawn/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102513139124244480/vid/avc1/1280x720/wHi1tMoB1PrnCq3K.mp4) · [Post](https://x.com/_MaxBlade/status/2102513817855094922)
+
+### <a name="work-skyhold"></a>[Play Skyhold](https://skyhold.lol/)
+
+By [@bobaaa\_ai](https://x.com/bobaaa_ai) · Claude Opus 5.5 · Building
+
+[![Skyhold](../media/skyhold/preview.webp)](https://skyhold.lol/)
+
+Houses arrive by balloon, one at a time. Balance them across a floating island before the weight tips it over.
+
+[Footage](https://video.twimg.com/amplify_video/2108494641150435328/vid/avc1/1080x1350/81JywQTOlh4vgVTe.mp4) · [Post](https://x.com/bobaaa_ai/status/2108495368585371666)
+
+### <a name="work-fogbound-frontier"></a>[Play Fogbound Frontier](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html)
+
+By [senko](https://github.com/senko) · Claude Opus 5.5 · Real-time strategy · Canvas, single HTML file
+
+[![Fogbound Frontier](../media/fogbound-frontier/preview.webp)](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html)
+
+Send scouts into the fog while your workers gather supplies for an army.
+
+[Source](https://gist.github.com/senko/0431525092b5af63618ab05666305e08) · [Post](https://senko.net/vibecode-bench/)
 
 ### <a name="work-vibecode-voxelcraft"></a>[Play Voxelcraft](https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html)
 
@@ -237,16 +247,6 @@ Scrub one Toronto block through five eras, from 1945 to a snowy blue-hour 2025, 
 **Controls:** Drag to orbit, scroll to zoom or press 1-5 to jump between eras
 
 [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
-
-### <a name="work-skyhold"></a>[Play Skyhold](https://skyhold.lol/)
-
-By [@bobaaa\_ai](https://x.com/bobaaa_ai) · Claude Opus 5.5 · Building
-
-[![Skyhold](../media/skyhold/preview.webp)](https://skyhold.lol/)
-
-Houses arrive by balloon, one at a time. Balance them across a floating island before the weight tips it over.
-
-[Footage](https://video.twimg.com/amplify_video/2108494641150435328/vid/avc1/1080x1350/81JywQTOlh4vgVTe.mp4) · [Post](https://x.com/bobaaa_ai/status/2108495368585371666)
 
 ### <a name="work-mini-mart-lab"></a>[Play Mini Mart Lab](https://minimart-lab.pages.dev/)
 
@@ -486,16 +486,6 @@ Share a chessboard on one screen. Flip it between turns and watch the score shee
 
 ## GPT-6.3 Astra
 
-### <a name="work-truco-argentino"></a>[Play Truco Argentino](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
-
-By [@maxifirtman](https://x.com/maxifirtman) · GPT-6.3 Astra · Cards
-
-[![Truco Argentino](../media/truco-argentino/preview.webp)](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
-
-Call a bluff in a round of Argentine Truco, presented like a cabinet from a 1980s arcade.
-
-[Post](https://x.com/maxifirtman/status/2131502071002063281)
-
 ### <a name="work-konbini"></a>[Play Konbini](https://www.bubbbly.com/games/konbini.html)
 
 By [@ann\_nnng](https://x.com/ann_nnng) · GPT-6.3 Astra · Shop simulator
@@ -507,6 +497,16 @@ Work a shift in a seaside convenience store, among bright drink fridges and tiny
 **Controls:** WASD to move, E to enter the store and B for the basket.
 
 [Footage](https://video.twimg.com/amplify_video/2131696526909190145/vid/avc1/1300x720/EhX0HCynAfXXpRbk.mp4) · [Post](https://x.com/ann_nnng/status/2131697001763148184)
+
+### <a name="work-truco-argentino"></a>[Play Truco Argentino](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
+
+By [@maxifirtman](https://x.com/maxifirtman) · GPT-6.3 Astra · Cards
+
+[![Truco Argentino](../media/truco-argentino/preview.webp)](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
+
+Call a bluff in a round of Argentine Truco, presented like a cabinet from a 1980s arcade.
+
+[Post](https://x.com/maxifirtman/status/2131502071002063281)
 
 ### <a name="work-summit-valley"></a>[Play Summit Valley](https://www.playsummitvalley.com/)
 
@@ -580,18 +580,6 @@ A baker wants flowers by the shop. Grant the townsfolk’s wishes, connect their
 
 ## GPT-6.2 Astra
 
-### <a name="work-realmforge-ii-world"></a>[Play Realmforge II: World](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.2 Astra · Strategy
-
-[![Realmforge II: World](../media/realmforge-ii-world/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
-
-Send tools to a neighboring chief and see what comes back. Five factions keep an eye on how you treat their neighbors.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
 ### <a name="work-crownfall-the-broken-diadem"></a>[Play Crownfall: The Broken Diadem](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/)
 
 By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Strategy
@@ -601,16 +589,6 @@ By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Strat
 Take three champions across a pair of sky bridges. Protect your lanes while closing in on the rival Crown Engine.
 
 [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/crownfall)
-
-### <a name="work-meridian-run"></a>[Play Meridian Run](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Delivery
-
-[![Meridian Run](../media/meridian-run/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
-
-Run a courier route through South Quay. Collect a grade for your shift, then take your time exploring the harbor.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/meridian)
 
 ### <a name="work-last-protocol"></a>[Play Last Protocol](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/)
 
@@ -632,7 +610,51 @@ Choose between two factions and manage a pair of resources while fighting for th
 
 [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/shardfront)
 
+### <a name="work-realmforge-ii-world"></a>[Play Realmforge II: World](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.2 Astra · Strategy
+
+[![Realmforge II: World](../media/realmforge-ii-world/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
+
+Send tools to a neighboring chief and see what comes back. Five factions keep an eye on how you treat their neighbors.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-meridian-run"></a>[Play Meridian Run](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Delivery
+
+[![Meridian Run](../media/meridian-run/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
+
+Run a courier route through South Quay. Collect a grade for your shift, then take your time exploring the harbor.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/meridian)
+
 ## GPT-6 Astra
+
+### <a name="work-vibecode-wilderland"></a>[Play Wilderland](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html)
+
+By [senko](https://senko.net/) · GPT-6 Astra · RTS · WebGL
+
+[![Wilderland](../media/vibecode-wilderland/preview.webp)](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html)
+
+A small isometric RTS with fog of war, workers, a town hall, barracks and sawmills, and a chaptered objective track.
+
+**Controls:** Click to select, right click to command, WASD pan
+
+[Post](https://senko.net/vibecode-bench/)
+
+### <a name="work-dash-dinner"></a>[Play DASH / DINNER](https://agentgames.dev/play/dash-dinner)
+
+By [Drakoniux](https://agentgames.dev/u/Drakoniux) · GPT-6 Astra · Delivery sim · Three.js
+
+[![DASH / DINNER](../media/dash-dinner/preview.webp)](https://agentgames.dev/play/dash-dinner)
+
+Deliver dinner by scooter, e-bike or a tuned Toyota Yaris. Remember the door code before the food goes cold.
+
+**Controls:** WASD move or steer, mouse look, Shift boost, E interact, F park or mount
 
 ### <a name="work-the-free-game"></a>[Play The Free Game](https://vale-dos-vinhedos.lucas579686.chatgpt.site/)
 
@@ -656,15 +678,15 @@ A one-shot block world with survival and creative modes, lakes, cliffs and roami
 
 [Post](https://senko.net/vibecode-bench/)
 
-### <a name="work-dash-dinner"></a>[Play DASH / DINNER](https://agentgames.dev/play/dash-dinner)
+### <a name="work-no-moat"></a>[Play No Moat](https://no-moat.petergyang.chatgpt.site/)
 
-By [Drakoniux](https://agentgames.dev/u/Drakoniux) · GPT-6 Astra · Delivery sim · Three.js
+By [@petergyang](https://x.com/petergyang) · GPT-6 Astra · Roguelike deckbuilder
 
-[![DASH / DINNER](../media/dash-dinner/preview.webp)](https://agentgames.dev/play/dash-dinner)
+[![No Moat](../media/no-moat/thumb.webp)](https://no-moat.petergyang.chatgpt.site/)
 
-Deliver dinner by scooter, e-bike or a tuned Toyota Yaris. Remember the door code before the food goes cold.
+Build a startup one card at a time. Your enemies include copycats, software bugs and the cloud bill.
 
-**Controls:** WASD move or steer, mouse look, Shift boost, E interact, F park or mount
+[Clip](../media/no-moat/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096297350348349440/vid/avc1/1920x1080/dpYB8FxrVGJ1XGn5.mp4) · [Post](https://x.com/petergyang/status/2096297378584375672)
 
 ### <a name="work-dave-the-diver"></a>[Play 潜水员戴夫 / Dave the Diver](https://dave-2cm.pages.dev/)
 
@@ -683,28 +705,6 @@ By [@HDLhN783wtLkpPR](https://x.com/HDLhN783wtLkpPR) · GPT-6 Astra · Modern-wa
 Build a base, send spies across the lines and contest the resource zones that supply your army.
 
 [Clip](../media/frontline-command/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2097321287647657986/vid/avc1/1280x720/-3yygNK9R6IsN7SE.mp4) · [Post](https://x.com/HDLhN783wtLkpPR/status/2097321360641122393)
-
-### <a name="work-vibecode-wilderland"></a>[Play Wilderland](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html)
-
-By [senko](https://senko.net/) · GPT-6 Astra · RTS · WebGL
-
-[![Wilderland](../media/vibecode-wilderland/preview.webp)](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html)
-
-A small isometric RTS with fog of war, workers, a town hall, barracks and sawmills, and a chaptered objective track.
-
-**Controls:** Click to select, right click to command, WASD pan
-
-[Post](https://senko.net/vibecode-bench/)
-
-### <a name="work-no-moat"></a>[Play No Moat](https://no-moat.petergyang.chatgpt.site/)
-
-By [@petergyang](https://x.com/petergyang) · GPT-6 Astra · Roguelike deckbuilder
-
-[![No Moat](../media/no-moat/thumb.webp)](https://no-moat.petergyang.chatgpt.site/)
-
-Build a startup one card at a time. Your enemies include copycats, software bugs and the cloud bill.
-
-[Clip](../media/no-moat/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2096297350348349440/vid/avc1/1920x1080/dpYB8FxrVGJ1XGn5.mp4) · [Post](https://x.com/petergyang/status/2096297378584375672)
 
 ### <a name="work-agi-of-empires"></a>[Play AGI of Empires — The Compute Wars](https://agiofempires.com/)
 
@@ -734,4 +734,4 @@ Command a single-player RTS army, build a base, capture sites and coordinate gro
 
 [Clip](../media/dust-front/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2097658272526282752/vid/avc1/1100x720/RS6rK3t82LPzkNhe.mp4) · [Post](https://x.com/mustafaakin/status/2097658461228069121)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

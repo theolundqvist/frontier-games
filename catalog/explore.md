@@ -1,30 +1,10 @@
 # Interactive demos (40)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Fable 5.1 (2)](#claude-fable-51) · [Claude Opus 5.5 (7)](#claude-opus-55) · [GPT-6.3 Astra (10)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [GPT-6 Astra (1)](#gpt-6-astra) · [Gemini 4 Neon (2)](#gemini-4-neon)
 
 ## Claude Fable 5.2
-
-### <a name="work-little-city"></a>[Explore Little City](https://littlecity.io/)
-
-By [@sprezzyyy](https://x.com/sprezzyyy) · Claude Fable 5.2 · City builder
-
-[![Little City](../media/little-city/preview.webp)](https://littlecity.io/)
-
-Place a few blocks by the sea. As they connect, walls sprout windows, roofs and whole streets.
-
-[Footage](https://video.twimg.com/amplify_video/2125315132335239169/vid/avc1/1920x1080/wT0hYOucoTekJDzj.mp4) · [Post](https://x.com/sprezzyyy/status/2125321545665192054)
-
-### <a name="work-er-6-terrain-explorer"></a>[Explore ER-6 Terrain Explorer](https://fable-rover.vercel.app/)
-
-By [@DilumSanjaya](https://x.com/DilumSanjaya) · Claude Fable 5.2 · Robotics
-
-[![ER-6 Terrain Explorer](../media/er-6-terrain-explorer/preview.webp)](https://fable-rover.vercel.app/)
-
-Watch a self-driving rover work its way over uneven ground. Its linked suspension keeps the wheels in contact.
-
-[Footage](https://video.twimg.com/amplify_video/2120558575387131905/vid/avc1/1874x1080/2Q5PcNG_KZMVPIe3.mp4) · [Post](https://x.com/DilumSanjaya/status/2120561077385867663)
 
 ### <a name="work-cloud-surfing"></a>[Explore Cloud Surfing](https://aureliengmz.github.io/cloud-surfing/)
 
@@ -37,6 +17,48 @@ Skim the tops of billowing pink clouds in the last light of day.
 **Controls:** Drag to steer. Tap to turn on sound.
 
 [Footage](https://video.twimg.com/amplify_video/2128888111736229888/vid/avc1/1288x1080/_xGTcrq_iQkFqHjO.mp4) · [Post](https://x.com/Aurelien_Gz/status/2128890930107208027)
+
+### <a name="work-little-city"></a>[Explore Little City](https://littlecity.io/)
+
+By [@sprezzyyy](https://x.com/sprezzyyy) · Claude Fable 5.2 · City builder
+
+[![Little City](../media/little-city/preview.webp)](https://littlecity.io/)
+
+Place a few blocks by the sea. As they connect, walls sprout windows, roofs and whole streets.
+
+[Footage](https://video.twimg.com/amplify_video/2125315132335239169/vid/avc1/1920x1080/wT0hYOucoTekJDzj.mp4) · [Post](https://x.com/sprezzyyy/status/2125321545665192054)
+
+### <a name="work-cozy-lisbon"></a>[Explore Cozy Lisbon](https://cozylisbon.vercel.app/)
+
+By [@goncalo\_canhoto](https://x.com/goncalo_canhoto) · Claude Fable 5.2 · Flight
+
+[![Cozy Lisbon](../media/cozy-lisbon/preview.webp)](https://cozylisbon.vercel.app/)
+
+Skim the river in a little red plane, then bank over the tiled roofs of Lisbon at sunset.
+
+[Footage](https://video.twimg.com/amplify_video/2119932266444976128/vid/avc1/1920x1080/novpXrlUrpVhyY8c.mp4) · [Post](https://x.com/goncalo_canhoto/status/2119932946346094690)
+
+### <a name="work-er-6-terrain-explorer"></a>[Explore ER-6 Terrain Explorer](https://fable-rover.vercel.app/)
+
+By [@DilumSanjaya](https://x.com/DilumSanjaya) · Claude Fable 5.2 · Robotics
+
+[![ER-6 Terrain Explorer](../media/er-6-terrain-explorer/preview.webp)](https://fable-rover.vercel.app/)
+
+Watch a self-driving rover work its way over uneven ground. Its linked suspension keeps the wheels in contact.
+
+[Footage](https://video.twimg.com/amplify_video/2120558575387131905/vid/avc1/1874x1080/2Q5PcNG_KZMVPIe3.mp4) · [Post](https://x.com/DilumSanjaya/status/2120561077385867663)
+
+### <a name="work-paper-snow"></a>[Explore Paper Snow](https://starknightt.github.io/paper-snow/)
+
+By [@prasenx](https://x.com/prasenx) · Claude Fable 5.2 · Adventure
+
+[![Paper Snow](../media/paper-snow/preview.webp)](https://starknightt.github.io/paper-snow/)
+
+Spend a snow day exploring a folded paper town, leaving tracks between the little houses.
+
+**Controls:** Click to start, WASD to walk and mouse to look.
+
+[Footage](https://video.twimg.com/amplify_video/2126312745121529856/vid/avc1/1920x1080/8EK5D7OERULngyYX.mp4) · [Post](https://x.com/prasenx/status/2126314965833560130)
 
 ### <a name="work-bay-area-through-time"></a>[Explore Bay Area Through Time](https://bay.theojaffee.net/)
 
@@ -57,28 +79,6 @@ By [@ky\_\_zo](https://x.com/ky__zo) · Claude Fable 5.2 · Natural history
 Look closely at the structure of a glasswing butterfly, from the veins to the clear panels between them.
 
 [Footage](https://video.twimg.com/amplify_video/2122273558659510273/vid/avc1/1388x720/B-mP0Q__ITMcxCm2.mp4) · [Post](https://x.com/ky__zo/status/2122274109795054036)
-
-### <a name="work-cozy-lisbon"></a>[Explore Cozy Lisbon](https://cozylisbon.vercel.app/)
-
-By [@goncalo\_canhoto](https://x.com/goncalo_canhoto) · Claude Fable 5.2 · Flight
-
-[![Cozy Lisbon](../media/cozy-lisbon/preview.webp)](https://cozylisbon.vercel.app/)
-
-Skim the river in a little red plane, then bank over the tiled roofs of Lisbon at sunset.
-
-[Footage](https://video.twimg.com/amplify_video/2119932266444976128/vid/avc1/1920x1080/novpXrlUrpVhyY8c.mp4) · [Post](https://x.com/goncalo_canhoto/status/2119932946346094690)
-
-### <a name="work-paper-snow"></a>[Explore Paper Snow](https://starknightt.github.io/paper-snow/)
-
-By [@prasenx](https://x.com/prasenx) · Claude Fable 5.2 · Adventure
-
-[![Paper Snow](../media/paper-snow/preview.webp)](https://starknightt.github.io/paper-snow/)
-
-Spend a snow day exploring a folded paper town, leaving tracks between the little houses.
-
-**Controls:** Click to start, WASD to walk and mouse to look.
-
-[Footage](https://video.twimg.com/amplify_video/2126312745121529856/vid/avc1/1920x1080/8EK5D7OERULngyYX.mp4) · [Post](https://x.com/prasenx/status/2126314965833560130)
 
 ### <a name="work-galaxy-dive"></a>[Explore Galaxy Dive](https://galaxy-dive.vercel.app/)
 
@@ -208,16 +208,6 @@ Send a car into a wall, then change its mass, speed or angle and watch the colli
 
 ## Claude Opus 5.5
 
-### <a name="work-usa-civ"></a>[Explore USA Civ](https://karpathy.ai/usaciv/)
-
-By [@karpathy](https://x.com/karpathy) · Claude Opus 5.5 · Interactive map
-
-[![USA Civ](../media/usa-civ/preview.webp)](https://karpathy.ai/usaciv/)
-
-Explore the United States as a strategy board. Census figures, elevation and land use shape the tiles beneath each city.
-
-[Footage](https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1920x1080/xQLun9E0CWtg1LOG.mp4) · [Post](https://x.com/karpathy/status/2125779541952246039)
-
 ### <a name="work-paper-plane"></a>[Explore Paper Plane](https://paperplane.varunest.com/)
 
 By [@varunest](https://x.com/varunest) · Claude Opus 5.5 · Gliding
@@ -229,6 +219,16 @@ Ride the wind between rooftops at sunset. Even the music comes from the same cod
 **Controls:** Click to throw the plane.
 
 [Footage](https://video.twimg.com/amplify_video/2128700241386053632/vid/avc1/1920x1080/EBz3b1_vp2Fa9m9E.mp4) · [Post](https://x.com/varunest/status/2128700985010954388)
+
+### <a name="work-usa-civ"></a>[Explore USA Civ](https://karpathy.ai/usaciv/)
+
+By [@karpathy](https://x.com/karpathy) · Claude Opus 5.5 · Interactive map
+
+[![USA Civ](../media/usa-civ/preview.webp)](https://karpathy.ai/usaciv/)
+
+Explore the United States as a strategy board. Census figures, elevation and land use shape the tiles beneath each city.
+
+[Footage](https://video.twimg.com/amplify_video/2125775560517570561/vid/avc1/1920x1080/xQLun9E0CWtg1LOG.mp4) · [Post](https://x.com/karpathy/status/2125779541952246039)
 
 ### <a name="work-odyssey-voyage-of-the-aegean"></a>[Explore Odyssey: Voyage of the Aegean](https://odyssey-navy-seven.vercel.app/)
 
@@ -408,7 +408,7 @@ Enter the same forest in three styles. Follow a woodland trail through evening l
 
 **Controls:** Choose Enter under one of the three forests. Open the trail guide for controls.
 
-[Source](https://developers.openai.com/showcase/forest-walks/)
+[Creator prompt](https://developers.openai.com/showcase/forest-walks/)
 
 ### <a name="work-hamster-colony"></a>[Explore Hamster Colony](https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/)
 
@@ -458,4 +458,4 @@ A shield fighter faces an ambush in the woods. Build up enough energy to use a s
 
 [Source](https://github.com/chan-yuu/orc-forest-combat-gemini-4-neon-xhigh)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

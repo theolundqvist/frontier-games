@@ -31,7 +31,7 @@ credits:
   dragon-sail: { url: https://github.com/siwo55 }
   dash-dinner: &drakoniux { url: https://agentgames.dev/u/Drakoniux }
   dropzone-royale: *drakoniux
-  veilfall: { name: aronewshop, url: https://agentgames.dev/u/aronewshop }
+  veilfall: { url: https://agentgames.dev/u/aronewshop }
   dave-the-diver: { url: https://github.com/MartinDelophy/awesome-gpt-6-astra/issues/41 }
   iron-bastion: { url: https://linux.do/u/bandaot }
   land-if-you-can: { url: https://www.reddit.com/user/Taniai_/ }

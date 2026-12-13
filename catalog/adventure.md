@@ -1,6 +1,6 @@
 # Adventure and RPGs (50)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (11)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (16)](#claude-opus-55) · [GPT-6.3 Astra (13)](#gpt-63-astra) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [GPT-6 Astra (5)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
 
@@ -156,16 +156,6 @@ Deliver nine crates to stilt houses hidden in the jungle. Ease off the throttle 
 
 [Footage](https://video.twimg.com/amplify_video/2103505256004952064/vid/avc1/1820x1080/sZQvciuntmNxp2c9.mp4) · [Post](https://x.com/Aurelien_Gz/status/2103506302693450100)
 
-### <a name="work-open-world-nyc"></a>[Play Open World NYC](https://somethingbig.ai/world/)
-
-By [@mattshumer\_](https://x.com/mattshumer_) · Claude Opus 5.5 · Open world · Browser 3D
-
-[![Open World NYC](../media/open-world-nyc/thumb.webp)](https://somethingbig.ai/world/)
-
-A multiplayer open-world New York City you can drop into from the browser.
-
-[Clip](../media/open-world-nyc/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102873990519812096/vid/avc1/1920x936/umuWHPZYhmMezBz2.mp4) · [Post](https://x.com/mattshumer_/status/2102874271316078841)
-
 ### <a name="work-tidewater"></a>[Play Tidewater](https://dgreenheck.github.io/tidewater/)
 
 By [@dangreenheck](https://x.com/dangreenheck) · Claude Opus 5.5 · Island fishing · WebGPU / WGSL, custom renderer
@@ -177,28 +167,6 @@ Cast off the pier and watch the tension on the line. Sell your catch to outfit a
 **Controls:** WASD walk and swim, mouse to cast and reel, E to board the boat
 
 [Clip](../media/tidewater/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2103001546942271488/vid/avc1/1920x1080/rQXToi0RyT_t5Sez.mp4) · [Source](https://github.com/dgreenheck/tidewater) · [Post](https://x.com/dangreenheck/status/2103004432786993341)
-
-### <a name="work-terrabrowser"></a>[Play Terrabrowser](https://terrabrowser.vercel.app)
-
-By [Wimmboo2](https://github.com/Wimmboo2) · Claude Opus 5.5 · Sandbox action-adventure · Canvas 2D, ES modules
-
-[![Terrabrowser](../media/terrabrowser/preview.webp)](https://terrabrowser.vercel.app)
-
-Dig for ore below the slimes. Bring it back up to craft tools and build a settlement.
-
-[Source](https://github.com/Wimmboo2/Terrabrowser)
-
-### <a name="work-operation-tidewater"></a>[Play Operation Tidewater](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/)
-
-By [Nipale-ai](https://github.com/Nipale-ai) · Claude Opus 5.5 · Voxel diorama · Three.js
-
-[![Operation Tidewater](../media/operation-tidewater/preview.webp)](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/)
-
-Follow the camera from snowy farms to a fleet offshore, or take over and explore the miniature coastline.
-
-**Controls:** Drag to explore, scroll to zoom
-
-[Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
 
 ### <a name="work-arkenfall"></a>[Play Arkenfall](https://arkenfall.site)
 
@@ -219,6 +187,38 @@ By [@hayashimon1](https://x.com/hayashimon1) · Claude Opus 5.5 · Fishing · Th
 Spot fish in a crystal-clear mountain stream and cast for them in a calm fishing game.
 
 [Clip](../media/seiryu-fishing/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102736177094864896/vid/avc1/1434x720/lwIj2M1uE9_-_O9u.mp4) · [Post](https://x.com/hayashimon1/status/2102737051057832358)
+
+### <a name="work-open-world-nyc"></a>[Play Open World NYC](https://somethingbig.ai/world/)
+
+By [@mattshumer\_](https://x.com/mattshumer_) · Claude Opus 5.5 · Open world · Browser 3D
+
+[![Open World NYC](../media/open-world-nyc/thumb.webp)](https://somethingbig.ai/world/)
+
+A multiplayer open-world New York City you can drop into from the browser.
+
+[Clip](../media/open-world-nyc/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102873990519812096/vid/avc1/1920x936/umuWHPZYhmMezBz2.mp4) · [Post](https://x.com/mattshumer_/status/2102874271316078841)
+
+### <a name="work-operation-tidewater"></a>[Play Operation Tidewater](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/)
+
+By [Nipale-ai](https://github.com/Nipale-ai) · Claude Opus 5.5 · Voxel diorama · Three.js
+
+[![Operation Tidewater](../media/operation-tidewater/preview.webp)](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/)
+
+Follow the camera from snowy farms to a fleet offshore, or take over and explore the miniature coastline.
+
+**Controls:** Drag to explore, scroll to zoom
+
+[Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+
+### <a name="work-terrabrowser"></a>[Play Terrabrowser](https://terrabrowser.vercel.app)
+
+By [Wimmboo2](https://github.com/Wimmboo2) · Claude Opus 5.5 · Sandbox action-adventure · Canvas 2D, ES modules
+
+[![Terrabrowser](../media/terrabrowser/preview.webp)](https://terrabrowser.vercel.app)
+
+Dig for ore below the slimes. Bring it back up to craft tools and build a settlement.
+
+[Source](https://github.com/Wimmboo2/Terrabrowser)
 
 ### <a name="work-emberdeep"></a>[Play EMBERDEEP](https://jerryliu369.github.io/noita-benchmark/opus55/)
 
@@ -470,16 +470,6 @@ Carry a lantern through a moonlit garden. Light all fourteen stops, from the gat
 
 ## GPT-6.2 Astra
 
-### <a name="work-saltwake-the-drowned-abbey"></a>[Play Saltwake: The Drowned Abbey](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
-
-By [chojondocho](https://github.com/chojondocho) · GPT-6.2 Astra · Horror
-
-[![Saltwake: The Drowned Abbey](../media/saltwake-the-drowned-abbey/preview.webp)](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
-
-Descend into a drowned abbey and ring three bells as you search for your missing sister.
-
-[Source](https://github.com/chojondocho/single-html-game-bench)
-
 ### <a name="work-ashfall-covenant"></a>[Play Ashfall Covenant](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/)
 
 By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Action RPG
@@ -499,6 +489,16 @@ By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Survi
 Glide into a wind-powered abbey on a floating island. Find supplies and outlast twenty-three rivals as the safe area shrinks.
 
 [Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/skybreak)
+
+### <a name="work-saltwake-the-drowned-abbey"></a>[Play Saltwake: The Drowned Abbey](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
+
+By [chojondocho](https://github.com/chojondocho) · GPT-6.2 Astra · Horror
+
+[![Saltwake: The Drowned Abbey](../media/saltwake-the-drowned-abbey/preview.webp)](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
+
+Descend into a drowned abbey and ring three bells as you search for your missing sister.
+
+[Source](https://github.com/chojondocho/single-html-game-bench)
 
 ## GPT-6 Astra
 
@@ -566,4 +566,4 @@ Explore a dimly lit dungeon one room at a time. Shaders draw the whole isometric
 
 [Footage](https://video.twimg.com/amplify_video/2125000303015854081/vid/avc1/1064x746/4aOhASruiaG1R2pO.mp4) · [Post](https://x.com/kevin_t_ngo/status/2125001629850345678)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

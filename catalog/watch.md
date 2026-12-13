@@ -1,6 +1,6 @@
 # Game footage and stills (291)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (57)](#claude-fable-52) · [Claude Opus 5.5 (87)](#claude-opus-55) · [GPT-6.3 Astra (68)](#gpt-63-astra) · [GPT-6.2 Astra (12)](#gpt-62-astra) · [GPT-6 Astra (54)](#gpt-6-astra) · [Gemini 4 Neon (13)](#gemini-4-neon)
 
@@ -15,6 +15,16 @@ By [@felixrieseberg](https://x.com/felixrieseberg) · Claude Fable 5.2 · Shoote
 Push through dim corridors and look for movement between the concrete pillars. Even the textures and sound were built from scratch.
 
 [Post](https://x.com/felixrieseberg/status/2119925633564463609)
+
+### <a name="work-getting-there"></a>[Watch Getting There](https://video.twimg.com/amplify_video/2122012845512744960/vid/avc1/1920x1080/Kklf6vtYJHDp1eJ3.mp4)
+
+By [@Rubzem](https://x.com/Rubzem) · Claude Fable 5.2 · Adventure
+
+[![Getting There](../media/getting-there/preview.webp)](https://video.twimg.com/amplify_video/2122012845512744960/vid/avc1/1920x1080/Kklf6vtYJHDp1eJ3.mp4)
+
+A child and a dog have fourteen chapters to get home by canoe, train, balloon, mine cart and even biplane.
+
+[Post](https://x.com/Rubzem/status/2122013352755126431)
 
 ### <a name="work-uno-com-escada"></a>[Watch Uno com Escada](https://video.twimg.com/amplify_video/2122647285448200192/vid/avc1/1280x720/SGjYL-sbTzOD7y7M.mp4)
 
@@ -35,16 +45,6 @@ By [@Izkimar](https://x.com/Izkimar) · Claude Fable 5.2 · Role-playing
 Look for settlements between the cliffs in a Bronze Age world with a long road between towns.
 
 [Post](https://x.com/Izkimar/status/2127835103841681724)
-
-### <a name="work-getting-there"></a>[Watch Getting There](https://video.twimg.com/amplify_video/2122012845512744960/vid/avc1/1920x1080/Kklf6vtYJHDp1eJ3.mp4)
-
-By [@Rubzem](https://x.com/Rubzem) · Claude Fable 5.2 · Adventure
-
-[![Getting There](../media/getting-there/preview.webp)](https://video.twimg.com/amplify_video/2122012845512744960/vid/avc1/1920x1080/Kklf6vtYJHDp1eJ3.mp4)
-
-A child and a dog have fourteen chapters to get home by canoe, train, balloon, mine cart and even biplane.
-
-[Post](https://x.com/Rubzem/status/2122013352755126431)
 
 ### <a name="work-portal-arena"></a>[Watch Portal Arena](https://video.twimg.com/amplify_video/2119935171541831680/vid/avc1/1280x720/xSA0i-YfHsQC-kLT.mp4)
 
@@ -1448,6 +1448,16 @@ Slip through the grass beside a river without attracting a hippo’s attention. 
 
 ## GPT-6.3 Astra
 
+### <a name="work-neon-gates"></a>[Watch Neon Gates](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
+
+By [@Avenoxai](https://x.com/Avenoxai) · GPT-6.3 Astra · Flight
+
+[![Neon Gates](../media/neon-gates/preview.webp)](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
+
+Bank through glowing gates in a metallic canyon drawn entirely in Three.js.
+
+[Post](https://x.com/Avenoxai/status/2131502600424149452)
+
 ### <a name="work-aftershock"></a>[Watch Aftershock](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4)
 
 By [@mattshumer\_](https://x.com/mattshumer_) · GPT-6.3 Astra · Destruction
@@ -1467,16 +1477,6 @@ By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Cycling
 Take a bicycle out into an open countryside of sunflower fields, lakes and winding tracks.
 
 [Post](https://x.com/TokenGremlin/status/2131553197080576035)
-
-### <a name="work-neon-gates"></a>[Watch Neon Gates](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
-
-By [@Avenoxai](https://x.com/Avenoxai) · GPT-6.3 Astra · Flight
-
-[![Neon Gates](../media/neon-gates/preview.webp)](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
-
-Bank through glowing gates in a metallic canyon drawn entirely in Three.js.
-
-[Post](https://x.com/Avenoxai/status/2131502600424149452)
 
 ### <a name="work-farmstead"></a>[Watch Farmstead](https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4)
 
@@ -2160,16 +2160,6 @@ Race a spaceship through a desert canyon under two suns, hugging the sand on the
 
 [Post](https://x.com/vib3coded/status/2126738851066478899)
 
-### <a name="work-broken-streets"></a>[Watch Broken Streets](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
-
-By [@Im\_IrushiK](https://x.com/Im_IrushiK) · GPT-6.2 Astra · Action
-
-[![Broken Streets](../media/broken-streets/preview.webp)](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
-
-Move through a ruined city in a first-person simulation that runs from one HTML file.
-
-[Post](https://x.com/Im_IrushiK/status/2127432701825491183)
-
 ### <a name="work-moonlit-passage"></a>[Watch Moonlit Passage](https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4)
 
 By [@Ananth7e](https://x.com/Ananth7e) · GPT-6.2 Astra · Arcade
@@ -2189,6 +2179,16 @@ By [@karanC\_12](https://x.com/karanC_12) · GPT-6.2 Astra · RPG
 Follow a winding path between the pines toward the towers of a hilltop settlement.
 
 [Post](https://x.com/karanC_12/status/2116895719248536032)
+
+### <a name="work-broken-streets"></a>[Watch Broken Streets](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
+
+By [@Im\_IrushiK](https://x.com/Im_IrushiK) · GPT-6.2 Astra · Action
+
+[![Broken Streets](../media/broken-streets/preview.webp)](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
+
+Move through a ruined city in a first-person simulation that runs from one HTML file.
+
+[Post](https://x.com/Im_IrushiK/status/2127432701825491183)
 
 ### <a name="work-into-the-wilderness"></a>[Watch Into the Wilderness](https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4)
 
@@ -2802,26 +2802,6 @@ Carve tracks through the snow on real Mont Blanc terrain and watch for avalanche
 
 [Post](https://x.com/GoogleDeepMind/status/2123826572385833119)
 
-### <a name="work-lumina-fighter-jets"></a>[Watch Lumina Fighter Jets](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
-
-By [@LuminaBench](https://x.com/LuminaBench) · Gemini 4 Neon · Flight
-
-[![Lumina Fighter Jets](../media/lumina-fighter-jets/preview.webp)](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
-
-Leave the runway and take to the sky in a flight game drawn entirely with Three.js.
-
-[Post](https://x.com/LuminaBench/status/2123778055860523447)
-
-### <a name="work-golden-gai"></a>[Watch Golden Gai](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
-
-By [@venturetwins](https://x.com/venturetwins) · Gemini 4 Neon · Mystery
-
-[![Golden Gai](../media/golden-gai/preview.webp)](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
-
-An art dealer is dead. Explore sixteen walkable locations in Tokyo’s Golden Gai to piece together the murder.
-
-[Post](https://x.com/venturetwins/status/2124568183902449764)
-
 ### <a name="work-bakery-towers"></a>[Watch Bakery Towers](https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4)
 
 By [@GlitterPixely](https://x.com/GlitterPixely) · Gemini 4 Neon · Platformer
@@ -2842,15 +2822,25 @@ Cross a mirrored sea beneath a black hole. Three observatories hold puzzles abou
 
 [Post](https://x.com/sonuv_dev/status/2125895935184240784)
 
-### <a name="work-torchlit-dungeon-explorer"></a>[Watch Torchlit Dungeon Explorer](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
+### <a name="work-lumina-fighter-jets"></a>[Watch Lumina Fighter Jets](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
 
-By [@MathiBarea](https://x.com/MathiBarea) · Gemini 4 Neon · Dungeon crawler
+By [@LuminaBench](https://x.com/LuminaBench) · Gemini 4 Neon · Flight
 
-[![Torchlit Dungeon Explorer](../media/torchlit-dungeon-explorer/preview.webp)](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
+[![Lumina Fighter Jets](../media/lumina-fighter-jets/preview.webp)](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
 
-Watch an explorer navigate an isometric dungeon by torchlight, then take over when the route gets tricky.
+Leave the runway and take to the sky in a flight game drawn entirely with Three.js.
 
-[Post](https://x.com/MathiBarea/status/2125016726224212386)
+[Post](https://x.com/LuminaBench/status/2123778055860523447)
+
+### <a name="work-golden-gai"></a>[Watch Golden Gai](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
+
+By [@venturetwins](https://x.com/venturetwins) · Gemini 4 Neon · Mystery
+
+[![Golden Gai](../media/golden-gai/preview.webp)](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
+
+An art dealer is dead. Explore sixteen walkable locations in Tokyo’s Golden Gai to piece together the murder.
+
+[Post](https://x.com/venturetwins/status/2124568183902449764)
 
 ### <a name="work-the-turning-stage"></a>[Watch The Turning Stage](https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4)
 
@@ -2862,16 +2852,6 @@ Follow a fight as the camera moves from a side view into the space behind the fi
 
 [Post](https://x.com/chongdashu/status/2124815129057611854)
 
-### <a name="work-the-green-arena"></a>[Watch The Green Arena](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
-
-By [@AdamHoltererer](https://x.com/AdamHoltererer) · Gemini 4 Neon · Survival
-
-[![The Green Arena](../media/the-green-arena/preview.webp)](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
-
-Circle a grassy clearing as little creatures close in from every direction.
-
-[Post](https://x.com/AdamHoltererer/status/2123189427249742292)
-
 ### <a name="work-soluna"></a>[Watch Soluna](https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4)
 
 By [@OzanTRAI](https://x.com/OzanTRAI) · Gemini 4 Neon · Platformer
@@ -2881,16 +2861,6 @@ By [@OzanTRAI](https://x.com/OzanTRAI) · Gemini 4 Neon · Platformer
 Each dash changes day into night or back again. Time the switch so the next platform is there when you land.
 
 [Post](https://x.com/OzanTRAI/status/2123169783038235033)
-
-### <a name="work-wolf-companion"></a>[Watch Wolf Companion](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
-
-By [@defileo](https://x.com/defileo) · Gemini 4 Neon · Action RPG
-
-[![Wolf Companion](../media/wolf-companion/preview.webp)](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
-
-Follow a magical wolf into battle and face a boss whose attacks change as the fight progresses.
-
-[Post](https://x.com/defileo/status/2125680336944402750)
 
 ### <a name="work-five-planets"></a>[Watch Five Planets](https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4)
 
@@ -2902,6 +2872,16 @@ Look after five planets in a tiny solar system rendered with procedural shaders 
 
 [Post](https://x.com/0xBakeer/status/2126341156888092678)
 
+### <a name="work-wolf-companion"></a>[Watch Wolf Companion](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
+
+By [@defileo](https://x.com/defileo) · Gemini 4 Neon · Action RPG
+
+[![Wolf Companion](../media/wolf-companion/preview.webp)](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
+
+Follow a magical wolf into battle and face a boss whose attacks change as the fight progresses.
+
+[Post](https://x.com/defileo/status/2125680336944402750)
+
 ### <a name="work-skyway-kart-grand-prix"></a>[Watch Skyway Kart Grand Prix](https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4)
 
 By [@wikiwayne](https://x.com/wikiwayne) · Gemini 4 Neon · Racing
@@ -2911,6 +2891,26 @@ By [@wikiwayne](https://x.com/wikiwayne) · Gemini 4 Neon · Racing
 Eight karts race over a floating rainbow bridge. The winner gets a gold trophy under checkered fireworks.
 
 [Post](https://x.com/wikiwayne/status/2126753491762970628)
+
+### <a name="work-torchlit-dungeon-explorer"></a>[Watch Torchlit Dungeon Explorer](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
+
+By [@MathiBarea](https://x.com/MathiBarea) · Gemini 4 Neon · Dungeon crawler
+
+[![Torchlit Dungeon Explorer](../media/torchlit-dungeon-explorer/preview.webp)](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
+
+Watch an explorer navigate an isometric dungeon by torchlight, then take over when the route gets tricky.
+
+[Post](https://x.com/MathiBarea/status/2125016726224212386)
+
+### <a name="work-the-green-arena"></a>[Watch The Green Arena](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
+
+By [@AdamHoltererer](https://x.com/AdamHoltererer) · Gemini 4 Neon · Survival
+
+[![The Green Arena](../media/the-green-arena/preview.webp)](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
+
+Circle a grassy clearing as little creatures close in from every direction.
+
+[Post](https://x.com/AdamHoltererer/status/2123189427249742292)
 
 ### <a name="work-arctic-survival"></a>[Watch Arctic Survival](https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4)
 
@@ -2922,4 +2922,4 @@ Build a camp around a generator and keep it running as the snow closes in.
 
 [Post](https://x.com/jony_palino/status/2127840024557195565)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

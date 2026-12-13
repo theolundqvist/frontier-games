@@ -1,6 +1,6 @@
 # Directed with Runway (1)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 ## Claude Opus 5.5
 
@@ -14,4 +14,4 @@ A presenter walks from a riverside pub to a server hall, explaining what would m
 
 [Clip](../media/superintelligence-for-normies/preview.webp) · [Post](https://x.com/gavinpurcell/status/2103304514329854102)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

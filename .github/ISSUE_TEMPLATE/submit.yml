@@ -1,0 +1,22 @@
+name: Submit a game, demo or film
+description: Recommend your own project or someone else’s work.
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Where can we play or watch it?
+      description: Link directly to the project, a playable build or a recording.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Who made it, and with which model?
+      description: Include a link to the creator’s post or repository naming the exact model version.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything we should know?
+      description: A link to the original prompt if public, controls, device requirements, how the visuals were made or a screenshot.

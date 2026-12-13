@@ -1,20 +1,10 @@
 # Demo recordings (62)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6.3 Astra (22)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (7)](#gpt-6-astra) · [Gemini 4 Neon (3)](#gemini-4-neon)
 
 ## Claude Fable 5.2
-
-### <a name="work-castle-valley"></a>[Watch Castle Valley](https://video.twimg.com/amplify_video/2122010188265701376/vid/avc1/1080x1080/taw-77dO4r9w-El5.mp4)
-
-By [@\_\_morse](https://x.com/__morse) · Claude Fable 5.2 · Interactive landscape
-
-[![Castle Valley](../media/castle-valley/preview.webp)](https://video.twimg.com/amplify_video/2122010188265701376/vid/avc1/1080x1080/taw-77dO4r9w-El5.mp4)
-
-Walk into a wooded ravine where the foliage and stone arches look like thick strokes of oil paint.
-
-[Post](https://x.com/__morse/status/2122013410309153042)
 
 ### <a name="work-painted-valley"></a>[Watch Painted Valley](https://video.twimg.com/amplify_video/2120693488123871232/vid/avc1/1280x720/envL2yFzqJfhpwQZ.mp4)
 
@@ -25,6 +15,26 @@ By [@BlendiByl](https://x.com/BlendiByl) · Claude Fable 5.2 · Landscape
 Walk across a bright green hillside under banks of towering clouds. The grass sways all the way to the horizon.
 
 [Post](https://x.com/BlendiByl/status/2120694003230560585)
+
+### <a name="work-dragon-rider"></a>[Watch Dragon Rider](https://video.twimg.com/amplify_video/2119862159303647232/vid/avc1/1920x1080/c93rtq4-OzfTurQa.mp4)
+
+By [@ForwardEditor](https://x.com/ForwardEditor) · Claude Fable 5.2 · Flight
+
+[![Dragon Rider](../media/dragon-rider/preview.webp)](https://video.twimg.com/amplify_video/2119862159303647232/vid/avc1/1920x1080/c93rtq4-OzfTurQa.mp4)
+
+Soar between steep walls of rock and out into a sea of clouds on the back of a dragon.
+
+[Post](https://x.com/ForwardEditor/status/2119867743965163994)
+
+### <a name="work-castle-valley"></a>[Watch Castle Valley](https://video.twimg.com/amplify_video/2122010188265701376/vid/avc1/1080x1080/taw-77dO4r9w-El5.mp4)
+
+By [@\_\_morse](https://x.com/__morse) · Claude Fable 5.2 · Interactive landscape
+
+[![Castle Valley](../media/castle-valley/preview.webp)](https://video.twimg.com/amplify_video/2122010188265701376/vid/avc1/1080x1080/taw-77dO4r9w-El5.mp4)
+
+Walk into a wooded ravine where the foliage and stone arches look like thick strokes of oil paint.
+
+[Post](https://x.com/__morse/status/2122013410309153042)
 
 ### <a name="work-under-the-canopy"></a>[Watch Under the Canopy](https://video.twimg.com/amplify_video/2120498139656286208/vid/avc1/1920x1080/cIuG9Eiu6uNTlvEm.mp4)
 
@@ -75,16 +85,6 @@ By [@tkm\_hmng8](https://x.com/tkm_hmng8) · Claude Fable 5.2 · Materials
 Study the changing light of a flame burning inside a block of translucent ice. Requires WebGPU.
 
 [Post](https://x.com/tkm_hmng8/status/2120813043101946324)
-
-### <a name="work-dragon-rider"></a>[Watch Dragon Rider](https://video.twimg.com/amplify_video/2119862159303647232/vid/avc1/1920x1080/c93rtq4-OzfTurQa.mp4)
-
-By [@ForwardEditor](https://x.com/ForwardEditor) · Claude Fable 5.2 · Flight
-
-[![Dragon Rider](../media/dragon-rider/preview.webp)](https://video.twimg.com/amplify_video/2119862159303647232/vid/avc1/1920x1080/c93rtq4-OzfTurQa.mp4)
-
-Soar between steep walls of rock and out into a sea of clouds on the back of a dragon.
-
-[Post](https://x.com/ForwardEditor/status/2119867743965163994)
 
 ### <a name="work-the-village-square"></a>[Watch The Village Square](https://video.twimg.com/amplify_video/2119927822403731456/vid/avc1/1920x1080/lLbNXswd4WBpeVVs.mp4)
 
@@ -300,16 +300,6 @@ A handful of spinning tops bounce off the rim of a glowing bowl. Watch the pack 
 
 ## GPT-6.3 Astra
 
-### <a name="work-city-traffic"></a>[Watch City Traffic](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
-
-By [@kimmonismus](https://x.com/kimmonismus) · GPT-6.3 Astra · Driving
-
-[![City Traffic](../media/city-traffic/preview.webp)](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
-
-Cruise a sunlit grid of city streets. All thirty-five models were built from scratch with Python in Blender.
-
-[Post](https://x.com/kimmonismus/status/2131522912675156443)
-
 ### <a name="work-the-wandering-house"></a>[Watch The Wandering House](https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4)
 
 By [@BlendiByl](https://x.com/BlendiByl) · GPT-6.3 Astra · Exploration
@@ -319,6 +309,16 @@ By [@BlendiByl](https://x.com/BlendiByl) · GPT-6.3 Astra · Exploration
 Watch a red-roofed house pick its way across a grassy hillside on a set of spindly legs.
 
 [Post](https://x.com/BlendiByl/status/2131625330167402954)
+
+### <a name="work-city-traffic"></a>[Watch City Traffic](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
+
+By [@kimmonismus](https://x.com/kimmonismus) · GPT-6.3 Astra · Driving
+
+[![City Traffic](../media/city-traffic/preview.webp)](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
+
+Cruise a sunlit grid of city streets. All thirty-five models were built from scratch with Python in Blender.
+
+[Post](https://x.com/kimmonismus/status/2131522912675156443)
 
 ### <a name="work-the-long-walk-home"></a>[Watch The Long Walk Home](https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4)
 
@@ -610,7 +610,7 @@ Move through an underwater enclosure of glass and metal, with the seabed stretch
 
 By [@tigerjpeg](https://x.com/tigerjpeg) · Gemini 4 Neon · Interactive landscape
 
-[![Water Lilies](../media/water-lilies/preview.webp)](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4)
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/water-lilies/preview.webp">![Water Lilies](previews/water-lilies.webp)</picture>](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4)
 
 Walk across Monet’s Japanese bridge and down to the edge of the pond. Code generates every brushstroke and sound.
 
@@ -636,4 +636,4 @@ Follow a bouncing ball down to the logic gates of the simulated computer running
 
 [Post](https://x.com/caffine_code/status/2124923310597349627)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

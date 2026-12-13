@@ -1,6 +1,6 @@
 # Films and animations (152)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (9)](#claude-fable-52) · [Claude Opus 5.5 (99)](#claude-opus-55) · [GPT-6.3 Astra (33)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (8)](#gpt-6-astra) · [Gemini 4 Neon (2)](#gemini-4-neon)
 
@@ -1098,6 +1098,16 @@ When the sun goes out, a girl carries the last lamp up a mountain in the margins
 
 ## GPT-6.3 Astra
 
+### <a name="work-the-sea-next-door"></a>[Watch The Sea Next Door](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
+
+By [@gengdaJ](https://x.com/gengdaJ) · GPT-6.3 Astra · Science fiction · 1:30
+
+[![The Sea Next Door](../media/the-sea-next-door/preview.webp)](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
+
+A view of what comes after humanity reaches the limits of technology, seen across vast, storm-dark structures.
+
+[Post](https://x.com/gengdaJ/status/2131622534596718738)
+
 ### <a name="work-free-and-easy-wandering"></a>[Watch Free and Easy Wandering](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4)
 
 By [@lanshu](https://x.com/lanshu) · GPT-6.3 Astra · Mythology · 0:58
@@ -1117,16 +1127,6 @@ By [@Delroy715](https://x.com/Delroy715) · GPT-6.3 Astra · History · 7:00
 A walk through a reconstruction of Beijing’s Old Summer Palace before its destruction, based on historical paintings.
 
 [Post](https://x.com/Delroy715/status/2131678339857625329)
-
-### <a name="work-the-sea-next-door"></a>[Watch The Sea Next Door](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
-
-By [@gengdaJ](https://x.com/gengdaJ) · GPT-6.3 Astra · Science fiction · 1:30
-
-[![The Sea Next Door](../media/the-sea-next-door/preview.webp)](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
-
-A view of what comes after humanity reaches the limits of technology, seen across vast, storm-dark structures.
-
-[Post](https://x.com/gengdaJ/status/2131622534596718738)
 
 ### <a name="work-lanternfall"></a>[Watch Lanternfall](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4)
 
@@ -1542,4 +1542,4 @@ A lone dot sets an entire system of spinning, intersecting rings in motion.
 
 [Post](https://x.com/ediz_mercan/status/2125602472022393242)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

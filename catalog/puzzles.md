@@ -1,6 +1,6 @@
 # Puzzles and words (44)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (18)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6.3 Astra (6)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (5)](#gpt-6-astra)
 
@@ -236,7 +236,7 @@ Bank a starfish off the wall to pop a cluster. Clear the reef before the bubbles
 
 **Controls:** Press Enter twice for the first reef, click to aim and shoot, and press Up to swap bubbles. Chinese menus.
 
-[Clip](../media/bubble-reef/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+[Clip](../media/bubble-reef/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-6-泡泡海-bubble-reef) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-the-most-annoying-game-ever"></a>[Play The Most Annoying Game Ever](https://the-most-annoying-game-ever.netlify.app/)
 
@@ -528,4 +528,4 @@ A lone knight has a board to itself. Visit as many squares as you can without la
 
 [Source](https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

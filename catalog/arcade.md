@@ -1,6 +1,6 @@
 # Arcade and platformers (58)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [Claude Fable 5.2 (20)](#claude-fable-52) · [Claude Fable 5.1 (4)](#claude-fable-51) · [Claude Opus 5.5 (18)](#claude-opus-55) · [GPT-6.3 Astra (9)](#gpt-63-astra) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [GPT-6 Astra (3)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
 
@@ -246,17 +246,7 @@ By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Runner
 
 Switch tracks, jump the barriers and roll beneath the signs. A hoverboard buys you one mistake.
 
-[Source](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner)
-
-### <a name="work-crossy-farm"></a>[Play Crossy Farm](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
-
-By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Arcade
-
-[![Crossy Farm](../media/crossy-farm/preview.webp)](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
-
-You’re the car this time. Hop across country roads and squeeze between the herds before the clock runs out.
-
-[Source](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car)
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner)
 
 ### <a name="work-ebru"></a>[Play Ebru](https://furkiozknn.github.io/ebru/?noassets)
 
@@ -268,7 +258,17 @@ Float drops of pigment on a tray of water. Draw a comb through the colors and li
 
 **Controls:** Choose Play for lessons or Free tray to experiment. This link uses the procedural version without mascot pictures.
 
-[Source](https://github.com/Furkiozknn/ebru)
+[Creator prompt](https://github.com/Furkiozknn/ebru#made-with-claude-code) · [Source](https://github.com/Furkiozknn/ebru)
+
+### <a name="work-crossy-farm"></a>[Play Crossy Farm](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
+
+By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Arcade
+
+[![Crossy Farm](../media/crossy-farm/preview.webp)](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
+
+You’re the car this time. Hop across country roads and squeeze between the herds before the clock runs out.
+
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car)
 
 ### <a name="work-martian-shooter"></a>[Play Martian Shooter](https://loco306.github.io/martian-shooter/)
 
@@ -283,6 +283,18 @@ The first five levels are a test of reflexes against falling targets. On Mars, t
 [Source](https://github.com/loco306/martian-shooter)
 
 ## Claude Opus 5.5
+
+### <a name="work-game-center-nova"></a>[Play Game Center NOVA](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova)
+
+By [@haruka\_apps](https://x.com/haruka_apps) · Claude Opus 5.5 · First-person pinball arcade · Three.js / WebGL
+
+[![Game Center NOVA](../media/game-center-nova/thumb.webp)](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova)
+
+Walk a neon late-night arcade in first person, change yen for tokens and play pinball tables from 1978, 1998 and 2099.
+
+**Controls:** PC only, WASD walk, flipper keys at each table
+
+[Clip](../media/game-center-nova/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102702602832252928/vid/avc1/1284x720/SBB73gPomuOtmaQH.mp4) · [Post](https://x.com/haruka_apps/status/2102703140080673090)
 
 ### <a name="work-jazz-jackrabbit-opus-edition"></a>[Play Jazz Jackrabbit Opus Edition](https://juliusbrussee.github.io/jazz-jackrabbit-remastered/)
 
@@ -308,18 +320,6 @@ Hit notes on a four-lane highway to a song in 7/8 time while Clawd dances beside
 
 [Source](https://github.com/tanuu5/clawd-7-8)
 
-### <a name="work-game-center-nova"></a>[Play Game Center NOVA](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova)
-
-By [@haruka\_apps](https://x.com/haruka_apps) · Claude Opus 5.5 · First-person pinball arcade · Three.js / WebGL
-
-[![Game Center NOVA](../media/game-center-nova/thumb.webp)](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova)
-
-Walk a neon late-night arcade in first person, change yen for tokens and play pinball tables from 1978, 1998 and 2099.
-
-**Controls:** PC only, WASD walk, flipper keys at each table
-
-[Clip](../media/game-center-nova/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2102702602832252928/vid/avc1/1284x720/SBB73gPomuOtmaQH.mp4) · [Post](https://x.com/haruka_apps/status/2102703140080673090)
-
 ### <a name="work-snakeboard"></a>[Play Snakeboard](https://snakeboard.wasmer.app/)
 
 By [@thebuggeddev](https://x.com/thebuggeddev) · Claude Opus 5.5 · Arcade
@@ -342,7 +342,7 @@ Guide a little fox from the grasslands to the clouds. Knock fruit out of bricks 
 
 **Controls:** Enter starts the run. Use the arrows to move, Space to jump and Shift to run. Chinese menus.
 
-[Clip](../media/pixel-quest/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+[Clip](../media/pixel-quest/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-3-像素大冒险-pixel-quest) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-fruit-slash"></a>[Play Fruit Slash](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg)
 
@@ -354,7 +354,7 @@ Wait for two pieces of fruit to cross, then swipe through both. Leave the bombs 
 
 **Controls:** Enter starts a round. Drag across the fruit with a mouse or finger. Chinese menus.
 
-[Clip](../media/fruit-slash/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+[Clip](../media/fruit-slash/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-4-水果刀客-fruit-slash) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-candy-breaker"></a>[Play Candy Breaker](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg)
 
@@ -366,7 +366,7 @@ Crack a heart made of sweets and catch the falling bonuses. Keep the ball alive 
 
 **Controls:** Enter to start, mouse or arrows to steer, Space or click to launch. Chinese menus.
 
-[Clip](../media/candy-breaker/preview.webp) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+[Clip](../media/candy-breaker/preview.webp) · [Creator prompt](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases#case-7-糖果砖块-candy-breaker) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 ### <a name="work-mole-rush"></a>[Play Mole Rush](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/)
 
@@ -688,4 +688,4 @@ Bounce a hot metal ball through a forest of bronze pegs. Give it a magnetic shov
 
 [Source](https://github.com/JerryLiu369/43gg)
 
-[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
