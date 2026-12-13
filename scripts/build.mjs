@@ -5,10 +5,16 @@ const games = parse(readFileSync("data/games.yaml", "utf8"));
 const ratings = parse(readFileSync("data/ratings.yaml", "utf8"));
 const videos = parse(readFileSync("data/videos.yaml", "utf8"));
 const MODELS = { "claude-opus-5.5": "Claude Opus 5.5", "gpt-6-astra": "GPT-6 Astra" };
+const picks = [
+  "fall-line", "city-lights-1987", "splashline",
+  "out-of-the-box", "the-last-night-train", "driftwing",
+  "sundrift", "goodnight-keeper", "sunny-kart-svg",
+  "the-colour-of-rain", "the-free-game", "bubble-reef",
+];
 const SECTIONS = [
   { key: "play", title: "Play in your browser", blurb: "One click, no install, no sign-in.", test: (g) => g.kind !== "film" && g.tier === "play" },
   { key: "download", title: "Download or build", blurb: "Playable, but needs a download, a build step, or a native engine.", test: (g) => g.kind !== "film" && g.tier === "download" },
-  { key: "watch", title: "Watch only", blurb: "No public build yet. The creator's footage is the evidence.", test: (g) => g.kind !== "film" && g.tier === "watch" },
+  { key: "watch", title: "Watch only", blurb: "Footage and stills from games without a working public build.", test: (g) => g.kind !== "film" && g.tier === "watch" },
   { key: "films", title: "Films and animations", blurb: "Music videos, short films and animations where the model wrote the code or drove the tool behind every frame.", test: (g) => g.kind === "film" && !g.made_with },
   { key: "runway", title: "Made with Runway", blurb: "Films the model directed end to end, with Runway generating the footage.", test: (g) => g.kind === "film" && g.made_with === "runway" },
 ];
@@ -18,12 +24,17 @@ const byLikes = (a, b) => (b.post_likes ?? 0) - (a.post_likes ?? 0);
 const link = (label, url) => (url ? `[${label}](${url})` : null);
 
 function cell(g) {
-  const target = g.play_url ?? g.watch_url ?? g.download_url ?? g.post_url;
+  const watch = g.watch_url ?? (g.kind === "film" ? videos[g.id] : null);
+  const footage = g.kind !== "film" && !g.play_url && !g.download_url && videos[g.id];
+  const target = g.play_url ?? watch ?? g.download_url ?? (footage || g.post_url || `media/${g.id}/cover.jpg`);
   const links = [
-    link("**▶ Play**", g.play_url), link("**▶ Watch live**", g.watch_url), link("Download", g.download_url), link("Source", g.repo_url),
+    link("**▶ Play**", g.play_url), link("**▶ Watch**", watch), link("Download", g.download_url), link("Source", g.repo_url),
+    link("Footage", footage),
+    !g.play_url && !watch && !g.download_url && !footage && link("View still", `media/${g.id}/cover.jpg`),
+    link("Credits", g.credits_url),
     link(`Post${g.post_likes ? ` · ${compact(g.post_likes)} ♥` : ""}`, g.post_url),
   ].filter(Boolean).join(" · ");
-  const meta = [g.genre, g.runtime, g.engine, g.build].filter(Boolean).join(" · ");
+  const meta = [g.genre, g.runtime, g.engine].filter(Boolean).join(" · ");
   const creator = g.creator_handle ? `[@${g.creator_handle}](https://x.com/${g.creator_handle})` : g.creator_name;
   return [
     `<a href="${target}"><img src="media/${g.id}/preview.webp" width="400" alt="${g.title}"></a><br>`,
@@ -70,6 +81,7 @@ const slug = (s) => String(s).toLowerCase().replace(/[^a-z0-9_]+/g, "-").replace
 const site = games.map((g) => ({
   ...g,
   model_name: MODELS[g.model],
+  pick: picks.indexOf(g.id) + 1 || undefined,
   creator: slug(g.creator_handle ?? g.creator_name),
   video: videos[g.id] ?? (existsSync(`media/${g.id}/creator.mp4`) ? `media/${g.id}/creator.mp4` : null),
   loop: existsSync(`media/${g.id}/loop.mp4`) ? `media/${g.id}/loop.mp4` : null,
@@ -77,12 +89,13 @@ const site = games.map((g) => ({
   rating: ratings[g.id],
   cover_at: undefined,
 }));
+site.sort((a, b) => (a.pick ?? Infinity) - (b.pick ?? Infinity) || (b.rating?.overall ?? 0) - (a.rating?.overall ?? 0) || byLikes(a, b));
 writeFileSync("games.json", JSON.stringify(games.map((g) => g.id)));
 writeFileSync("data.js", `export default ${JSON.stringify(site)};\n`);
 
 // Every game and creator gets its own URL with its own meta tags, so search results and link previews show that page's content.
 const SITE = "https://theolundqvist.github.io/frontier-games/";
-const TAGLINE = "The best games and films made by Claude Opus 5.5 and GPT-6 Astra, with play links, full footage, votes and comments.";
+const TAGLINE = "Browse games and short films made with Claude Opus 5.5 and GPT-6 Astra. Play in your browser or watch the films.";
 const attr = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const json = (o) => JSON.stringify(o).replaceAll("</", "<\\/");
 const person = (g) => ({ "@type": "Person", name: g.creator_name, ...(g.creator_handle && { url: `https://x.com/${g.creator_handle}` }) });
@@ -105,12 +118,12 @@ function head({ path, title, description, image, ld }) {
 const template = readFileSync("scripts/index.template.html", "utf8");
 const page = (file, meta, route) => {
   mkdirSync(file.split("/").slice(0, -1).join("/") || ".", { recursive: true });
-  writeFileSync(file, template.replace("__HEAD__", head(meta)).replace("__ROUTE__", JSON.stringify(route)));
+  writeFileSync(file, template.replace("__HEAD__", head(meta)).replace("__SITE__", json(SITE)).replace("__ROUTE__", json(route)));
 };
 
 const byDate = [...site].sort((a, b) => b.date.localeCompare(a.date));
 page("index.html", {
-  path: "", title: "Frontier Games: the best games made by Claude Opus 5.5 and GPT-6 Astra", description: TAGLINE, image: "og.jpg",
+  path: "", title: "Frontier Games: games and films made with Claude Opus 5.5 and GPT-6 Astra", description: TAGLINE, image: "og.jpg",
   ld: { "@type": "CollectionPage", name: "Frontier Games", description: TAGLINE, url: SITE,
     mainEntity: { "@type": "ItemList", numberOfItems: site.length, itemListElement: byDate.map((g, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}g/${g.id}/`, name: g.title })) } },
 }, null);

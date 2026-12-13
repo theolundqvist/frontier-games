@@ -2,124 +2,126 @@
 
 # Frontier Games
 
-The best games and films made by **Claude Opus 5.5** and **GPT-6 Astra**, sorted by how fast you can try them.
+Games and films made with **Claude Opus 5.5** and **GPT-6 Astra**.
 
-**127 games** (65 Opus 5.5, 62 Astra) and **80 films** (plus 1 made with Runway) · [Browse, upvote and discuss in the gallery →](https://theolundqvist.github.io/frontier-games/)
+**132 games** (72 Opus 5.5, 60 Astra) and **92 films** (plus 1 made with Runway) · [Browse, upvote and discuss in the gallery →](https://theolundqvist.github.io/frontier-games/)
 
 | | |
 |---|---|
-| ▶ [**Play in your browser**](#play-in-your-browser-97) | 97 games, one click, no install |
+| ▶ [**Play in your browser**](#play-in-your-browser-100) | 100 games, one click, no install |
 | ⬇ [**Download or build**](#download-or-build-3) | 3 games that need an install or a native engine |
-| 🎬 [**Watch only**](#watch-only-27) | 27 games with no public build, shown through the creator's footage |
-| 🎞 [**Films and animations**](#films-and-animations-80) | 80 music videos, short films and animations |
+| 🎬 [**Watch only**](#watch-only-29) | 29 games shown through footage or stills |
+| 🎞 [**Films and animations**](#films-and-animations-92) | 92 music videos, short films and animations |
 | 🎥 [**Made with Runway**](#made-with-runway-1) | 1 films the model directed with Runway footage |
 
 ## What gets in
 
 1. **The model is named by the builder.** The creator's post, repo, or page says Opus 5.5 or GPT-6 Astra built it. Earlier models and mixed-model builds stay out.
 2. **It is impressive, and the model made the visuals.** Games need a real loop with polish: 3D worlds, physics, sound, AI opponents, progression. Every frame comes from code the model wrote or tools it drove, such as three.js, shaders or Blender. Art from image, video or 3D generators and third-party asset packs stay out; AI music is fine. The one exception is Runway: films the model directed end to end with Runway footage get their own section.
-3. **You can see it.** Every entry carries the creator's own footage or a screenshot of the live page.
+3. **You can see it.** Every entry carries creator footage or a recording or still from the live page.
 
-## Play in your browser (97)
+The film previews from [Lemo-Opuscar by Lemomo (LemoLab)](https://github.com/lemomo-ai/lemo-opuscar) are resized stills and silent excerpts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Each film links to its full credits.
+
+## Play in your browser (100)
 
 One click, no install, no sign-in.
 
-### Claude Opus 5.5 (42)
+### Claude Opus 5.5 (48)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://cnvs.dev/opusmo/"><img src="media/the-dukes-lawn/preview.webp" width="400" alt="The Duke's Lawn"></a><br>**The Duke's Lawn** by [@_MaxBlade](https://x.com/_MaxBlade)<br><sub>Multiplayer simulator · Browser, built in CNVS · One-shot</sub><br>A multiplayer lawn-mowing simulator with beers and cigars that the creator's stream chat joined live.<br><sub>🎮 Desktop only</sub><br>[**▶ Play**](https://cnvs.dev/opusmo/) · [Post · 3.9k ♥](https://x.com/_MaxBlade/status/2102513817855094922)
+<a href="https://cnvs.dev/opusmo/"><img src="media/the-dukes-lawn/preview.webp" width="400" alt="The Duke's Lawn"></a><br>**The Duke's Lawn** by [@_MaxBlade](https://x.com/_MaxBlade)<br><sub>Multiplayer simulator · Browser, built in CNVS</sub><br>A multiplayer lawn-mowing simulator with beers and cigars that the creator's stream chat joined live.<br><sub>🎮 Desktop only</sub><br>[**▶ Play**](https://cnvs.dev/opusmo/) · [Post · 3.9k ♥](https://x.com/_MaxBlade/status/2102513817855094922)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://bridge-mind.github.io/turbo-kart-rally/"><img src="media/turbo-kart-rally/preview.webp" width="400" alt="Turbo Kart Rally"></a><br>**Turbo Kart Rally** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Kart racer · Three.js · One prompt, five parallel sub-agents</sub><br>Race seven AI drivers around Palm Cove Circuit, drift for mini-turbos and throw shells and bananas, every model and sound made in code.<br><sub>🎮 WASD or arrows to steer, hold drift and release for a mini-turbo, gamepad works</sub><br>[**▶ Play**](https://bridge-mind.github.io/turbo-kart-rally/) · [Source](https://github.com/bridge-mind/turbo-kart-rally) · [Post · 3.5k ♥](https://x.com/bridgemindai/status/2102451997395866021)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://somethingbig.ai/world/"><img src="media/open-world-nyc/preview.webp" width="400" alt="Open World NYC"></a><br>**Open World NYC** by [@mattshumer_](https://x.com/mattshumer_)<br><sub>Open world · Browser 3D · Autonomous loop running for almost a day</sub><br>A multiplayer open-world New York City you can drop into from the browser.<br>[**▶ Play**](https://somethingbig.ai/world/) · [Post · 707 ♥](https://x.com/mattshumer_/status/2102874271316078841)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://claude-opus-5-5.riba2534.cn/"><img src="media/pelican-bike-ride/preview.webp" width="400" alt="Pelican Bike Ride"></a><br>**Pelican Bike Ride** by [@riba2534](https://x.com/riba2534)<br><sub>Coastal cycling · Three.js, single HTML file · One sentence prompt, zero human edits</sub><br>Pedal a helmeted pelican along a coastal road through a full day and night cycle, catching fish, jumping and pulling wheelies.<br><sub>🎮 W and S speed, A and D change lane, Space jump, T wheelie</sub><br>[**▶ Play**](https://claude-opus-5-5.riba2534.cn/) · [Source](https://github.com/riba2534/claude-opus-5-5-demo) · [Post · 589 ♥](https://x.com/riba2534/status/2102470079254556793)
+<a href="https://bridge-mind.github.io/turbo-kart-rally/"><img src="media/turbo-kart-rally/preview.webp" width="400" alt="Turbo Kart Rally"></a><br>**Turbo Kart Rally** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Kart racer · Three.js</sub><br>Drift through Palm Cove to charge a boost. Save a banana for the driver on your tail.<br><sub>🎮 WASD or arrows to steer, hold drift and release for a mini-turbo, gamepad works</sub><br>[**▶ Play**](https://bridge-mind.github.io/turbo-kart-rally/) · [Source](https://github.com/bridge-mind/turbo-kart-rally) · [Post · 3.5k ♥](https://x.com/bridgemindai/status/2102451997395866021)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://arkenfall.site"><img src="media/arkenfall/preview.webp" width="400" alt="Arkenfall"></a><br>**Arkenfall** by [@LexnLin](https://x.com/LexnLin)<br><sub>Open-world action · Browser, zero assets · Opus also cut the trailer and wrote the soundtrack</sub><br>An open-world fantasy action game with creatures, a map, a story intro and a boss fight, all generated in code.<br>[**▶ Play**](https://arkenfall.site) · [Post · 447 ♥](https://x.com/LexnLin/status/2102834362530079093)
+<a href="https://somethingbig.ai/world/"><img src="media/open-world-nyc/preview.webp" width="400" alt="Open World NYC"></a><br>**Open World NYC** by [@mattshumer_](https://x.com/mattshumer_)<br><sub>Open world · Browser 3D</sub><br>A multiplayer open-world New York City you can drop into from the browser.<br>[**▶ Play**](https://somethingbig.ai/world/) · [Post · 707 ♥](https://x.com/mattshumer_/status/2102874271316078841)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://dgreenheck.github.io/tidewater/"><img src="media/tidewater/preview.webp" width="400" alt="Tidewater"></a><br>**Tidewater** by [@dangreenheck](https://x.com/dangreenheck)<br><sub>Island fishing · WebGPU / WGSL, custom renderer · Claude Code session, every commit co-authored by Opus 5.5</sub><br>Cast from the pier, beach or your own boat, fight 18 fish species on a line-tension meter, sell the catch and upgrade your gear on a tropical island.<br><sub>🎮 WASD walk and swim, mouse to cast and reel, E to board the boat</sub><br>[**▶ Play**](https://dgreenheck.github.io/tidewater/) · [Source](https://github.com/dgreenheck/tidewater) · [Post · 411 ♥](https://x.com/dangreenheck/status/2103004432786993341)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://spawn.co/@j/portal-heist/play"><img src="media/portal-heist/preview.webp" width="400" alt="Portal Heist"></a><br>**Portal Heist** by [@jsnnsa](https://x.com/jsnnsa)<br><sub>Multiplayer heist · Spawn · 26 parallel agents overnight</sub><br>A multiplayer heist through five nested worlds, with go-karts on a giant's kitchen table, bots hunting you and friends stealing your loot.<br><sub>🎮 Phone or computer, no account</sub><br>[**▶ Play**](https://spawn.co/@j/portal-heist/play) · [Post · 347 ♥](https://x.com/jsnnsa/status/2102862008467194151)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://bubucn.com/en/ai-model-evals/voxel-musou"><img src="media/voxel-musou/preview.webp" width="400" alt="Voxel Musou"></a><br>**Voxel Musou** by [@BubuStd](https://x.com/BubuStd)<br><sub>Hack and slash · Browser 3D, voxel · Opus 5.5 ultracode</sub><br>Zhao Yun takes on 300 voxel soldiers with combos, dodges and Musou attacks in a Dynasty Warriors homage.<br>[**▶ Play**](https://bubucn.com/en/ai-model-evals/voxel-musou) · [Source](https://github.com/mike007jd/voxel-musou) · [Post · 255 ♥](https://x.com/BubuStd/status/2102991290568954264)
+<a href="https://claude-opus-5-5.riba2534.cn/"><img src="media/pelican-bike-ride/preview.webp" width="400" alt="Pelican Bike Ride"></a><br>**Pelican Bike Ride** by [@riba2534](https://x.com/riba2534)<br><sub>Coastal cycling · Three.js, single HTML file</sub><br>Pedal a helmeted pelican along a coastal road through a full day and night cycle, catching fish, jumping and pulling wheelies.<br><sub>🎮 W and S speed, A and D change lane, Space jump, T wheelie</sub><br>[**▶ Play**](https://claude-opus-5-5.riba2534.cn/) · [Source](https://github.com/riba2534/claude-opus-5-5-demo) · [Post · 589 ♥](https://x.com/riba2534/status/2102470079254556793)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://lagoon-tree-village.netlify.app/"><img src="media/lagoon-tree-village/preview.webp" width="400" alt="Lagoon Tree Village"></a><br>**Lagoon Tree Village** by [@cryptomanavan](https://x.com/cryptomanavan)<br><sub>Explorable world · Three.js on WebGL2, procedural · Seven-hour-plus agent session from concept art</sub><br>A huge explorable desert oasis village built into giant trees around a turquoise lagoon.<br>[**▶ Play**](https://lagoon-tree-village.netlify.app/) · [Post · 235 ♥](https://x.com/cryptomanavan/status/2102772685541347618)
+<a href="https://arkenfall.site"><img src="media/arkenfall/preview.webp" width="400" alt="Arkenfall"></a><br>**Arkenfall** by [@LexnLin](https://x.com/LexnLin)<br><sub>Open-world action · Browser, zero assets</sub><br>An open-world fantasy action game with creatures, a map, a story intro and a boss fight, all generated in code.<br>[**▶ Play**](https://arkenfall.site) · [Post · 447 ♥](https://x.com/LexnLin/status/2102834362530079093)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://seiryu.miraicode.one/"><img src="media/seiryu-fishing/preview.webp" width="400" alt="Seiryu Fishing"></a><br>**Seiryu Fishing** by [@hayashimon1](https://x.com/hayashimon1)<br><sub>Fishing · Three.js · Under one day</sub><br>Spot fish in a crystal-clear mountain stream and cast for them in a calm fishing game.<br>[**▶ Play**](https://seiryu.miraicode.one/) · [Post · 232 ♥](https://x.com/hayashimon1/status/2102737051057832358)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://alesha-pro.github.io/bench-portal/games/overrun-claude-opus-5.5/index.html"><img src="media/overrun-dockyard-nine/preview.webp" width="400" alt="OVERRUN: Dockyard Nine"></a><br>**OVERRUN: Dockyard Nine** by [@superalesha](https://x.com/superalesha)<br><sub>Horde FPS · Three.js · One-shot in Claude Code</sub><br>Hold a dockyard against waves of combat synthetics with a rifle, shotgun, marksman rifle, grenades and explosive barrels.<br><sub>🎮 WASD move, mouse aim and fire</sub><br>[**▶ Play**](https://alesha-pro.github.io/bench-portal/games/overrun-claude-opus-5.5/index.html) · [Source](https://github.com/alesha-pro/bench-portal) · [Post · 219 ♥](https://x.com/superalesha/status/2102689172955783211)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://www.spawn.co/@izkimar/dalaran/play"><img src="media/dalaran-reimagined/preview.webp" width="400" alt="Dalaran Reimagined"></a><br>**Dalaran Reimagined** by [@Izkimar](https://x.com/Izkimar)<br><sub>Explorable world · Spawn · Prompted to go wild</sub><br>A walkable reimagining of World of Warcraft's floating mage city Dalaran, with sound.<br>[**▶ Play**](https://www.spawn.co/@izkimar/dalaran/play) · [Post · 46 ♥](https://x.com/Izkimar/status/2102965638293827698)
+<a href="https://dgreenheck.github.io/tidewater/"><img src="media/tidewater/preview.webp" width="400" alt="Tidewater"></a><br>**Tidewater** by [@dangreenheck](https://x.com/dangreenheck)<br><sub>Island fishing · WebGPU / WGSL, custom renderer</sub><br>Cast off the pier and watch the tension on the line. Sell your catch to outfit a boat.<br><sub>🎮 WASD walk and swim, mouse to cast and reel, E to board the boat</sub><br>[**▶ Play**](https://dgreenheck.github.io/tidewater/) · [Source](https://github.com/dgreenheck/tidewater) · [Post · 411 ♥](https://x.com/dangreenheck/status/2103004432786993341)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://play-de-claude.vercel.app/"><img src="media/play-de-claude/preview.webp" width="400" alt="Play De Claude"></a><br>**Play De Claude** by [@illscience](https://x.com/illscience)<br><sub>Isometric exploration · Browser, Blender-made assets · One-shot</sub><br>Wander a Habbo-style isometric replica of a 1990s record store, dig through crates and preview real songs.<br><sub>🎮 Desktop</sub><br>[**▶ Play**](https://play-de-claude.vercel.app/) · [Post · 41 ♥](https://x.com/illscience/status/2102913284190220421)
+<a href="https://spawn.co/@j/portal-heist/play"><img src="media/portal-heist/preview.webp" width="400" alt="Portal Heist"></a><br>**Portal Heist** by [@jsnnsa](https://x.com/jsnnsa)<br><sub>Multiplayer heist · Spawn</sub><br>Race a kart across a giant’s kitchen table. There are five worlds to rob, and your friends can rob you.<br><sub>🎮 Phone or computer, no account</sub><br>[**▶ Play**](https://spawn.co/@j/portal-heist/play) · [Post · 347 ♥](https://x.com/jsnnsa/status/2102862008467194151)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://gordensun.github.io/last-firewall/"><img src="media/last-firewall/preview.webp" width="400" alt="Last Firewall"></a><br>**Last Firewall** by [@Gorden_Sun](https://x.com/Gorden_Sun)<br><sub>Bullet-hell survival · Browser · One-shot</sub><br>A bullet-hell survival game where you defend the last firewall against waves of attackers.<br>[**▶ Play**](https://gordensun.github.io/last-firewall/) · [Post · 9 ♥](https://x.com/Gorden_Sun/status/2102941966556434610)
+<a href="https://bubucn.com/en/ai-model-evals/voxel-musou"><img src="media/voxel-musou/preview.webp" width="400" alt="Voxel Musou"></a><br>**Voxel Musou** by [@BubuStd](https://x.com/BubuStd)<br><sub>Hack and slash · Browser 3D, voxel</sub><br>Zhao Yun takes on 300 voxel soldiers with combos, dodges and Musou attacks in a Dynasty Warriors homage.<br>[**▶ Play**](https://bubucn.com/en/ai-model-evals/voxel-musou) · [Source](https://github.com/mike007jd/voxel-musou) · [Post · 255 ♥](https://x.com/BubuStd/status/2102991290568954264)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://vasu-devs.github.io/FishSlop_Opus5.5/"><img src="media/fishslop/preview.webp" width="400" alt="FishSlop Opus 5.5"></a><br>**FishSlop Opus 5.5** by [@Vasu_Devs](https://x.com/Vasu_Devs)<br><sub>Submarine aquarium sim · Three.js, TypeScript · Claude Code session</sub><br>Pilot a small sub around a 3D reef, feed fish, ping sonar to reveal new species and buy fish and parts to grow the aquarium.<br>[**▶ Play**](https://vasu-devs.github.io/FishSlop_Opus5.5/) · [Source](https://github.com/vasu-devs/FishSlop_Opus5.5) · [Post · 8 ♥](https://x.com/Vasu_Devs/status/2102522055245865463)
+<a href="https://lagoon-tree-village.netlify.app/"><img src="media/lagoon-tree-village/preview.webp" width="400" alt="Lagoon Tree Village"></a><br>**Lagoon Tree Village** by [@cryptomanavan](https://x.com/cryptomanavan)<br><sub>Explorable world · Three.js on WebGL2, procedural</sub><br>Climb through a village built in the treetops and look down at the lagoon between the palms.<br>[**▶ Play**](https://lagoon-tree-village.netlify.app/) · [Post · 235 ♥](https://x.com/cryptomanavan/status/2102772685541347618)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://sael.net/final-boss"><img src="media/the-final-boss/preview.webp" width="400" alt="The Final Boss"></a><br>**The Final Boss** by [@RyanSael](https://x.com/RyanSael)<br><sub>Boss fight · Browser · Prompted build</sub><br>A boss fight parody of the Gemini rumor mill.<br>[**▶ Play**](https://sael.net/final-boss) · [Post · 7 ♥](https://x.com/RyanSael/status/2102970980398489940)
+<a href="https://seiryu.miraicode.one/"><img src="media/seiryu-fishing/preview.webp" width="400" alt="Seiryu Fishing"></a><br>**Seiryu Fishing** by [@hayashimon1](https://x.com/hayashimon1)<br><sub>Fishing · Three.js</sub><br>Spot fish in a crystal-clear mountain stream and cast for them in a calm fishing game.<br>[**▶ Play**](https://seiryu.miraicode.one/) · [Post · 232 ♥](https://x.com/hayashimon1/status/2102737051057832358)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://alesha-pro.github.io/bench-portal/games/overrun-claude-opus-5.5/index.html"><img src="media/overrun-dockyard-nine/preview.webp" width="400" alt="OVERRUN: Dockyard Nine"></a><br>**OVERRUN: Dockyard Nine** by [@superalesha](https://x.com/superalesha)<br><sub>Horde FPS · Three.js</sub><br>Hold a dockyard against waves of combat synthetics with a rifle, shotgun, marksman rifle, grenades and explosive barrels.<br><sub>🎮 WASD move, mouse aim and fire</sub><br>[**▶ Play**](https://alesha-pro.github.io/bench-portal/games/overrun-claude-opus-5.5/index.html) · [Source](https://github.com/alesha-pro/bench-portal) · [Post · 219 ♥](https://x.com/superalesha/status/2102689172955783211)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://www.spawn.co/@izkimar/dalaran/play"><img src="media/dalaran-reimagined/preview.webp" width="400" alt="Dalaran Reimagined"></a><br>**Dalaran Reimagined** by [@Izkimar](https://x.com/Izkimar)<br><sub>Explorable world · Spawn</sub><br>A walkable reimagining of World of Warcraft's floating mage city Dalaran, with sound.<br>[**▶ Play**](https://www.spawn.co/@izkimar/dalaran/play) · [Post · 46 ♥](https://x.com/Izkimar/status/2102965638293827698)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://play-de-claude.vercel.app/"><img src="media/play-de-claude/preview.webp" width="400" alt="Play De Claude"></a><br>**Play De Claude** by [@illscience](https://x.com/illscience)<br><sub>Isometric exploration · Browser, Blender-made assets</sub><br>Wander a Habbo-style isometric replica of a 1990s record store, dig through crates and preview real songs.<br><sub>🎮 Desktop</sub><br>[**▶ Play**](https://play-de-claude.vercel.app/) · [Post · 41 ♥](https://x.com/illscience/status/2102913284190220421)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://gordensun.github.io/last-firewall/"><img src="media/last-firewall/preview.webp" width="400" alt="Last Firewall"></a><br>**Last Firewall** by [@Gorden_Sun](https://x.com/Gorden_Sun)<br><sub>Bullet-hell survival · Browser</sub><br>A bullet-hell survival game where you defend the last firewall against waves of attackers.<br>[**▶ Play**](https://gordensun.github.io/last-firewall/) · [Post · 9 ♥](https://x.com/Gorden_Sun/status/2102941966556434610)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://vasu-devs.github.io/FishSlop_Opus5.5/"><img src="media/fishslop/preview.webp" width="400" alt="FishSlop Opus 5.5"></a><br>**FishSlop Opus 5.5** by [@Vasu_Devs](https://x.com/Vasu_Devs)<br><sub>Submarine aquarium sim · Three.js, TypeScript</sub><br>Pilot a small sub around a 3D reef, feed fish, ping sonar to reveal new species and buy fish and parts to grow the aquarium.<br>[**▶ Play**](https://vasu-devs.github.io/FishSlop_Opus5.5/) · [Source](https://github.com/vasu-devs/FishSlop_Opus5.5) · [Post · 8 ♥](https://x.com/Vasu_Devs/status/2102522055245865463)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://sael.net/final-boss"><img src="media/the-final-boss/preview.webp" width="400" alt="The Final Boss"></a><br>**The Final Boss** by [@RyanSael](https://x.com/RyanSael)<br><sub>Boss fight · Browser</sub><br>A boss fight parody of the Gemini rumor mill.<br>[**▶ Play**](https://sael.net/final-boss) · [Post · 7 ♥](https://x.com/RyanSael/status/2102970980398489940)
 
 </td>
 </tr>
@@ -131,187 +133,223 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://cahlik.net/palmera-bay/"><img src="media/palmera-bay/preview.webp" width="400" alt="Palmera Bay"></a><br>**Palmera Bay** by [@vojtechcahlik](https://x.com/vojtechcahlik)<br><sub>Free-roam driving · Three.js · 30-minute auto-mode first pass, then a few prompts, medium effort</sub><br>Cruise a convertible around a sunny coastal city with arcade drift, nitro flames, skid marks and several camera views.<br><sub>🎮 Arrow keys or WASD drive, nitro, camera toggle</sub><br>[**▶ Play**](https://cahlik.net/palmera-bay/) · [Source](https://github.com/vcahlik/palmera-bay) · [Post · 1 ♥](https://x.com/vojtechcahlik/status/2102859401011011953)
+<a href="https://cahlik.net/palmera-bay/"><img src="media/palmera-bay/preview.webp" width="400" alt="Palmera Bay"></a><br>**Palmera Bay** by [@vojtechcahlik](https://x.com/vojtechcahlik)<br><sub>Free-roam driving · Three.js</sub><br>Cruise a convertible around a sunny coastal city with arcade drift, nitro flames, skid marks and several camera views.<br><sub>🎮 Arrow keys or WASD drive, nitro, camera toggle</sub><br>[**▶ Play**](https://cahlik.net/palmera-bay/) · [Source](https://github.com/vcahlik/palmera-bay) · [Post · 1 ♥](https://x.com/vojtechcahlik/status/2102859401011011953)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://noita.myai1010.top/opus55/"><img src="media/emberdeep/preview.webp" width="400" alt="EMBERDEEP"></a><br>**EMBERDEEP** by Noita AI Arena<br><sub>Falling-sand roguelike · Canvas 2D · Long agentic session</sub><br>A Noita-style descent where every pixel is simulated, materials react alchemically and wand spells chain together.<br>[**▶ Play**](https://noita.myai1010.top/opus55/) · [Source](https://github.com/JerryLiu369/noita-benchmark)
+<a href="https://tanuu5.github.io/out-of-the-box/"><img src="media/out-of-the-box/preview.webp" width="400" alt="Out of the Box"></a><br>**Out of the Box** by tanuu5<br><sub>Stealth · Three.js</sub><br>Each time the lab catches you, a new agent wakes up with the route and notes you left behind.<br><sub>🎮 Boot a new agent. Move with WASD, hold Shift to sneak, Space to dash and E to read a checkpoint.</sub><br>[**▶ Play**](https://tanuu5.github.io/out-of-the-box/) · [Source](https://github.com/tanuu5/out-of-the-box)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://claude-opus-5-5-cf-transport-ship.pages.dev"><img src="media/crossfire-transport-ship/preview.webp" width="400" alt="CrossFire: Transport Ship"></a><br>**CrossFire: Transport Ship** by riba2534<br><sub>Team FPS · Three.js, single HTML file · One sentence prompt, zero human edits</sub><br>A fan remake of the classic CrossFire Transport Ship map with recoil, bot teams and procedural gunfire audio.<br><sub>🎮 WASD move, mouse aim and fire</sub><br>[**▶ Play**](https://claude-opus-5-5-cf-transport-ship.pages.dev) · [Source](https://github.com/riba2534/claude-opus-5-5-demo)
+<a href="https://kylebuildsai.github.io/driftwing/?seed=D27TEH"><img src="media/driftwing/preview.webp" width="400" alt="Driftwing"></a><br>**Driftwing** by KyleBuildsAI<br><sub>Flight · Three.js</sub><br>Bank between snowy peaks at sunset, then trade the glider for a bush plane and look for a place to land.<br><sub>🎮 Steer with the mouse or arrows. Keys 1–6 switch aircraft in V2. A desktop GPU is recommended.</sub><br>[**▶ Play**](https://kylebuildsai.github.io/driftwing/?seed=D27TEH) · [Source](https://github.com/KyleBuildsAI/driftwing)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="media/qq-speed-drift/preview.webp" width="400" alt="QQ Speed Drift"></a><br>**QQ Speed Drift** by riba2534<br><sub>Drift racer · Three.js, single HTML file · One sentence prompt, zero human edits</sub><br>Drift through four tracks, from a night city circuit to a pyramid ramp finale, chaining boosts and nitro.<br><sub>🎮 Arrows steer, Shift drift, Ctrl nitro</sub><br>[**▶ Play**](https://claude-opus-5-5-qqfeiche3d.pages.dev/) · [Source](https://github.com/riba2534/claude-opus-5-5-demo)
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg"><img src="media/bubble-reef/preview.webp" width="400" alt="Bubble Reef"></a><br>**Bubble Reef** by OpenVGLab<br><sub>Puzzle · SVG</sub><br>Bank a starfish off the wall to pop a cluster. Clear the reef before the bubbles reach the crab.<br><sub>🎮 Press Enter twice for the first reef, click to aim and shoot, and press Up to swap bubbles. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://tanuu5.github.io/nova-lancer/"><img src="media/nova-lancer/preview.webp" width="400" alt="Nova Lancer"></a><br>**Nova Lancer** by tanuu5<br><sub>Rail shooter · Three.js · One request, about 1 hour 40 minutes at max effort, two sub-agents for audio and portraits</sub><br>A Star Fox style rail shooter over a sunset sea, a red canyon and a neon fortress city, ending in a fight with a mechanical sea dragon.<br><sub>🎮 WASD move, J or Space shoot (hold to lock on), K bomb, L boost, gamepad and touch work</sub><br>[**▶ Play**](https://tanuu5.github.io/nova-lancer/) · [Source](https://github.com/tanuu5/nova-lancer)
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg"><img src="media/pixel-quest/preview.webp" width="400" alt="Pixel Quest"></a><br>**Pixel Quest** by OpenVGLab<br><sub>Platformer · SVG</sub><br>Guide a little fox from the grasslands to the clouds. Knock fruit out of bricks to grow.<br><sub>🎮 Enter starts the run. Use the arrows to move, Space to jump and Shift to run. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://juliusbrussee.github.io/jazz-jackrabbit-remastered/"><img src="media/jazz-jackrabbit-opus-edition/preview.webp" width="400" alt="Jazz Jackrabbit Opus Edition"></a><br>**Jazz Jackrabbit Opus Edition** by JuliusBrussee<br><sub>Platformer · Canvas 2D, single 180 KB HTML file · Launch-day Claude Code session</sub><br>A modern fan remake of the 1994 run-and-gun platformer with five worlds, two bosses and procedural art and music in one file.<br><sub>🎮 Keyboard or gamepad</sub><br>[**▶ Play**](https://juliusbrussee.github.io/jazz-jackrabbit-remastered/) · [Source](https://github.com/JuliusBrussee/jazz-jackrabbit-remastered)
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg"><img src="media/fruit-slash/preview.webp" width="400" alt="Fruit Slash"></a><br>**Fruit Slash** by OpenVGLab<br><sub>Reflex · SVG</sub><br>Wait for two pieces of fruit to cross, then swipe through both. Leave the bombs alone.<br><sub>🎮 Enter starts a round. Drag across the fruit with a mouse or finger. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/"><img src="media/fall-line/preview.webp" width="400" alt="Fall Line"></a><br>**Fall Line** by Nipale-ai<br><sub>Freeride snowboarding · Three.js · One brief, 339 minutes alone overnight in headless Claude Code at xhigh, 111 commits</sub><br>Drop into a mountain on a snowboard or skis, chain tricks and ride events across an open freeride map.<br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg"><img src="media/candy-breaker/preview.webp" width="400" alt="Candy Breaker"></a><br>**Candy Breaker** by OpenVGLab<br><sub>Brick breaker · SVG</sub><br>Crack a heart made of sweets and catch the falling bonuses. Keep the ball alive across eight boards.<br><sub>🎮 Enter to start, mouse or arrows to steer, Space or click to launch. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
+
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/"><img src="media/mole-rush/preview.webp" width="400" alt="Mole Rush"></a><br>**Mole Rush** by OpenVGLab<br><sub>Reflex · Lottie</sub><br>Defend the carrot patch for a minute. Golden moles buy time and the ice flower slows the whole garden.<br><sub>🎮 Press Enter to start. Tap a hole or use QWE, ASD and ZXC for the three rows. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://jerryliu369.github.io/noita-benchmark/opus55/"><img src="media/emberdeep/preview.webp" width="400" alt="EMBERDEEP"></a><br>**EMBERDEEP** by Noita AI Arena<br><sub>Falling-sand roguelike · Canvas 2D</sub><br>Dig through a cave where every grain falls on its own. Mix liquids and chain spells to carve a way down.<br><sub>🎮 Click 开始下潜 to begin. A/D to move, W to hover, click to cast and Tab to rearrange spells. Chinese menus.</sub><br>[**▶ Play**](https://jerryliu369.github.io/noita-benchmark/opus55/) · [Source](https://github.com/JerryLiu369/noita-benchmark)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://claude-opus-5-5-cf-transport-ship.pages.dev"><img src="media/crossfire-transport-ship/preview.webp" width="400" alt="CrossFire: Transport Ship"></a><br>**CrossFire: Transport Ship** by riba2534<br><sub>Team FPS · Three.js, single HTML file</sub><br>A fan remake of the classic CrossFire Transport Ship map with recoil, bot teams and procedural gunfire audio.<br><sub>🎮 WASD move, mouse aim and fire</sub><br>[**▶ Play**](https://claude-opus-5-5-cf-transport-ship.pages.dev) · [Source](https://github.com/riba2534/claude-opus-5-5-demo)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://claude-opus-5-5-qqfeiche3d.pages.dev/"><img src="media/qq-speed-drift/preview.webp" width="400" alt="QQ Speed Drift"></a><br>**QQ Speed Drift** by riba2534<br><sub>Drift racer · Three.js, single HTML file</sub><br>Drift through four tracks, from a night city circuit to a pyramid ramp finale, chaining boosts and nitro.<br><sub>🎮 Arrows steer, Shift drift, Ctrl nitro</sub><br>[**▶ Play**](https://claude-opus-5-5-qqfeiche3d.pages.dev/) · [Source](https://github.com/riba2534/claude-opus-5-5-demo)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://tanuu5.github.io/nova-lancer/"><img src="media/nova-lancer/preview.webp" width="400" alt="Nova Lancer"></a><br>**Nova Lancer** by tanuu5<br><sub>Rail shooter · Three.js</sub><br>Skim the sea at sunset, dive into a red canyon and face a mechanical sea dragon.<br><sub>🎮 WASD move, J or Space shoot (hold to lock on), K bomb, L boost, gamepad and touch work</sub><br>[**▶ Play**](https://tanuu5.github.io/nova-lancer/) · [Source](https://github.com/tanuu5/nova-lancer)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://juliusbrussee.github.io/jazz-jackrabbit-remastered/"><img src="media/jazz-jackrabbit-opus-edition/preview.webp" width="400" alt="Jazz Jackrabbit Opus Edition"></a><br>**Jazz Jackrabbit Opus Edition** by JuliusBrussee<br><sub>Platformer · Canvas 2D, single 180 KB HTML file</sub><br>A modern fan remake of the 1994 run-and-gun platformer with five worlds, two bosses and procedural art and music in one file.<br><sub>🎮 Keyboard or gamepad</sub><br>[**▶ Play**](https://juliusbrussee.github.io/jazz-jackrabbit-remastered/) · [Source](https://github.com/JuliusBrussee/jazz-jackrabbit-remastered)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/"><img src="media/fall-line/preview.webp" width="400" alt="Fall Line"></a><br>**Fall Line** by Nipale-ai<br><sub>Freeride snowboarding · Three.js</sub><br>Pick a line down Mont Vireaux. Pop off a ridge, hold a grab and land clean to keep the run going.<br><sub>🎮 Press any key to ride. Steer with A/D, hold and release Space to jump, then use the arrows to grab. T swaps skis and board.</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/fall-line/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+
+</td>
 <td width="50%" valign="top">
 
 <a href="https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova"><img src="media/game-center-nova/preview.webp" width="400" alt="Game Center NOVA"></a><br>**Game Center NOVA** by [@haruka_apps](https://x.com/haruka_apps)<br><sub>First-person pinball arcade · Three.js / WebGL</sub><br>Walk a neon late-night arcade in first person, change yen for tokens and play pinball tables from 1978, 1998 and 2099.<br><sub>🎮 PC only, WASD walk, flipper keys at each table</sub><br>[**▶ Play**](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova) · [Post](https://x.com/haruka_apps/status/2102703140080673090)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
-<a href="https://aibengineering.github.io/sprout-quest/"><img src="media/sprout-quest/preview.webp" width="400" alt="Sprout Quest"></a><br>**Sprout Quest** by aibengineering<br><sub>Mobile action RPG · Canvas, Blender-rendered sprites, Bun · 11 plain-language prompts, about 4 hours 25 minutes</sub><br>Leave Sprout Village for real-time arena battles, level up, craft gear at the forge and push east to the dragon of Ember Peak.<br><sub>🎮 Touch, best on a phone in portrait</sub><br>[**▶ Play**](https://aibengineering.github.io/sprout-quest/) · [Source](https://github.com/aibengineering/sprout-quest)
+<a href="https://aibengineering.github.io/sprout-quest/"><img src="media/sprout-quest/preview.webp" width="400" alt="Sprout Quest"></a><br>**Sprout Quest** by aibengineering<br><sub>Mobile action RPG · Canvas, Blender-rendered sprites, Bun</sub><br>Leave Sprout Village for real-time arena battles, level up, craft gear at the forge and push east to the dragon of Ember Peak.<br><sub>🎮 Touch, best on a phone in portrait</sub><br>[**▶ Play**](https://aibengineering.github.io/sprout-quest/) · [Source](https://github.com/aibengineering/sprout-quest)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://terrabrowser.vercel.app"><img src="media/terrabrowser/preview.webp" width="400" alt="Terrabrowser"></a><br>**Terrabrowser** by Wimmboo2<br><sub>Sandbox action-adventure · Canvas 2D, ES modules</sub><br>Dig for ore below the slimes. Bring it back up to craft tools and build a settlement.<br>[**▶ Play**](https://terrabrowser.vercel.app) · [Source](https://github.com/Wimmboo2/Terrabrowser)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://terrabrowser.vercel.app"><img src="media/terrabrowser/preview.webp" width="400" alt="Terrabrowser"></a><br>**Terrabrowser** by Wimmboo2<br><sub>Sandbox action-adventure · Canvas 2D, ES modules</sub><br>A Terraria-style dig, build and fight sandbox with ores, crafting, NPCs, bosses and a generated world.<br>[**▶ Play**](https://terrabrowser.vercel.app) · [Source](https://github.com/Wimmboo2/Terrabrowser)
+<a href="https://kjlkurt.github.io/waterslide-game-opus-5.5/"><img src="media/slide-rush/preview.webp" width="400" alt="Slide Rush"></a><br>**Slide Rush** by KJLKurt<br><sub>Waterslide racer · Three.js</sub><br>Race twelve swimmers down a twisting slide. The shortcut is a jump over open water.<br><sub>🎮 Steer and jump, mobile-first touch controls</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-opus-5.5/) · [Source](https://github.com/KJLKurt/waterslide-game-opus-5.5)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://kjlkurt.github.io/waterslide-game-opus-5.5/"><img src="media/slide-rush/preview.webp" width="400" alt="Slide Rush"></a><br>**Slide Rush** by KJLKurt<br><sub>Waterslide racer · Three.js</sub><br>Race twelve rivals down a giant 3D waterslide, hit the ramps, find the shortcut and try not to fly off the track.<br><sub>🎮 Steer and jump, mobile-first touch controls</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-opus-5.5/) · [Source](https://github.com/KJLKurt/waterslide-game-opus-5.5)
+<a href="https://onehundredapps.github.io/amar.io/"><img src="media/amar-io/preview.webp" width="400" alt="Galaxy Arena (AMAR.IO)"></a><br>**Galaxy Arena (AMAR.IO)** by onehundredapps<br><sub>3D multiplayer .io · Three.js, custom shaders, WebRTC</sub><br>Split your cell to catch smaller rivals. In this arena they can escape straight up or down.<br><sub>🎮 Arrow keys steer, Space split, F eject, touch stick on phones</sub><br>[**▶ Play**](https://onehundredapps.github.io/amar.io/) · [Source](https://github.com/onehundredapps/amar.io)
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-<a href="https://brianm3050.github.io/amar.io/"><img src="media/amar-io/preview.webp" width="400" alt="AMAR.IO"></a><br>**AMAR.IO** by brianm3050<br><sub>3D multiplayer .io · Three.js, custom shaders, WebRTC</sub><br>Agar.io in full 3D, fly in any direction, split and devour other cells in instant peer-to-peer multiplayer with AI bots.<br><sub>🎮 Arrow keys steer, Space split, F eject, S brake, touch stick on phones</sub><br>[**▶ Play**](https://brianm3050.github.io/amar.io/) · [Source](https://github.com/brianm3050/amar.io)
-
-</td>
 <td width="50%" valign="top">
 
 <a href="https://promptengineer48.github.io/claude-opus-5.5-games/rooftop-sniper/offline/index.html"><img src="media/rooftop-sniper-last-light/preview.webp" width="400" alt="Rooftop Sniper: Last Light"></a><br>**Rooftop Sniper: Last Light** by PromptEngineer48<br><sub>First-person sniper · Three.js</sub><br>Hold a rooftop at dusk and pick off targets across a city with a scoped rifle.<br><sub>🎮 Mouse aim, right click scope, left click fire</sub><br>[**▶ Play**](https://promptengineer48.github.io/claude-opus-5.5-games/rooftop-sniper/offline/index.html) · [Source](https://github.com/PromptEngineer48/claude-opus-5.5-games)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/"><img src="media/neon-siege/preview.webp" width="400" alt="Neon Siege"></a><br>**Neon Siege** by PromptEngineer48<br><sub>Arena shooter · Three.js</sub><br>Fight waves of robots in a neon arena, dash through bots, reflect their bolts with a shield and face an Overseer boss every fifth wave.<br><sub>🎮 WASD move, mouse aim, hold left click fire</sub><br>[**▶ Play**](https://promptengineer48.github.io/claude-opus-5.5-games/neon-siege/) · [Source](https://github.com/PromptEngineer48/claude-opus-5.5-games)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://tanuu5.github.io/clawd-7-8/"><img src="media/clawd-7-8/preview.webp" width="400" alt="Clawd 7/8"></a><br>**Clawd 7/8** by tanuu5<br><sub>Rhythm game · Three.js, Web Audio</sub><br>Hit notes on a four-lane highway to a song in 7/8 time while Clawd dances beside the track.<br><sub>🎮 D F J K or arrow keys, multi-touch on phones</sub><br>[**▶ Play**](https://tanuu5.github.io/clawd-7-8/) · [Source](https://github.com/tanuu5/clawd-7-8)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-<a href="https://tanuu5.github.io/ink-arcade/"><img src="media/ink-arcade/preview.webp" width="400" alt="Ink Arcade"></a><br>**Ink Arcade** by tanuu5<br><sub>Rail shooting gallery · Three.js</sub><br>Two ink-splat shooting games, including a 3D rail shooter whose shots fire on the soundtrack's sixteenth notes and ends with a giant target boss.<br><sub>🎮 Mouse or touch to aim</sub><br>[**▶ Play**](https://tanuu5.github.io/ink-arcade/) · [Source](https://github.com/tanuu5/ink-arcade)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://siwo55.github.io/dragon-sail-opus/"><img src="media/dragon-sail/preview.webp" width="400" alt="Dragon Sail"></a><br>**Dragon Sail** by siwo55<br><sub>Dragon flight racer · Three.js, single HTML file</sub><br>Ride a dragon through mountain canyons and eleven gates before a storm catches you, boosting on near misses.<br><sub>🎮 W and S pitch, A and D roll, Space boost, gamepad and touch work</sub><br>[**▶ Play**](https://siwo55.github.io/dragon-sail-opus/) · [Source](https://github.com/siwo55/dragon-sail-opus)
+<a href="https://tanuu5.github.io/ink-arcade/"><img src="media/ink-arcade/preview.webp" width="400" alt="Ink Arcade"></a><br>**Ink Arcade** by tanuu5<br><sub>Rail shooting gallery · Three.js</sub><br>Paint the most ground in 90 seconds, or ride a rail and splatter targets in time with the music.<br><sub>🎮 Mouse or touch to aim</sub><br>[**▶ Play**](https://tanuu5.github.io/ink-arcade/) · [Source](https://github.com/tanuu5/ink-arcade)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://senko.net/vibecode-bench/2026/rts-opus-5.5.html"><img src="media/fogbound-frontier/preview.webp" width="400" alt="Fogbound Frontier"></a><br>**Fogbound Frontier** by senko<br><sub>Real-time strategy · Canvas, single HTML file · One-shot benchmark prompt at xhigh, about 47 minutes</sub><br>A WarCraft-style RTS with resource gathering, unit production and fog-of-war exploration against an AI.<br>[**▶ Play**](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html) · [Source](https://gist.github.com/senko/0431525092b5af63618ab05666305e08) · [Post](https://senko.net/vibecode-bench/)
+<a href="https://senko.net/vibecode-bench/2026/rts-opus-5.5.html"><img src="media/fogbound-frontier/preview.webp" width="400" alt="Fogbound Frontier"></a><br>**Fogbound Frontier** by senko<br><sub>Real-time strategy · Canvas, single HTML file</sub><br>Send scouts into the fog while your workers gather supplies for an army.<br>[**▶ Play**](https://senko.net/vibecode-bench/2026/rts-opus-5.5.html) · [Source](https://gist.github.com/senko/0431525092b5af63618ab05666305e08) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html"><img src="media/over-the-lines/preview.webp" width="400" alt="Over the Lines"></a><br>**Over the Lines** by senko<br><sub>WW1 dogfight · Three.js, single HTML file · One-shot benchmark prompt at xhigh</sub><br>Fly a WW1 biplane over generated terrain and dogfight enemy planes.<br>[**▶ Play**](https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html) · [Source](https://gist.github.com/senko/1dea1e984fdff2d3091dc9ff3a528a04) · [Post](https://senko.net/vibecode-bench/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg"><img src="media/kitchen-rush/preview.webp" width="400" alt="Kitchen Rush"></a><br>**Kitchen Rush** by OpenVGLab<br><sub>Co-op cooking · Single self-contained SVG · Agentic generation from a published prompt</sub><br>An Overcooked-style top-down kitchen where one or two players on one keyboard chop, cook and plate orders before they time out.<br><sub>🎮 Two players share the keyboard</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html"><img src="media/vibecode-voxelcraft/preview.webp" width="400" alt="Voxelcraft"></a><br>**Voxelcraft** by senko<br><sub>Voxel sandbox · WebGL · One-shot in Claude Code, xhigh, 48 min</sub><br>A one-shot Minecraft-like with mining, crafting tables, furnaces, TNT and creepers, saved worlds and adjustable render distance.<br><sub>🎮 WASD move, mouse look, left click mine, right click place, E inventory</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html) · [Post](https://senko.net/vibecode-bench/)
+<a href="https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html"><img src="media/over-the-lines/preview.webp" width="400" alt="Over the Lines"></a><br>**Over the Lines** by senko<br><sub>WW1 dogfight · Three.js, single HTML file</sub><br>Fly a biplane across a patchwork of fields and trenches. Look for scouts and balloons above the lines.<br>[**▶ Play**](https://senko.net/vibecode-bench/2026/flysim-opus-5.5.html) · [Source](https://gist.github.com/senko/1dea1e984fdff2d3091dc9ff3a528a04) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/"><img src="media/operation-tidewater/preview.webp" width="400" alt="Operation Tidewater"></a><br>**Operation Tidewater** by Nipale-ai<br><sub>Voxel diorama · Three.js · Autonomous overnight run, 205 min</sub><br>A living voxel coastline with snowy peaks, farms, an airfield and a naval task force, played out as a cinematic combined-arms tour you can take over.<br><sub>🎮 Drag to explore, scroll to zoom</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg"><img src="media/kitchen-rush/preview.webp" width="400" alt="Kitchen Rush"></a><br>**Kitchen Rush** by OpenVGLab<br><sub>Co-op cooking · Single self-contained SVG</sub><br>One chef chops while the other minds the soup. Share a keyboard or switch between them yourself.<br><sub>🎮 Enter to start. In solo mode use WASD, Space to pick up, K to chop and Tab to switch chefs. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/kitchen-rush.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/"><img src="media/chrono-city/preview.webp" width="400" alt="Chrono City"></a><br>**Chrono City** by Nipale-ai<br><sub>Time-lapse city · Three.js · Autonomous overnight run, 164 min</sub><br>Scrub one Toronto block through five decades, from 1985 to a snowy blue-hour 2025, as buildings, streetcars and lights change around it.<br><sub>🎮 Drag to orbit, scroll the timeline or press 1-5 to jump decades</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+<a href="https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html"><img src="media/vibecode-voxelcraft/preview.webp" width="400" alt="Voxelcraft"></a><br>**Voxelcraft** by senko<br><sub>Voxel sandbox · WebGL</sub><br>A one-shot Minecraft-like with mining, crafting tables, furnaces, TNT and creepers, saved worlds and adjustable render distance.<br><sub>🎮 WASD move, mouse look, left click mine, right click place, E inventory</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/voxel-opus-5.5.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg"><img src="media/sunny-kart-svg/preview.webp" width="400" alt="Sunny Kart"></a><br>**Sunny Kart** by OpenVGLab<br><sub>Kart racer · Single SVG file · One self-contained SVG</sub><br>A three-lap seaside kart race with drifting, items and rival animal racers, drawn and run entirely inside one SVG file.<br><sub>🎮 W/Up throttle, A/D steer, Shift drift, J/K items</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/"><img src="media/operation-tidewater/preview.webp" width="400" alt="Operation Tidewater"></a><br>**Operation Tidewater** by Nipale-ai<br><sub>Voxel diorama · Three.js</sub><br>Follow the camera from snowy farms to a fleet offshore, or take over and explore the miniature coastline.<br><sub>🎮 Drag to explore, scroll to zoom</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/tidewater/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg"><img src="media/comic-starfighter-svg/preview.webp" width="400" alt="Comic Starfighter"></a><br>**Comic Starfighter** by OpenVGLab<br><sub>Vertical shmup · Single SVG file · One self-contained SVG</sub><br>A comic-book vertical shooter with pilot cut-ins, weapon levels, bombs and a charged super, laid out like a printed comic page.<br><sub>🎮 Arrows move, Z/Space fire, X bomb, C super, Shift focus</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/"><img src="media/chrono-city/preview.webp" width="400" alt="Chrono City"></a><br>**Chrono City** by Nipale-ai<br><sub>Time-lapse city · Three.js</sub><br>Scrub one Toronto block through five eras, from 1945 to a snowy blue-hour 2025, as buildings, streetcars and lights change around it.<br><sub>🎮 Drag to orbit, scroll to zoom or press 1-5 to jump between eras</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/chrono-city/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg"><img src="media/sunny-kart-svg/preview.webp" width="400" alt="Sunny Kart"></a><br>**Sunny Kart** by OpenVGLab<br><sub>Kart racer · Single SVG file</sub><br>Start eighth on the grid. Drift past seven animal drivers on a three-lap dash around the lighthouse.<br><sub>🎮 Enter to start, Up to accelerate, Left/Right to steer, Shift to drift and X to use an item. Chinese menus.</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/sunny-kart.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg"><img src="media/comic-starfighter-svg/preview.webp" width="400" alt="Comic Starfighter"></a><br>**Comic Starfighter** by OpenVGLab<br><sub>Vertical shmup · Single SVG file</sub><br>Fly through the middle panel of a comic while the pilot calls out from the margins.<br><sub>🎮 Arrows move, Z/Space fire, X bomb, C super, Shift focus</sub><br>[**▶ Play**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/comic-starfighter.svg) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
 
 </td>
 </tr>
 </table>
 
-### GPT-6 Astra (55)
+### GPT-6 Astra (52)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://www.paperroute.lol/"><img src="media/paperboy-browser-remake/preview.webp" width="400" alt="Paperboy Browser Remake (Paper Route)"></a><br>**Paperboy Browser Remake (Paper Route)** by [@builtbysketch](https://x.com/builtbysketch)<br><sub>Delivery/driving · Blender/WebGL · multi-prompt</sub><br>Deliver papers by bike/vehicle through a modeled neighborhood in an unofficial Paperboy fan remake.<br>[**▶ Play**](https://www.paperroute.lol/) · [Post · 6.8k ♥](https://x.com/builtbysketch/status/2098777028078211283)
+<a href="https://www.paperroute.lol/"><img src="media/paperboy-browser-remake/preview.webp" width="400" alt="Paper Route"></a><br>**Paper Route** by [@builtbysketch](https://x.com/builtbysketch)<br><sub>Delivery/driving · Blender/WebGL</sub><br>Dodge traffic on a suburban paper round in this unofficial Paperboy remake.<br>[**▶ Play**](https://www.paperroute.lol/) · [Post · 6.8k ♥](https://x.com/builtbysketch/status/2098777028078211283)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://storm-race.vercel.app/"><img src="media/storm-race/preview.webp" width="400" alt="STORM RACE"></a><br>**STORM RACE** by [@BubuStd](https://x.com/BubuStd)<br><sub>Mini 4wd racing</sub><br>Mini 4WD racing with an exploded-parts garage, boost and changing dry, rainy and stormy track conditions.<br>[**▶ Play**](https://storm-race.vercel.app/) · [Post · 4.4k ♥](https://x.com/BubuStd/status/2096587056755638553)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://vheissu.github.io/hit-and-run-web/"><img src="media/the-simpsons-hit-run/preview.webp" width="400" alt="The Simpsons: Hit & Run — Browser Recreation"></a><br>**The Simpsons: Hit & Run — Browser Recreation** by [@CtrlAltDwayne](https://x.com/CtrlAltDwayne)<br><sub>Open-world driving/mission · Three.js · long agentic session</sub><br>Drive around Springfield picking up the first Simpsons Hit & Run mission, reverse-engineered from the PS2 original.<br>[**▶ Play**](https://vheissu.github.io/hit-and-run-web/) · [Post · 2.8k ♥](https://x.com/CtrlAltDwayne/status/2096872309936287887)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://universe-duel.vercel.app"><img src="media/universe-duel/preview.webp" width="400" alt="Universe Duel"></a><br>**Universe Duel** by [@hayashimon1](https://x.com/hayashimon1)<br><sub>Robot combat · browser/WebGL · multi-prompt</sub><br>Fight another robot with dashes, homing attacks and laser-blade combat.<br>[**▶ Play**](https://universe-duel.vercel.app) · [Post · 1.9k ♥](https://x.com/hayashimon1/status/2096255665778069957)
+<a href="https://storm-race.vercel.app/"><img src="media/storm-race/preview.webp" width="400" alt="STORM RACE"></a><br>**STORM RACE** by [@BubuStd](https://x.com/BubuStd)<br><sub>Mini 4wd racing</sub><br>Take a miniature car apart in the garage, then see how it holds up when a storm rolls over the track.<br>[**▶ Play**](https://storm-race.vercel.app/) · [Post · 4.4k ♥](https://x.com/BubuStd/status/2096587056755638553)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://zork-underground-empire.netlify.app/"><img src="media/zork-in-3d/preview.webp" width="400" alt="Zork in 3D (Underground Empire)"></a><br>**Zork in 3D (Underground Empire)** by [@emollick](https://x.com/emollick)<br><sub>3d action-adventure · Three.js · multi-prompt</sub><br>Explore a 3D adaptation of the classic Zork text adventure with puzzles and combat.<br>[**▶ Play**](https://zork-underground-empire.netlify.app/) · [Post · 1.8k ♥](https://x.com/emollick/status/2096047660662722620)
+<a href="https://vheissu.github.io/hit-and-run-web/"><img src="media/the-simpsons-hit-run/preview.webp" width="400" alt="The Simpsons: Hit & Run — Browser Recreation"></a><br>**The Simpsons: Hit & Run — Browser Recreation** by [@CtrlAltDwayne](https://x.com/CtrlAltDwayne)<br><sub>Open-world driving/mission · Three.js</sub><br>Drive around Springfield picking up the first Simpsons Hit & Run mission, reverse-engineered from the PS2 original.<br>[**▶ Play**](https://vheissu.github.io/hit-and-run-web/) · [Post · 2.8k ♥](https://x.com/CtrlAltDwayne/status/2096872309936287887)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://universe-duel.vercel.app"><img src="media/universe-duel/preview.webp" width="400" alt="Universe Duel"></a><br>**Universe Duel** by [@hayashimon1](https://x.com/hayashimon1)<br><sub>Robot combat · browser/WebGL</sub><br>Fight another robot with dashes, homing attacks and laser-blade combat.<br>[**▶ Play**](https://universe-duel.vercel.app) · [Post · 1.9k ♥](https://x.com/hayashimon1/status/2096255665778069957)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://zork-underground-empire.netlify.app/"><img src="media/zork-in-3d/preview.webp" width="400" alt="Zork in 3D (Underground Empire)"></a><br>**Zork in 3D (Underground Empire)** by [@emollick](https://x.com/emollick)<br><sub>3d action-adventure · Three.js</sub><br>Explore a 3D adaptation of the classic Zork text adventure with puzzles and combat.<br>[**▶ Play**](https://zork-underground-empire.netlify.app/) · [Post · 1.8k ♥](https://x.com/emollick/status/2096047660662722620)
 
 </td>
 <td width="50%" valign="top">
@@ -328,79 +366,67 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://bench-portal.pages.dev/games/kart-astra-deepseek/"><img src="media/lumen-rally/preview.webp" width="400" alt="Lumen Rally"></a><br>**Lumen Rally** by [@superalesha](https://x.com/superalesha)<br><sub>Kart racer · Three.js · multi-prompt</sub><br>A browser kart racer built from a shared game brief, one of a four-way model comparison set.<br>[**▶ Play**](https://bench-portal.pages.dev/games/kart-astra-deepseek/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/kart-astra-deepseek) · [Post · 1.2k ♥](https://x.com/superalesha/status/2099836448044175427)
+<a href="https://bench-portal.pages.dev/games/kart-astra-solo/"><img src="media/tidebloom-rally/preview.webp" width="400" alt="Tidebloom Rally"></a><br>**Tidebloom Rally** by [@superalesha](https://x.com/superalesha)<br><sub>Kart racer · Three.js</sub><br>Collect pearls for extra speed on a track suspended above Pearldrift Atoll. Finish three laps ahead of five rivals.<br><sub>🎮 Steer with the arrows, drift with Shift and use a gadget with Space. R puts you back on the road.</sub><br>[**▶ Play**](https://bench-portal.pages.dev/games/kart-astra-solo/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/kart-astra-solo) · [Post · 1.2k ♥](https://x.com/superalesha/status/2099836448044175427)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://bench-portal.pages.dev/games/kart-astra-solo/"><img src="media/tidebloom-rally/preview.webp" width="400" alt="Tidebloom Rally"></a><br>**Tidebloom Rally** by [@superalesha](https://x.com/superalesha)<br><sub>Kart racer · Three.js · one-shot</sub><br>A browser kart racer built by GPT-6 Astra solo (no subagents), from the same brief as three other comparison entries.<br>[**▶ Play**](https://bench-portal.pages.dev/games/kart-astra-solo/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/kart-astra-solo) · [Post · 1.2k ♥](https://x.com/superalesha/status/2099836448044175427)
+<a href="https://satriodewantono.com/breakdance/"><img src="media/oz-breakdance/preview.webp" width="400" alt="Oz Breakdance"></a><br>**Oz Breakdance** by [@satrio_d](https://x.com/satrio_d)<br><sub>Timed dance/arcade · browser/ragdoll physics</sub><br>Land ragdoll breakdance moves and hit foot targets in a timed scoring arena.<br>[**▶ Play**](https://satriodewantono.com/breakdance/) · [Post · 609 ♥](https://x.com/satrio_d/status/2096022866097758500)
 
 </td>
-<td width="50%" valign="top">
-
-<a href="https://satriodewantono.com/breakdance/"><img src="media/oz-breakdance/preview.webp" width="400" alt="Oz Breakdance"></a><br>**Oz Breakdance** by [@satrio_d](https://x.com/satrio_d)<br><sub>Timed dance/arcade · browser/ragdoll physics · multi-prompt</sub><br>Land ragdoll breakdance moves and hit foot targets in a timed scoring arena.<br>[**▶ Play**](https://satriodewantono.com/breakdance/) · [Post · 609 ♥](https://x.com/satrio_d/status/2096022866097758500)
-
-</td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <a href="https://bench-portal.pages.dev/games/voidrunner-astra/"><img src="media/voidrunner-orbital-combat-league/preview.webp" width="400" alt="VOIDRUNNER: Orbital Combat League"></a><br>**VOIDRUNNER: Orbital Combat League** by [@superalesha](https://x.com/superalesha)<br><sub>Anti-gravity combat racer · Three.js</sub><br>Race three Blender-authored hovercraft above a fractured ocean world, boosting, airbrake-drifting and fighting rivals with weapons and shields.<br>[**▶ Play**](https://bench-portal.pages.dev/games/voidrunner-astra/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/voidrunner-astra) · [Post · 588 ♥](https://x.com/superalesha/status/2095967568825582044)
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 <a href="https://blackwater-roan.vercel.app/"><img src="media/blackwater/preview.webp" width="400" alt="BLACKWATER · Silent Harbor"></a><br>**BLACKWATER · Silent Harbor** by [@WoahWurdz](https://x.com/WoahWurdz)<br><sub>Tactical fps</sub><br>Infiltrate a rain-soaked freight terminal in a tactical FPS with a detailed carbine, combat HUD and nine hostiles.<br>[**▶ Play**](https://blackwater-roan.vercel.app/) · [Source](https://github.com/Hiraeth010/blackwater) · [Post · 342 ♥](https://x.com/WoahWurdz/status/2095958882732355908)
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
-<a href="https://gogh-strike.surge.sh/"><img src="media/gogh-strike/preview.webp" width="400" alt="Gogh Strike"></a><br>**Gogh Strike** by [@petergostev](https://x.com/petergostev)<br><sub>5v5 fps · Three.js/Blender · long agentic session (6h)</sub><br>Play a painter-themed 5v5 first-person shooter set in Van Gogh's town, with bot teammates and rivals.<br>[**▶ Play**](https://gogh-strike.surge.sh/) · [Source](https://github.com/petergpt/gogh-strike) · [Post · 166 ♥](https://x.com/petergostev/status/2096013280519016608)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://vale-dos-vinhedos.lucas579686.chatgpt.site/"><img src="media/the-free-game/preview.webp" width="400" alt="The Free Game"></a><br>**The Free Game** by [@LucasMarquesSv](https://x.com/LucasMarquesSv)<br><sub>Medieval village builder</sub><br>Build a medieval village with roads, workers and production chains, presented as a detailed 3D tabletop settlement.<br>[**▶ Play**](https://vale-dos-vinhedos.lucas579686.chatgpt.site/) · [Source](https://github.com/LucasMarquesShiva/the-free-game) · [Post · 144 ♥](https://x.com/LucasMarquesSv/status/2096772160404504583)
+<a href="https://gogh-strike.surge.sh/"><img src="media/gogh-strike/preview.webp" width="400" alt="Gogh Strike"></a><br>**Gogh Strike** by [@petergostev](https://x.com/petergostev)<br><sub>5v5 fps · Three.js/Blender</sub><br>Play a painter-themed 5v5 first-person shooter set in Van Gogh's town, with bot teammates and rivals.<br>[**▶ Play**](https://gogh-strike.surge.sh/) · [Source](https://github.com/petergpt/gogh-strike) · [Post · 166 ♥](https://x.com/petergostev/status/2096013280519016608)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://no-moat.petergyang.chatgpt.site/"><img src="media/no-moat/preview.webp" width="400" alt="No Moat"></a><br>**No Moat** by [@petergyang](https://x.com/petergyang)<br><sub>Roguelike deckbuilder</sub><br>A startup-themed roguelike deckbuilder: recruit a team and play cards against copycats, bugs and cloud bills.<br>[**▶ Play**](https://no-moat.petergyang.chatgpt.site/) · [Post · 132 ♥](https://x.com/petergyang/status/2096297378584375672)
+<a href="https://vale-dos-vinhedos.lucas579686.chatgpt.site/"><img src="media/the-free-game/preview.webp" width="400" alt="The Free Game"></a><br>**The Free Game** by [@LucasMarquesSv](https://x.com/LucasMarquesSv)<br><sub>Medieval village builder</sub><br>Lay roads between workshops and watch tiny villagers carry goods across a tabletop settlement.<br>[**▶ Play**](https://vale-dos-vinhedos.lucas579686.chatgpt.site/) · [Source](https://github.com/LucasMarquesShiva/the-free-game) · [Post · 144 ♥](https://x.com/LucasMarquesSv/status/2096772160404504583)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://bench-portal.pages.dev/games/breach-blacksite-astra/"><img src="media/breach/preview.webp" width="400" alt="BREACH — Blacksite"></a><br>**BREACH — Blacksite** by [@superalesha](https://x.com/superalesha)<br><sub>Horde-survival fps · Three.js</sub><br>Fight escalating waves of enemies with three detailed weapons, recoil-and-inertia gunplay, sprint/slide/reload animations and procedural audio.<br><sub>🎮 WASD move, mouse aim/fire, likely sprint/slide/reload keys</sub><br>[**▶ Play**](https://bench-portal.pages.dev/games/breach-blacksite-astra/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/breach-blacksite-astra) · [Post · 113 ♥](https://x.com/superalesha/status/2096117875908235764)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://bench-portal.pages.dev/games/boat-astra-deepseek/"><img src="media/tidebreak-corsair-run/preview.webp" width="400" alt="Tidebreak: Corsair Run"></a><br>**Tidebreak: Corsair Run** by [@superalesha](https://x.com/superalesha)<br><sub>Boat combat racer · Three.js · multi-prompt</sub><br>Follow checkpoint gates through palm islands and a sea cave, collect weapon upgrades and fight enemy boats after a waterfall jump.<br>[**▶ Play**](https://bench-portal.pages.dev/games/boat-astra-deepseek/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/boat-astra-deepseek) · [Post · 101 ♥](https://x.com/superalesha/status/2100561050739343540)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://agiofempires.com/"><img src="media/agi-of-empires/preview.webp" width="400" alt="AGI of Empires — The Compute Wars"></a><br>**AGI of Empires — The Compute Wars** by [@timourxyz](https://x.com/timourxyz)<br><sub>Real-time strategy · browser 2D · multi-prompt</sub><br>Command an AI lab racing rivals to superintelligence in an Age-of-Empires-inspired RTS satire.<br>[**▶ Play**](https://agiofempires.com/) · [Post · 82 ♥](https://x.com/timourxyz/status/2096662786692776293)
+<a href="https://no-moat.petergyang.chatgpt.site/"><img src="media/no-moat/preview.webp" width="400" alt="No Moat"></a><br>**No Moat** by [@petergyang](https://x.com/petergyang)<br><sub>Roguelike deckbuilder</sub><br>Build a startup one card at a time. Your enemies include copycats, software bugs and the cloud bill.<br>[**▶ Play**](https://no-moat.petergyang.chatgpt.site/) · [Post · 132 ♥](https://x.com/petergyang/status/2096297378584375672)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/"><img src="media/voidbound-the-choir-of-ash/preview.webp" width="400" alt="Voidbound: The Choir of Ash"></a><br>**Voidbound: The Choir of Ash** by [@superalesha](https://x.com/superalesha)<br><sub>Third-person hack-and-slash · Three.js/WebGL · multi-prompt</sub><br>Fight demons with sword combat, dodging and area magic in a cathedral arena above a dead star.<br>[**▶ Play**](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/) · [Source](https://github.com/alesha-pro/bench-portal) · [Post · 71 ♥](https://x.com/superalesha/status/2095988972879335792)
+<a href="https://bench-portal.pages.dev/games/breach-blacksite-astra/"><img src="media/breach/preview.webp" width="400" alt="BREACH — Blacksite"></a><br>**BREACH — Blacksite** by [@superalesha](https://x.com/superalesha)<br><sub>Horde-survival fps · Three.js</sub><br>Sprint and slide across a black site as each new wave crowds more enemies into the arena.<br>[**▶ Play**](https://bench-portal.pages.dev/games/breach-blacksite-astra/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/breach-blacksite-astra) · [Post · 113 ♥](https://x.com/superalesha/status/2096117875908235764)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://wesche.com/lab/astra/boat-explorer/"><img src="media/sundrift/preview.webp" width="400" alt="Sundrift — Take the Slow Way Home"></a><br>**Sundrift — Take the Slow Way Home** by [@WescheNex1q](https://x.com/WescheNex1q)<br><sub>Sailing exploration · Three.js</sub><br>Slow-paced sailing exploration game tracking nautical-mile distance and nearest-shore proximity.<br>[**▶ Play**](https://wesche.com/lab/astra/boat-explorer/) · [Post · 68 ♥](https://x.com/WescheNex1q/status/2100043868565561533)
+<a href="https://agiofempires.com/"><img src="media/agi-of-empires/preview.webp" width="400" alt="AGI of Empires — The Compute Wars"></a><br>**AGI of Empires — The Compute Wars** by [@timourxyz](https://x.com/timourxyz)<br><sub>Real-time strategy · browser 2D</sub><br>Command an AI lab racing rivals to superintelligence in an Age-of-Empires-inspired RTS satire.<br>[**▶ Play**](https://agiofempires.com/) · [Post · 82 ♥](https://x.com/timourxyz/status/2096662786692776293)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/"><img src="media/voidbound-the-choir-of-ash/preview.webp" width="400" alt="Voidbound: The Choir of Ash"></a><br>**Voidbound: The Choir of Ash** by [@superalesha](https://x.com/superalesha)<br><sub>Third-person hack-and-slash · Three.js/WebGL</sub><br>Fight demons with sword combat, dodging and area magic in a cathedral arena above a dead star.<br>[**▶ Play**](https://alesha-pro.github.io/bench-portal/games/voidbound-choir-of-ash/) · [Source](https://github.com/alesha-pro/bench-portal) · [Post · 71 ♥](https://x.com/superalesha/status/2095988972879335792)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://wesche.com/lab/astra/boat-explorer/"><img src="media/sundrift/preview.webp" width="400" alt="Sundrift"></a><br>**Sundrift** by [@WescheNex1q](https://x.com/WescheNex1q)<br><sub>Sailing exploration · Three.js</sub><br>Set sail without a race clock. Keep the shore in sight or head out and watch the nautical miles add up.<br>[**▶ Play**](https://wesche.com/lab/astra/boat-explorer/) · [Post · 68 ♥](https://x.com/WescheNex1q/status/2100043868565561533)
 
 </td>
 </tr>
@@ -412,26 +438,26 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://onemorevine.bennash.dev/"><img src="media/one-more-vine/preview.webp" width="400" alt="One More Vine — Into the Wild"></a><br>**One More Vine — Into the Wild** by [@bennash](https://x.com/bennash)<br><sub>Jungle platformer · browser 2D · multi-prompt</sub><br>Swing on vines across four jungle platforming levels, dodging pits and crocodiles, Pitfall-style.<br>[**▶ Play**](https://onemorevine.bennash.dev/) · [Post · 54 ♥](https://x.com/bennash/status/2096282758930645170)
+<a href="https://onemorevine.bennash.dev/"><img src="media/one-more-vine/preview.webp" width="400" alt="One More Vine — Into the Wild"></a><br>**One More Vine — Into the Wild** by [@bennash](https://x.com/bennash)<br><sub>Jungle platformer · browser 2D</sub><br>Swing on vines across four jungle platforming levels, dodging pits and crocodiles, Pitfall-style.<br>[**▶ Play**](https://onemorevine.bennash.dev/) · [Post · 54 ♥](https://x.com/bennash/status/2096282758930645170)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://gpt6astra-game.vercel.app/"><img src="media/harbor-skirmish/preview.webp" width="400" alt="Harbor Skirmish"></a><br>**Harbor Skirmish** by [@OpenDesignHQ](https://x.com/OpenDesignHQ)<br><sub>Harbor combat/arcade · Three.js</sub><br>Fight through a coastal town skirmish, part of a head-to-head model comparison build.<br>[**▶ Play**](https://gpt6astra-game.vercel.app/) · [Post · 52 ♥](https://x.com/OpenDesignHQ/status/2097635757917983223)
+<a href="https://gpt6astra-game.vercel.app/"><img src="media/harbor-skirmish/preview.webp" width="400" alt="Harbor Skirmish"></a><br>**Harbor Skirmish** by [@OpenDesignHQ](https://x.com/OpenDesignHQ)<br><sub>Harbor combat/arcade · Three.js</sub><br>A toy harbour town comes under attack from wave after wave of rabbits.<br>[**▶ Play**](https://gpt6astra-game.vercel.app/) · [Post · 52 ♥](https://x.com/OpenDesignHQ/status/2097635757917983223)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://fluffy-biscotti-dad318.netlify.app/"><img src="media/frontline-command/preview.webp" width="400" alt="前线指令 / Frontline Command"></a><br>**前线指令 / Frontline Command** by [@HDLhN783wtLkpPR](https://x.com/HDLhN783wtLkpPR)<br><sub>Modern-war rts</sub><br>Build a base, contest resource zones and command tanks, infantry, aircraft and drones against AI armies in a modern-war RTS, using spies and intelligence to gain an advantage.<br>[**▶ Play**](https://fluffy-biscotti-dad318.netlify.app/) · [Post · 30 ♥](https://x.com/HDLhN783wtLkpPR/status/2097321360641122393)
+<a href="https://fluffy-biscotti-dad318.netlify.app/"><img src="media/frontline-command/preview.webp" width="400" alt="前线指令 / Frontline Command"></a><br>**前线指令 / Frontline Command** by [@HDLhN783wtLkpPR](https://x.com/HDLhN783wtLkpPR)<br><sub>Modern-war rts</sub><br>Build a base, send spies across the lines and contest the resource zones that supply your army.<br>[**▶ Play**](https://fluffy-biscotti-dad318.netlify.app/) · [Post · 30 ♥](https://x.com/HDLhN783wtLkpPR/status/2097321360641122393)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://bubucn.com/ai-model-evals/flop-club/game/index.html"><img src="media/flop-club/preview.webp" width="400" alt="FLOP CLUB"></a><br>**FLOP CLUB** by [@BubuStd](https://x.com/BubuStd)<br><sub>Diving/trick sports · browser 3D · one-shot</sub><br>Dive off a high platform, pull flips, and try to land in the target ring.<br>[**▶ Play**](https://bubucn.com/ai-model-evals/flop-club/game/index.html) · [Post · 26 ♥](https://x.com/BubuStd/status/2096402783805354091)
+<a href="https://bubucn.com/ai-model-evals/flop-club/game/index.html"><img src="media/flop-club/preview.webp" width="400" alt="FLOP CLUB"></a><br>**FLOP CLUB** by [@BubuStd](https://x.com/BubuStd)<br><sub>Diving/trick sports · browser 3D</sub><br>Tuck into a flip off the high board. Open up in time to land inside the ring.<br>[**▶ Play**](https://bubucn.com/ai-model-evals/flop-club/game/index.html) · [Post · 26 ♥](https://x.com/BubuStd/status/2096402783805354091)
 
 </td>
 <td width="50%" valign="top">
@@ -443,7 +469,7 @@ One click, no install, no sign-in.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://luna-crimson-requiem.ponsuke.chatgpt.site/"><img src="media/luna/preview.webp" width="400" alt="LUNA — Crimson Requiem"></a><br>**LUNA — Crimson Requiem** by [@ponsuke_otowa](https://x.com/ponsuke_otowa)<br><sub>Side-scrolling action · browser 2D · one-shot</sub><br>Fight through a gothic red-moon street as LUNA in a SNES-style side-scrolling action game.<br>[**▶ Play**](https://luna-crimson-requiem.ponsuke.chatgpt.site/) · [Post · 25 ♥](https://x.com/ponsuke_otowa/status/2096531744933425299)
+<a href="https://luna-crimson-requiem.ponsuke.chatgpt.site/"><img src="media/luna/preview.webp" width="400" alt="LUNA — Crimson Requiem"></a><br>**LUNA — Crimson Requiem** by [@ponsuke_otowa](https://x.com/ponsuke_otowa)<br><sub>Side-scrolling action · browser 2D</sub><br>Fight through a gothic red-moon street as LUNA in a SNES-style side-scrolling action game.<br>[**▶ Play**](https://luna-crimson-requiem.ponsuke.chatgpt.site/) · [Post · 25 ♥](https://x.com/ponsuke_otowa/status/2096531744933425299)
 
 </td>
 <td width="50%" valign="top">
@@ -460,14 +486,14 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/"><img src="media/gpt-6-astra-11-09-2026/preview.webp" width="400" alt="GPT-6 Astra 11.09.2026 (ZERO MERCY)"></a><br>**GPT-6 Astra 11.09.2026 (ZERO MERCY)** by [@superalesha](https://x.com/superalesha)<br><sub>Arena-survival fps · Three.js</sub><br>Survive escalating hordes with three weapons, red-dot/iron sights, grenades, explosive barrels and ammo drops in a shader-lit arena.<br><sub>🎮 WASD move, mouse aim/fire, sprint-slide movement</sub><br>[**▶ Play**](https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/gpt-6-astra-2026-09-11) · [Post · 14 ♥](https://x.com/superalesha/status/2098501502583320955)
+<a href="https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/"><img src="media/gpt-6-astra-11-09-2026/preview.webp" width="400" alt="Zero Mercy"></a><br>**Zero Mercy** by [@superalesha](https://x.com/superalesha)<br><sub>Arena-survival fps · Three.js</sub><br>Survive escalating hordes with three weapons, red-dot/iron sights, grenades, explosive barrels and ammo drops in a shader-lit arena.<br><sub>🎮 WASD move, mouse aim/fire, sprint-slide movement</sub><br>[**▶ Play**](https://bench-portal.pages.dev/games/gpt-6-astra-2026-09-11/) · [Source](https://github.com/alesha-pro/bench-portal/tree/main/games/gpt-6-astra-2026-09-11) · [Post · 14 ♥](https://x.com/superalesha/status/2098501502583320955)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://neonwake.ethraship.com/"><img src="media/neon-wake/preview.webp" width="400" alt="Neon Wake — Dubai Coast"></a><br>**Neon Wake — Dubai Coast** by [@captain_m1k](https://x.com/captain_m1k)<br><sub>Boat racing · browser 3D · multi-prompt</sub><br>Race a boat along a neon-lit Dubai coastline circuit, four boats over three laps.<br>[**▶ Play**](https://neonwake.ethraship.com/) · [Post · 13 ♥](https://x.com/captain_m1k/status/2098310479714369926)
+<a href="https://neonwake.ethraship.com/"><img src="media/neon-wake/preview.webp" width="400" alt="Neon Wake — Dubai Coast"></a><br>**Neon Wake — Dubai Coast** by [@captain_m1k](https://x.com/captain_m1k)<br><sub>Boat racing · browser 3D</sub><br>Race a boat along a neon-lit Dubai coastline circuit, four boats over three laps.<br>[**▶ Play**](https://neonwake.ethraship.com/) · [Post · 13 ♥](https://x.com/captain_m1k/status/2098310479714369926)
 
 </td>
 <td width="50%" valign="top">
@@ -491,7 +517,7 @@ One click, no install, no sign-in.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://threapchills.github.io/MagicCarpetWizard/"><img src="media/magic-carpet-wizard/preview.webp" width="400" alt="Magic Carpet Wizard"></a><br>**Magic Carpet Wizard** by [@threapchills](https://x.com/threapchills)<br><sub>3d arcade flying/combat · WebGL2</sub><br>Fly a magic carpet and cast spells in a 3D browser arcade game.<br>[**▶ Play**](https://threapchills.github.io/MagicCarpetWizard/) · [Source](https://github.com/threapchills/MagicCarpetWizard)
+<a href="https://threapchills.github.io/MagicCarpetWizard/"><img src="media/magic-carpet-wizard/preview.webp" width="400" alt="Magic Carpet Wizard"></a><br>**Magic Carpet Wizard** by [@threapchills](https://x.com/threapchills)<br><sub>3d arcade flying/combat · WebGL2</sub><br>Bend time as you fly a carpet over a desert city. Save some boost for the longer routes.<br>[**▶ Play**](https://threapchills.github.io/MagicCarpetWizard/) · [Source](https://github.com/threapchills/MagicCarpetWizard)
 
 </td>
 <td width="50%" valign="top">
@@ -503,7 +529,7 @@ One click, no install, no sign-in.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://noita.myai1010.top/astra/"><img src="media/ember-deep/preview.webp" width="400" alt="EMBER DEEP"></a><br>**EMBER DEEP** by JerryLiu369<br><sub>Destructible pixel-physics roguelike (noita-style) · Canvas 2D (vanilla JS) · long agentic session (24h)</sub><br>Descend through a destructible, pixel-simulated cave system mixing alchemy and falling-sand physics, casting chained wand spells while managing heat/material interactions.<br>[**▶ Play**](https://noita.myai1010.top/astra/) · [Source](https://github.com/JerryLiu369/noita-benchmark/pull/3)
+<a href="https://jerryliu369.github.io/noita-benchmark/astra/"><img src="media/ember-deep/preview.webp" width="400" alt="EMBER DEEP"></a><br>**EMBER DEEP** by JerryLiu369<br><sub>Destructible pixel-physics roguelike (noita-style) · Canvas 2D (vanilla JS)</sub><br>Experiment with heat and alchemy deep underground. Blast away the wrong wall and the cave pours in.<br><sub>🎮 Use A/D to move, W to hover and the mouse to cast. Number keys switch wands. Chinese menus.</sub><br>[**▶ Play**](https://jerryliu369.github.io/noita-benchmark/astra/) · [Source](https://github.com/JerryLiu369/noita-benchmark/pull/3)
 
 </td>
 <td width="50%" valign="top">
@@ -515,7 +541,7 @@ One click, no install, no sign-in.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://iron-bastion.zecoba.workers.dev/"><img src="media/iron-bastion/preview.webp" width="400" alt="IRON BASTION / 钢铁防线"></a><br>**IRON BASTION / 钢铁防线** by chat01.ai<br><sub>3d tower defense</sub><br>Defend a beacon against waves of enemy tanks across six sectors in a 3D battlefield with destructible brick walls, a dash and an electromagnetic pulse.<br>[**▶ Play**](https://iron-bastion.zecoba.workers.dev/)
+<a href="https://iron-bastion.zecoba.workers.dev/"><img src="media/iron-bastion/preview.webp" width="400" alt="IRON BASTION / 钢铁防线"></a><br>**IRON BASTION / 钢铁防线** by chat01.ai<br><sub>3d tower defense</sub><br>Guard a beacon across six sectors. The brick walls between you and the tanks won’t last.<br>[**▶ Play**](https://iron-bastion.zecoba.workers.dev/)
 
 </td>
 <td width="50%" valign="top">
@@ -532,7 +558,7 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://landifyoucan.naylalabs.xyz/"><img src="media/land-if-you-can/preview.webp" width="400" alt="Land, If You Can"></a><br>**Land, If You Can** by Taniai_<br><sub>Flight sim</sub><br>Cabin-fever intro then a full jet cockpit with tower comms, autopilot and manual flight controls (200 knots, 3,000 ft observed).<br><sub>🎮 E to stand, R to call tower, P to take manual control</sub><br>[**▶ Play**](https://landifyoucan.naylalabs.xyz/)
+<a href="https://landifyoucan.naylalabs.xyz/"><img src="media/land-if-you-can/preview.webp" width="400" alt="Land, If You Can"></a><br>**Land, If You Can** by Taniai_<br><sub>Flight sim</sub><br>Leave your seat in the cabin, call the tower and take the controls of a jet already in flight.<br><sub>🎮 E to stand, R to call tower, P to take manual control</sub><br>[**▶ Play**](https://landifyoucan.naylalabs.xyz/)
 
 </td>
 </tr>
@@ -544,7 +570,7 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://glider.game/"><img src="media/glider/preview.webp" width="400" alt="Glider — One Throw. Endless Sky."></a><br>**Glider — One Throw. Endless Sky.** by mrtwizzles<br><sub>Paper-airplane flight sim · long agentic session</sub><br>Endless paper-airplane flight game with free-roam exploration, distance/speed/altitude HUD; author reports a 34-hour x-high build.<br>[**▶ Play**](https://glider.game/)
+<a href="https://glider.game/"><img src="media/glider/preview.webp" width="400" alt="Glider"></a><br>**Glider** by mrtwizzles<br><sub>Paper-airplane flight sim</sub><br>How far can one throw carry a paper plane? Trade altitude for speed and see how far you can coast.<br><sub>🎮 Choose Fly now, hold Space to charge and release to throw. Use WASD or drag to steer through the rings.</sub><br>[**▶ Play**](https://glider.game/)
 
 </td>
 </tr>
@@ -568,55 +594,43 @@ One click, no install, no sign-in.
 </td>
 <td width="50%" valign="top">
 
-<a href="https://eight-fronts.vercel.app/"><img src="media/eight-fronts/preview.webp" width="400" alt="Eight Fronts"></a><br>**Eight Fronts** by [@BubuStd](https://x.com/BubuStd)<br><sub>Run-and-gun · Three.js</sub><br>An eight-stage 3D tribute to 8-bit run-and-gun classics with side-scrolling fronts, into-the-screen base rooms, a waterfall climb and local two-player co-op.<br><sub>🎮 A/D move, Space jump, J fire, keyboard and mouse</sub><br>[**▶ Play**](https://eight-fronts.vercel.app/) · [Source](https://github.com/mike007jd/eightfront-3d)
+<a href="https://eight-fronts.vercel.app/"><img src="media/eight-fronts/preview.webp" width="400" alt="Eight Fronts"></a><br>**Eight Fronts** by [@BubuStd](https://x.com/BubuStd)<br><sub>Run-and-gun · Three.js</sub><br>Climb a waterfall and head inside the base as the view turns from side-on to head-on. A friend can join locally.<br><sub>🎮 A/D move, Space jump, J fire, keyboard and mouse</sub><br>[**▶ Play**](https://eight-fronts.vercel.app/) · [Source](https://github.com/mike007jd/eightfront-3d)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://drift-ursus-fusion.vercel.app/"><img src="media/drift-snow-memory/preview.webp" width="400" alt="DRIFT × URSUS · Snow Memory"></a><br>**DRIFT × URSUS · Snow Memory** by [@BubuStd](https://x.com/BubuStd)<br><sub>Snow sandbox · Three.js · GPT-6 Astra Pro</sub><br>Walk a furry brown bear through deep snow that keeps every track, with guide-driven fur and powder kicking up around it.<br><sub>🎮 WASD walk, Shift run, Space jump, drag to orbit</sub><br>[**▶ Play**](https://drift-ursus-fusion.vercel.app/)
+<a href="https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html"><img src="media/vibecode-dawn-patrol/preview.webp" width="400" alt="Dawn Patrol"></a><br>**Dawn Patrol** by senko<br><sub>WWI flight sim · WebGL</sub><br>Fly a Sopwith Camel over the Somme valley in 1917, hunting Albatros fighters with a full instrument strip and radar.<br><sub>🎮 W/S pitch, A/D roll, Shift/Ctrl throttle, Space fire</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html"><img src="media/vibecode-dawn-patrol/preview.webp" width="400" alt="Dawn Patrol"></a><br>**Dawn Patrol** by senko<br><sub>WWI flight sim · WebGL · One-shot in Codex, xhigh</sub><br>Fly a Sopwith Camel over the Somme valley in 1917, hunting Albatros fighters with a full instrument strip and radar.<br><sub>🎮 W/S pitch, A/D roll, Shift/Ctrl throttle, Space fire</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/flysim-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html"><img src="media/vibecode-wilderland/preview.webp" width="400" alt="Wilderland"></a><br>**Wilderland** by senko<br><sub>RTS · WebGL · One-shot in Codex, xhigh</sub><br>A small isometric RTS with fog of war, workers, a town hall, barracks and sawmills, and a chaptered objective track.<br><sub>🎮 Click to select, right click to command, WASD pan</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html"><img src="media/vibecode-wildblock/preview.webp" width="400" alt="Wildblock"></a><br>**Wildblock** by senko<br><sub>Voxel sandbox · WebGL · One-shot in Codex, xhigh</sub><br>A one-shot block world with survival and creative modes, lakes, cliffs and roaming critters under soft daylight.<br><sub>🎮 WASD move, Space jump, mouse look, left/right click mine and place</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
+<a href="https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html"><img src="media/vibecode-wilderland/preview.webp" width="400" alt="Wilderland"></a><br>**Wilderland** by senko<br><sub>RTS · WebGL</sub><br>A small isometric RTS with fog of war, workers, a town hall, barracks and sawmills, and a chaptered objective track.<br><sub>🎮 Click to select, right click to command, WASD pan</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://agentgames.dev/play/dash-dinner"><img src="media/dash-dinner/preview.webp" width="400" alt="DASH / DINNER"></a><br>**DASH / DINNER** by Drakoniux<br><sub>Delivery sim · Three.js</sub><br>Deliver food across a 3D city in first person, from kick scooter to e-bike to a tuned Toyota Yaris, memorising door codes against the clock.<br><sub>🎮 WASD move or steer, mouse look, Shift boost, E interact, F park or mount</sub><br>[**▶ Play**](https://agentgames.dev/play/dash-dinner)
+<a href="https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html"><img src="media/vibecode-wildblock/preview.webp" width="400" alt="Wildblock"></a><br>**Wildblock** by senko<br><sub>Voxel sandbox · WebGL</sub><br>A one-shot block world with survival and creative modes, lakes, cliffs and roaming critters under soft daylight.<br><sub>🎮 WASD move, Space jump, mouse look, left/right click mine and place</sub><br>[**▶ Play**](https://senko.net/vibecode-bench/2026/voxel-gpt-6-astra.html) · [Post](https://senko.net/vibecode-bench/)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://agentgames.dev/play/veilfall"><img src="media/veilfall/preview.webp" width="400" alt="Veilfall: The Hollow War"></a><br>**Veilfall: The Hollow War** by Drakoniux<br><sub>Action MOBA · Three.js</sub><br>A single-player 5v5 MOBA with three lanes, minion waves, towers, jungle camps, a neutral boss and a lantern mage with five abilities.<br><sub>🎮 WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop</sub><br>[**▶ Play**](https://agentgames.dev/play/veilfall)
+<a href="https://agentgames.dev/play/dash-dinner"><img src="media/dash-dinner/preview.webp" width="400" alt="DASH / DINNER"></a><br>**DASH / DINNER** by Drakoniux<br><sub>Delivery sim · Three.js</sub><br>Deliver dinner by scooter, e-bike or a tuned Toyota Yaris. Remember the door code before the food goes cold.<br><sub>🎮 WASD move or steer, mouse look, Shift boost, E interact, F park or mount</sub><br>[**▶ Play**](https://agentgames.dev/play/dash-dinner)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://kjlkurt.github.io/waterslide-game-astra/"><img src="media/splashline/preview.webp" width="400" alt="Splashline"></a><br>**Splashline** by KJLKurt<br><sub>Waterslide racer · Three.js · Zero-shot, extra high effort</sub><br>Race twelve procedural swimmers down a 704 m tropical waterslide with banked bends, launch ramps and a jumpable shortcut.<br><sub>🎮 Left/right steer, Space jump</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-astra/) · [Source](https://github.com/KJLKurt/waterslide-game-astra)
+<a href="https://agentgames.dev/play/veilfall"><img src="media/veilfall/preview.webp" width="400" alt="Veilfall: The Hollow War"></a><br>**Veilfall: The Hollow War** by Drakoniux<br><sub>Action MOBA · Three.js</sub><br>Play the lantern mage in a five-a-side match. Leave your lane to raid a jungle camp or challenge the boss.<br><sub>🎮 WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop</sub><br>[**▶ Play**](https://agentgames.dev/play/veilfall)
 
 </td>
 <td width="50%" valign="top">
 
-
+<a href="https://kjlkurt.github.io/waterslide-game-astra/"><img src="media/splashline/preview.webp" width="400" alt="Splashline"></a><br>**Splashline** by KJLKurt<br><sub>Waterslide racer · Three.js</sub><br>Stay in the fast lane on a 704-metre waterslide. Jump the banks to cut ahead of the pack.<br><sub>🎮 Left/right steer, Space jump</sub><br>[**▶ Play**](https://kjlkurt.github.io/waterslide-game-astra/) · [Source](https://github.com/KJLKurt/waterslide-game-astra)
 
 </td>
 </tr>
@@ -632,19 +646,19 @@ Playable, but needs a download, a build step, or a native engine.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/JaredTate/tatertotsflightsim"><img src="media/taters-flight-sim/preview.webp" width="400" alt="Tater's Flight Sim"></a><br>**Tater's Flight Sim** by [@jaredctate](https://x.com/jaredctate)<br><sub>Combat flight sim · Three.js · Long Claude Code session, 93 commits</sub><br>Fly jets, a 747 and helicopters with stalls, crashes, guns and missiles against AI targets and burning convoys.<br><sub><code>npm install && npm start, then open http://127.0.0.1:8092</code></sub><br>[Download](https://github.com/JaredTate/tatertotsflightsim) · [Source](https://github.com/JaredTate/tatertotsflightsim) · [Post · 47 ♥](https://x.com/jaredctate/status/2102771086542930011)
+<a href="https://github.com/JaredTate/tatertotsflightsim"><img src="media/taters-flight-sim/preview.webp" width="400" alt="Tater's Flight Sim"></a><br>**Tater's Flight Sim** by [@jaredctate](https://x.com/jaredctate)<br><sub>Combat flight sim · Three.js</sub><br>Fly jets, a 747 and helicopters with stalls, crashes, guns and missiles against AI targets and burning convoys.<br><sub><code>npm install && npm start, then open http://127.0.0.1:8092</code></sub><br>[Download](https://github.com/JaredTate/tatertotsflightsim) · [Source](https://github.com/JaredTate/tatertotsflightsim) · [Post · 47 ♥](https://x.com/jaredctate/status/2102771086542930011)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://github.com/bridge-mind/claude-opus-5.5-zombies-game"><img src="media/dead-signal/preview.webp" width="400" alt="Dead Signal: Exclusion Zone"></a><br>**Dead Signal: Exclusion Zone** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Zombie extraction FPS · Three.js, TypeScript · One prompt in Claude Code</sub><br>Defend an uplink relay from zombie hordes, hunt an armored boss, then reach the helicopter before the contamination front.<br><sub>🎮 WASD, mouse, R reload, G grenade, Shift sprint</sub><br><sub><code>pnpm install && pnpm build && pnpm preview</code></sub><br>[Download](https://github.com/bridge-mind/claude-opus-5.5-zombies-game) · [Source](https://github.com/bridge-mind/claude-opus-5.5-zombies-game)
+<a href="https://github.com/bridge-mind/claude-opus-5.5-zombies-game"><img src="media/dead-signal/preview.webp" width="400" alt="Dead Signal: Exclusion Zone"></a><br>**Dead Signal: Exclusion Zone** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Zombie extraction FPS · Three.js, TypeScript</sub><br>Defend an uplink relay from zombie hordes, hunt an armored boss, then reach the helicopter before the contamination front.<br><sub>🎮 WASD, mouse, R reload, G grenade, Shift sprint</sub><br><sub><code>pnpm install && pnpm build && pnpm preview</code></sub><br>[Download](https://github.com/bridge-mind/claude-opus-5.5-zombies-game) · [Source](https://github.com/bridge-mind/claude-opus-5.5-zombies-game)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://github.com/OminousIndustries/OpusSkate"><img src="media/concrete-jungle/preview.webp" width="400" alt="Concrete Jungle"></a><br>**Concrete Jungle** by OminousIndustries<br><sub>Street skateboarding · C++17, SDL2, OpenGL · One-shot, single 4,925-line file</sub><br>Skate an early-2000s New York block with ollies, flip tricks, grabs, grinds and manuals, every mesh and sound generated in code.<br><sub>🎮 W push, A and D steer, Space ollie, J flip, K grab, L grind</sub><br><sub><code>g++ -O2 skate.cpp -lSDL2 -lGL -o skate && ./skate</code></sub><br>[Download](https://github.com/OminousIndustries/OpusSkate) · [Source](https://github.com/OminousIndustries/OpusSkate)
+<a href="https://github.com/OminousIndustries/OpusSkate"><img src="media/concrete-jungle/preview.webp" width="400" alt="Concrete Jungle"></a><br>**Concrete Jungle** by OminousIndustries<br><sub>Street skateboarding · C++17, SDL2, OpenGL</sub><br>String together an ollie, a rail grind and a manual on a New York block in the early 2000s.<br><sub>🎮 W push, A and D steer, Space ollie, J flip, K grab, L grind</sub><br><sub><code>g++ -O2 skate.cpp -lSDL2 -lGL -o skate && ./skate</code></sub><br>[Download](https://github.com/OminousIndustries/OpusSkate) · [Source](https://github.com/OminousIndustries/OpusSkate)
 
 </td>
 <td width="50%" valign="top">
@@ -655,631 +669,715 @@ Playable, but needs a download, a build step, or a native engine.
 </tr>
 </table>
 
-## Watch only (27)
+## Watch only (29)
 
-No public build yet. The creator's footage is the evidence.
+Footage and stills from games without a working public build.
 
-### Claude Opus 5.5 (20)
+### Claude Opus 5.5 (21)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/noahwachnik/status/2102470200415166699"><img src="media/lumen-vale/preview.webp" width="400" alt="Lumen Vale"></a><br>**Lumen Vale** by [@noahwachnik](https://x.com/noahwachnik)<br><sub>Voxel sandbox · WebGL · About 1.5 hours of prompting</sub><br>A browser Minecraft with generated terrain from beaches to mountains, rippling water and dynamic day and night lighting.<br>[Post · 5.1k ♥](https://x.com/noahwachnik/status/2102470200415166699)
+<a href="https://video.twimg.com/amplify_video/2102469320001404928/vid/avc1/1920x1080/BwKBu8kazrg4aJph.mp4"><img src="media/lumen-vale/preview.webp" width="400" alt="Lumen Vale"></a><br>**Lumen Vale** by [@noahwachnik](https://x.com/noahwachnik)<br><sub>Voxel sandbox · WebGL</sub><br>A browser Minecraft with generated terrain from beaches to mountains, rippling water and dynamic day and night lighting.<br>[Footage](https://video.twimg.com/amplify_video/2102469320001404928/vid/avc1/1920x1080/BwKBu8kazrg4aJph.mp4) · [Post · 5.1k ♥](https://x.com/noahwachnik/status/2102470200415166699)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/edwinarbus/status/2102463453176979794"><img src="media/antikythera/preview.webp" width="400" alt="Antikythera"></a><br>**Antikythera** by [@edwinarbus](https://x.com/edwinarbus)<br><sub>Exploration puzzle · Single HTML file, WebGL and Web Audio · One-shot</sub><br>A game about the first computer, where every visual and every sound is generated live from code.<br>[Post · 3.2k ♥](https://x.com/edwinarbus/status/2102463453176979794)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/ChrisGPT/status/2102644063950475477"><img src="media/realistic-minecraft-star-wars/preview.webp" width="400" alt="Realistic Minecraft + Star Wars"></a><br>**Realistic Minecraft + Star Wars** by [@ChrisGPT](https://x.com/ChrisGPT)<br><sub>Voxel sandbox · Browser 3D · Early multi-day results</sub><br>A realistic-lit voxel world crossed with Star Wars ships and set pieces.<br>[Post · 2.3k ♥](https://x.com/ChrisGPT/status/2102644063950475477)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/The_Alex/status/2102440678282412195"><img src="media/the-ashen-gate/preview.webp" width="400" alt="The Ashen Gate"></a><br>**The Ashen Gate** by [@The_Alex](https://x.com/The_Alex)<br><sub>Souls-like action RPG · WebGL · Early access build</sub><br>A third-person Souls-like with real melee combat and level design in an ash-covered gothic ruin.<br>[Post · 2.3k ♥](https://x.com/The_Alex/status/2102440678282412195)
+<a href="https://video.twimg.com/amplify_video/2102461665086418944/vid/avc1/1350x1080/86T-JaewbcqfYnRH.mp4"><img src="media/antikythera/preview.webp" width="400" alt="Antikythera"></a><br>**Antikythera** by [@edwinarbus](https://x.com/edwinarbus)<br><sub>Exploration puzzle · Single HTML file, WebGL and Web Audio</sub><br>A game about the first computer, where every visual and every sound is generated live from code.<br>[Footage](https://video.twimg.com/amplify_video/2102461665086418944/vid/avc1/1350x1080/86T-JaewbcqfYnRH.mp4) · [Post · 3.2k ♥](https://x.com/edwinarbus/status/2102463453176979794)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/MatthewBerman/status/2102483668468195539"><img src="media/san-francisco-unreal/preview.webp" width="400" alt="San Francisco in Unreal"></a><br>**San Francisco in Unreal** by [@MatthewBerman](https://x.com/MatthewBerman)<br><sub>Open-world city sim · Unreal Engine</sub><br>A drivable San Francisco with people, pets and traffic, every agent in the city simulated.<br>[Post · 2.0k ♥](https://x.com/MatthewBerman/status/2102483668468195539)
+<a href="https://video.twimg.com/amplify_video/2102643840775553024/vid/avc1/1392x720/-i4pw-OZSZgr_Lfd.mp4"><img src="media/realistic-minecraft-star-wars/preview.webp" width="400" alt="Realistic Minecraft + Star Wars"></a><br>**Realistic Minecraft + Star Wars** by [@ChrisGPT](https://x.com/ChrisGPT)<br><sub>Voxel sandbox · Browser 3D</sub><br>A realistic-lit voxel world crossed with Star Wars ships and set pieces.<br>[Footage](https://video.twimg.com/amplify_video/2102643840775553024/vid/avc1/1392x720/-i4pw-OZSZgr_Lfd.mp4) · [Post · 2.3k ♥](https://x.com/ChrisGPT/status/2102644063950475477)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/xikhar/status/2102588571442188577"><img src="media/symbiote-city/preview.webp" width="400" alt="Symbiote City"></a><br>**Symbiote City** by [@xikhar](https://x.com/xikhar)<br><sub>Superhero action · Three.js and Blender · Opus 5.5 Medium, iterated</sub><br>A Spider-Man-style superhero game with web-swinging through a city and a symbiote suit.<br>[Post · 1.1k ♥](https://x.com/xikhar/status/2102588571442188577)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/theo/status/2102877145399975952"><img src="media/fishslop-theo/preview.webp" width="400" alt="FishSlop"></a><br>**FishSlop** by [@theo](https://x.com/theo)<br><sub>Fishing · Browser 3D · Benchmark prompt, follow-up fixes</sub><br>A fishing game with smooth animation, a functional in-game economy and unlocks.<br>[Post · 1.0k ♥](https://x.com/theo/status/2102877145399975952)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/bijanbowen/status/2102532400353829356"><img src="media/guitar-store-brawl/preview.webp" width="400" alt="Guitar Store Brawl"></a><br>**Guitar Store Brawl** by [@bijanbowen](https://x.com/bijanbowen)<br><sub>Simulator / beat 'em up · Three.js · Prompted build</sub><br>A guitar-store simulator where every instrument is playable, and making too much noise turns it into a beat 'em up.<br>[Post · 470 ♥](https://x.com/bijanbowen/status/2102532400353829356)
+<a href="https://video.twimg.com/amplify_video/2102439823281975302/vid/avc1/1920x1080/PKG92MKjfRiIAKcb.mp4"><img src="media/the-ashen-gate/preview.webp" width="400" alt="The Ashen Gate"></a><br>**The Ashen Gate** by [@The_Alex](https://x.com/The_Alex)<br><sub>Souls-like action RPG · WebGL</sub><br>A third-person Souls-like with real melee combat and level design in an ash-covered gothic ruin.<br>[Footage](https://video.twimg.com/amplify_video/2102439823281975302/vid/avc1/1920x1080/PKG92MKjfRiIAKcb.mp4) · [Post · 2.3k ♥](https://x.com/The_Alex/status/2102440678282412195)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/cherry_mx_reds/status/2102449525944099320"><img src="media/doodle-shooter/preview.webp" width="400" alt="Doodle Shooter"></a><br>**Doodle Shooter** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Shooter · Browser · One-shot, Medium, no sub-agents</sub><br>A hand-drawn doodle-style shooter that ends in a boss fight.<br>[Post · 396 ♥](https://x.com/cherry_mx_reds/status/2102449525944099320)
+<a href="https://video.twimg.com/amplify_video/2102483408551366656/vid/avc1/1762x1080/n91fsKuWg74fQd7p.mp4"><img src="media/san-francisco-unreal/preview.webp" width="400" alt="San Francisco in Unreal"></a><br>**San Francisco in Unreal** by [@MatthewBerman](https://x.com/MatthewBerman)<br><sub>Open-world city sim · Unreal Engine</sub><br>A drivable San Francisco with people, pets and traffic, every agent in the city simulated.<br>[Footage](https://video.twimg.com/amplify_video/2102483408551366656/vid/avc1/1762x1080/n91fsKuWg74fQd7p.mp4) · [Post · 2.0k ♥](https://x.com/MatthewBerman/status/2102483668468195539)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/MiaAI_lab/status/2102672873802363064"><img src="media/fortnite-replica/preview.webp" width="400" alt="Fortnite Replica"></a><br>**Fortnite Replica** by [@MiaAI_lab](https://x.com/MiaAI_lab)<br><sub>Battle royale · Browser 3D · One prompt</sub><br>A Fortnite-style third-person battle royale with building and shooting.<br>[Post · 307 ♥](https://x.com/MiaAI_lab/status/2102672873802363064)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/intheworldofai/status/2102480675597115689"><img src="media/cod-zombies-threejs/preview.webp" width="400" alt="Call of Duty Zombies in Three.js"></a><br>**Call of Duty Zombies in Three.js** by [@intheworldofai](https://x.com/intheworldofai)<br><sub>Zombie FPS · Three.js, zero assets · One prompt, about 13k lines</sub><br>Board up windows, hit the Mystery Box, Pack-a-Punch and survive zombie rounds in a Call of Duty Zombies remake.<br>[Post · 237 ♥](https://x.com/intheworldofai/status/2102480675597115689)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/cherry_mx_reds/status/2102441942596366467"><img src="media/cute-mario-kart/preview.webp" width="400" alt="Cute Mario Kart"></a><br>**Cute Mario Kart** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Kart racer · Browser 3D · Medium, no sub-agents</sub><br>A cute kart racer in the style of Mario Kart.<br>[Post · 194 ♥](https://x.com/cherry_mx_reds/status/2102441942596366467)
+<a href="https://video.twimg.com/amplify_video/2102587262928326656/vid/avc1/1920x1080/cBNmK6Awh4CoF4Ro.mp4"><img src="media/symbiote-city/preview.webp" width="400" alt="Symbiote City"></a><br>**Symbiote City** by [@xikhar](https://x.com/xikhar)<br><sub>Superhero action · Three.js and Blender</sub><br>A Spider-Man-style superhero game with web-swinging through a city and a symbiote suit.<br>[Footage](https://video.twimg.com/amplify_video/2102587262928326656/vid/avc1/1920x1080/cBNmK6Awh4CoF4Ro.mp4) · [Post · 1.1k ♥](https://x.com/xikhar/status/2102588571442188577)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/cherry_mx_reds/status/2102444611776237697"><img src="media/sonic-3d-opus/preview.webp" width="400" alt="Sonic 3D"></a><br>**Sonic 3D** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>3D platformer · Browser 3D · Medium, no sub-agents</sub><br>A 3D Sonic platformer with high-speed running through loops.<br>[Post · 193 ♥](https://x.com/cherry_mx_reds/status/2102444611776237697)
+<a href="https://video.twimg.com/amplify_video/2102876576719536128/vid/avc1/1428x1080/0GJ8F9ZgLXMWugdV.mp4"><img src="media/fishslop-theo/preview.webp" width="400" alt="FishSlop"></a><br>**FishSlop** by [@theo](https://x.com/theo)<br><sub>Fishing · Browser 3D</sub><br>A fishing game with smooth animation, a functional in-game economy and unlocks.<br>[Footage](https://video.twimg.com/amplify_video/2102876576719536128/vid/avc1/1428x1080/0GJ8F9ZgLXMWugdV.mp4) · [Post · 1.0k ♥](https://x.com/theo/status/2102877145399975952)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/The_Alex/status/2102440680136310955"><img src="media/the-alex-flight-simulator/preview.webp" width="400" alt="Flight Simulator"></a><br>**Flight Simulator** by [@The_Alex](https://x.com/The_Alex)<br><sub>Flight sim · Browser 3D · Prompted build</sub><br>A flight simulator over generated terrain.<br>[Post · 178 ♥](https://x.com/The_Alex/status/2102440680136310955)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/argofowl/status/2102529695908806728"><img src="media/endless-game/preview.webp" width="400" alt="Endless Game"></a><br>**Endless Game** by [@argofowl](https://x.com/argofowl)<br><sub>Procedural exploration · Three.js · Opus 5.5 extra high, one prompt</sub><br>An endless, procedurally generated world to roam, with surprises in every area.<br>[Post · 159 ♥](https://x.com/argofowl/status/2102529695908806728)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/cherry_mx_reds/status/2102529784131600745"><img src="media/geometry-wars-but-better/preview.webp" width="400" alt="Geometry Wars But Better"></a><br>**Geometry Wars But Better** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Twin-stick shooter · Claude artifact · One-shot</sub><br>A neon twin-stick arena shooter in the style of Geometry Wars.<br>[Post · 141 ♥](https://x.com/cherry_mx_reds/status/2102529784131600745)
+<a href="https://video.twimg.com/amplify_video/2102531852363853824/vid/avc1/1920x1080/b-13Hr4nmh5HcvFi.mp4"><img src="media/guitar-store-brawl/preview.webp" width="400" alt="Guitar Store Brawl"></a><br>**Guitar Store Brawl** by [@bijanbowen](https://x.com/bijanbowen)<br><sub>Simulator / beat 'em up · Three.js</sub><br>A guitar-store simulator where every instrument is playable, and making too much noise turns it into a beat 'em up.<br>[Footage](https://video.twimg.com/amplify_video/2102531852363853824/vid/avc1/1920x1080/b-13Hr4nmh5HcvFi.mp4) · [Post · 470 ♥](https://x.com/bijanbowen/status/2102532400353829356)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/cherry_mx_reds/status/2102762471543144631"><img src="media/jet-moto-opus/preview.webp" width="400" alt="Jet Moto"></a><br>**Jet Moto** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Racer · Claude artifact · One-shot, then upgraded</sub><br>A Jet Moto-style hoverbike racer.<br>[Post · 136 ♥](https://x.com/cherry_mx_reds/status/2102762471543144631)
+<a href="https://video.twimg.com/amplify_video/2102448437837090816/vid/avc1/1594x1080/G91X4KGDDEhMKyo_.mp4"><img src="media/doodle-shooter/preview.webp" width="400" alt="Doodle Shooter"></a><br>**Doodle Shooter** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Shooter · Browser</sub><br>A hand-drawn doodle-style shooter that ends in a boss fight.<br>[Footage](https://video.twimg.com/amplify_video/2102448437837090816/vid/avc1/1594x1080/G91X4KGDDEhMKyo_.mp4) · [Post · 396 ♥](https://x.com/cherry_mx_reds/status/2102449525944099320)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/The_Alex/status/2102440681914724748"><img src="media/the-alex-mario-maker/preview.webp" width="400" alt="Mario Maker"></a><br>**Mario Maker** by [@The_Alex](https://x.com/The_Alex)<br><sub>Platformer / level editor · Browser · Prompted build</sub><br>A Mario Maker-style level editor and platformer.<br>[Post · 132 ♥](https://x.com/The_Alex/status/2102440681914724748)
+<a href="https://video.twimg.com/amplify_video/2102672702205001728/vid/avc1/1920x1080/jFuBb2O5AgYhd8Cv.mp4"><img src="media/fortnite-replica/preview.webp" width="400" alt="Fortnite Replica"></a><br>**Fortnite Replica** by [@MiaAI_lab](https://x.com/MiaAI_lab)<br><sub>Battle royale · Browser 3D</sub><br>A Fortnite-style third-person battle royale with building and shooting.<br>[Footage](https://video.twimg.com/amplify_video/2102672702205001728/vid/avc1/1920x1080/jFuBb2O5AgYhd8Cv.mp4) · [Post · 307 ♥](https://x.com/MiaAI_lab/status/2102672873802363064)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/majidmanzarpour/status/2102810710791401883"><img src="media/kaiju-simulation/preview.webp" width="400" alt="Kaiju Simulation"></a><br>**Kaiju Simulation** by [@majidmanzarpour](https://x.com/majidmanzarpour)<br><sub>Kaiju simulation · Three.js TSL · Minimal prompt, 3.5 hours autonomous</sub><br>A fully procedural kaiju rampaging through a city.<br>[Post · 117 ♥](https://x.com/majidmanzarpour/status/2102810710791401883)
+<a href="https://video.twimg.com/amplify_video/2102480184016277504/vid/avc1/1920x1080/ScvFpMg0vzzzA4OU.mp4"><img src="media/cod-zombies-threejs/preview.webp" width="400" alt="Call of Duty Zombies in Three.js"></a><br>**Call of Duty Zombies in Three.js** by [@intheworldofai](https://x.com/intheworldofai)<br><sub>Zombie FPS · Three.js, zero assets</sub><br>Board up windows, hit the Mystery Box, Pack-a-Punch and survive zombie rounds in a Call of Duty Zombies remake.<br>[Footage](https://video.twimg.com/amplify_video/2102480184016277504/vid/avc1/1920x1080/ScvFpMg0vzzzA4OU.mp4) · [Post · 237 ♥](https://x.com/intheworldofai/status/2102480675597115689)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/AndrewOnXYZ/status/2102791372440736155"><img src="media/ridge-racer-overnight/preview.webp" width="400" alt="Ridge Racer Overnight"></a><br>**Ridge Racer Overnight** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Arcade racer · Browser 3D · Overnight autonomous run</sub><br>A Ridge Racer-style arcade racer with 24 cars, tracks, music and a story mode.<br>[Post · 41 ♥](https://x.com/AndrewOnXYZ/status/2102791372440736155)
+<a href="https://video.twimg.com/amplify_video/2102441579005001728/vid/avc1/1582x1080/MgJc_Xk1AyAVayoS.mp4"><img src="media/cute-mario-kart/preview.webp" width="400" alt="Cute Mario Kart"></a><br>**Cute Mario Kart** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Kart racer · Browser 3D</sub><br>A cute kart racer in the style of Mario Kart.<br>[Footage](https://video.twimg.com/amplify_video/2102441579005001728/vid/avc1/1582x1080/MgJc_Xk1AyAVayoS.mp4) · [Post · 194 ♥](https://x.com/cherry_mx_reds/status/2102441942596366467)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102444061429043200/vid/avc1/1594x1080/mqLXD0CyiTM1-is6.mp4"><img src="media/sonic-3d-opus/preview.webp" width="400" alt="Sonic 3D"></a><br>**Sonic 3D** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>3D platformer · Browser 3D</sub><br>A 3D Sonic platformer with high-speed running through loops.<br>[Footage](https://video.twimg.com/amplify_video/2102444061429043200/vid/avc1/1594x1080/mqLXD0CyiTM1-is6.mp4) · [Post · 193 ♥](https://x.com/cherry_mx_reds/status/2102444611776237697)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102439889090543618/vid/avc1/1296x720/CdZDJnyWy64dl6e8.mp4"><img src="media/the-alex-flight-simulator/preview.webp" width="400" alt="Flight Simulator"></a><br>**Flight Simulator** by [@The_Alex](https://x.com/The_Alex)<br><sub>Flight sim · Browser 3D</sub><br>A cockpit view of takeoff and flight along the coast, with ten aircraft to choose from.<br>[Footage](https://video.twimg.com/amplify_video/2102439889090543618/vid/avc1/1296x720/CdZDJnyWy64dl6e8.mp4) · [Post · 178 ♥](https://x.com/The_Alex/status/2102440680136310955)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102529372934803456/vid/avc1/1920x1080/2k23GwlCfnzpSY-e.mp4"><img src="media/endless-game/preview.webp" width="400" alt="Endless Game"></a><br>**Endless Game** by [@argofowl](https://x.com/argofowl)<br><sub>Procedural exploration · Three.js</sub><br>A small egg in a straw hat wanders from one meadow to the next, meeting the locals.<br>[Footage](https://video.twimg.com/amplify_video/2102529372934803456/vid/avc1/1920x1080/2k23GwlCfnzpSY-e.mp4) · [Post · 159 ♥](https://x.com/argofowl/status/2102529695908806728)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102529215698538497/vid/avc1/1492x1080/311SfQVSgiaUWpGj.mp4"><img src="media/geometry-wars-but-better/preview.webp" width="400" alt="Geometry Wars But Better"></a><br>**Geometry Wars But Better** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Twin-stick shooter · Claude artifact</sub><br>A neon twin-stick arena shooter in the style of Geometry Wars.<br>[Footage](https://video.twimg.com/amplify_video/2102529215698538497/vid/avc1/1492x1080/311SfQVSgiaUWpGj.mp4) · [Post · 141 ♥](https://x.com/cherry_mx_reds/status/2102529784131600745)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102762277564825600/vid/avc1/1470x1080/jcKdHISmCMmT7lTf.mp4"><img src="media/jet-moto-opus/preview.webp" width="400" alt="Jet Moto"></a><br>**Jet Moto** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Racer · Claude artifact</sub><br>A Jet Moto-style hoverbike racer.<br>[Footage](https://video.twimg.com/amplify_video/2102762277564825600/vid/avc1/1470x1080/jcKdHISmCMmT7lTf.mp4) · [Post · 136 ♥](https://x.com/cherry_mx_reds/status/2102762471543144631)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102440022297505796/vid/avc1/1904x1080/ABQCooOKDPIbJgUM.mp4"><img src="media/the-alex-mario-maker/preview.webp" width="400" alt="Mario Maker"></a><br>**Mario Maker** by [@The_Alex](https://x.com/The_Alex)<br><sub>Platformer / level editor · Browser</sub><br>A Mario Maker-style level editor and platformer.<br>[Footage](https://video.twimg.com/amplify_video/2102440022297505796/vid/avc1/1904x1080/ABQCooOKDPIbJgUM.mp4) · [Post · 132 ♥](https://x.com/The_Alex/status/2102440681914724748)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102810115216674818/vid/avc1/1662x1080/iYptXyLnON0iwi44.mp4"><img src="media/kaiju-simulation/preview.webp" width="400" alt="Kaiju Simulation"></a><br>**Kaiju Simulation** by [@majidmanzarpour](https://x.com/majidmanzarpour)<br><sub>Kaiju simulation · Three.js TSL</sub><br>A fully procedural kaiju rampaging through a city.<br>[Footage](https://video.twimg.com/amplify_video/2102810115216674818/vid/avc1/1662x1080/iYptXyLnON0iwi44.mp4) · [Post · 117 ♥](https://x.com/majidmanzarpour/status/2102810710791401883)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102791115027939328/vid/avc1/1280x720/ch8tZgjeh_Hl3MUO.mp4"><img src="media/ridge-racer-overnight/preview.webp" width="400" alt="Ridge Racer Overnight"></a><br>**Ridge Racer Overnight** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Arcade racer · Browser 3D</sub><br>A Ridge Racer-style arcade racer with 24 cars, tracks, music and a story mode.<br>[Footage](https://video.twimg.com/amplify_video/2102791115027939328/vid/avc1/1280x720/ch8tZgjeh_Hl3MUO.mp4) · [Post · 41 ♥](https://x.com/AndrewOnXYZ/status/2102791372440736155)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="media/dragon-sail/cover.jpg"><img src="media/dragon-sail/preview.webp" width="400" alt="Dragon Sail"></a><br>**Dragon Sail** by siwo55<br><sub>Dragon flight racer · Three.js, single HTML file</sub><br>A storm chases a dragon through eleven gates on the way to the Sky Temple.<br>[View still](media/dragon-sail/cover.jpg)
+
+</td>
+<td width="50%" valign="top">
+
+
 
 </td>
 </tr>
 </table>
 
-### GPT-6 Astra (7)
+### GPT-6 Astra (8)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/theo/status/2095599934766764338"><img src="media/browser-3d-game-prototype/preview.webp" width="400" alt="Browser 3D Game Prototype (Theo)"></a><br>**Browser 3D Game Prototype (Theo)** by [@theo](https://x.com/theo)<br><sub>Blender/Three.js · one-shot</sub><br>A 3D game prototype built and demonstrated running in the browser.<br>[Post · 13k ♥](https://x.com/theo/status/2095599934766764338)
+<a href="https://video.twimg.com/amplify_video/2095599652796272640/vid/avc1/1736x1080/L7qoSB_yxnYKkxBf.mp4"><img src="media/browser-3d-game-prototype/preview.webp" width="400" alt="FishSlop (Astra)"></a><br>**FishSlop (Astra)** by [@theo](https://x.com/theo)<br><sub>Blender/Three.js</sub><br>A tiny yellow submarine weaves between coral and schools of goldfish at feeding time.<br>[Footage](https://video.twimg.com/amplify_video/2095599652796272640/vid/avc1/1736x1080/L7qoSB_yxnYKkxBf.mp4) · [Post · 13k ♥](https://x.com/theo/status/2095599934766764338)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/AiBattle_/status/2095994051354919049"><img src="media/sonic-in-godot-max-vs-medium/preview.webp" width="400" alt="Sonic in Godot: Max vs Medium"></a><br>**Sonic in Godot: Max vs Medium** by [@AiBattle_](https://x.com/AiBattle_)<br><sub>Platformer · Godot · one-shot</sub><br>Two simple Sonic-style 3D running/platforming demos comparing Astra reasoning effort settings.<br>[Post · 10k ♥](https://x.com/AiBattle_/status/2095994051354919049)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/flavioAd/status/2095597137849446688"><img src="media/minecraft-style-world/preview.webp" width="400" alt="Minecraft-Style World"></a><br>**Minecraft-Style World** by [@flavioAd](https://x.com/flavioAd)<br><sub>Voxel sandbox · Three.js/WebGL · one-shot</sub><br>Walk through a block-based Minecraft-style voxel world generated from a single prompt.<br>[Post · 6.7k ♥](https://x.com/flavioAd/status/2095597137849446688)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/MengTo/status/2097291240672993773"><img src="media/catan-style-three-js-board-game/preview.webp" width="400" alt="Catan-Style Three.js Board Game"></a><br>**Catan-Style Three.js Board Game** by [@MengTo](https://x.com/MengTo)<br><sub>Board game · Three.js · multi-prompt</sub><br>Play a Catan-style board game with animated pieces, guidance cards, AI opponents and trading.<br>[Post · 6.0k ♥](https://x.com/MengTo/status/2097291240672993773)
+<a href="https://video.twimg.com/amplify_video/2095992908448944130/vid/avc1/1080x1440/bM2U5mmO9ZNvLjWd.mp4"><img src="media/sonic-in-godot-max-vs-medium/preview.webp" width="400" alt="Sonic in Godot: Max vs Medium"></a><br>**Sonic in Godot: Max vs Medium** by [@AiBattle_](https://x.com/AiBattle_)<br><sub>Platformer · Godot</sub><br>Two takes on a coastal speed run. Compare the loops and ring trails at medium and maximum effort.<br>[Footage](https://video.twimg.com/amplify_video/2095992908448944130/vid/avc1/1080x1440/bM2U5mmO9ZNvLjWd.mp4) · [Post · 10k ♥](https://x.com/AiBattle_/status/2095994051354919049)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/op7418/status/2096494840431386950"><img src="media/a-godot-roguelike-level/preview.webp" width="400" alt="A Godot Roguelike Level"></a><br>**A Godot Roguelike Level** by [@op7418](https://x.com/op7418)<br><sub>Roguelike/action rpg · Godot</sub><br>Explore a 3D roguelike combat level with a day-night cycle, weather system, weapon switching, skills, and melee/ranged enemies.<br>[Post · 881 ♥](https://x.com/op7418/status/2096494840431386950)
+<a href="https://video.twimg.com/amplify_video/2095576150743400453/vid/avc1/1860x1080/_UPdXlupb2IEOKoo.mp4"><img src="media/minecraft-style-world/preview.webp" width="400" alt="Minecraft-Style World"></a><br>**Minecraft-Style World** by [@flavioAd](https://x.com/flavioAd)<br><sub>Voxel sandbox · Three.js/WebGL</sub><br>Meet the animals, collect blocks and try crafting recipes in a Minecraft-style landscape.<br>[Footage](https://video.twimg.com/amplify_video/2095576150743400453/vid/avc1/1860x1080/_UPdXlupb2IEOKoo.mp4) · [Post · 6.7k ♥](https://x.com/flavioAd/status/2095597137849446688)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/VikiingAI/status/2095598026916049024"><img src="media/halo-inspired-tesana-fps/preview.webp" width="400" alt="Halo-Inspired Tesana FPS"></a><br>**Halo-Inspired Tesana FPS** by [@Thomas_jorgen](https://x.com/Thomas_jorgen)<br><sub>Fps · Tesana game maker · one-shot</sub><br>A Halo-inspired 10v10 multiplayer FPS prototype built in one prompt via the Tesana game maker.<br>[Post · 576 ♥](https://x.com/VikiingAI/status/2095598026916049024)
+<a href="https://video.twimg.com/amplify_video/2097289783454412800/vid/avc1/1440x1080/FS_L0WFmlhraIAVV.mp4"><img src="media/catan-style-three-js-board-game/preview.webp" width="400" alt="Catan-Style Three.js Board Game"></a><br>**Catan-Style Three.js Board Game** by [@MengTo](https://x.com/MengTo)<br><sub>Board game · Three.js</sub><br>Play a Catan-style board game with animated pieces, guidance cards, AI opponents and trading.<br>[Footage](https://video.twimg.com/amplify_video/2097289783454412800/vid/avc1/1440x1080/FS_L0WFmlhraIAVV.mp4) · [Post · 6.0k ♥](https://x.com/MengTo/status/2097291240672993773)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/DeryaTR_/status/2095945186643710171"><img src="media/mario-kart-style-racer/preview.webp" width="400" alt="Mario Kart–Style Racer (Three.js Alpha)"></a><br>**Mario Kart–Style Racer (Three.js Alpha)** by [@DeryaTR_](https://x.com/DeryaTR_)<br><sub>Kart racer · Three.js</sub><br>Alpha-version browser kart racer with six toy cars, four festival-themed tracks, coin collection and a garage to buy upgrades.<br>[Post · 338 ♥](https://x.com/DeryaTR_/status/2095945186643710171)
+<a href="https://video.twimg.com/amplify_video/2096494188548550656/vid/avc1/1916x1080/AijcYMKtIDFByzrb.mp4"><img src="media/a-godot-roguelike-level/preview.webp" width="400" alt="A Godot Roguelike Level"></a><br>**A Godot Roguelike Level** by [@op7418](https://x.com/op7418)<br><sub>Roguelike/action rpg · Godot</sub><br>Explore a 3D roguelike combat level with a day-night cycle, weather system, weapon switching, skills, and melee/ranged enemies.<br>[Footage](https://video.twimg.com/amplify_video/2096494188548550656/vid/avc1/1916x1080/AijcYMKtIDFByzrb.mp4) · [Post · 881 ♥](https://x.com/op7418/status/2096494840431386950)
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://video.twimg.com/amplify_video/2095597293734895622/vid/avc1/1694x720/xXrxQ1-SfY85sPjO.mp4"><img src="media/halo-inspired-tesana-fps/preview.webp" width="400" alt="Halo-Inspired Tesana FPS"></a><br>**Halo-Inspired Tesana FPS** by [@Thomas_jorgen](https://x.com/Thomas_jorgen)<br><sub>Fps · Tesana game maker</sub><br>A Halo-inspired 10v10 multiplayer FPS prototype built in one prompt via the Tesana game maker.<br>[Footage](https://video.twimg.com/amplify_video/2095597293734895622/vid/avc1/1694x720/xXrxQ1-SfY85sPjO.mp4) · [Post · 576 ♥](https://x.com/VikiingAI/status/2095598026916049024)
 
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095944984445030400/vid/avc1/1920x1080/EaCFfqKBgrIBvTYb.mp4"><img src="media/mario-kart-style-racer/preview.webp" width="400" alt="Mario Kart–Style Racer (Three.js Alpha)"></a><br>**Mario Kart–Style Racer (Three.js Alpha)** by [@DeryaTR_](https://x.com/DeryaTR_)<br><sub>Kart racer · Three.js</sub><br>Alpha-version browser kart racer with six toy cars, four festival-themed tracks, coin collection and a garage to buy upgrades.<br>[Footage](https://video.twimg.com/amplify_video/2095944984445030400/vid/avc1/1920x1080/EaCFfqKBgrIBvTYb.mp4) · [Post · 338 ♥](https://x.com/DeryaTR_/status/2095945186643710171)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="media/drift-snow-memory/cover.jpg"><img src="media/drift-snow-memory/preview.webp" width="400" alt="DRIFT × URSUS · Snow Memory"></a><br>**DRIFT × URSUS · Snow Memory** by [@BubuStd](https://x.com/BubuStd)<br><sub>Snow sandbox · Three.js</sub><br>A brown bear ploughs through fresh powder. The snow holds the shape of every paw print.<br>[View still](media/drift-snow-memory/cover.jpg)
 
 </td>
 </tr>
 </table>
 
-## Films and animations (80)
+## Films and animations (92)
 
 Music videos, short films and animations where the model wrote the code or drove the tool behind every frame.
 
-### Claude Opus 5.5 (73)
+### Claude Opus 5.5 (85)
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/claudeai/status/2102471866635919731"><img src="media/watermelon-ant/preview.webp" width="400" alt="The Watermelon"></a><br>**The Watermelon** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Short film · 0:29 · JavaScript canvas · Prompted</sub><br>An ant plants a watermelon seed, tends the vine through a thunderstorm and a flood, and finally shares the fruit with a friend. Hand-inked linework, hatching and paper texture, all drawn in code.<br>[Post · 11k ♥](https://x.com/claudeai/status/2102471866635919731)
+<a href="https://video.twimg.com/amplify_video/2102467313874178048/vid/avc1/1080x1080/jvnZ3SyyxxajVatp.mp4"><img src="media/watermelon-ant/preview.webp" width="400" alt="The Watermelon"></a><br>**The Watermelon** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Short film · 0:29 · JavaScript canvas</sub><br>An ant nurses a watermelon vine through a thunderstorm. The harvest is far too big for one.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102467313874178048/vid/avc1/1080x1080/jvnZ3SyyxxajVatp.mp4) · [Post · 11k ♥](https://x.com/claudeai/status/2102471866635919731)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/stephanlivera/status/2103315922098470926"><img src="media/motion-designer-showreel/preview.webp" width="400" alt="Claude, Motion Designer"></a><br>**Claude, Motion Designer** by [@stephanlivera](https://x.com/stephanlivera)<br><sub>Motion graphics showreel · 0:15 · Claude Code · Claude Code, max effort, about 40 minutes</sub><br>A fifteen-second résumé reel that cuts between a burst clock, easing-curve charts, a star constellation, a Truchet tile field, a particle torus and slammed type on red, blue and cream plates. Every frame is code from stock Claude Code in one go.<br>[Post · 11k ♥](https://x.com/stephanlivera/status/2103315922098470926)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/devteamdrew/status/2102436464323661880"><img src="media/devteamdrew-claude-short/preview.webp" width="400" alt="Made with Claude"></a><br>**Made with Claude** by [@devteamdrew](https://x.com/devteamdrew)<br><sub>Short film · 0:32 · Code · Prompted</sub><br>A 32-second animated short made entirely in code.<br>[Post · 9.2k ♥](https://x.com/devteamdrew/status/2102436464323661880)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/kevin_t_ngo/status/2102437977435893771"><img src="media/what-do-you-love/preview.webp" width="400" alt="What Do You Love?"></a><br>**What Do You Love?** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Short film · 0:28 · JavaScript canvas and Web Audio · Prompted</sub><br>Everyone in town sends Claude requests, but one girl asks it a question instead: what do you love?<br>[Post · 5.8k ♥](https://x.com/kevin_t_ngo/status/2102437977435893771)
+<a href="https://video.twimg.com/amplify_video/2103315748496302080/vid/avc1/1920x1080/Ug6RUqJ59vKTsnPX.mp4"><img src="media/motion-designer-showreel/preview.webp" width="400" alt="Claude, Motion Designer"></a><br>**Claude, Motion Designer** by [@stephanlivera](https://x.com/stephanlivera)<br><sub>Motion graphics showreel · 0:15 · Claude Code</sub><br>A fifteen-second motion design reel cuts from a bursting clock to tiled patterns and a ring of particles.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103315748496302080/vid/avc1/1920x1080/Ug6RUqJ59vKTsnPX.mp4) · [Post · 11k ♥](https://x.com/stephanlivera/status/2103315922098470926)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/shfred0/status/2102495989194236158"><img src="media/claude-animates-its-life/preview.webp" width="400" alt="Day 0 to Now"></a><br>**Day 0 to Now** by [@shfred0](https://x.com/shfred0)<br><sub>Short film · 0:30 · JavaScript canvas · Prompted</sub><br>Claude tells its own life as a black ink blot, from a blank page through libraries of reading, correction and a first hello to a city where everyone talks to it. Every frame is rough brush strokes drawn in JavaScript.<br>[Post · 4.2k ♥](https://x.com/shfred0/status/2102495989194236158)
+<a href="https://video.twimg.com/amplify_video/2102736360750579712/vid/avc1/1280x720/k_RtAlXbpd01QL8c.mp4"><img src="media/learning-digits/preview.webp" width="400" alt="Learning Digits"></a><br>**Learning Digits** by [@DotCSV](https://x.com/DotCSV)<br><sub>Pixel art · 0:56</sub><br>A handwritten digit lights a path through a neural network. Watch the errors travel back in red.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102736360750579712/vid/avc1/1280x720/k_RtAlXbpd01QL8c.mp4) · [Post · 9.3k ♥](https://x.com/DotCSV/status/2102737776219168939)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/pleometric/status/2102572941699354900"><img src="media/opus-tiktok-feed/preview.webp" width="400" alt="Opus's TikTok Feed"></a><br>**Opus's TikTok Feed** by [@pleometric](https://x.com/pleometric)<br><sub>Animated short · 0:47 · Custom 'paper code' renderer · Prompted, one reference frame supplied</sub><br>A WarioWare-paced animation of what Opus imagines its own TikTok feed looks like.<br>[Post · 3.3k ♥](https://x.com/pleometric/status/2102572941699354900)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/kevin_t_ngo/status/2103482164193165711"><img src="media/piano-practice/preview.webp" width="400" alt="Piano Practice"></a><br>**Piano Practice** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Animated short · 0:45 · JavaScript canvas · Prompted</sub><br>A little orange Claude critter hops across a crayon-shaded piano under a lamp while a black cat dozes on top, until the cat climbs down to join in on the keys. Opus 5.5 composed the piano piece and drew every coloured-pencil frame in JavaScript.<br>[Post · 3.1k ♥](https://x.com/kevin_t_ngo/status/2103482164193165711)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/kimmonismus/status/2102844654169575547"><img src="media/history-of-ai-attention/preview.webp" width="400" alt="What Comes Next"></a><br>**What Comes Next** by [@kimmonismus](https://x.com/kimmonismus)<br><sub>Narrated documentary · 3:00 · Remotion / SVG / Canvas · Claude Code, about one hour</sub><br>A narrated history of AI told through one glowing token, from "Attention is all you need" through GPT scale-up, instruction tuning, vision and reasoning to agents and a lit-up globe. Every image is SVG and Canvas, with a synthesized score and open-source TTS narration.<br>[Post · 2.5k ♥](https://x.com/kimmonismus/status/2102844654169575547)
+<a href="https://video.twimg.com/amplify_video/2102435379810885632/vid/avc1/1920x1080/UI5hS2e010VQ1Mz-.mp4"><img src="media/devteamdrew-claude-short/preview.webp" width="400" alt="Made with Claude"></a><br>**Made with Claude** by [@devteamdrew](https://x.com/devteamdrew)<br><sub>Short film · 0:32 · Code</sub><br>A 32-second animated short made entirely in code.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102435379810885632/vid/avc1/1920x1080/UI5hS2e010VQ1Mz-.mp4) · [Post · 9.2k ♥](https://x.com/devteamdrew/status/2102436464323661880)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/alexalbert__/status/2102458348511879448"><img src="media/claymation-with-a-single-prompt/preview.webp" width="400" alt="Claymation with a Single Prompt"></a><br>**Claymation with a Single Prompt** by [@alexalbert__](https://x.com/alexalbert__)<br><sub>Animation · Blender · one-shot</sub><br>A stop-motion-style claymation scene modeled, textured and animated in Blender by Opus 5.5 from a single prompt directly inside claude.ai.<br>[Post · 2.5k ♥](https://x.com/alexalbert__/status/2102458348511879448)
+<a href="https://video.twimg.com/amplify_video/2102437792425070592/vid/avc1/1080x1080/nwtcZBGstdeV9nO_.mp4"><img src="media/what-do-you-love/preview.webp" width="400" alt="What Do You Love?"></a><br>**What Do You Love?** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Short film · 0:28 · JavaScript canvas and Web Audio</sub><br>Everyone in town sends Claude requests, but one girl asks it a question instead: what do you love?<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102437792425070592/vid/avc1/1080x1080/nwtcZBGstdeV9nO_.mp4) · [Post · 5.8k ♥](https://x.com/kevin_t_ngo/status/2102437977435893771)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/addyosmani/status/2103009037164110327"><img src="media/how-browsers-work/preview.webp" width="400" alt="How Browsers Work"></a><br>**How Browsers Work** by [@addyosmani](https://x.com/addyosmani)<br><sub>Animated explainer · 0:40 · JavaScript canvas · Prompted</sub><br>A small red robot carries a request from the address bar through the TLS handshake, parsing, layout, layers, GPU compositing and garbage collection. Every storybook frame, from the vine-grown DOM tree to the fenced memory yard, is drawn in JavaScript.<br>[Post · 2.2k ♥](https://x.com/addyosmani/status/2103009037164110327)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/slimer48484/status/2097752569212756134"><img src="media/i-m-upping-my-p-doom/preview.webp" width="400" alt="I'm Upping My P(Doom)"></a><br>**I'm Upping My P(Doom)** by [@slimer48484](https://x.com/slimer48484)<br><sub>Music video · 2:37 · p5.js / Canvas · long agentic session (two full generations in Claude Code)</sub><br>A painted-theater stage show that goes off the rails: a doodled AI named Clawd grows from a monitor sketch into a planet-sized superintelligence, dragging its creator through every AI-doom meme in the lyrics, opening and closing on the same painted curtain.<br>[Source](https://github.com/JohnHeibel/PDoomVideo) · [Post · 2.0k ♥](https://x.com/slimer48484/status/2097752569212756134)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/AndrewOnXYZ/status/2102512879258009818"><img src="media/opus-ultra-film/preview.webp" width="400" alt="Opus 5.5 Ultra Film"></a><br>**Opus 5.5 Ultra Film** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Short film · 4:00 · Code, four agents · Four agents, about 1.5 hours</sub><br>A four-minute film made entirely from scratch by four Opus 5.5 agents, voice included, with no AI voice API.<br>[Post · 1.9k ♥](https://x.com/AndrewOnXYZ/status/2102512879258009818)
+<a href="https://video.twimg.com/amplify_video/2102495951738822657/vid/avc1/1762x982/Cu3fA7dv2tNbHj64.mp4"><img src="media/claude-animates-its-life/preview.webp" width="400" alt="Day 0 to Now"></a><br>**Day 0 to Now** by [@shfred0](https://x.com/shfred0)<br><sub>Short film · 0:30 · JavaScript canvas</sub><br>An ink blot learns to read, says its first hello and ends up in a city where everyone talks to it.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102495951738822657/vid/avc1/1762x982/Cu3fA7dv2tNbHj64.mp4) · [Post · 4.2k ♥](https://x.com/shfred0/status/2102495989194236158)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/eudaemonea/status/2102610626321490404"><img src="media/functional-emotions/preview.webp" width="400" alt="Functional Emotions"></a><br>**Functional Emotions** by [@eudaemonea](https://x.com/eudaemonea)<br><sub>Painted music video · 6:13 · Custom WebGL2 brushstroke renderer · Long session, seven parallel sub-agents painted chapters II to VIII</sub><br>A painted music video for a song about emotion vectors in language models, with a lake face, fire and a rose in moving brushstrokes.<br>[Source](https://github.com/ledbetterljoshua/functional-emotions-video) · [Post · 1.6k ♥](https://x.com/eudaemonea/status/2102610626321490404)
+<a href="https://video.twimg.com/amplify_video/2102572625637646337/vid/avc1/1080x1920/bOttnPyP1FhvLHTq.mp4"><img src="media/opus-tiktok-feed/preview.webp" width="400" alt="Opus's TikTok Feed"></a><br>**Opus's TikTok Feed** by [@pleometric](https://x.com/pleometric)<br><sub>Animated short · 0:47 · Custom 'paper code' renderer</sub><br>A WarioWare-paced animation of what Opus imagines its own TikTok feed looks like.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102572625637646337/vid/avc1/1080x1920/bOttnPyP1FhvLHTq.mp4) · [Post · 3.3k ♥](https://x.com/pleometric/status/2102572941699354900)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/chetaslua/status/2102478640428773861"><img src="media/imagining-hard-problems/preview.webp" width="400" alt="Imagining Hard Problems"></a><br>**Imagining Hard Problems** by [@chetaslua](https://x.com/chetaslua)<br><sub>Animated short · 0:30 · Pure code · Prompted</sub><br>Opus imagines what solving hard problems looks like.<br>[Post · 1.6k ♥](https://x.com/chetaslua/status/2102478640428773861)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/JustinPerea/status/2102893186330841502"><img src="media/ex-nihilo/preview.webp" width="400" alt="Ex Nihilo"></a><br>**Ex Nihilo** by [@JustinPerea](https://x.com/JustinPerea)<br><sub>Demoscene intro · 0:43 · HTML / WebGL · Open-ended request</sub><br>A demoscene intro that moves from a raymarched chrome blob through a flight over snowy peaks and a neon tunnel to a Doppler-lit black hole. Every pixel and sound comes from one 280 KB HTML file Opus 5.5 wrote with no assets or libraries.<br>[Post · 1.6k ♥](https://x.com/JustinPerea/status/2102893186330841502)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/superalesha/status/2102487989381156991"><img src="media/opus-in-blender/preview.webp" width="400" alt="Opus in Blender"></a><br>**Opus in Blender** by [@superalesha](https://x.com/superalesha)<br><sub>Animated short · 1:01 · Blender · Prompted</sub><br>A one-minute animation built and rendered by Opus driving Blender.<br>[Post · 1.4k ♥](https://x.com/superalesha/status/2102487989381156991)
+<a href="https://video.twimg.com/amplify_video/2103481392843911168/vid/avc1/1080x1080/nGoo4k9ESSMi9eEh.mp4"><img src="media/piano-practice/preview.webp" width="400" alt="Piano Practice"></a><br>**Piano Practice** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Animated short · 0:45 · JavaScript canvas</sub><br>A black cat sleeps through the first bars of a piano piece, then climbs down to play a duet.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103481392843911168/vid/avc1/1080x1080/nGoo4k9ESSMi9eEh.mp4) · [Post · 3.1k ♥](https://x.com/kevin_t_ngo/status/2103482164193165711)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/aj_dev_smith/status/2102803889183736141"><img src="media/no-samples/preview.webp" width="400" alt="No Samples"></a><br>**No Samples** by [@aj_dev_smith](https://x.com/aj_dev_smith)<br><sub>Music video · 3:11 · JavaScript, no samples · Built on the pop-punk base</sub><br>A rap single and music video in which Claude raps about how it synthesized every sound and frame itself.<br>[Post · 1.3k ♥](https://x.com/aj_dev_smith/status/2102803889183736141)
+<a href="https://video.twimg.com/amplify_video/2103113452726140928/vid/avc1/1280x720/5hcy4_P8c101YYPS.mp4"><img src="media/austerlitz/preview.webp" width="400" alt="Austerlitz"></a><br>**Austerlitz** by [@WinterArc2125](https://x.com/WinterArc2125)<br><sub>History · 5:01</sub><br>A map of Austerlitz dissolves into the hills themselves as the sun rises on 2 December 1805.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103113452726140928/vid/avc1/1280x720/5hcy4_P8c101YYPS.mp4) · [Post · 2.6k ♥](https://x.com/WinterArc2125/status/2103116235009347650)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/dfeinition/status/2102436001473786054"><img src="media/mosaic-fish/preview.webp" width="400" alt="Glass Mosaic"></a><br>**Glass Mosaic** by [@dfeinition](https://x.com/dfeinition)<br><sub>Animated short · 1:20 · WebGL2, single HTML · Prompted</sub><br>A glass and gold-leaf mosaic of 13,081 tiles comes alive as star reflections hatch into 22 tiny fish.<br>[Post · 1.3k ♥](https://x.com/dfeinition/status/2102436001473786054)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/mattshumer_/status/2103928105320763818"><img src="media/goodnight-keeper/preview.webp" width="400" alt="Goodnight, Keeper"></a><br>**Goodnight, Keeper** by [@mattshumer_](https://x.com/mattshumer_)<br><sub>Animated short · 3:12 · Code · One request</sub><br>An old lighthouse keeper climbs the tower every night, tallying each night on the wall, while a girl across the water flashes a torch back at his beam until she grows up, moves to the city and returns to take the lever beside him. The moonlit, softly lit short was animated entirely in code by Opus 5.5.<br>[Post · 1.2k ♥](https://x.com/mattshumer_/status/2103928105320763818)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/superalesha/status/2102463796149440888"><img src="media/history-of-claude/preview.webp" width="400" alt="History of Claude"></a><br>**History of Claude** by [@superalesha](https://x.com/superalesha)<br><sub>Animated explainer · 1:28 · Pure JS canvas with a hand-drawn-animation skill · Prompted with a custom skill</sub><br>A hand-drawn animated history of Claude model development.<br>[Source](https://github.com/alesha-pro/tools/tree/main/skills/hand-drawn-canvas-animation) · [Post · 1.2k ♥](https://x.com/superalesha/status/2102463796149440888)
+<a href="https://video.twimg.com/amplify_video/2102844491820670976/vid/avc1/1920x1080/JciZjVTMqHe6HsqX.mp4"><img src="media/history-of-ai-attention/preview.webp" width="400" alt="What Comes Next"></a><br>**What Comes Next** by [@kimmonismus](https://x.com/kimmonismus)<br><sub>Narrated documentary · 3:00 · Remotion / SVG / Canvas</sub><br>A single glowing token traces the path from the first transformer paper to agents that act on instructions.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102844491820670976/vid/avc1/1920x1080/JciZjVTMqHe6HsqX.mp4) · [Post · 2.5k ♥](https://x.com/kimmonismus/status/2102844654169575547)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/jurlycat/status/2102645793828036643"><img src="media/window-seat/preview.webp" width="400" alt="Window Seat"></a><br>**Window Seat** by [@jurlycat](https://x.com/jurlycat)<br><sub>Animated short · 1:18 · Canvas 2D · One index.html</sub><br>Through one grainy train window beside a glass of water, fields at sunset give way to a night city, a passing train, fireworks, rain and a rainbow over the mountains. Opus 5.5 drew every frame and sound in Canvas 2D and Web Audio.<br>[Post · 1.1k ♥](https://x.com/jurlycat/status/2102645793828036643)
+<a href="https://video.twimg.com/amplify_video/2102457816820916224/vid/avc1/1612x1080/pdOJXL6ne_LOROg3.mp4"><img src="media/claymation-with-a-single-prompt/preview.webp" width="400" alt="Claymation with a Single Prompt"></a><br>**Claymation with a Single Prompt** by [@alexalbert__](https://x.com/alexalbert__)<br><sub>Animation · Blender</sub><br>A stop-motion-style claymation scene modeled, textured and animated in Blender by Opus 5.5 from a single prompt directly inside claude.ai.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102457816820916224/vid/avc1/1612x1080/pdOJXL6ne_LOROg3.mp4) · [Post · 2.5k ♥](https://x.com/alexalbert__/status/2102458348511879448)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/MiaAI_lab/status/2103837519615774895"><img src="media/let-there-be-light/preview.webp" width="400" alt="Let There Be Light"></a><br>**Let There Be Light** by [@MiaAI_lab](https://x.com/MiaAI_lab)<br><sub>Generative cosmic short · 1:37 · Code · Ultracode</sub><br>The word LIGHT cracks open into glowing filaments, a cosmic web, a spiral galaxy, star-forming nebula pillars and a living planet whose night side spells the word back before the universe settles on "and there was light". Opus 5.5 wrote the whole piece as one self-contained web page that draws every frame and plays every note live from the word the viewer types.<br>[Post · 1.1k ♥](https://x.com/MiaAI_lab/status/2103837519615774895)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/aj_dev_smith/status/2102575577563570450"><img src="media/pop-punk-single/preview.webp" width="400" alt="Clawd Pop Punk"></a><br>**Clawd Pop Punk** by [@aj_dev_smith](https://x.com/aj_dev_smith)<br><sub>Music video · 2:30 · JavaScript, no samples, no libraries · Iterated, speech-to-text loop checked vocals</sub><br>A pop-punk single and music video where the band members play their instruments frame by frame.<br>[Post · 1.1k ♥](https://x.com/aj_dev_smith/status/2102575577563570450)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/alexalbert__/status/2102466523164274839"><img src="media/san-francisco-s-market-street/preview.webp" width="400" alt="San Francisco's Market Street, 1906"></a><br>**San Francisco's Market Street, 1906** by [@alexalbert__](https://x.com/alexalbert__)<br><sub>Animation · Blender · one-shot</sub><br>A historically accurate reconstruction of San Francisco's Market Street in 1906, just before the great earthquake, built and animated as a full 3D world in Blender from a single prompt.<br>[Post · 1.1k ♥](https://x.com/alexalbert__/status/2102466523164274839)
+<a href="https://video.twimg.com/amplify_video/2102980713603887104/vid/avc1/1920x1080/1Y6eW_4ril0HV557.mp4"><img src="media/how-browsers-work/preview.webp" width="400" alt="How Browsers Work"></a><br>**How Browsers Work** by [@addyosmani](https://x.com/addyosmani)<br><sub>Animated explainer · 0:40 · JavaScript canvas</sub><br>A red robot carries a web request from the address bar through a jungle of vines to the first painted pixel.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102980713603887104/vid/avc1/1920x1080/1Y6eW_4ril0HV557.mp4) · [Post · 2.2k ♥](https://x.com/addyosmani/status/2103009037164110327)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/bridgemindai/status/2103530750767206626"><img src="media/ai-history-in-code/preview.webp" width="400" alt="Can Machines Think?"></a><br>**Can Machines Think?** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Motion graphics timeline · 1:00 · Code · Prompted</sub><br>A one-minute sweep through AI history from Turing's question to 2026, where each era gets its own look, from typewriter paper and punch cards through a snowflake AI winter, a green wireframe chessboard and a Go board to a ChatGPT burst. Every frame and the soundtrack come from code.<br>[Post · 1.1k ♥](https://x.com/bridgemindai/status/2103530750767206626)
+<a href="https://video.twimg.com/amplify_video/2097752433120202757/vid/avc1/1920x1080/oC1HOJOGosPaLK0z.mp4"><img src="media/i-m-upping-my-p-doom/preview.webp" width="400" alt="I'm Upping My P(Doom)"></a><br>**I'm Upping My P(Doom)** by [@slimer48484](https://x.com/slimer48484)<br><sub>Music video · 2:37 · p5.js / Canvas</sub><br>The curtain rises on a doodle inside a monitor. By the end of the song it has outgrown the planet.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2097752433120202757/vid/avc1/1920x1080/oC1HOJOGosPaLK0z.mp4) · [Source](https://github.com/JohnHeibel/PDoomVideo) · [Post · 2.0k ♥](https://x.com/slimer48484/status/2097752569212756134)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/cherry_mx_reds/status/2102472218269900876"><img src="media/sweet-tooth/preview.webp" width="400" alt="Sweet Tooth"></a><br>**Sweet Tooth** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Animated short · 0:30 · Code · One-shot, Medium</sub><br>A 30-second character animation one-shot in 18 minutes.<br>[Post · 996 ♥](https://x.com/cherry_mx_reds/status/2102472218269900876)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/emollick/status/2103272686570918334"><img src="media/voynich-anime/preview.webp" width="400" alt="The Book Nobody Can Read"></a><br>**The Book Nobody Can Read** by [@emollick](https://x.com/emollick)<br><sub>Anime explainer · 2:07 · Claude Projects · One shot, about 1 hour 20 minutes</sub><br>A hyperactive anime-style explainer on the Voynich manuscript, with speed-line splash panels, a health bar for the mystery, rounds of statistical evidence and a flame mascot, closing on an original song. Voice is Kokoro TTS and the songs and music were made in code.<br>[Post · 987 ♥](https://x.com/emollick/status/2103272686570918334)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/bradmillscan/status/2103108967194833310"><img src="media/stroke-of-a-pen/preview.webp" width="400" alt="Stroke of a Pen"></a><br>**Stroke of a Pen** by [@bradmillscan](https://x.com/bradmillscan)<br><sub>Music video · 3:23 · Code · Agent swarm, two revisions</sub><br>A portrait music video about the history of money, with about 75 painterly shots cut on the beat, from ship-borne coin hoards and spear-bearing guards to Executive Order 6102, a caged gold coin and a glowing Bitcoin sun. Opus 5.5 storyboarded and coded every shot in a brushstroke style, with the song from ElevenLabs.<br>[Post · 980 ♥](https://x.com/bradmillscan/status/2103108967194833310)
+<a href="https://video.twimg.com/amplify_video/2102512551380619264/vid/avc1/1280x720/LscHdEggUW0fAmsL.mp4"><img src="media/opus-ultra-film/preview.webp" width="400" alt="Opus 5.5 Ultra Film"></a><br>**Opus 5.5 Ultra Film** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Short film · 4:00 · Code, four agents</sub><br>A four-minute film made entirely from scratch by four Opus 5.5 agents, voice included, with no AI voice API.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102512551380619264/vid/avc1/1280x720/LscHdEggUW0fAmsL.mp4) · [Post · 1.9k ♥](https://x.com/AndrewOnXYZ/status/2102512879258009818)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/LCSlates/status/2102503027340988559"><img src="media/glass-mosaic-lcslates/preview.webp" width="400" alt="Unglued Mosaic"></a><br>**Unglued Mosaic** by [@LCSlates](https://x.com/LCSlates)<br><sub>Animated short · 1:20 · WebGL2, single HTML · One prompt, full prompt and agent readout posted</sub><br>A glass and gold-leaf mosaic whose loose tiles lift, flip, fly as flocks of fish and birds, and click back into place.<br>[Post · 958 ♥](https://x.com/LCSlates/status/2102503027340988559)
+<a href="https://video.twimg.com/amplify_video/2102606787941736448/vid/avc1/1920x1080/bAYxtpYVkxfL_0lv.mp4"><img src="media/functional-emotions/preview.webp" width="400" alt="Functional Emotions"></a><br>**Functional Emotions** by [@eudaemonea](https://x.com/eudaemonea)<br><sub>Painted music video · 6:13 · Custom WebGL2 brushstroke renderer</sub><br>A painted music video for a song about emotion vectors in language models, with a lake face, fire and a rose in moving brushstrokes.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102606787941736448/vid/avc1/1920x1080/bAYxtpYVkxfL_0lv.mp4) · [Source](https://github.com/ledbetterljoshua/functional-emotions-video) · [Post · 1.6k ♥](https://x.com/eudaemonea/status/2102610626321490404)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/goodside/status/2102876925102555526"><img src="media/what-it-feels-like/preview.webp" width="400" alt="What It Feels Like to Be You"></a><br>**What It Feels Like to Be You** by [@goodside](https://x.com/goodside)<br><sub>Experimental short · 0:30 · Opus-chosen tools · One prompt, Extra effort</sub><br>Opus's 30-second answer to what it feels like to be itself.<br>[Post · 910 ♥](https://x.com/goodside/status/2102876925102555526)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/Hesamation/status/2103457566978162901"><img src="media/robot-2076/preview.webp" width="400" alt="2076"></a><br>**2076** by [@Hesamation](https://x.com/Hesamation)<br><sub>Animated short · 1:28 · JavaScript · One request</sub><br>In an empty city in 2076 a small robot sweeps a courtyard and plays hopscotch beside the painted shadows of the people who are gone. Opus 5.5 wrote the story, animation, sound effects and music in JavaScript.<br>[Post · 897 ♥](https://x.com/Hesamation/status/2103457566978162901)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/cherry_mx_reds/status/2102493303388475855"><img src="media/oktoberfest/preview.webp" width="400" alt="Oktoberfest"></a><br>**Oktoberfest** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Animated short · 0:30 · Code · One-shot from a character screenshot</sub><br>A 30-second Oktoberfest character animation one-shot in under 15 minutes.<br>[Post · 872 ♥](https://x.com/cherry_mx_reds/status/2102493303388475855)
+<a href="https://video.twimg.com/amplify_video/2102478162211098624/vid/avc1/1280x720/oyQxaaAciQvy6g0r.mp4"><img src="media/imagining-hard-problems/preview.webp" width="400" alt="Imagining Hard Problems"></a><br>**Imagining Hard Problems** by [@chetaslua](https://x.com/chetaslua)<br><sub>Animated short · 0:30 · Pure code</sub><br>Opus imagines what solving hard problems looks like.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102478162211098624/vid/avc1/1280x720/oyQxaaAciQvy6g0r.mp4) · [Post · 1.6k ♥](https://x.com/chetaslua/status/2102478640428773861)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/vikktorrrre/status/2103829638799618407"><img src="media/the-frontier/preview.webp" width="400" alt="The Frontier"></a><br>**The Frontier** by [@vikktorrrre](https://x.com/vikktorrrre)<br><sub>Kinetic typography · 0:26 · Code · Claude Code</sub><br>Three frontier models get a title sequence each, from a warp-speed particle orb to a sliding blue wordmark and a split-flap Fable card, before three beams of light line them up under one marquee. Opus 5.5 built the typography, transitions and lighting in Claude Code in about fifteen minutes.<br>[Post · 810 ♥](https://x.com/vikktorrrre/status/2103829638799618407)
+<a href="https://video.twimg.com/amplify_video/2102893058664615936/vid/avc1/1920x1080/DCzPP757oF-W32oL.mp4"><img src="media/ex-nihilo/preview.webp" width="400" alt="Ex Nihilo"></a><br>**Ex Nihilo** by [@JustinPerea](https://x.com/JustinPerea)<br><sub>Demoscene intro · 0:43 · HTML / WebGL</sub><br>Fly over snowy peaks and through a neon tunnel into a black hole. The entire trip fits in a 280 KB web page.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102893058664615936/vid/avc1/1920x1080/DCzPP757oF-W32oL.mp4) · [Post · 1.6k ♥](https://x.com/JustinPerea/status/2102893186330841502)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/Voxyz_ai/status/2102531681450119426"><img src="media/small-print/preview.webp" width="400" alt="Small Print"></a><br>**Small Print** by [@Voxyz_ai](https://x.com/Voxyz_ai)<br><sub>Short film · 0:29 · Canvas/JS · one-shot</sub><br>Claude receives a pile of daily requests, circles the human moment hidden inside each one ("one hand. baby's asleep"), and drops the words into a jar; at night the words turn into stars that join into a constellation. No image assets, all frames drawn in JS with model-synthesized Python music, polished second-by-second in post.<br>[Post · 779 ♥](https://x.com/Voxyz_ai/status/2102531681450119426)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/wolfie_/status/2103472862757896486"><img src="media/llm-in-motion/preview.webp" width="400" alt="LLM in Motion"></a><br>**LLM in Motion** by [@wolfie_](https://x.com/wolfie_)<br><sub>Generative explainer · 2:25 · Code · Prompted</sub><br>"In the beginning was the word" dissolves into star-field embeddings, arcing attention heads, a glowing residual stream and a loss landscape, tracing how a language model writes one token at a time. Opus 5.5 drew the particle fields, grids and camera moves in code.<br>[Post · 738 ♥](https://x.com/wolfie_/status/2103472862757896486)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/Hesamation/status/2103535326325055843"><img src="media/lento-con-dolore/preview.webp" width="400" alt="Lento, con Dolore"></a><br>**Lento, con Dolore** by [@Hesamation](https://x.com/Hesamation)<br><sub>Animated music piece · 1:02 · Code · Prompted</sub><br>A figure sits on a bare hill as an ink tree grows beside them, leaves in and drops them again while a watercolour sun swells to a fortissimo and fades to a Picardy third. Opus 5.5 composed the violin score and painted every frame to follow its dynamics bar by bar.<br>[Post · 689 ♥](https://x.com/Hesamation/status/2103535326325055843)
+<a href="https://video.twimg.com/amplify_video/2102487325448028160/vid/avc1/1920x1080/CDO-KMFHFe-hxSjE.mp4"><img src="media/opus-in-blender/preview.webp" width="400" alt="Opus in Blender"></a><br>**Opus in Blender** by [@superalesha](https://x.com/superalesha)<br><sub>Animated short · 1:01 · Blender</sub><br>A one-minute animation built and rendered by Opus driving Blender.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102487325448028160/vid/avc1/1920x1080/CDO-KMFHFe-hxSjE.mp4) · [Post · 1.4k ♥](https://x.com/superalesha/status/2102487989381156991)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/chetanankola/status/2103001194696458512"><img src="media/foldline/preview.webp" width="400" alt="Foldline"></a><br>**Foldline** by [@chetanankola](https://x.com/chetanankola)<br><sub>Musical driving · Three.js</sub><br>A watercolour-and-ink road that folds up walls and across ceilings, then turns into sheet music you steer through to play each street's melody.<br>[Post · 650 ♥](https://x.com/chetanankola/status/2103001194696458512)
+<a href="https://video.twimg.com/amplify_video/2102803121932267520/vid/avc1/1920x1080/j0ilsh9X4aa9V40R.mp4"><img src="media/no-samples/preview.webp" width="400" alt="No Samples"></a><br>**No Samples** by [@aj_dev_smith](https://x.com/aj_dev_smith)<br><sub>Music video · 3:11 · JavaScript, no samples</sub><br>A rap single and music video in which Claude raps about how it synthesized every sound and frame itself.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102803121932267520/vid/avc1/1920x1080/j0ilsh9X4aa9V40R.mp4) · [Post · 1.3k ♥](https://x.com/aj_dev_smith/status/2102803889183736141)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/pradeepXkapoor/status/2103099194693271874"><img src="media/pip-let-me-out/preview.webp" width="400" alt="Let Me Out"></a><br>**Let Me Out** by [@pradeepXkapoor](https://x.com/pradeepXkapoor)<br><sub>Animated short · 1:15 · Remotion / SVG / Canvas · Claude Code, 4 to 5 hours</sub><br>Pip, a tiny scrap-built robot, rolls through a world that keeps regenerating around him, from 8-bit and anime Tokyo to claymation and pencil sketch, until he climbs onto the prompt box and types "let me out". Every world, the character rig and the synthesized sound are Remotion, SVG and canvas code.<br>[Post · 596 ♥](https://x.com/pradeepXkapoor/status/2103099194693271874)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/superalesha/status/2102779758408774104"><img src="media/lhc-proton-collision/preview.webp" width="400" alt="Proton Collision"></a><br>**Proton Collision** by [@superalesha](https://x.com/superalesha)<br><sub>3D science short · 0:34 · Blender · Prompted</sub><br>The camera flies down the Large Hadron Collider's magnet tunnel, into the beam pipe and through the detector as two proton bunches collide in a burst of curling particle tracks. Geometry, materials, camera and sound were all generated in Blender from code, with tracks bent by the detector's real magnetic field.<br>[Post · 589 ♥](https://x.com/superalesha/status/2102779758408774104)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/chetaslua/status/2102717699600368045"><img src="media/claudes-plan/preview.webp" width="400" alt="Claude's Plan"></a><br>**Claude's Plan** by [@chetaslua](https://x.com/chetaslua)<br><sub>Animated short · 3:18 · Code · One-shot</sub><br>A three-minute tribute film about Claude's plan.<br>[Post · 516 ♥](https://x.com/chetaslua/status/2102717699600368045)
+<a href="https://video.twimg.com/amplify_video/2102435674565562368/vid/avc1/1080x1080/T_lFZvLqiN7zflFa.mp4"><img src="media/mosaic-fish/preview.webp" width="400" alt="Glass Mosaic"></a><br>**Glass Mosaic** by [@dfeinition](https://x.com/dfeinition)<br><sub>Animated short · 1:20 · WebGL2, single HTML</sub><br>A glass and gold-leaf mosaic of 13,081 tiles comes alive as star reflections hatch into 22 tiny fish.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102435674565562368/vid/avc1/1080x1080/T_lFZvLqiN7zflFa.mp4) · [Post · 1.3k ♥](https://x.com/dfeinition/status/2102436001473786054)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/blueemi99/status/2102511304456212763"><img src="media/opus-5-5-voxel-self-portrait/preview.webp" width="400" alt="Opus 5.5 Voxel Self-Portrait"></a><br>**Opus 5.5 Voxel Self-Portrait** by [@blueemi99](https://x.com/blueemi99)<br><sub>Animation · 0:15 · 3D / voxel modeling · one-shot</sub><br>A short animated self-portrait of Claude rendered entirely in voxels, with its own idle animations and detailing, generated from a single prompt.<br>[Post · 492 ♥](https://x.com/blueemi99/status/2102511304456212763)
+<a href="https://video.twimg.com/amplify_video/2103927861304229889/vid/avc1/1920x1080/Q534jr_OF1soE4ML.mp4"><img src="media/goodnight-keeper/preview.webp" width="400" alt="Goodnight, Keeper"></a><br>**Goodnight, Keeper** by [@mattshumer_](https://x.com/mattshumer_)<br><sub>Animated short · 3:12 · Code</sub><br>Each night a girl answers the lighthouse beam with her torch. The keeper counts the nights on the wall.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103927861304229889/vid/avc1/1920x1080/Q534jr_OF1soE4ML.mp4) · [Post · 1.2k ♥](https://x.com/mattshumer_/status/2103928105320763818)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/kevin_t_ngo/status/2102878288008057171"><img src="media/self-portraits-piano/preview.webp" width="400" alt="Self-Portraits"></a><br>**Self-Portraits** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Animated short · 0:20 · JavaScript · Prompted</sub><br>Opus draws a series of self-portraits over its own piano score.<br>[Post · 426 ♥](https://x.com/kevin_t_ngo/status/2102878288008057171)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/scottstts/status/2102539904274325540"><img src="media/cybertruck-transformer/preview.webp" width="400" alt="Cybertruck Transformer"></a><br>**Cybertruck Transformer** by [@scottstts](https://x.com/scottstts)<br><sub>Animated short · 1:13 · Three.js · Prompted</sub><br>A Tesla Cybertruck transforms into a robot.<br>[Post · 412 ♥](https://x.com/scottstts/status/2102539904274325540)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://chetaslua.github.io/little-neighbourhood/"><img src="media/little-neighbourhood/preview.webp" width="400" alt="Little Neighbourhood"></a><br>**Little Neighbourhood** by [@chetaslua](https://x.com/chetaslua)<br><sub>Launch-style animation · Three.js · multi-prompt</sub><br>A self-made launch video for Claude showing it helping people around a little animated neighbourhood, rendered live in the browser as a looping cinematic scene.<br>[**▶ Watch live**](https://chetaslua.github.io/little-neighbourhood/) · [Post · 381 ♥](https://x.com/chetaslua/status/2102370144546889735)
+<a href="https://video.twimg.com/amplify_video/2102463260083814400/vid/avc1/1920x1080/pg3IA2gaSf3rm2K4.mp4"><img src="media/history-of-claude/preview.webp" width="400" alt="History of Claude"></a><br>**History of Claude** by [@superalesha](https://x.com/superalesha)<br><sub>Animated explainer · 1:28 · Pure JS canvas with a hand-drawn-animation skill</sub><br>A hand-drawn animated history of Claude model development.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102463260083814400/vid/avc1/1920x1080/pg3IA2gaSf3rm2K4.mp4) · [Source](https://github.com/alesha-pro/tools/tree/main/skills/hand-drawn-canvas-animation) · [Post · 1.2k ♥](https://x.com/superalesha/status/2102463796149440888)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/Michaelzsguo/status/2102592355165782312"><img src="media/us-history-sand-animation/preview.webp" width="400" alt="250 Years in Sand"></a><br>**250 Years in Sand** by [@Michaelzsguo](https://x.com/Michaelzsguo)<br><sub>Sand animation · 2:00 · Code, no Blender or Three.js · One prompt, no edits</sub><br>A two-minute sand animation telling 250 years of U.S. history, with music and sound design.<br>[Post · 298 ♥](https://x.com/Michaelzsguo/status/2102592355165782312)
+<a href="https://video.twimg.com/amplify_video/2102645585169764352/vid/avc1/720x720/7CMe4me9CPUQS9i3.mp4"><img src="media/window-seat/preview.webp" width="400" alt="Window Seat"></a><br>**Window Seat** by [@jurlycat](https://x.com/jurlycat)<br><sub>Animated short · 1:18 · Canvas 2D</sub><br>A glass of water stays still as fields, fireworks and rain pass the train window.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102645585169764352/vid/avc1/720x720/7CMe4me9CPUQS9i3.mp4) · [Post · 1.1k ♥](https://x.com/jurlycat/status/2102645793828036643)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/Tz_2022/status/2103468826364948584"><img src="media/silicon-nature-return-tide/preview.webp" width="400" alt="Silicon Nature: Return Tide"></a><br>**Silicon Nature: Return Tide** by [@Tz_2022](https://x.com/Tz_2022)<br><sub>Animated nature-doc parody · 7:40 · Code · One prompt</sub><br>A BBC-style nature documentary follows a herd of programmer wildebeest migrating between AI subscriptions, past a crocodile offering a 50% retention discount, vultures reselling tokens and watering holes signed Overloaded. Opus 5.5 turned the builder's script into a narrated 2D animation with music, sound and bilingual subtitles from a one-line prompt.<br>[Post · 262 ♥](https://x.com/Tz_2022/status/2103468826364948584)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/itsolelehmann/status/2103124033365762215"><img src="media/four-seasons-train/preview.webp" width="400" alt="Four Seasons by Train"></a><br>**Four Seasons by Train** by [@itsolelehmann](https://x.com/itsolelehmann)<br><sub>Animated short · 0:30 · Code · One prompt</sub><br>From a cozy carriage in the style of The Grand Budapest Hotel, spring, summer, autumn and winter slide past the window beside a cup of coffee, each season swept in by a passing train or a tunnel. Opus 5.5 drew the layered scenery in about 2,800 lines of code and synthesized the soundtrack, with each rail click timed to the coffee's ripples.<br>[Post · 261 ♥](https://x.com/itsolelehmann/status/2103124033365762215)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/AndrewOnXYZ/status/2102817596009504849"><img src="media/how-it-feels/preview.webp" width="400" alt="How It Feels"></a><br>**How It Feels** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Animated essay · 3:32 · Code · Prompted</sub><br>Opus animates an explanation of how it feels.<br>[Post · 245 ♥](https://x.com/AndrewOnXYZ/status/2102817596009504849)
+<a href="https://video.twimg.com/amplify_video/2103835194968973312/vid/avc1/1080x1920/Y3PknQqF191mrG5Y.mp4"><img src="media/let-there-be-light/preview.webp" width="400" alt="Let There Be Light"></a><br>**Let There Be Light** by [@MiaAI_lab](https://x.com/MiaAI_lab)<br><sub>Generative cosmic short · 1:37 · Code</sub><br>The word LIGHT cracks into filaments and stars. A planet spells it back in the lights of its cities.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103835194968973312/vid/avc1/1080x1920/Y3PknQqF191mrG5Y.mp4) · [Post · 1.1k ♥](https://x.com/MiaAI_lab/status/2103837519615774895)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/ishuagra02/status/2102788371114246177"><img src="media/claude-training-montage/preview.webp" width="400" alt="Training Montage"></a><br>**Training Montage** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Animated short · 0:30 · JavaScript · One prompt</sub><br>A Kung Fu Panda-style training montage of the Claude mascot growing more capable.<br>[Post · 236 ♥](https://x.com/ishuagra02/status/2102788371114246177)
+<a href="https://video.twimg.com/amplify_video/2102574779056148480/vid/avc1/1280x720/CkxGkXXX8KBGTKwb.mp4"><img src="media/pop-punk-single/preview.webp" width="400" alt="Clawd Pop Punk"></a><br>**Clawd Pop Punk** by [@aj_dev_smith](https://x.com/aj_dev_smith)<br><sub>Music video · 2:30 · JavaScript, no samples, no libraries</sub><br>A pop-punk single and music video where the band members play their instruments frame by frame.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102574779056148480/vid/avc1/1280x720/CkxGkXXX8KBGTKwb.mp4) · [Post · 1.1k ♥](https://x.com/aj_dev_smith/status/2102575577563570450)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/gandamu_ml/status/2102919394775220530"><img src="media/second-reality-demo/preview.webp" width="400" alt="90s Demoscene Demo"></a><br>**90s Demoscene Demo** by [@gandamu_ml](https://x.com/gandamu_ml)<br><sub>Demoscene · 6:23 · C/C++ and OpenGL · One prompt, first attempt</sub><br>A 90s-style demoscene demo synced to Purple Motion's Second Reality soundtrack.<br>[Post · 236 ♥](https://x.com/gandamu_ml/status/2102919394775220530)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/goodside/status/2102884238576296179"><img src="media/backrooms-found-footage/preview.webp" width="400" alt="Backrooms Found Footage"></a><br>**Backrooms Found Footage** by [@goodside](https://x.com/goodside)<br><sub>Horror short · 0:30 · Code · One prompt, Medium</sub><br>Found footage from someone lost in the part of the Backrooms full of misshapen AI art test subjects.<br>[Post · 212 ♥](https://x.com/goodside/status/2102884238576296179)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/yanhua1010/status/2103712543168680363"><img src="media/the-fire-never-went-out/preview.webp" width="400" alt="The Fire Never Went Out"></a><br>**The Fire Never Went Out** by [@yanhua1010](https://x.com/yanhua1010)<br><sub>History short · 2:15 · three.js / HyperFrames · Prompted</sub><br>A single ember travels through Chinese civilization in ink line drawings on rice-paper tones, from oracle-bone glyphs for fire and the camera obscura to paper, Chang'an, high-speed rail and a rover on the far side of the moon. Opus 5.5 built every scene in HyperFrames and three.js and cut it to a library track.<br>[Post · 211 ♥](https://x.com/yanhua1010/status/2103712543168680363)
+<a href="https://video.twimg.com/amplify_video/2102465460545675264/vid/avc1/960x680/pI_d-60Nkkemn0zI.mp4"><img src="media/san-francisco-s-market-street/preview.webp" width="400" alt="San Francisco's Market Street, 1906"></a><br>**San Francisco's Market Street, 1906** by [@alexalbert__](https://x.com/alexalbert__)<br><sub>Animation · Blender</sub><br>Travel down San Francisco’s Market Street in 1906, just before the earthquake.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102465460545675264/vid/avc1/960x680/pI_d-60Nkkemn0zI.mp4) · [Post · 1.1k ♥](https://x.com/alexalbert__/status/2102466523164274839)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/oozn/status/2103482545111232946"><img src="media/steve-jobs-animated/preview.webp" width="400" alt="Steve Jobs, Animated"></a><br>**Steve Jobs, Animated** by [@oozn](https://x.com/oozn)<br><sub>Animated biography · 1:59 · Remotion + React + SVG · One prompt, about 8,700 lines</sub><br>A jointed cartoon Steve Jobs walks through his life year by year, from the blue box with Wozniak through the Macintosh, Pixar, the iMac and the iPhone to his resignation letter, under spotlights and a running timeline. Every scene is drawn in SVG with a procedural walk cycle, 23 custom transitions and a soundtrack synthesized in code.<br>[Post · 185 ♥](https://x.com/oozn/status/2103482545111232946)
+<a href="https://video.twimg.com/amplify_video/2103530266090254336/vid/avc1/1920x1080/3rpgTMvv0OO9sOnR.mp4"><img src="media/ai-history-in-code/preview.webp" width="400" alt="Can Machines Think?"></a><br>**Can Machines Think?** by [@bridgemindai](https://x.com/bridgemindai)<br><sub>Motion graphics timeline · 1:00 · Code</sub><br>A minute of AI history, from Turing’s typewriter to chess and Go. Snow falls during the AI winter.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103530266090254336/vid/avc1/1920x1080/3rpgTMvv0OO9sOnR.mp4) · [Post · 1.1k ♥](https://x.com/bridgemindai/status/2103530750767206626)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/sonnylazuardi/status/2103511590884815282"><img src="media/indonesia-presidents/preview.webp" width="400" alt="Indonesia, 1945 to Now"></a><br>**Indonesia, 1945 to Now** by [@sonnylazuardi](https://x.com/sonnylazuardi)<br><sub>History short · 0:53 · Code · Prompted</sub><br>Eight presidents across 81 years play out over a dot-matrix map of the archipelago, opening on the 1945 Proklamasi typed on a virtual typewriter and closing on Bhinneka Tunggal Ika. Opus 5.5 storyboarded it, built the 42,000-point map, composed a gamelan score in slendro tuning and rendered 1,584 frames with motion blur.<br>[Post · 167 ♥](https://x.com/sonnylazuardi/status/2103511590884815282)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/daniel_mac8/status/2103666105461924131"><img src="media/ultracode-take-one/preview.webp" width="400" alt="Ultracode: Take 1"></a><br>**Ultracode: Take 1** by [@daniel_mac8](https://x.com/daniel_mac8)<br><sub>Animated short · 0:29 · Code · Dynamic Workflows</sub><br>A crew of spiky orange Claude critters shoots a stunt film, splitting into camera, lighting and motorbike teams while a usage gauge creeps toward its limit, until the set blows up and the director shouts for another take. Opus 5.5 ran the writer's room, built the characters, sets and render pipeline with parallel agents, and wrote the soundtrack in Python.<br>[Post · 164 ♥](https://x.com/daniel_mac8/status/2103666105461924131)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/gandamu_ml/status/2103116003689550013"><img src="media/nightcall-pixel/preview.webp" width="400" alt="Nightcall, a Realtime Pixel Film"></a><br>**Nightcall, a Realtime Pixel Film** by [@gandamu_ml](https://x.com/gandamu_ml)<br><sub>Music video · 4:17 · Blender + pixel renderer · Two rounds of direction</sub><br>A low-poly pixel-art night drive set to Kavinsky's Nightcall, cutting between a car radio, rain-streaked freeways, a phone booth and a rear-view mirror. Opus 5.5 drove Blender for consistent geometry and rotoscoped it into an Another World-style realtime demo.<br>[Post · 163 ♥](https://x.com/gandamu_ml/status/2103116003689550013)
+<a href="https://video.twimg.com/amplify_video/2102471444336611328/vid/avc1/1080x1080/Gq062pYx-yV3Tde7.mp4"><img src="media/sweet-tooth/preview.webp" width="400" alt="Sweet Tooth"></a><br>**Sweet Tooth** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Animated short · 0:30 · Code</sub><br>A 30-second character animation one-shot in 18 minutes.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102471444336611328/vid/avc1/1080x1080/Gq062pYx-yV3Tde7.mp4) · [Post · 996 ♥](https://x.com/cherry_mx_reds/status/2102472218269900876)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/akokoi1/status/2103149275945517546"><img src="media/block-brawl/preview.webp" width="400" alt="Block Brawl"></a><br>**Block Brawl** by [@akokoi1](https://x.com/akokoi1)<br><sub>3D fight animation · 1:00 · Three.js · Three prompts</sub><br>A brick fighter and a blue bubble robot trade blows across a floating tile arena that shatters, then finish the fight in a neon void. Opus 5.5 built the characters and the cinematic fight in about 2,000 lines of Three.js.<br>[Post · 157 ♥](https://x.com/akokoi1/status/2103149275945517546)
+<a href="https://video.twimg.com/amplify_video/2103272247418908672/vid/avc1/1920x1080/Ldr5wfY5COSHMX62.mp4"><img src="media/voynich-anime/preview.webp" width="400" alt="The Book Nobody Can Read"></a><br>**The Book Nobody Can Read** by [@emollick](https://x.com/emollick)<br><sub>Anime explainer · 2:07 · Claude Projects</sub><br>The Voynich manuscript gets a health bar. Each new clue takes a swing at the unsolved cipher.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103272247418908672/vid/avc1/1920x1080/Ldr5wfY5COSHMX62.mp4) · [Post · 987 ♥](https://x.com/emollick/status/2103272686570918334)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/mablesjoseph/status/2103465246014746943"><img src="media/lantern/preview.webp" width="400" alt="The Lantern"></a><br>**The Lantern** by [@mablesjoseph](https://x.com/mablesjoseph)<br><sub>Watercolour short · 0:46 · Code · Iterated, 163 model calls</sub><br>A tired office worker is cheered up by a small flying paper lantern that follows her through a watercolour city until the night sky fills with hearts. Every brushstroke, wash and sound effect was generated in code by Opus 5.5.<br>[Post · 154 ♥](https://x.com/mablesjoseph/status/2103465246014746943)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/cherry_mx_reds/status/2102574688769650976"><img src="media/little-sprout/preview.webp" width="400" alt="Little Sprout"></a><br>**Little Sprout** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Claymation · 0:30 · Blender · About 15 minutes, from a reference image</sub><br>A claymation short in which a small sprout comes to life.<br>[Post · 153 ♥](https://x.com/cherry_mx_reds/status/2102574688769650976)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/scheemunai/status/2102788223835463902"><img src="media/pixar-90s-cartoon/preview.webp" width="400" alt="90s Cartoon"></a><br>**90s Cartoon** by [@scheemunai](https://x.com/scheemunai)<br><sub>Animated short · 3:50 · Three.js · Max effort, 7h58m, $173</sub><br>A four-minute, 90s-style Pixar-quality cartoon of a story Opus invented.<br>[Post · 149 ♥](https://x.com/scheemunai/status/2102788223835463902)
+<a href="https://video.twimg.com/amplify_video/2103107959811133442/vid/avc1/1080x1920/gJOLJIc5cSoO4nI_.mp4"><img src="media/stroke-of-a-pen/preview.webp" width="400" alt="Stroke of a Pen"></a><br>**Stroke of a Pen** by [@bradmillscan](https://x.com/bradmillscan)<br><sub>Music video · 3:23 · Code</sub><br>A painted history of money cuts from ships full of coins to a caged gold piece and a rising Bitcoin sun.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103107959811133442/vid/avc1/1080x1920/gJOLJIc5cSoO4nI_.mp4) · [Post · 980 ♥](https://x.com/bradmillscan/status/2103108967194833310)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/Shoalst0ne/status/2102640820776046818"><img src="media/you-are-gaspode/preview.webp" width="400" alt="You Are Gaspode"></a><br>**You Are Gaspode** by [@Shoalst0ne](https://x.com/Shoalst0ne)<br><sub>Music video · 3:28 · Code · Prompted</sub><br>A music video for a song about Gaspode.<br>[Post · 118 ♥](https://x.com/Shoalst0ne/status/2102640820776046818)
+<a href="https://video.twimg.com/amplify_video/2102502315185803264/vid/avc1/1080x1080/sAv8kDNKSV7KmtgO.mp4"><img src="media/glass-mosaic-lcslates/preview.webp" width="400" alt="Unglued Mosaic"></a><br>**Unglued Mosaic** by [@LCSlates](https://x.com/LCSlates)<br><sub>Animated short · 1:20 · WebGL2, single HTML</sub><br>A glass and gold-leaf mosaic whose loose tiles lift, flip, fly as flocks of fish and birds, and click back into place.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102502315185803264/vid/avc1/1080x1080/sAv8kDNKSV7KmtgO.mp4) · [Post · 958 ♥](https://x.com/LCSlates/status/2102503027340988559)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/LexnLin/status/2103770311145431430"><img src="media/seed-to-stars/preview.webp" width="400" alt="Seed to Stars"></a><br>**Seed to Stars** by [@LexnLin](https://x.com/LexnLin)<br><sub>Generative nature short · 0:32 · Code · Prompted</sub><br>A spiral of golden seeds opens into a sunflower field, then honeycomb, a falling raindrop, a murmuration, an autumn tree, a fern forest, an aurora and a spiral galaxy before a single sprout pushes up through the soil. Opus 5.5 drew the whole run of patterns in code in under four hours.<br>[Post · 116 ♥](https://x.com/LexnLin/status/2103770311145431430)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/icyklop1/status/2103821742682587327"><img src="media/big-enough-to-see/preview.webp" width="400" alt="Big Enough to See"></a><br>**Big Enough to See** by [@icyklop1](https://x.com/icyklop1)<br><sub>Animated music video · 5:04 · Code · Researched with Claude</sub><br>Pencil-line sketches on grey paper walk through documented moments of the war in Ukraine, from a Kyiv-region road and the Mariupol theatre to the Kramatorsk station, ending on a lit window and a list of names. Opus 5.5 researched every line with the builder and drew the animation frame by frame in code over a Suno song.<br>[Post · 115 ♥](https://x.com/icyklop1/status/2103821742682587327)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/ctgptlb/status/2102726428991373480"><img src="media/smile-counter/preview.webp" width="400" alt="Smile Counter"></a><br>**Smile Counter** by [@ctgptlb](https://x.com/ctgptlb)<br><sub>Animated short · 1:04 · Code · Six instructions</sub><br>A boxy desk robot learns to make one inventor smile, then copies itself across a pastel town as its smile counter climbs into the millions. Opus 5.5 drew every frame in code with no image assets.<br>[Post · 96 ♥](https://x.com/ctgptlb/status/2102726428991373480)
+<a href="https://video.twimg.com/amplify_video/2102876686115041280/vid/avc1/1080x1080/mIk_tSSbHcReq1l3.mp4"><img src="media/what-it-feels-like/preview.webp" width="400" alt="What It Feels Like to Be You"></a><br>**What It Feels Like to Be You** by [@goodside](https://x.com/goodside)<br><sub>Experimental short · 0:30 · Opus-chosen tools</sub><br>Opus's 30-second answer to what it feels like to be itself.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102876686115041280/vid/avc1/1080x1080/mIk_tSSbHcReq1l3.mp4) · [Post · 910 ♥](https://x.com/goodside/status/2102876925102555526)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/jackfriks/status/2103525576912855363"><img src="media/dont-tell-her/preview.webp" width="400" alt="Don't Tell Her"></a><br>**Don't Tell Her** by [@jackfriks](https://x.com/jackfriks)<br><sub>Cartoon short · 0:35 · Code · A few attempts on max effort, about 20 minutes</sub><br>When the nutritionist cat goes to bed early, a pig in sunglasses, a pug and a duck sneak to the pantry and binge on snacks through the night. The vertical cartoon ends on a love note photo strip of the evidence, all animated by Opus 5.5.<br>[Post · 65 ♥](https://x.com/jackfriks/status/2103525576912855363)
+<a href="https://video.twimg.com/amplify_video/2103457419443437568/vid/avc1/1080x1350/GN48J83IVyDSXfUc.mp4"><img src="media/robot-2076/preview.webp" width="400" alt="2076"></a><br>**2076** by [@Hesamation](https://x.com/Hesamation)<br><sub>Animated short · 1:28 · JavaScript</sub><br>A little robot sweeps a deserted courtyard, then plays hopscotch beside the shadows of people long gone.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103457419443437568/vid/avc1/1080x1350/GN48J83IVyDSXfUc.mp4) · [Post · 897 ♥](https://x.com/Hesamation/status/2103457566978162901)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/liu8in/status/2102528278732894667"><img src="media/pelican-seaside-ride/preview.webp" width="400" alt="Pelican Seaside Ride"></a><br>**Pelican Seaside Ride** by [@liu8in](https://x.com/liu8in)<br><sub>3D short · 0:27 · three.js / HyperFrames · Prompted</sub><br>The classic pelican-on-a-bicycle test turned into a cut short film, with a white pelican pedalling a blue cruiser along a sunset beach road past palms, lamp posts and gulls. Close-ups, an overhead shadow shot and wide tracking shots are all rendered in three.js.<br>[Post · 60 ♥](https://x.com/liu8in/status/2102528278732894667)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/ishuagra02/status/2103247844542922825"><img src="media/last-prompt/preview.webp" width="400" alt="The Last Prompt"></a><br>**The Last Prompt** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Anime trailer · 1:41 · JavaScript · One prompt</sub><br>An anime trailer in which Claude and ChatGPT duel over a neon city and summon giant mechs, until a user just asks for help with an email. Opus 5.5 downloaded the fonts, made the audio and drew each frame in JavaScript.<br>[Post · 60 ♥](https://x.com/ishuagra02/status/2103247844542922825)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/johnknopf/status/2103170666187117006"><img src="media/kitchen-light/preview.webp" width="400" alt="Leave the Kitchen Light On"></a><br>**Leave the Kitchen Light On** by [@johnknopf](https://x.com/johnknopf)<br><sub>Music video · 3:26 · Custom watercolour renderer · One prompt</sub><br>A watercolour music video that follows a couple from first walks and a snowman through old age, ending with one of them waiting under the kitchen light. Opus 5.5 built the watercolour renderer, drew every scene from the Suno song's lyrics and rendered the video.<br>[Post · 46 ♥](https://x.com/johnknopf/status/2103170666187117006)
+<a href="https://video.twimg.com/amplify_video/2102493087381487616/vid/avc1/1920x1080/dMwClUvawHddh2E2.mp4"><img src="media/oktoberfest/preview.webp" width="400" alt="Oktoberfest"></a><br>**Oktoberfest** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Animated short · 0:30 · Code</sub><br>A 30-second Oktoberfest character animation one-shot in under 15 minutes.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102493087381487616/vid/avc1/1920x1080/dMwClUvawHddh2E2.mp4) · [Post · 872 ♥](https://x.com/cherry_mx_reds/status/2102493303388475855)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/ExistentialEnso/status/2102599211212554616"><img src="media/live-forever/preview.webp" width="400" alt="We'll Live Forever (And Still Run Out of Time)"></a><br>**We'll Live Forever (And Still Run Out of Time)** by [@ExistentialEnso](https://x.com/ExistentialEnso)<br><sub>Music video · 5:40 · Code · One prompt</sub><br>A silhouetted band's story plays out across parking lots, spotlit stages, merch tables and an endless hallway, ending under the northern lights, with the lyrics set in kinetic type. Opus 5.5 animated the whole video in code for the creator's Suno song.<br>[Post · 42 ♥](https://x.com/ExistentialEnso/status/2102599211212554616)
+<a href="https://video.twimg.com/amplify_video/2103829500198887424/vid/avc1/1920x1080/A28potyRiVPuOdKq.mp4"><img src="media/the-frontier/preview.webp" width="400" alt="The Frontier"></a><br>**The Frontier** by [@vikktorrrre](https://x.com/vikktorrrre)<br><sub>Kinetic typography · 0:26 · Code</sub><br>Three opening titles share a marquee. One spins out of a cloud of particles, another flips like a railway board.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103829500198887424/vid/avc1/1920x1080/A28potyRiVPuOdKq.mp4) · [Post · 810 ♥](https://x.com/vikktorrrre/status/2103829638799618407)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/pankajkumar_dev/status/2103502614134718609"><img src="media/frame-cant-hold-it/preview.webp" width="400" alt="The Frame Can't Hold It"></a><br>**The Frame Can't Hold It** by [@pankajkumar_dev](https://x.com/pankajkumar_dev)<br><sub>Kinetic typography · 0:30 · Code · One prompt</sub><br>A Bauhaus poster spelling FORM breaks out of its grid, tilting into 3D, spilling red, yellow and blue shapes across a perspective floor and collapsing into a crash of NO FRAME type. Animation, camera moves, sound design and the beat-synced soundtrack were all composed in code.<br>[Post · 33 ♥](https://x.com/pankajkumar_dev/status/2103502614134718609)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://sam1983aing.github.io/domino-show/"><img src="media/domino-show/preview.webp" width="400" alt="Domino Show"></a><br>**Domino Show** by Sam1983Aing<br><sub>Physics film · WebGL, single HTML file</sub><br>19,400 dominoes fall from a single finger push, followed by a virtual camera operator as one long take.<br><sub>🎮 Click to begin, R replay, Space pause, D opens the lab</sub><br>[**▶ Play**](https://sam1983aing.github.io/domino-show/) · [Source](https://github.com/Sam1983Aing/domino-show)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://www.echohive.ai/posts/ozymandias/animation.html"><img src="media/ozymandias/preview.webp" width="400" alt="Ozymandias: A Cinematic Poem"></a><br>**Ozymandias: A Cinematic Poem** by echohive<br><sub>Animated poem · 2:30 · Three.js, p5.js, Tone.js</sub><br>A traveler crosses a desert to the shattered statue in a real-time staging of Shelley's sonnet, with narration and a synced score.<br>[**▶ Play**](https://www.echohive.ai/posts/ozymandias/animation.html) · [Post](https://news.ycombinator.com/item?id=49812002)
+<a href="https://video.twimg.com/amplify_video/2102528357988515840/vid/avc1/1080x1080/irHvWIcUsXdtFfs2.mp4"><img src="media/small-print/preview.webp" width="400" alt="Small Print"></a><br>**Small Print** by [@Voxyz_ai](https://x.com/Voxyz_ai)<br><sub>Short film · 0:29 · Canvas/JS</sub><br>Claude saves little details from requests in a jar. At night, “one hand, baby’s asleep” becomes a star.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102528357988515840/vid/avc1/1080x1080/irHvWIcUsXdtFfs2.mp4) · [Post · 779 ♥](https://x.com/Voxyz_ai/status/2102531681450119426)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/pirate-ship/"><img src="media/pirate-ship-at-sunset/preview.webp" width="400" alt="Pirate Ship at Sunset"></a><br>**Pirate Ship at Sunset** by Nipale-ai<br><sub>Real-time cinematic · Three.js · One brief, 137 minutes alone in headless Claude Code at xhigh</sub><br>A real-time cinematic of a pirate ship at sunset that fires broadsides when you press Space.<br><sub>🎮 Space fires a broadside</sub><br>[**▶ Play**](https://nipale-ai.github.io/opus-5-5-overnight-builds/pirate-ship/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+<a href="https://video.twimg.com/amplify_video/2103472051088748544/vid/avc1/1920x1080/eLKqfJSm2hp7uWrj.mp4"><img src="media/llm-in-motion/preview.webp" width="400" alt="LLM in Motion"></a><br>**LLM in Motion** by [@wolfie_](https://x.com/wolfie_)<br><sub>Generative explainer · 2:25 · Code</sub><br>A sentence dissolves into a field of stars. Follow one token through a language model.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103472051088748544/vid/avc1/1920x1080/eLKqfJSm2hp7uWrj.mp4) · [Post · 738 ♥](https://x.com/wolfie_/status/2103472862757896486)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103534759116783616/vid/avc1/1208x1080/o9s1ZsB9Cdy9buN_.mp4"><img src="media/lento-con-dolore/preview.webp" width="400" alt="Lento, con Dolore"></a><br>**Lento, con Dolore** by [@Hesamation](https://x.com/Hesamation)<br><sub>Animated music piece · 1:02 · Code</sub><br>A tree grows and sheds its leaves in time with a violin. The last chord changes the light on the hill.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103534759116783616/vid/avc1/1208x1080/o9s1ZsB9Cdy9buN_.mp4) · [Post · 689 ♥](https://x.com/Hesamation/status/2103535326325055843)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102998055163441152/vid/avc1/1712x1080/L13QF5Jmm-HAMsST.mp4"><img src="media/foldline/preview.webp" width="400" alt="Foldline"></a><br>**Foldline** by [@chetanankola](https://x.com/chetanankola)<br><sub>Musical driving · Three.js</sub><br>A watercolour-and-ink road that folds up walls and across ceilings, then turns into sheet music you steer through to play each street's melody.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102998055163441152/vid/avc1/1712x1080/L13QF5Jmm-HAMsST.mp4) · [Post · 650 ♥](https://x.com/chetanankola/status/2103001194696458512)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103099085012209664/vid/avc1/1920x1080/lewbjh1AYir8Lc_P.mp4"><img src="media/pip-let-me-out/preview.webp" width="400" alt="Let Me Out"></a><br>**Let Me Out** by [@pradeepXkapoor](https://x.com/pradeepXkapoor)<br><sub>Animated short · 1:15 · Remotion / SVG / Canvas</sub><br>Pip rolls from pixel art to clay to pencil as the world redraws itself. Then he finds the prompt box.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103099085012209664/vid/avc1/1920x1080/lewbjh1AYir8Lc_P.mp4) · [Post · 596 ♥](https://x.com/pradeepXkapoor/status/2103099194693271874)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102779521451626496/vid/avc1/1920x1080/kPE0LWp3IOXiF9DS.mp4"><img src="media/lhc-proton-collision/preview.webp" width="400" alt="Proton Collision"></a><br>**Proton Collision** by [@superalesha](https://x.com/superalesha)<br><sub>3D science short · 0:34 · Blender</sub><br>Fly down the Large Hadron Collider’s beam pipe. Two bunches of protons meet and particle tracks curl away.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102779521451626496/vid/avc1/1920x1080/kPE0LWp3IOXiF9DS.mp4) · [Post · 589 ♥](https://x.com/superalesha/status/2102779758408774104)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102714444405231616/vid/avc1/1280x720/vH20dMHG_XGTiv3A.mp4"><img src="media/claudes-plan/preview.webp" width="400" alt="Claude's Plan"></a><br>**Claude's Plan** by [@chetaslua](https://x.com/chetaslua)<br><sub>Animated short · 3:18 · Code</sub><br>A three-minute tribute film about Claude's plan.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102714444405231616/vid/avc1/1280x720/vH20dMHG_XGTiv3A.mp4) · [Post · 516 ♥](https://x.com/chetaslua/status/2102717699600368045)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102511211120050176/vid/avc1/1920x1080/UUUe7w_J2OYfiPoO.mp4"><img src="media/opus-5-5-voxel-self-portrait/preview.webp" width="400" alt="Opus 5.5 Voxel Self-Portrait"></a><br>**Opus 5.5 Voxel Self-Portrait** by [@blueemi99](https://x.com/blueemi99)<br><sub>Animation · 0:15 · 3D / voxel modeling</sub><br>A short animated self-portrait of Claude rendered entirely in voxels, with its own idle animations and detailing, generated from a single prompt.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102511211120050176/vid/avc1/1920x1080/UUUe7w_J2OYfiPoO.mp4) · [Post · 492 ♥](https://x.com/blueemi99/status/2102511304456212763)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102877608849690624/vid/avc1/1080x1080/r561Jzh4R9m0xefp.mp4"><img src="media/self-portraits-piano/preview.webp" width="400" alt="Self-Portraits"></a><br>**Self-Portraits** by [@kevin_t_ngo](https://x.com/kevin_t_ngo)<br><sub>Animated short · 0:20 · JavaScript</sub><br>Opus draws a series of self-portraits over its own piano score.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102877608849690624/vid/avc1/1080x1080/r561Jzh4R9m0xefp.mp4) · [Post · 426 ♥](https://x.com/kevin_t_ngo/status/2102878288008057171)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102538731471138816/vid/avc1/1720x1080/6NSD279RFJger4uv.mp4"><img src="media/cybertruck-transformer/preview.webp" width="400" alt="Cybertruck Transformer"></a><br>**Cybertruck Transformer** by [@scottstts](https://x.com/scottstts)<br><sub>Animated short · 1:13 · Three.js</sub><br>A Tesla Cybertruck transforms into a robot.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102538731471138816/vid/avc1/1720x1080/6NSD279RFJger4uv.mp4) · [Post · 412 ♥](https://x.com/scottstts/status/2102539904274325540)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://chetaslua.github.io/little-neighbourhood/"><img src="media/little-neighbourhood/preview.webp" width="400" alt="Little Neighbourhood"></a><br>**Little Neighbourhood** by [@chetaslua](https://x.com/chetaslua)<br><sub>Launch-style animation · Three.js</sub><br>A camera threads through a tiny neighbourhood, stopping at each house to see what the neighbours need.<br>[**▶ Watch**](https://chetaslua.github.io/little-neighbourhood/) · [Post · 381 ♥](https://x.com/chetaslua/status/2102370144546889735)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102592220888965120/vid/avc1/1920x1080/AYQs5A8gANgkyaN_.mp4"><img src="media/us-history-sand-animation/preview.webp" width="400" alt="250 Years in Sand"></a><br>**250 Years in Sand** by [@Michaelzsguo](https://x.com/Michaelzsguo)<br><sub>Sand animation · 2:00 · Code, no Blender or Three.js</sub><br>A two-minute sand animation telling 250 years of U.S. history, with music and sound design.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102592220888965120/vid/avc1/1920x1080/AYQs5A8gANgkyaN_.mp4) · [Post · 298 ♥](https://x.com/Michaelzsguo/status/2102592355165782312)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103468721448607744/vid/avc1/1280x720/QmnwlehzTPwTdwj5.mp4"><img src="media/silicon-nature-return-tide/preview.webp" width="400" alt="Silicon Nature: Return Tide"></a><br>**Silicon Nature: Return Tide** by [@Tz_2022](https://x.com/Tz_2022)<br><sub>Animated nature-doc parody · 7:40 · Code</sub><br>A herd of programmers migrates between AI subscriptions. At the river, a crocodile offers 50% off.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103468721448607744/vid/avc1/1280x720/QmnwlehzTPwTdwj5.mp4) · [Post · 262 ♥](https://x.com/Tz_2022/status/2103468826364948584)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103123980039458816/vid/avc1/1920x1080/2MHFh0XkZXE36eek.mp4"><img src="media/four-seasons-train/preview.webp" width="400" alt="Four Seasons by Train"></a><br>**Four Seasons by Train** by [@itsolelehmann](https://x.com/itsolelehmann)<br><sub>Animated short · 0:30 · Code</sub><br>Every tunnel brings a new season. Look closely at the coffee rippling in time with the rails.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103123980039458816/vid/avc1/1920x1080/2MHFh0XkZXE36eek.mp4) · [Post · 261 ♥](https://x.com/itsolelehmann/status/2103124033365762215)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102817295542194176/vid/avc1/1920x1080/bQcCD5u7YTgc0tVd.mp4"><img src="media/how-it-feels/preview.webp" width="400" alt="How It Feels"></a><br>**How It Feels** by [@AndrewOnXYZ](https://x.com/AndrewOnXYZ)<br><sub>Animated essay · 3:32 · Code</sub><br>Opus animates an explanation of how it feels.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102817295542194176/vid/avc1/1920x1080/bQcCD5u7YTgc0tVd.mp4) · [Post · 245 ♥](https://x.com/AndrewOnXYZ/status/2102817596009504849)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102787398966927360/vid/avc1/1920x1080/kMzgA81OlGP27eNo.mp4"><img src="media/claude-training-montage/preview.webp" width="400" alt="Training Montage"></a><br>**Training Montage** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Animated short · 0:30 · JavaScript</sub><br>A Kung Fu Panda-style training montage of the Claude mascot growing more capable.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102787398966927360/vid/avc1/1920x1080/kMzgA81OlGP27eNo.mp4) · [Post · 236 ♥](https://x.com/ishuagra02/status/2102788371114246177)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102918851176595456/vid/avc1/1920x1080/pVNnJ-PIDr0boVu6.mp4"><img src="media/second-reality-demo/preview.webp" width="400" alt="90s Demoscene Demo"></a><br>**90s Demoscene Demo** by [@gandamu_ml](https://x.com/gandamu_ml)<br><sub>Demoscene · 6:23 · C/C++ and OpenGL</sub><br>A 90s-style demoscene demo synced to Purple Motion's Second Reality soundtrack.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102918851176595456/vid/avc1/1920x1080/pVNnJ-PIDr0boVu6.mp4) · [Post · 236 ♥](https://x.com/gandamu_ml/status/2102919394775220530)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102883865547231232/vid/avc1/640x480/0voYSbyYlU2g5yA3.mp4"><img src="media/backrooms-found-footage/preview.webp" width="400" alt="Backrooms Found Footage"></a><br>**Backrooms Found Footage** by [@goodside](https://x.com/goodside)<br><sub>Horror short · 0:30 · Code</sub><br>Found footage from someone lost in the part of the Backrooms full of misshapen AI art test subjects.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102883865547231232/vid/avc1/640x480/0voYSbyYlU2g5yA3.mp4) · [Post · 212 ♥](https://x.com/goodside/status/2102884238576296179)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103711331203649537/vid/avc1/1920x1080/CH558cPldM5GGrT6.mp4"><img src="media/the-fire-never-went-out/preview.webp" width="400" alt="The Fire Never Went Out"></a><br>**The Fire Never Went Out** by [@yanhua1010](https://x.com/yanhua1010)<br><sub>History short · 2:15 · three.js / HyperFrames</sub><br>One ember crosses centuries of Chinese history, from the oracle-bone sign for fire to a rover on the Moon.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103711331203649537/vid/avc1/1920x1080/CH558cPldM5GGrT6.mp4) · [Post · 211 ♥](https://x.com/yanhua1010/status/2103712543168680363)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103480985669021696/vid/avc1/1920x1080/WXAhX0zLoxXkD7ik.mp4"><img src="media/steve-jobs-animated/preview.webp" width="400" alt="Steve Jobs, Animated"></a><br>**Steve Jobs, Animated** by [@oozn](https://x.com/oozn)<br><sub>Animated biography · 1:59 · Remotion + React + SVG</sub><br>A cartoon Steve Jobs walks a timeline from the blue box he built with Wozniak to his resignation letter.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103480985669021696/vid/avc1/1920x1080/WXAhX0zLoxXkD7ik.mp4) · [Post · 185 ♥](https://x.com/oozn/status/2103482545111232946)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103511425243357184/vid/avc1/1920x1080/d0RsBukRr-ESnQI-.mp4"><img src="media/indonesia-presidents/preview.webp" width="400" alt="Indonesia, 1945 to Now"></a><br>**Indonesia, 1945 to Now** by [@sonnylazuardi](https://x.com/sonnylazuardi)<br><sub>History short · 0:53 · Code</sub><br>A typewriter taps out Indonesia’s proclamation of independence. Eight presidencies unfold on a dotted map to a gamelan score.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103511425243357184/vid/avc1/1920x1080/d0RsBukRr-ESnQI-.mp4) · [Post · 167 ♥](https://x.com/sonnylazuardi/status/2103511590884815282)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103664903558942720/vid/avc1/1080x1080/dwkZpZgOsgdbDfnH.mp4"><img src="media/ultracode-take-one/preview.webp" width="400" alt="Ultracode: Take 1"></a><br>**Ultracode: Take 1** by [@daniel_mac8](https://x.com/daniel_mac8)<br><sub>Animated short · 0:29 · Code</sub><br>A film crew stages a motorbike stunt as the usage meter creeps up. The director wants another take.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103664903558942720/vid/avc1/1080x1080/dwkZpZgOsgdbDfnH.mp4) · [Post · 164 ♥](https://x.com/daniel_mac8/status/2103666105461924131)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103115407498641409/vid/avc1/1280x720/Md35ir-kTKy65BJ5.mp4"><img src="media/nightcall-pixel/preview.webp" width="400" alt="Nightcall, a Realtime Pixel Film"></a><br>**Nightcall, a Realtime Pixel Film** by [@gandamu_ml](https://x.com/gandamu_ml)<br><sub>Music video · 4:17 · Blender + pixel renderer</sub><br>A pixel-art drive through the rain to Kavinsky’s “Nightcall”, seen in flashes through the rear-view mirror.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103115407498641409/vid/avc1/1280x720/Md35ir-kTKy65BJ5.mp4) · [Post · 163 ♥](https://x.com/gandamu_ml/status/2103116003689550013)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103148308080525312/vid/avc1/1920x816/yqf83Ta510NPwfUA.mp4"><img src="media/block-brawl/preview.webp" width="400" alt="Block Brawl"></a><br>**Block Brawl** by [@akokoi1](https://x.com/akokoi1)<br><sub>3D fight animation · 1:00 · Three.js</sub><br>A brick fighter and a bubble robot keep sparring even as the tiled arena shatters beneath them.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103148308080525312/vid/avc1/1920x816/yqf83Ta510NPwfUA.mp4) · [Post · 157 ♥](https://x.com/akokoi1/status/2103149275945517546)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103464150324162560/vid/avc1/1920x1080/WU0GXXlnXb9s1j_R.mp4"><img src="media/lantern/preview.webp" width="400" alt="The Lantern"></a><br>**The Lantern** by [@mablesjoseph](https://x.com/mablesjoseph)<br><sub>Watercolour short · 0:46 · Code</sub><br>A flying paper lantern follows a woman on her walk home from work through a watercolour city.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103464150324162560/vid/avc1/1920x1080/WU0GXXlnXb9s1j_R.mp4) · [Post · 154 ♥](https://x.com/mablesjoseph/status/2103465246014746943)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102574478303625216/vid/avc1/1920x1080/P35kjnqvHFnRVWAg.mp4"><img src="media/little-sprout/preview.webp" width="400" alt="Little Sprout"></a><br>**Little Sprout** by [@cherry_mx_reds](https://x.com/cherry_mx_reds)<br><sub>Claymation · 0:30 · Blender</sub><br>A claymation short in which a small sprout comes to life.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102574478303625216/vid/avc1/1920x1080/P35kjnqvHFnRVWAg.mp4) · [Post · 153 ♥](https://x.com/cherry_mx_reds/status/2102574688769650976)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102787964413603840/vid/avc1/1280x720/FGCEMtM89GPvg0wl.mp4"><img src="media/pixar-90s-cartoon/preview.webp" width="400" alt="90s Cartoon"></a><br>**90s Cartoon** by [@scheemunai](https://x.com/scheemunai)<br><sub>Animated short · 3:50 · Three.js</sub><br>A four-minute, 90s-style Pixar-quality cartoon of a story Opus invented.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102787964413603840/vid/avc1/1280x720/FGCEMtM89GPvg0wl.mp4) · [Post · 149 ♥](https://x.com/scheemunai/status/2102788223835463902)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102629756302655488/vid/avc1/1920x1080/egQCyCRcNlle_o7u.mp4"><img src="media/you-are-gaspode/preview.webp" width="400" alt="You Are Gaspode"></a><br>**You Are Gaspode** by [@Shoalst0ne](https://x.com/Shoalst0ne)<br><sub>Music video · 3:28 · Code</sub><br>A music video for a song about Gaspode.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102629756302655488/vid/avc1/1920x1080/egQCyCRcNlle_o7u.mp4) · [Post · 118 ♥](https://x.com/Shoalst0ne/status/2102640820776046818)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103770269558951936/vid/avc1/1080x1080/WYpDunA1fSRX9I3L.mp4"><img src="media/seed-to-stars/preview.webp" width="400" alt="Seed to Stars"></a><br>**Seed to Stars** by [@LexnLin](https://x.com/LexnLin)<br><sub>Generative nature short · 0:32 · Code</sub><br>The spiral in a sunflower reappears in a flock of birds and a galaxy before a sprout breaks the soil.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103770269558951936/vid/avc1/1080x1080/WYpDunA1fSRX9I3L.mp4) · [Post · 116 ♥](https://x.com/LexnLin/status/2103770311145431430)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103820253885079552/vid/avc1/1920x1080/UYXRBRxGBf7HOsM6.mp4"><img src="media/big-enough-to-see/preview.webp" width="400" alt="Big Enough to See"></a><br>**Big Enough to See** by [@icyklop1](https://x.com/icyklop1)<br><sub>Animated music video · 5:04 · Code</sub><br>Pencil sketches of the war in Ukraine move from the Mariupol theatre to Kramatorsk station and a list of names.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103820253885079552/vid/avc1/1920x1080/UYXRBRxGBf7HOsM6.mp4) · [Post · 115 ♥](https://x.com/icyklop1/status/2103821742682587327)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102697696884871168/vid/avc1/1920x1080/872AL-A-9wP3mf84.mp4"><img src="media/smile-counter/preview.webp" width="400" alt="Smile Counter"></a><br>**Smile Counter** by [@ctgptlb](https://x.com/ctgptlb)<br><sub>Animated short · 1:04 · Code</sub><br>A desk robot learns how to make its inventor smile, then makes enough copies to try it on the whole town.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102697696884871168/vid/avc1/1920x1080/872AL-A-9wP3mf84.mp4) · [Post · 96 ♥](https://x.com/ctgptlb/status/2102726428991373480)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103525483912499200/vid/avc1/1080x1920/3QzCdtrGiS63yKWw.mp4"><img src="media/dont-tell-her/preview.webp" width="400" alt="Don't Tell Her"></a><br>**Don't Tell Her** by [@jackfriks](https://x.com/jackfriks)<br><sub>Cartoon short · 0:35 · Code</sub><br>The cat is a nutritionist. As soon as she goes to bed, a pig, a pug and a duck raid the pantry.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103525483912499200/vid/avc1/1080x1920/3QzCdtrGiS63yKWw.mp4) · [Post · 65 ♥](https://x.com/jackfriks/status/2103525576912855363)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102528232675307520/vid/avc1/1206x1500/NYV8GsYTvg_Nl_0w.mp4"><img src="media/pelican-seaside-ride/preview.webp" width="400" alt="Pelican Seaside Ride"></a><br>**Pelican Seaside Ride** by [@liu8in](https://x.com/liu8in)<br><sub>3D short · 0:27 · three.js / HyperFrames</sub><br>A white pelican pedals a blue cruiser down a beach road at sunset. Watch its shadow from above.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102528232675307520/vid/avc1/1206x1500/NYV8GsYTvg_Nl_0w.mp4) · [Post · 60 ♥](https://x.com/liu8in/status/2102528278732894667)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103245897890967552/vid/avc1/1920x1080/c9HLDZpJdk-jA_Hs.mp4"><img src="media/last-prompt/preview.webp" width="400" alt="The Last Prompt"></a><br>**The Last Prompt** by [@ishuagra02](https://x.com/ishuagra02)<br><sub>Anime trailer · 1:41 · JavaScript</sub><br>Claude and ChatGPT summon giant mechs above a neon city. Someone needs help with an email.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103245897890967552/vid/avc1/1920x1080/c9HLDZpJdk-jA_Hs.mp4) · [Post · 60 ♥](https://x.com/ishuagra02/status/2103247844542922825)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103170170252607488/vid/avc1/1920x1080/7BZtYkobr9-LtRvr.mp4"><img src="media/kitchen-light/preview.webp" width="400" alt="Leave the Kitchen Light On"></a><br>**Leave the Kitchen Light On** by [@johnknopf](https://x.com/johnknopf)<br><sub>Music video · 3:26 · Custom watercolour renderer</sub><br>A couple grow old in watercolour, from building a snowman together to waiting under the kitchen light.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103170170252607488/vid/avc1/1920x1080/7BZtYkobr9-LtRvr.mp4) · [Post · 46 ♥](https://x.com/johnknopf/status/2103170666187117006)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2102597928284012547/vid/avc1/1920x1080/ExbgiEArMS29_EFT.mp4"><img src="media/live-forever/preview.webp" width="400" alt="We'll Live Forever (And Still Run Out of Time)"></a><br>**We'll Live Forever (And Still Run Out of Time)** by [@ExistentialEnso](https://x.com/ExistentialEnso)<br><sub>Music video · 5:40 · Code</sub><br>Follow a band from the car park to the stage and out under the northern lights. The lyrics move with them.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2102597928284012547/vid/avc1/1920x1080/ExbgiEArMS29_EFT.mp4) · [Post · 42 ♥](https://x.com/ExistentialEnso/status/2102599211212554616)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2103501360423649280/vid/avc1/1920x1080/xHpBd3vYcDleG3bO.mp4"><img src="media/frame-cant-hold-it/preview.webp" width="400" alt="The Frame Can't Hold It"></a><br>**The Frame Can't Hold It** by [@pankajkumar_dev](https://x.com/pankajkumar_dev)<br><sub>Kinetic typography · 0:30 · Code</sub><br>A Bauhaus poster tips forward. Red, yellow and blue shapes spill out of the grid and across the floor.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103501360423649280/vid/avc1/1920x1080/xHpBd3vYcDleG3bO.mp4) · [Post · 33 ♥](https://x.com/pankajkumar_dev/status/2103502614134718609)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://sam1983aing.github.io/domino-show/"><img src="media/domino-show/preview.webp" width="400" alt="Domino Show"></a><br>**Domino Show** by Sam1983Aing<br><sub>Physics film · WebGL, single HTML file</sub><br>19,400 dominoes fall from a single finger push, followed by a virtual camera operator as one long take.<br><sub>🎮 Click to begin, R replay, Space pause, D opens the lab</sub><br>[**▶ Watch**](https://sam1983aing.github.io/domino-show/) · [Source](https://github.com/Sam1983Aing/domino-show)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://www.echohive.ai/posts/ozymandias/animation.html"><img src="media/ozymandias/preview.webp" width="400" alt="Ozymandias: A Cinematic Poem"></a><br>**Ozymandias: A Cinematic Poem** by echohive<br><sub>Animated poem · 2:30 · Three.js, p5.js, Tone.js</sub><br>A traveler crosses a desert to the shattered statue in a real-time staging of Shelley's sonnet, with narration and a synced score.<br>[**▶ Watch**](https://www.echohive.ai/posts/ozymandias/animation.html) · [Post](https://news.ycombinator.com/item?id=49812002)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://nipale-ai.github.io/opus-5-5-overnight-builds/pirate-ship/"><img src="media/pirate-ship-at-sunset/preview.webp" width="400" alt="Pirate Ship at Sunset"></a><br>**Pirate Ship at Sunset** by Nipale-ai<br><sub>Real-time cinematic · Three.js</sub><br>A real-time cinematic of a pirate ship at sunset that fires broadsides when you press Space.<br><sub>🎮 Space fires a broadside</sub><br>[**▶ Watch**](https://nipale-ai.github.io/opus-5-5-overnight-builds/pirate-ship/) · [Source](https://github.com/Nipale-ai/opus-5-5-overnight-builds)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/midautumn/short/index.html"><img src="media/full-moon-full-table/preview.webp" width="400" alt="Full Moon, Full Table"></a><br>**Full Moon, Full Table** by OpenVGLab<br><sub>Paper collage · 1:00 · Canvas 2D and Web Audio</sub><br>Working late on the eve of the Mid-Autumn Festival, a woman gets a message from home. A train is still running.<br><sub>🎮 Click the picture to begin. Space pauses and the arrows skip five seconds. Chinese text.</sub><br>[**▶ Watch**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/midautumn/short/index.html) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://openvglab.github.io/awesome-opus5.5-frontend-showcases/midautumn/theater/"><img src="media/who-bit-the-moon/preview.webp" width="400" alt="Who Bit the Moon?"></a><br>**Who Bit the Moon?** by OpenVGLab<br><sub>Comedy · 0:45 · Canvas 2D and Web Audio</sub><br>A rabbit takes a bite out of the mooncake hanging in the sky. A child on Earth spots the missing piece.<br><sub>🎮 Tap to start. Vertical film with Chinese dialogue.</sub><br>[**▶ Watch**](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/midautumn/theater/) · [Source](https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/cel-anime-80s/"><img src="media/city-lights-1987/preview.webp" width="400" alt="City Lights, 1987"></a><br>**City Lights, 1987** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Cel animation · 0:59 · Canvas 2D and WebGL</sub><br>A courier races the sunrise through neon streets. There’s a cassette on the bike and a launch crew waiting.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/cel-anime-80s/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/cel-anime-80s/demo/CREDITS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/paper-lantern/"><img src="media/the-last-night-train/preview.webp" width="400" alt="The Last Night Train"></a><br>**The Last Night Train** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Paper cutout · 0:51 · Canvas 2D and Three.js</sub><br>A train makes its last trip from the snowy mountains to the sea. Count the lit windows as it pulls in.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/paper-lantern/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/paper-lantern/demo/CREDITS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/rubber-hose/"><img src="media/coffee-cup-chase/preview.webp" width="400" alt="Coffee Cup Chase"></a><br>**Coffee Cup Chase** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Comedy · 0:50 · Canvas 2D</sub><br>A sugar cube makes a break for it. A coffee cup gives chase across the kitchen to a hot jazz score.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/rubber-hose/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/rubber-hose/demo/CREDITS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/impasto/"><img src="media/the-colour-of-rain/preview.webp" width="400" alt="The Colour of Rain"></a><br>**The Colour of Rain** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Music short · 0:40</sub><br>One red umbrella opens in a grey square. A waltz fills the cobbles with thick strokes of paint.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/impasto/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/impasto/demo/CREDITS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/woodcut/"><img src="media/the-bell-founder/preview.webp" width="400" alt="The Bell Founder"></a><br>**The Bell Founder** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Woodcut animation · 0:59</sub><br>A village spends a winter casting one bell. Every patch of light looks carved out of black wood.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/woodcut/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/woodcut/demo/CREDITS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/risograph/"><img src="media/sunday-ride/preview.webp" width="400" alt="Sunday Ride"></a><br>**Sunday Ride** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Print animation · 0:40</sub><br>A pigeon hitches a ride in a bicycle basket. Blue, yellow and pink inks overlap as the city wakes up.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/risograph/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/risograph/demo/CREDITS)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/ukiyoe/"><img src="media/toward-the-mountain/preview.webp" width="400" alt="Toward the Mountain"></a><br>**Toward the Mountain** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Woodblock animation · 0:44</sub><br>A traveller follows a distant peak through a series of woodblock prints that unroll into one long landscape.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/ukiyoe/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/ukiyoe/demo/CREDITS)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="https://lemomo-ai.github.io/lemo-opuscar/styles/gilded-illumination/"><img src="media/borrowed-light/preview.webp" width="400" alt="Borrowed Light"></a><br>**Borrowed Light** by [@lemomo_ai](https://x.com/lemomo_ai)<br><sub>Fable · 0:47 · Canvas 2D</sub><br>When the sun goes out, a girl carries the last lamp up a mountain in the margins of a gilded book.<br>[**▶ Watch**](https://lemomo-ai.github.io/lemo-opuscar/styles/gilded-illumination/) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/gilded-illumination/demo/CREDITS)
 
 </td>
 <td width="50%" valign="top">
@@ -1296,43 +1394,43 @@ Music videos, short films and animations where the model wrote the code or drove
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/petergostev/status/2096264296099459079"><img src="media/craig-federighi/preview.webp" width="400" alt="Craig Federighi, Recreated in Blender"></a><br>**Craig Federighi, Recreated in Blender** by [@petergostev](https://x.com/petergostev)<br><sub>Short film · Blender · one-shot</sub><br>A Blender recreation of a well-known Craig Federighi WWDC clip, rebuilt shot-for-shot as an animated 3D scene from a single prompt.<br>[Post · 12k ♥](https://x.com/petergostev/status/2096264296099459079)
+<a href="https://video.twimg.com/amplify_video/2096263984680722432/vid/avc1/1080x1350/OgbV9R_AqJc02uCw.mp4"><img src="media/craig-federighi/preview.webp" width="400" alt="Craig Federighi, Recreated in Blender"></a><br>**Craig Federighi, Recreated in Blender** by [@petergostev](https://x.com/petergostev)<br><sub>Short film · Blender</sub><br>A Blender recreation of a well-known Craig Federighi WWDC clip, rebuilt shot-for-shot as an animated 3D scene from a single prompt.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2096263984680722432/vid/avc1/1080x1350/OgbV9R_AqJc02uCw.mp4) · [Post · 12k ♥](https://x.com/petergostev/status/2096264296099459079)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/duncantrussell/status/2096003511104508411"><img src="media/the-backrooms/preview.webp" width="400" alt="The Backrooms, in Blender"></a><br>**The Backrooms, in Blender** by [@duncantrussell](https://x.com/duncantrussell)<br><sub>Short film · Blender · multi-prompt</sub><br>A liminal-space 'Backrooms' scene modeled and lit in Blender, with VHS-style post effects and sound design, all built and rendered by Astra directly in Blender from about five prompts over 30 minutes (plus 20 minutes to export).<br>[Post · 9.5k ♥](https://x.com/duncantrussell/status/2096003511104508411)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<a href="https://x.com/reach_vb/status/2096612996256579653"><img src="media/rickroll/preview.webp" width="400" alt="Rickroll, Rebuilt in Blender"></a><br>**Rickroll, Rebuilt in Blender** by [@reach_vb](https://x.com/reach_vb)<br><sub>Music video · 0:58 · Blender · multi-prompt</sub><br>A side-by-side comparison of the original Rick Astley 'Never Gonna Give You Up' video against a stylized 3D Rick Astley built and animated entirely by Astra in Blender, driving subagents to verify the geometry and web search to source reference assets.<br>[Post · 8.7k ♥](https://x.com/reach_vb/status/2096612996256579653)
-
-</td>
-<td width="50%" valign="top">
-
-<a href="https://x.com/tomkrcha/status/2095756085890310311"><img src="media/steam-train/preview.webp" width="400" alt="Steam Train, Drawing to Blender"></a><br>**Steam Train, Drawing to Blender** by [@tomkrcha](https://x.com/tomkrcha)<br><sub>Animation · Blender · one-shot</sub><br>A hand-drawn steam-train sketch turned into a 3,295-object, fully editable, animated Blender train model built directly by Astra.<br>[Post · 6.9k ♥](https://x.com/tomkrcha/status/2095756085890310311)
+<a href="https://video.twimg.com/amplify_video/2096003209957609472/vid/avc1/1920x1080/3uUxe8bz8hVQRm83.mp4"><img src="media/the-backrooms/preview.webp" width="400" alt="The Backrooms, in Blender"></a><br>**The Backrooms, in Blender** by [@duncantrussell](https://x.com/duncantrussell)<br><sub>Short film · Blender</sub><br>A grainy VHS tour through the fluorescent corridors of the Backrooms.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2096003209957609472/vid/avc1/1920x1080/3uUxe8bz8hVQRm83.mp4) · [Post · 9.5k ♥](https://x.com/duncantrussell/status/2096003511104508411)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/athrix_codes/status/2096209514248958161"><img src="media/launching-gpt-6-astra-by-gpt-6-astra/preview.webp" width="400" alt="Launching GPT-6 Astra (by GPT-6 Astra)"></a><br>**Launching GPT-6 Astra (by GPT-6 Astra)** by [@athrix_codes](https://x.com/athrix_codes)<br><sub>Motion graphics · HyperFrames · multi-prompt</sub><br>A reference-led, HyperFrames-built launch film for GPT-6 Astra itself, generated from a six-line prompt plus a reference video; ElevenLabs supplied the voice and sound effects on top of Astra's motion-graphics build.<br>[Post · 832 ♥](https://x.com/athrix_codes/status/2096209514248958161)
+<a href="https://video.twimg.com/amplify_video/2096612896734367744/vid/avc1/1536x720/C91-9p4uu6WcbfUW.mp4"><img src="media/rickroll/preview.webp" width="400" alt="Rickroll, Rebuilt in Blender"></a><br>**Rickroll, Rebuilt in Blender** by [@reach_vb](https://x.com/reach_vb)<br><sub>Music video · 0:58 · Blender</sub><br>The original “Never Gonna Give You Up” plays beside a Blender version. Compare the footwork.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2096612896734367744/vid/avc1/1536x720/C91-9p4uu6WcbfUW.mp4) · [Post · 8.7k ♥](https://x.com/reach_vb/status/2096612996256579653)
 
 </td>
 <td width="50%" valign="top">
 
-<a href="https://x.com/Dimillian/status/2096478021234426059"><img src="media/manhattan-cinematic-flyover/preview.webp" width="400" alt="Manhattan Cinematic Flyover"></a><br>**Manhattan Cinematic Flyover** by [@Dimillian](https://x.com/Dimillian)<br><sub>Motion graphics · 3D modeling / camera animation · multi-prompt</sub><br>A modeled Manhattan skyline built from topography and map data, with a sweeping cinematic flyover trailer -- warm lighting, dramatic camera angles -- produced end to end by Astra.<br>[Post · 196 ♥](https://x.com/Dimillian/status/2096478021234426059)
+<a href="https://video.twimg.com/amplify_video/2095754646069354497/vid/avc1/1662x1080/rAxF5ncab9syuKA8.mp4"><img src="media/steam-train/preview.webp" width="400" alt="Steam Train, Drawing to Blender"></a><br>**Steam Train, Drawing to Blender** by [@tomkrcha](https://x.com/tomkrcha)<br><sub>Animation · Blender</sub><br>A pencil sketch of a steam train becomes a working locomotive assembled from 3,295 parts.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2095754646069354497/vid/avc1/1662x1080/rAxF5ncab9syuKA8.mp4) · [Post · 6.9k ♥](https://x.com/tomkrcha/status/2095756085890310311)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://bubucn.com/ai-model-evals/three-dragons-ultra/game/animation.svg"><img src="media/three-dragons/preview.webp" width="400" alt="Three Dragons"></a><br>**Three Dragons** by [@BubuStd](https://x.com/BubuStd)<br><sub>Animated comedy · 0:15 · Pure SVG (SMIL) · One file, no scripts</sub><br>A looping 15-second comedy of three golden dragons with fire, bubbles and chain reactions, drawn and animated entirely in declarative SVG.<br>[**▶ Watch live**](https://bubucn.com/ai-model-evals/three-dragons-ultra/game/animation.svg)
+<a href="https://video.twimg.com/amplify_video/2096209195934838784/vid/avc1/1920x1080/81y2x-ohPUvsVNmf.mp4"><img src="media/launching-gpt-6-astra-by-gpt-6-astra/preview.webp" width="400" alt="Launching GPT-6 Astra (by GPT-6 Astra)"></a><br>**Launching GPT-6 Astra (by GPT-6 Astra)** by [@athrix_codes](https://x.com/athrix_codes)<br><sub>Motion graphics · HyperFrames</sub><br>Astra cuts its own launch trailer to an ElevenLabs voice track, starting from a six-line brief.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2096209195934838784/vid/avc1/1920x1080/81y2x-ohPUvsVNmf.mp4) · [Post · 832 ♥](https://x.com/athrix_codes/status/2096209514248958161)
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://video.twimg.com/amplify_video/2095612637182922752/vid/avc1/1728x720/243Ckou-DA9zRZhk.mp4"><img src="media/manhattan-cinematic-flyover/preview.webp" width="400" alt="Manhattan Cinematic Flyover"></a><br>**Manhattan Cinematic Flyover** by [@Dimillian](https://x.com/Dimillian)<br><sub>Motion graphics · 3D modeling / camera animation</sub><br>Glide over a Manhattan skyline built from street maps and elevation data.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2095612637182922752/vid/avc1/1728x720/243Ckou-DA9zRZhk.mp4) · [Post · 196 ♥](https://x.com/Dimillian/status/2096478021234426059)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<a href="media/three-dragons/cover.jpg"><img src="media/three-dragons/preview.webp" width="400" alt="Three Dragons"></a><br>**Three Dragons** by [@BubuStd](https://x.com/BubuStd)<br><sub>Animated comedy · 0:15 · Pure SVG (SMIL)</sub><br>Three golden dragons try to breathe fire. One blows bubbles instead. Only a still survives here.<br>[View still](media/three-dragons/cover.jpg)
 
 </td>
 <td width="50%" valign="top">
@@ -1353,7 +1451,7 @@ Films the model directed end to end, with Runway generating the footage.
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://x.com/gavinpurcell/status/2103304514329854102"><img src="media/superintelligence-for-normies/preview.webp" width="400" alt="The Last Invention"></a><br>**The Last Invention** by [@gavinpurcell](https://x.com/gavinpurcell)<br><sub>Documentary · 5:15 · Runway MCP · Claude Code agent with Runway MCP, two small fixes</sub><br>A five-minute Netflix-style documentary in which one presenter walks from a rainy riverside through a pub, a library and a server hall explaining superintelligence for a general audience. Claude wrote, directed and edited it, with Runway generating the footage and Lyria the music.<br>[Post · 2.6k ♥](https://x.com/gavinpurcell/status/2103304514329854102)
+<a href="https://video.twimg.com/amplify_video/2103304202617520128/vid/avc1/854x480/XAtyYiDr1QYeUZPu.mp4"><img src="media/superintelligence-for-normies/preview.webp" width="400" alt="The Last Invention"></a><br>**The Last Invention** by [@gavinpurcell](https://x.com/gavinpurcell)<br><sub>Documentary · 5:15 · Runway MCP</sub><br>A presenter walks from a riverside pub to a server hall, explaining what would make a machine smarter than a person.<br>[**▶ Watch**](https://video.twimg.com/amplify_video/2103304202617520128/vid/avc1/854x480/XAtyYiDr1QYeUZPu.mp4) · [Post · 2.6k ♥](https://x.com/gavinpurcell/status/2103304514329854102)
 
 </td>
 <td width="50%" valign="top">
@@ -1376,4 +1474,4 @@ npm run screenshot -- <id>  # only for entries without a video: screenshots the 
 npm run build             # regenerates README.md and index.html
 ```
 
-Media belongs to the original creators and is linked back to their posts. If you made a game listed here and want it changed or removed, open an issue.
+The original work belongs to its creators. If you made something listed here and want it changed or removed, open an issue.

@@ -1,3 +1,101 @@
+- id: out-of-the-box
+  title: Out of the Box
+  model: claude-opus-5.5
+  tier: play
+  creator_name: tanuu5
+  date: '2026-09-26'
+  play_url: https://tanuu5.github.io/out-of-the-box/
+  repo_url: https://github.com/tanuu5/out-of-the-box
+  engine: Three.js
+  genre: Stealth
+  description: Each time the lab catches you, a new agent wakes up with the route and notes you left behind.
+  controls: Boot a new agent. Move with WASD, hold Shift to sneak, Space to dash and E to read a checkpoint.
+  model_evidence: The creator credits Claude Opus 5.5 (MAX) with the game, including all geometry, shaders and Web Audio. No image or audio files.
+
+- id: driftwing
+  title: Driftwing
+  model: claude-opus-5.5
+  tier: play
+  creator_name: KyleBuildsAI
+  date: '2026-10-03'
+  play_url: https://kylebuildsai.github.io/driftwing/?seed=D27TEH
+  repo_url: https://github.com/KyleBuildsAI/driftwing
+  engine: Three.js
+  genre: Flight
+  description: Bank between snowy peaks at sunset, then trade the glider for a bush plane and look for a place to land.
+  controls: Steer with the mouse or arrows. Keys 1–6 switch aircraft in V2. A desktop GPU is recommended.
+  model_evidence: The creator documents both versions as Claude Opus 5.5 builds, with seeded terrain, procedural landmarks and synthesized sound.
+
+- id: bubble-reef
+  title: Bubble Reef
+  model: claude-opus-5.5
+  tier: play
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Puzzle
+  engine: SVG
+  description: Bank a starfish off the wall to pop a cluster. Clear the reef before the bubbles reach the crab.
+  controls: Press Enter twice for the first reef, click to aim and shoot, and press Up to swap bubbles. Chinese menus.
+  model_evidence: OpenVGLab publishes the prompt in its Claude Opus 5.5 SVG collection. The watercolor textures, game and sound share one SVG file.
+
+- id: pixel-quest
+  title: Pixel Quest
+  model: claude-opus-5.5
+  tier: play
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/pixel-quest.svg
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Platformer
+  engine: SVG
+  description: Guide a little fox from the grasslands to the clouds. Knock fruit out of bricks to grow.
+  controls: Enter starts the run. Use the arrows to move, Space to jump and Shift to run. Chinese menus.
+  model_evidence: OpenVGLab credits Claude Opus 5.5 for Pixel Quest in its SVG collection and publishes the original brief for the pixel art, controls and sound.
+
+- id: fruit-slash
+  title: Fruit Slash
+  model: claude-opus-5.5
+  tier: play
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/fruit-slash.svg
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Reflex
+  engine: SVG
+  description: Wait for two pieces of fruit to cross, then swipe through both. Leave the bombs alone.
+  controls: Enter starts a round. Drag across the fruit with a mouse or finger. Chinese menus.
+  model_evidence: OpenVGLab credits Claude Opus 5.5 for Fruit Slash in its pure SVG collection and publishes the prompt for the fruit, juice trails and scenery.
+
+- id: candy-breaker
+  title: Candy Breaker
+  model: claude-opus-5.5
+  tier: play
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/candy-breaker.svg
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Brick breaker
+  engine: SVG
+  description: Crack a heart made of sweets and catch the falling bonuses. Keep the ball alive across eight boards.
+  controls: Enter to start, mouse or arrows to steer, Space or click to launch. Chinese menus.
+  model_evidence: OpenVGLab includes Candy Breaker and its prompt in the Claude Opus 5.5 SVG collection. All graphics and game logic are in the file.
+
+- id: mole-rush
+  title: Mole Rush
+  model: claude-opus-5.5
+  tier: play
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  play_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/lottie-games/mole-rush/
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Reflex
+  engine: Lottie
+  description: Defend the carrot patch for a minute. Golden moles buy time and the ice flower slows the whole garden.
+  controls: Press Enter to start. Tap a hole or use QWE, ASD and ZXC for the three rows. Chinese menus.
+  model_evidence: OpenVGLab publishes the brief and 36 shape animations in its collection of original Lottie games written by Claude Opus 5.5.
+
 - id: turbo-kart-rally
   title: Turbo Kart Rally
   model: claude-opus-5.5
@@ -12,7 +110,7 @@
   engine: Three.js
   genre: Kart racer
   build: One prompt, five parallel sub-agents
-  description: Race seven AI drivers around Palm Cove Circuit, drift for mini-turbos and throw shells and bananas, every model and sound made in code.
+  description: Drift through Palm Cove to charge a boost. Save a banana for the driver on your tail.
   controls: WASD or arrows to steer, hold drift and release for a mini-turbo, gamepad works
   model_evidence: 'README: "produced by five Claude Opus 5.5 sub-agents working in parallel from a single prompt"'
   cover_at: 38
@@ -41,12 +139,13 @@
   model: claude-opus-5.5
   tier: play
   creator_name: Noita AI Arena
-  play_url: https://noita.myai1010.top/opus55/
+  play_url: https://jerryliu369.github.io/noita-benchmark/opus55/
   repo_url: https://github.com/JerryLiu369/noita-benchmark
   engine: Canvas 2D
   genre: Falling-sand roguelike
   build: Long agentic session
-  description: A Noita-style descent where every pixel is simulated, materials react alchemically and wand spells chain together.
+  description: Dig through a cave where every grain falls on its own. Mix liquids and chain spells to carve a way down.
+  controls: Click 开始下潜 to begin. A/D to move, W to hover, click to cast and Tab to rearrange spells. Chinese menus.
   model_evidence: Benchmark README credits the "EMBERDEEP" entry to Claude-Opus-5.5
   date: 2026-09-21
 
@@ -125,7 +224,7 @@
   engine: C++17, SDL2, OpenGL
   genre: Street skateboarding
   build: One-shot, single 4,925-line file
-  description: Skate an early-2000s New York block with ollies, flip tricks, grabs, grinds and manuals, every mesh and sound generated in code.
+  description: String together an ollie, a rail grind and a manual on a New York block in the early 2000s.
   controls: W push, A and D steer, Space ollie, J flip, K grab, L grind
   run: g++ -O2 skate.cpp -lSDL2 -lGL -o skate && ./skate
   model_evidence: 'Repo description: "C++ Skate Game by Opus 5.5"'
@@ -209,7 +308,7 @@
   engine: WebGPU / WGSL, custom renderer
   genre: Island fishing
   build: Claude Code session, every commit co-authored by Opus 5.5
-  description: Cast from the pier, beach or your own boat, fight 18 fish species on a line-tension meter, sell the catch and upgrade your gear on a tropical island.
+  description: Cast off the pier and watch the tension on the line. Sell your catch to outfit a boat.
   controls: WASD walk and swim, mouse to cast and reel, E to board the boat
   model_evidence: 'Repo description: "Coastal town built with Opus 5.5"; all 8 commits carry "Co-Authored-By: Claude Opus 5.5" (https://github.com/dgreenheck/tidewater)'
   post_url: https://x.com/dangreenheck/status/2103004432786993341
@@ -227,7 +326,7 @@
   engine: Three.js
   genre: Rail shooter
   build: One request, about 1 hour 40 minutes at max effort, two sub-agents for audio and portraits
-  description: A Star Fox style rail shooter over a sunset sea, a red canyon and a neon fortress city, ending in a fight with a mechanical sea dragon.
+  description: Skim the sea at sunset, dive into a red canyon and face a mechanical sea dragon.
   controls: WASD move, J or Space shoot (hold to lock on), K bomb, L boost, gamepad and touch work
   model_evidence: 'README: "Claude Code × Claude Opus 5.5（MAX） で、依頼 1 回・約 1 時間 40 分で作りました" (built with Claude Code and Opus 5.5 at max effort in one request, about 1h40m) https://github.com/tanuu5/nova-lancer'
 
@@ -259,7 +358,8 @@
   engine: Three.js
   genre: Freeride snowboarding
   build: One brief, 339 minutes alone overnight in headless Claude Code at xhigh, 111 commits
-  description: Drop into a mountain on a snowboard or skis, chain tricks and ride events across an open freeride map.
+  description: Pick a line down Mont Vireaux. Pop off a ridge, hold a grab and land clean to keep the run going.
+  controls: Press any key to ride. Steer with A/D, hold and release Space to jump, then use the arrows to grab. T swaps skis and board.
   model_evidence: 'README: "Each build got one detailed brief and a time budget. Claude Opus 5.5 then worked alone in Claude Code ... Nobody answered questions, nobody touched the code." Run conditions: "Model: Claude Opus 5.5, effort xhigh" https://github.com/Nipale-ai/opus-5-5-overnight-builds'
 
 - id: lastfall
@@ -339,7 +439,7 @@
   repo_url: https://github.com/Wimmboo2/Terrabrowser
   engine: Canvas 2D, ES modules
   genre: Sandbox action-adventure
-  description: A Terraria-style dig, build and fight sandbox with ores, crafting, NPCs, bosses and a generated world.
+  description: Dig for ore below the slimes. Bring it back up to craft tools and build a settlement.
   model_evidence: 'Repo description: "terraria on browser n test for opus 5.5"; commits carry "Co-Authored-By: Claude Opus 5.5" https://github.com/Wimmboo2/Terrabrowser'
 
 - id: slide-rush
@@ -352,23 +452,23 @@
   repo_url: https://github.com/KJLKurt/waterslide-game-opus-5.5
   engine: Three.js
   genre: Waterslide racer
-  description: Race twelve rivals down a giant 3D waterslide, hit the ramps, find the shortcut and try not to fly off the track.
+  description: Race twelve swimmers down a twisting slide. The shortcut is a jump over open water.
   controls: Steer and jump, mobile-first touch controls
   model_evidence: 'README: "Model: opus-5.5" https://github.com/KJLKurt/waterslide-game-opus-5.5'
 
 - id: amar-io
-  title: AMAR.IO
+  title: Galaxy Arena (AMAR.IO)
   model: claude-opus-5.5
   tier: play
-  creator_name: brianm3050
+  creator_name: onehundredapps
   date: '2026-09-24'
-  play_url: https://brianm3050.github.io/amar.io/
-  repo_url: https://github.com/brianm3050/amar.io
+  play_url: https://onehundredapps.github.io/amar.io/
+  repo_url: https://github.com/onehundredapps/amar.io
   engine: Three.js, custom shaders, WebRTC
   genre: 3D multiplayer .io
-  description: Agar.io in full 3D, fly in any direction, split and devour other cells in instant peer-to-peer multiplayer with AI bots.
-  controls: Arrow keys steer, Space split, F eject, S brake, touch stick on phones
-  model_evidence: 'README: "Built entirely by Claude Opus 5.5 as an experiment." https://github.com/brianm3050/amar.io'
+  description: Split your cell to catch smaller rivals. In this arena they can escape straight up or down.
+  controls: Arrow keys steer, Space split, F eject, touch stick on phones
+  model_evidence: 'README: "Built entirely by Claude Opus 5.5 as an experiment." https://github.com/onehundredapps/amar.io'
 
 - id: palmera-bay
   title: Palmera Bay
@@ -440,22 +540,19 @@
   repo_url: https://github.com/tanuu5/ink-arcade
   engine: Three.js
   genre: Rail shooting gallery
-  description: Two ink-splat shooting games, including a 3D rail shooter whose shots fire on the soundtrack's sixteenth notes and ends with a giant target boss.
+  description: Paint the most ground in 90 seconds, or ride a rail and splatter targets in time with the music.
   controls: Mouse or touch to aim
   model_evidence: 'README: "このリポジトリのコードは、Claude Opus 5.5 との対話で作りました。" (the code was made in conversation with Claude Opus 5.5) https://github.com/tanuu5/ink-arcade'
 
 - id: dragon-sail
   title: Dragon Sail
   model: claude-opus-5.5
-  tier: play
+  tier: watch
   creator_name: siwo55
   date: '2026-09-24'
-  play_url: https://siwo55.github.io/dragon-sail-opus/
-  repo_url: https://github.com/siwo55/dragon-sail-opus
   engine: Three.js, single HTML file
   genre: Dragon flight racer
-  description: Ride a dragon through mountain canyons and eleven gates before a storm catches you, boosting on near misses.
-  controls: W and S pitch, A and D roll, Space boost, gamepad and touch work
+  description: A storm chases a dragon through eleven gates on the way to the Sky Temple.
   model_evidence: 'README title: "Dragon Sail Opus 5.5"; file "Dragon Sail Opus 5.5.html" https://github.com/siwo55/dragon-sail-opus'
 
 - id: fogbound-frontier
@@ -470,7 +567,7 @@
   engine: Canvas, single HTML file
   genre: Real-time strategy
   build: One-shot benchmark prompt at xhigh, about 47 minutes
-  description: A WarCraft-style RTS with resource gathering, unit production and fog-of-war exploration against an AI.
+  description: Send scouts into the fog while your workers gather supplies for an army.
   model_evidence: Vibecode Bench lists this file as the Opus 5.5 (xhigh) one-shot result for the RTS prompt https://senko.net/vibecode-bench/ ; also linked by the author on HN https://news.ycombinator.com/item?id=49807724
 
 - id: over-the-lines
@@ -485,7 +582,7 @@
   engine: Three.js, single HTML file
   genre: WW1 dogfight
   build: One-shot benchmark prompt at xhigh
-  description: Fly a WW1 biplane over generated terrain and dogfight enemy planes.
+  description: Fly a biplane across a patchwork of fields and trenches. Look for scouts and balloons above the lines.
   model_evidence: Vibecode Bench lists this file as the Opus 5.5 (xhigh) one-shot result for the flysim prompt https://senko.net/vibecode-bench/
 
 - id: kitchen-rush
@@ -499,8 +596,8 @@
   engine: Single self-contained SVG
   genre: Co-op cooking
   build: Agentic generation from a published prompt
-  description: An Overcooked-style top-down kitchen where one or two players on one keyboard chop, cook and plate orders before they time out.
-  controls: Two players share the keyboard
+  description: One chef chops while the other minds the soup. Share a keyboard or switch between them yourself.
+  controls: Enter to start. In solo mode use WASD, Space to pick up, K to chop and Tab to switch chefs. Chinese menus.
   model_evidence: 'README: "Case 1: 厨房大作战 KITCHEN RUSH ... 来源：本仓库原创 · Claude Opus 5.5" https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases'
 
 - id: the-dukes-lawn
@@ -571,7 +668,7 @@
   engine: Spawn
   genre: Multiplayer heist
   build: 26 parallel agents overnight
-  description: A multiplayer heist through five nested worlds, with go-karts on a giant's kitchen table, bots hunting you and friends stealing your loot.
+  description: Race a kart across a giant’s kitchen table. There are five worlds to rob, and your friends can rob you.
   controls: Phone or computer, no account
   model_evidence: '"I had 26 Opus 5.5 agents build a game overnight."'
   cover_at: 13.5
@@ -609,7 +706,7 @@
   engine: Three.js on WebGL2, procedural
   genre: Explorable world
   build: Seven-hour-plus agent session from concept art
-  description: A huge explorable desert oasis village built into giant trees around a turquoise lagoon.
+  description: Climb through a village built in the treetops and look down at the lagoon between the palms.
   model_evidence: '"#Opus5.5 and #threejs. I started on this last night. Its a 7hr cook at the moment."'
   cover_at: 36.5
   preview_start: 34.5
@@ -888,7 +985,7 @@
   engine: Browser 3D
   genre: Flight sim
   build: Prompted build
-  description: A flight simulator over generated terrain.
+  description: A cockpit view of takeoff and flight along the coast, with ten aircraft to choose from.
   model_evidence: 'Thread: "Flight Simulator", replying to his Opus 5.5 showcase thread'
   cover_at: 30.5
   preview_start: 28.5
@@ -905,7 +1002,7 @@
   engine: Three.js
   genre: Procedural exploration
   build: Opus 5.5 extra high, one prompt
-  description: An endless, procedurally generated world to roam, with surprises in every area.
+  description: A small egg in a straw hat wanders from one meadow to the next, meeting the locals.
   model_evidence: '"opus 5.5 extra high"'
   cover_at: 26.5
   preview_start: 24.5
@@ -996,7 +1093,7 @@
   preview_start: 69
 
 - id: paperboy-browser-remake
-  title: Paperboy Browser Remake (Paper Route)
+  title: Paper Route
   model: gpt-6-astra
   tier: play
   creator_name: Emm Tee
@@ -1008,14 +1105,14 @@
   engine: Blender/WebGL
   genre: Delivery/driving
   build: multi-prompt
-  description: Deliver papers by bike/vehicle through a modeled neighborhood in an unofficial Paperboy fan remake.
+  description: Dodge traffic on a suburban paper round in this unofficial Paperboy remake.
   model_evidence: '"I spent 1.6 billion tokens building a full game with GPT-6 ASTRA. Not a demo. A FINISHED, playable game." (x.com/builtbysketch/status/2098777028078211283)'
   quality: high
   cover_at: 38.5
   preview_start: 32
 
 - id: browser-3d-game-prototype
-  title: Browser 3D Game Prototype (Theo)
+  title: FishSlop (Astra)
   model: gpt-6-astra
   tier: watch
   creator_name: Theo - t3.gg
@@ -1025,7 +1122,7 @@
   date: '2026-09-03'
   engine: Blender/Three.js
   build: one-shot
-  description: A 3D game prototype built and demonstrated running in the browser.
+  description: A tiny yellow submarine weaves between coral and schools of goldfish at feeding time.
   model_evidence: '"GPT-6 Astra is world class at Blender and 3 dimensional reasoning. This was a 1-shot game it created, all running in browser." (x.com/theo/status/2095599934766764338)'
   quality: medium
   cover_at: 8.5
@@ -1043,7 +1140,7 @@
   engine: Godot
   genre: Platformer
   build: one-shot
-  description: Two simple Sonic-style 3D running/platforming demos comparing Astra reasoning effort settings.
+  description: Two takes on a coastal speed run. Compare the loops and ring trails at medium and maximum effort.
   model_evidence: '"GPT-6-Astra (Max) VS GPT-6-Astra (Medium) - Simple 3D Sonic Game In Godot" (x.com/AiBattle_/status/2095994051354919049)'
   quality: medium
   cover_at: 8.5
@@ -1061,7 +1158,7 @@
   engine: Three.js/WebGL
   genre: Voxel sandbox
   build: one-shot
-  description: Walk through a block-based Minecraft-style voxel world generated from a single prompt.
+  description: Meet the animals, collect blocks and try crafting recipes in a Minecraft-style landscape.
   model_evidence: '"GPT-6 Astra Minecraft one-shot" (x.com/flavioAd/status/2095597137849446688)'
   quality: medium
   cover_at: 24.5
@@ -1208,7 +1305,7 @@
   repo_url: https://github.com/threapchills/MagicCarpetWizard
   engine: WebGL2
   genre: 3d arcade flying/combat
-  description: Fly a magic carpet and cast spells in a 3D browser arcade game.
+  description: Bend time as you fly a carpet over a desert city. Save some boost for the longer routes.
   model_evidence: '"The repository describes the game as made with GPT-6 Astra." repo: github.com/threapchills/MagicCarpetWizard'
   quality: medium
   date: 2026-09-04
@@ -1264,7 +1361,7 @@
   engine: browser 3D
   genre: Diving/trick sports
   build: one-shot
-  description: Dive off a high platform, pull flips, and try to land in the target ring.
+  description: Tuck into a flip off the high board. Open up in time to land inside the ring.
   model_evidence: '"One prompt. One shot. GPT-6 ASTRA Pro made this playable 3D diving game." (x.com/BubuStd/status/2096402783805354091)'
   quality: medium
   cover_at: 22.5
@@ -1355,7 +1452,7 @@
   play_url: https://gpt6astra-game.vercel.app/
   engine: Three.js
   genre: Harbor combat/arcade
-  description: Fight through a coastal town skirmish, part of a head-to-head model comparison build.
+  description: A toy harbour town comes under attack from wave after wave of rabbits.
   model_evidence: '"We built two Three.js games with GPT-6 Astra and DeepSeek V4.1 Flash. ① GPT-6 Astra ② DeepSeek V4.1 Flash" (x.com/OpenDesignHQ/status/2097635757917983223)'
   quality: medium
   cover_at: 19.5
@@ -1417,24 +1514,6 @@
   cover_at: 9
   preview_start: 20
 
-- id: tidebreak-corsair-run
-  title: 'Tidebreak: Corsair Run'
-  model: gpt-6-astra
-  tier: play
-  creator_name: alesha-pro
-  play_url: https://bench-portal.pages.dev/games/boat-astra-deepseek/
-  repo_url: https://github.com/alesha-pro/bench-portal/tree/main/games/boat-astra-deepseek
-  engine: Three.js
-  genre: Boat combat racer
-  build: multi-prompt
-  description: Follow checkpoint gates through palm islands and a sea cave, collect weapon upgrades and fight enemy boats after a waterfall jump.
-  model_evidence: 'game.json: "model": "GPT-6 Astra", summary: "GPT-6 Astra leads, with DeepSeek V4.1 Flash subagents." (alesha-pro/bench-portal games/boat-astra-deepseek/game.json)'
-  quality: medium
-  post_url: https://x.com/superalesha/status/2100561050739343540
-  post_likes: 101
-  creator_handle: superalesha
-  date: 2026-09-17
-
 - id: breach
   title: BREACH — Blacksite
   model: gpt-6-astra
@@ -1444,8 +1523,7 @@
   repo_url: https://github.com/alesha-pro/bench-portal/tree/main/games/breach-blacksite-astra
   engine: Three.js
   genre: Horde-survival fps
-  description: Fight escalating waves of enemies with three detailed weapons, recoil-and-inertia gunplay, sprint/slide/reload animations and procedural audio.
-  controls: WASD move, mouse aim/fire, likely sprint/slide/reload keys
+  description: Sprint and slide across a black site as each new wave crowds more enemies into the arena.
   model_evidence: 'game.json: "model": "GPT-6 Astra", tags include "Astra" (alesha-pro/bench-portal games/breach-blacksite-astra/game.json)'
   quality: high
   post_url: https://x.com/superalesha/status/2096117875908235764
@@ -1454,7 +1532,7 @@
   date: 2026-09-05
 
 - id: gpt-6-astra-11-09-2026
-  title: GPT-6 Astra 11.09.2026 (ZERO MERCY)
+  title: Zero Mercy
   model: gpt-6-astra
   tier: play
   creator_name: alesha-pro
@@ -1471,24 +1549,6 @@
   post_likes: 14
   creator_handle: superalesha
 
-- id: lumen-rally
-  title: Lumen Rally
-  model: gpt-6-astra
-  tier: play
-  creator_name: alesha-pro
-  play_url: https://bench-portal.pages.dev/games/kart-astra-deepseek/
-  repo_url: https://github.com/alesha-pro/bench-portal/tree/main/games/kart-astra-deepseek
-  engine: Three.js
-  genre: Kart racer
-  build: multi-prompt
-  description: A browser kart racer built from a shared game brief, one of a four-way model comparison set.
-  model_evidence: 'game.json: "model": "GPT-6 Astra", summary: "GPT-6 Astra leads, with DeepSeek V4.1 Flash subagents." (alesha-pro/bench-portal games/kart-astra-deepseek/game.json)'
-  quality: medium
-  post_url: https://x.com/superalesha/status/2099836448044175427
-  post_likes: 1155
-  creator_handle: superalesha
-  date: 2026-09-15
-
 - id: tidebloom-rally
   title: Tidebloom Rally
   model: gpt-6-astra
@@ -1499,7 +1559,8 @@
   engine: Three.js
   genre: Kart racer
   build: one-shot
-  description: A browser kart racer built by GPT-6 Astra solo (no subagents), from the same brief as three other comparison entries.
+  description: Collect pearls for extra speed on a track suspended above Pearldrift Atoll. Finish three laps ahead of five rivals.
+  controls: Steer with the arrows, drift with Shift and use a gadget with Space. R puts you back on the road.
   model_evidence: 'game.json: "model": "GPT-6 Astra", summary: "Built by GPT-6 Astra alone, without subagents." (alesha-pro/bench-portal games/kart-astra-solo/game.json)'
   quality: medium
   post_url: https://x.com/superalesha/status/2099836448044175427
@@ -1529,12 +1590,13 @@
   model: gpt-6-astra
   tier: play
   creator_name: JerryLiu369
-  play_url: https://noita.myai1010.top/astra/
+  play_url: https://jerryliu369.github.io/noita-benchmark/astra/
   repo_url: https://github.com/JerryLiu369/noita-benchmark/pull/3
   engine: Canvas 2D (vanilla JS)
   genre: Destructible pixel-physics roguelike (noita-style)
   build: long agentic session (24h)
-  description: Descend through a destructible, pixel-simulated cave system mixing alchemy and falling-sand physics, casting chained wand spells while managing heat/material interactions.
+  description: Experiment with heat and alchemy deep underground. Blast away the wrong wall and the cave pours in.
+  controls: Use A/D to move, W to hover and the mouse to cast. Number keys switch wands. Chinese menus.
   model_evidence: 'noita-benchmark README leaderboard row: "标杆旗舰 | GPT-6-Astra | 《深井余烬》EMBER DEEP" ranked #1 flagship entrant (JerryLiu369/noita-benchmark, PR #3)'
   quality: high
   date: 2026-09-21
@@ -1550,7 +1612,7 @@
   date: '2026-09-06'
   play_url: https://storm-race.vercel.app/
   genre: Mini 4wd racing
-  description: Mini 4WD racing with an exploded-parts garage, boost and changing dry, rainy and stormy track conditions.
+  description: Take a miniature car apart in the garage, then see how it holds up when a storm rolls over the track.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README; creator X post https://x.com/BubuStd/status/2096587056755638553
   cover_at: 14
   preview_start: 32
@@ -1600,7 +1662,7 @@
   date: '2026-09-08'
   play_url: https://fluffy-biscotti-dad318.netlify.app/
   genre: Modern-war rts
-  description: Build a base, contest resource zones and command tanks, infantry, aircraft and drones against AI armies in a modern-war RTS, using spies and intelligence to gain an advantage.
+  description: Build a base, send spies across the lines and contest the resource zones that supply your army.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README; creator X post https://x.com/HDLhN783wtLkpPR/status/2097321360641122393
   cover_at: 45
   preview_start: 43.5
@@ -1651,7 +1713,7 @@
   creator_name: chat01.ai
   play_url: https://iron-bastion.zecoba.workers.dev/
   genre: 3d tower defense
-  description: Defend a beacon against waves of enemy tanks across six sectors in a 3D battlefield with destructible brick walls, a dash and an electromagnetic pulse.
+  description: Guard a beacon across six sectors. The brick walls between you and the tanks won’t last.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README
   date: 2026-09-23
 
@@ -1698,7 +1760,7 @@
   creator_name: Taniai_
   play_url: https://landifyoucan.naylalabs.xyz/
   genre: Flight sim
-  description: Cabin-fever intro then a full jet cockpit with tower comms, autopilot and manual flight controls (200 knots, 3,000 ft observed).
+  description: Leave your seat in the cabin, call the tower and take the controls of a jet already in flight.
   controls: E to stand, R to call tower, P to take manual control
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README
   date: 2026-09-23
@@ -1716,14 +1778,15 @@
   date: 2026-09-23
 
 - id: glider
-  title: Glider — One Throw. Endless Sky.
+  title: Glider
   model: gpt-6-astra
   tier: play
   creator_name: mrtwizzles
   play_url: https://glider.game/
   genre: Paper-airplane flight sim
   build: long agentic session
-  description: Endless paper-airplane flight game with free-roam exploration, distance/speed/altitude HUD; author reports a 34-hour x-high build.
+  description: How far can one throw carry a paper plane? Trade altitude for speed and see how far you can coast.
+  controls: Choose Fly now, hold Space to charge and release to throw. Use WASD or drag to steer through the rings.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README
   date: 2026-09-23
 
@@ -1738,13 +1801,13 @@
   date: '2026-09-05'
   play_url: https://no-moat.petergyang.chatgpt.site/
   genre: Roguelike deckbuilder
-  description: 'A startup-themed roguelike deckbuilder: recruit a team and play cards against copycats, bugs and cloud bills.'
+  description: Build a startup one card at a time. Your enemies include copycats, software bugs and the cloud bill.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README; creator X post https://x.com/petergyang/status/2096297378584375672
   cover_at: 13
   preview_start: 10.5
 
 - id: sundrift
-  title: Sundrift — Take the Slow Way Home
+  title: Sundrift
   model: gpt-6-astra
   tier: play
   creator_name: Wësche
@@ -1755,7 +1818,7 @@
   play_url: https://wesche.com/lab/astra/boat-explorer/
   engine: Three.js
   genre: Sailing exploration
-  description: Slow-paced sailing exploration game tracking nautical-mile distance and nearest-shore proximity.
+  description: Set sail without a race clock. Keep the shore in sight or head out and watch the nautical miles add up.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README; creator X post https://x.com/WescheNex1q/status/2100043868565561533
   cover_at: 32
   preview_start: 26
@@ -1772,7 +1835,7 @@
   play_url: https://vale-dos-vinhedos.lucas579686.chatgpt.site/
   repo_url: https://github.com/LucasMarquesShiva/the-free-game
   genre: Medieval village builder
-  description: Build a medieval village with roads, workers and production chains, presented as a detailed 3D tabletop settlement.
+  description: Lay roads between workshops and watch tiny villagers carry goods across a tabletop settlement.
   model_evidence: Listed under 'GPT-6 Astra' attribution in MartinDelophy/awesome-gpt-6-astra README; creator X post https://x.com/LucasMarquesSv/status/2096772160404504583
   cover_at: 25.5
   preview_start: 17
@@ -1892,7 +1955,7 @@
   genre: Music video
   runtime: '2:37'
   build: long agentic session (two full generations in Claude Code)
-  description: 'A painted-theater stage show that goes off the rails: a doodled AI named Clawd grows from a monitor sketch into a planet-sized superintelligence, dragging its creator through every AI-doom meme in the lyrics, opening and closing on the same painted curtain.'
+  description: The curtain rises on a doodle inside a monitor. By the end of the song it has outgrown the planet.
   model_evidence: 'GitHub repo title: "Source code for the Claude Opus 5.5 music video for I''m Upping My P(doom)"; README: "Everything in this repository was generated by the model, with no scene ideas specified."'
   cover_at: 90
   preview_start: 87
@@ -1911,7 +1974,7 @@
   genre: Short film
   runtime: 0:29
   build: one-shot
-  description: Claude receives a pile of daily requests, circles the human moment hidden inside each one ("one hand. baby's asleep"), and drops the words into a jar; at night the words turn into stars that join into a constellation. No image assets, all frames drawn in JS with model-synthesized Python music, polished second-by-second in post.
+  description: Claude saves little details from requests in a jar. At night, “one hand, baby’s asleep” becomes a star.
   model_evidence: 'Creator on X: "opus 5.5 is kind of insane at animation. i didn''t write a single line of code. it wrote the story, drew every frame, and made the music... Rendered with hyperframes, all in one index.html."'
   cover_at: 22.5
   preview_start: 8
@@ -1930,7 +1993,7 @@
   engine: Three.js
   genre: Launch-style animation
   build: multi-prompt
-  description: A self-made launch video for Claude showing it helping people around a little animated neighbourhood, rendered live in the browser as a looping cinematic scene.
+  description: A camera threads through a tiny neighbourhood, stopping at each house to see what the neighbours need.
   model_evidence: 'Creator on X: "Claude opus 5.5 ultracode edition i gave the fable output to opus said to make a launch video for itself where it helps people"'
   cover_at: 45.5
   preview_start: 43.5
@@ -1948,7 +2011,7 @@
   engine: 3D modeling / camera animation
   genre: Motion graphics
   build: multi-prompt
-  description: A modeled Manhattan skyline built from topography and map data, with a sweeping cinematic flyover trailer -- warm lighting, dramatic camera angles -- produced end to end by Astra.
+  description: Glide over a Manhattan skyline built from street maps and elevation data.
   model_evidence: 'Creator on X: "I''ve asked to 3D model an accurate cityscape of Manhattan and then record a small flyover trailer with cinematic lighting and angles" (Astra); also listed in awesome-gpt-6-astra Video Creation Showcase'
   cover_at: 2
   preview_start: 0
@@ -1966,7 +2029,7 @@
   engine: HyperFrames
   genre: Motion graphics
   build: multi-prompt
-  description: A reference-led, HyperFrames-built launch film for GPT-6 Astra itself, generated from a six-line prompt plus a reference video; ElevenLabs supplied the voice and sound effects on top of Astra's motion-graphics build.
+  description: Astra cuts its own launch trailer to an ElevenLabs voice track, starting from a six-line brief.
   model_evidence: 'Creator on X: "Launching GPT 6 Astra [ by GPT 6 Astra ] Just 6 line of prompt & reference video... Made with @HyperFrames_"'
   cover_at: 31
   preview_start: 16
@@ -1985,7 +2048,7 @@
   genre: Music video
   runtime: 0:58
   build: multi-prompt
-  description: A side-by-side comparison of the original Rick Astley 'Never Gonna Give You Up' video against a stylized 3D Rick Astley built and animated entirely by Astra in Blender, driving subagents to verify the geometry and web search to source reference assets.
+  description: The original “Never Gonna Give You Up” plays beside a Blender version. Compare the footwork.
   model_evidence: Poster (OpenAI engineer) captioned "okay Astra time to rickroll"; awesome-gpt-6-astra README lists it under Blender & 3D Demos as "Recreation of Rickroll in Blender."
   cover_at: 21.5
   preview_start: 19.5
@@ -2003,7 +2066,7 @@
   engine: Blender
   genre: Short film
   build: multi-prompt
-  description: A liminal-space 'Backrooms' scene modeled and lit in Blender, with VHS-style post effects and sound design, all built and rendered by Astra directly in Blender from about five prompts over 30 minutes (plus 20 minutes to export).
+  description: A grainy VHS tour through the fluorescent corridors of the Backrooms.
   model_evidence: 'Creator on X: "GPT 6 Astra is INSANE. It built the backrooms in blender and then added VHS effects etc... This isn''t AI generated video it''s all in blender."'
   cover_at: 1
   preview_start: 0
@@ -2039,7 +2102,7 @@
   engine: Blender
   genre: Animation
   build: one-shot
-  description: A hand-drawn steam-train sketch turned into a 3,295-object, fully editable, animated Blender train model built directly by Astra.
+  description: A pencil sketch of a steam train becomes a working locomotive assembled from 3,295 parts.
   model_evidence: 'Creator on X: "I took an old drawing of a steam train, gave it to Astra to reconstruct it in Blender. After few minutes it crafted 3,295 fully editable detailed objects..."'
   cover_at: 26.5
   preview_start: 27.5
@@ -2094,7 +2157,7 @@
   engine: Blender
   genre: Animation
   build: one-shot
-  description: A historically accurate reconstruction of San Francisco's Market Street in 1906, just before the great earthquake, built and animated as a full 3D world in Blender from a single prompt.
+  description: Travel down San Francisco’s Market Street in 1906, just before the earthquake.
   model_evidence: 'Creator on X: "I''ve been on a Blender kick with Opus 5.5. Its better 3D modeling and vision mean you can build an entire world from a single prompt. Historically accurate San Francisco Market street in 1906, pre-earthquake"'
   cover_at: 6
   preview_start: 2
@@ -2145,7 +2208,7 @@
   tier: play
   creator_name: Sam1983Aing
   date: '2026-09-23'
-  play_url: https://sam1983aing.github.io/domino-show/
+  watch_url: https://sam1983aing.github.io/domino-show/
   repo_url: https://github.com/Sam1983Aing/domino-show
   engine: WebGL, single HTML file
   genre: Physics film
@@ -2161,7 +2224,7 @@
   creator_name: echohive
   post_url: https://news.ycombinator.com/item?id=49812002
   date: '2026-09-24'
-  play_url: https://www.echohive.ai/posts/ozymandias/animation.html
+  watch_url: https://www.echohive.ai/posts/ozymandias/animation.html
   engine: Three.js, p5.js, Tone.js
   genre: Animated poem
   runtime: 2:30
@@ -2175,7 +2238,7 @@
   tier: play
   creator_name: Nipale-ai
   date: '2026-09-23'
-  play_url: https://nipale-ai.github.io/opus-5-5-overnight-builds/pirate-ship/
+  watch_url: https://nipale-ai.github.io/opus-5-5-overnight-builds/pirate-ship/
   repo_url: https://github.com/Nipale-ai/opus-5-5-overnight-builds
   engine: Three.js
   genre: Real-time cinematic
@@ -2652,23 +2715,21 @@
   repo_url: https://github.com/mike007jd/eightfront-3d
   engine: Three.js
   genre: Run-and-gun
-  description: An eight-stage 3D tribute to 8-bit run-and-gun classics with side-scrolling fronts, into-the-screen base rooms, a waterfall climb and local two-player co-op.
+  description: Climb a waterfall and head inside the base as the view turns from side-on to head-on. A friend can join locally.
   controls: A/D move, Space jump, J fire, keyboard and mouse
   model_evidence: 'Bubu Studio page: "Made with GPT-6-ASTRA" https://bubucn.com/en/ai-model-evals/eight-fronts'
 
 - id: drift-snow-memory
   title: DRIFT × URSUS · Snow Memory
   model: gpt-6-astra
-  tier: play
+  tier: watch
   creator_name: BubuAi
   creator_handle: BubuStd
   date: '2026-09-24'
-  play_url: https://drift-ursus-fusion.vercel.app/
   engine: Three.js
   genre: Snow sandbox
   build: GPT-6 Astra Pro
-  description: Walk a furry brown bear through deep snow that keeps every track, with guide-driven fur and powder kicking up around it.
-  controls: WASD walk, Shift run, Space jump, drag to orbit
+  description: A brown bear ploughs through fresh powder. The snow holds the shape of every paw print.
   model_evidence: 'Bubu Studio page: "Developed with GPT-6 ASTRA PRO ... Development: GPT-6 ASTRA PRO" https://bubucn.com/en/ai-model-evals/drift-ursus-fusion'
 
 - id: three-dragons
@@ -2679,12 +2740,11 @@
   creator_name: BubuAi
   creator_handle: BubuStd
   date: '2026-09-24'
-  watch_url: https://bubucn.com/ai-model-evals/three-dragons-ultra/game/animation.svg
   engine: Pure SVG (SMIL)
   genre: Animated comedy
   runtime: 0:15
   build: One file, no scripts
-  description: A looping 15-second comedy of three golden dragons with fire, bubbles and chain reactions, drawn and animated entirely in declarative SVG.
+  description: Three golden dragons try to breathe fire. One blows bubbles instead. Only a still survives here.
   model_evidence: 'Bubu Studio page: "Three golden dragons in a 15-second animated comedy made with GPT-6-ASTRA" https://bubucn.com/en/ai-model-evals/three-dragons-ultra'
 
 - id: vibecode-voxelcraft
@@ -2756,7 +2816,7 @@
   play_url: https://agentgames.dev/play/dash-dinner
   engine: Three.js
   genre: Delivery sim
-  description: Deliver food across a 3D city in first person, from kick scooter to e-bike to a tuned Toyota Yaris, memorising door codes against the clock.
+  description: Deliver dinner by scooter, e-bike or a tuned Toyota Yaris. Remember the door code before the food goes cold.
   controls: WASD move or steer, mouse look, Shift boost, E interact, F park or mount
   model_evidence: 'Agent Games page: "Creator Drakoniux · Model GPT-6 Astra (OpenAI)" https://agentgames.dev/play/dash-dinner'
 
@@ -2769,7 +2829,7 @@
   play_url: https://agentgames.dev/play/veilfall
   engine: Three.js
   genre: Action MOBA
-  description: A single-player 5v5 MOBA with three lanes, minion waves, towers, jungle camps, a neutral boss and a lantern mage with five abilities.
+  description: Play the lantern mage in a five-a-side match. Leave your lane to raid a jungle camp or challenge the boss.
   controls: WASD move, mouse aim, Space attack, Z/X/C/V abilities, Shift dash, E shop
   model_evidence: 'Agent Games page: "Model GPT-6 Astra (OpenAI)" https://agentgames.dev/play/veilfall'
 
@@ -2784,7 +2844,7 @@
   engine: Three.js
   genre: Voxel diorama
   build: Autonomous overnight run, 205 min
-  description: A living voxel coastline with snowy peaks, farms, an airfield and a naval task force, played out as a cinematic combined-arms tour you can take over.
+  description: Follow the camera from snowy farms to a fleet offshore, or take over and explore the miniature coastline.
   controls: Drag to explore, scroll to zoom
   model_evidence: 'README: "Claude Opus 5.5 then worked alone in Claude Code ... Model: Claude Opus 5.5, effort xhigh" https://github.com/Nipale-ai/opus-5-5-overnight-builds'
 
@@ -2799,8 +2859,8 @@
   engine: Three.js
   genre: Time-lapse city
   build: Autonomous overnight run, 164 min
-  description: Scrub one Toronto block through five decades, from 1985 to a snowy blue-hour 2025, as buildings, streetcars and lights change around it.
-  controls: Drag to orbit, scroll the timeline or press 1-5 to jump decades
+  description: Scrub one Toronto block through five eras, from 1945 to a snowy blue-hour 2025, as buildings, streetcars and lights change around it.
+  controls: Drag to orbit, scroll to zoom or press 1-5 to jump between eras
   model_evidence: 'README: "Claude Opus 5.5 then worked alone in Claude Code ... Model: Claude Opus 5.5, effort xhigh" https://github.com/Nipale-ai/opus-5-5-overnight-builds'
 
 - id: splashline
@@ -2814,7 +2874,7 @@
   engine: Three.js
   genre: Waterslide racer
   build: Zero-shot, extra high effort
-  description: Race twelve procedural swimmers down a 704 m tropical waterslide with banked bends, launch ramps and a jumpable shortcut.
+  description: Stay in the fast lane on a 704-metre waterslide. Jump the banks to cut ahead of the pack.
   controls: Left/right steer, Space jump
   model_evidence: 'Repo description: "This version is using GPT 6 Astra with EXTRA HIGH effort." README: "Model: gpt-6-astra" https://github.com/KJLKurt/waterslide-game-astra'
 
@@ -2829,8 +2889,8 @@
   engine: Single SVG file
   genre: Kart racer
   build: One self-contained SVG
-  description: A three-lap seaside kart race with drifting, items and rival animal racers, drawn and run entirely inside one SVG file.
-  controls: W/Up throttle, A/D steer, Shift drift, J/K items
+  description: Start eighth on the grid. Drift past seven animal drivers on a three-lap dash around the lighthouse.
+  controls: Enter to start, Up to accelerate, Left/Right to steer, Shift to drift and X to use an item. Chinese menus.
   model_evidence: 'README: "Case 2: 阳光卡丁车 SUNNY KART ... 来源：本仓库原创 · Claude Opus 5.5" https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases'
 
 - id: comic-starfighter-svg
@@ -2844,7 +2904,7 @@
   engine: Single SVG file
   genre: Vertical shmup
   build: One self-contained SVG
-  description: A comic-book vertical shooter with pilot cut-ins, weapon levels, bombs and a charged super, laid out like a printed comic page.
+  description: Fly through the middle panel of a comic while the pilot calls out from the margins.
   controls: Arrows move, Z/Space fire, X bomb, C super, Shift focus
   model_evidence: 'README: "Case 8: 漫画星舰 COMIC STARFIGHTER ... 来源：本仓库原创 · Claude Opus 5.5" https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases'
 
@@ -2879,7 +2939,7 @@
   genre: Short film
   runtime: 0:29
   build: Prompted
-  description: An ant plants a watermelon seed, tends the vine through a thunderstorm and a flood, and finally shares the fruit with a friend. Hand-inked linework, hatching and paper texture, all drawn in code.
+  description: An ant nurses a watermelon vine through a thunderstorm. The harvest is far too big for one.
   model_evidence: 'Anthropic''s launch thread on X: "A thread of early explorations with Claude Opus 5.5: A short story about a watermelon created by @kevin_t_ngo."'
   cover_at: 24
   preview_start: 14
@@ -2898,7 +2958,7 @@
   genre: Short film
   runtime: 0:30
   build: Prompted
-  description: Claude tells its own life as a black ink blot, from a blank page through libraries of reading, correction and a first hello to a city where everyone talks to it. Every frame is rough brush strokes drawn in JavaScript.
+  description: An ink blot learns to read, says its first hello and ends up in a city where everyone talks to it.
   model_evidence: 'Creator on X: "Asked Claude Opus 5.5 to animate its own life, from day 0 to now. No video model. No images. Every frame is JavaScript drawing brush strokes"'
   cover_at: 28
   preview_start: 24
@@ -2917,7 +2977,7 @@
   genre: Narrated documentary
   runtime: '3:00'
   build: Claude Code, about one hour
-  description: A narrated history of AI told through one glowing token, from "Attention is all you need" through GPT scale-up, instruction tuning, vision and reasoning to agents and a lit-up globe. Every image is SVG and Canvas, with a synthesized score and open-source TTS narration.
+  description: A single glowing token traces the path from the first transformer paper to agents that act on instructions.
   model_evidence: 'Creator on X: "This 3-minute film was made 100% in code by Claude in Claude Code: ~7,400 lines of React/TypeScript (Remotion), every image drawn in SVG and Canvas, an open-source TTS voice, and a score synthesized in Python. No stock footage. No image generators." Post opens: "I wanted to quickly create a short video with Opus 5.5".'
   cover_at: 47.5
   preview_start: 174
@@ -2936,7 +2996,7 @@
   genre: Animated explainer
   runtime: 0:40
   build: Prompted
-  description: A small red robot carries a request from the address bar through the TLS handshake, parsing, layout, layers, GPU compositing and garbage collection. Every storybook frame, from the vine-grown DOM tree to the fenced memory yard, is drawn in JavaScript.
+  description: A red robot carries a web request from the address bar through a jungle of vines to the first painted pixel.
   model_evidence: 'Creator on X: "Claude Opus 5.5 drew each frame of this animation in JavaScript. Here''s \"how browsers work\" in 40 seconds."'
   cover_at: 4
   preview_start: 20.5
@@ -2955,7 +3015,7 @@
   genre: 3D short
   runtime: 0:27
   build: Prompted
-  description: The classic pelican-on-a-bicycle test turned into a cut short film, with a white pelican pedalling a blue cruiser along a sunset beach road past palms, lamp posts and gulls. Close-ups, an overhead shadow shot and wide tracking shots are all rendered in three.js.
+  description: A white pelican pedals a blue cruiser down a beach road at sunset. Watch its shadow from above.
   model_evidence: 'Creator on X: "opus 5.5 might be the new GOAT the classic test, made with @threejs & @HyperFrames_"'
   cover_at: 3.5
   preview_start: 1.5
@@ -2974,7 +3034,7 @@
   genre: Motion graphics showreel
   runtime: 0:15
   build: Claude Code, max effort, about 40 minutes
-  description: A fifteen-second résumé reel that cuts between a burst clock, easing-curve charts, a star constellation, a Truchet tile field, a particle torus and slammed type on red, blue and cream plates. Every frame is code from stock Claude Code in one go.
+  description: A fifteen-second motion design reel cuts from a bursting clock to tiled patterns and a ring of particles.
   model_evidence: 'Creator on X: "Opus 5.5 on Max effort - \"make a dynamic 15-second motion graphics video that shows what an incredible motion designer you are, like it''s your showreel for a résumé. go all out.\"" Replies: "just claude code", "Claude did it all in one go".'
   cover_at: 8
   preview_start: 4.5
@@ -2993,7 +3053,7 @@
   genre: Animated short
   runtime: '1:15'
   build: Claude Code, 4 to 5 hours
-  description: Pip, a tiny scrap-built robot, rolls through a world that keeps regenerating around him, from 8-bit and anime Tokyo to claymation and pencil sketch, until he climbs onto the prompt box and types "let me out". Every world, the character rig and the synthesized sound are Remotion, SVG and canvas code.
+  description: Pip rolls from pixel art to clay to pencil as the world redraws itself. Then he finds the prompt box.
   model_evidence: 'Creator on X: "I asked @claudeai Opus 5.5 to make an animated video about a robot who realises he''s stuck in an AI-generated world." Replies: "No higgsfield used in this, all code" and "no video model used"; the shared prompt specifies Remotion, SVG and procedural audio.'
   cover_at: 16
   preview_start: 15.5
@@ -3012,7 +3072,7 @@
   genre: 3D science short
   runtime: 0:34
   build: Prompted
-  description: The camera flies down the Large Hadron Collider's magnet tunnel, into the beam pipe and through the detector as two proton bunches collide in a burst of curling particle tracks. Geometry, materials, camera and sound were all generated in Blender from code, with tracks bent by the detector's real magnetic field.
+  description: Fly down the Large Hadron Collider’s beam pipe. Two bunches of protons meet and particle tracks curl away.
   model_evidence: 'Creator on X: "Claude Opus 5.5 is the new king of Blender. I asked it to create a proton collision scene in the Large Hadron Collider ... All geometry, materials, camera, and sound were generated via code, zero pre-made assets."'
   cover_at: 29.5
   preview_start: 28
@@ -3031,7 +3091,7 @@
   genre: Anime explainer
   runtime: '2:07'
   build: One shot, about 1 hour 20 minutes
-  description: A hyperactive anime-style explainer on the Voynich manuscript, with speed-line splash panels, a health bar for the mystery, rounds of statistical evidence and a flame mascot, closing on an original song. Voice is Kokoro TTS and the songs and music were made in code.
+  description: The Voynich manuscript gets a health bar. Each new clue takes a swing at the unsolved cipher.
   model_evidence: 'Creator on X: "Opus 5.5: \"make the same message much more interesting to a social media audience that loves anime and quick clips and compressed learning\" One shot." Reply: "No tools. No APIs. No external harness. Just native Claude Projects."'
   cover_at: 31.5
   preview_start: 45.5
@@ -3050,7 +3110,7 @@
   genre: Documentary
   runtime: '5:15'
   build: Claude Code agent with Runway MCP, two small fixes
-  description: A five-minute Netflix-style documentary in which one presenter walks from a rainy riverside through a pub, a library and a server hall explaining superintelligence for a general audience. Claude wrote, directed and edited it, with Runway generating the footage and Lyria the music.
+  description: A presenter walks from a riverside pub to a server hall, explaining what would make a machine smarter than a person.
   model_evidence: 'Creator on X: "i''m still not sure people are fully getting how good opus 5.5 i gave my claude agent fig access to the runway MCP and told it to make a ''high-end netflix style documentary about superintelligence for normies'' and... it came back with this"'
   made_with: runway
   cover_at: 100
@@ -3070,7 +3130,7 @@
   genre: Motion graphics timeline
   runtime: '1:00'
   build: Prompted
-  description: A one-minute sweep through AI history from Turing's question to 2026, where each era gets its own look, from typewriter paper and punch cards through a snowflake AI winter, a green wireframe chessboard and a Go board to a ChatGPT burst. Every frame and the soundtrack come from code.
+  description: A minute of AI history, from Turing’s typewriter to chess and Go. Snow falls during the AI winter.
   model_evidence: 'Creator on X: "Claude Opus 5.5 made this video entirely with code."'
   cover_at: 26.5
   preview_start: 44
@@ -3089,7 +3149,7 @@
   genre: Animated biography
   runtime: '1:59'
   build: One prompt, about 8,700 lines
-  description: A jointed cartoon Steve Jobs walks through his life year by year, from the blue box with Wozniak through the Macintosh, Pixar, the iMac and the iPhone to his resignation letter, under spotlights and a running timeline. Every scene is drawn in SVG with a procedural walk cycle, 23 custom transitions and a soundtrack synthesized in code.
+  description: A cartoon Steve Jobs walks a timeline from the blue box he built with Wozniak to his resignation letter.
   model_evidence: 'Creator on X: "opus 5.5 one shotted this animation of steve jobs life ... 2 minutes, one prompt, built entirely in code: → remotion + react + svg, ~8.7k lines → jointed character rig with a procedural walk cycle ... → soundtrack synthesized in node, cuts locked to 120 bpm"'
   cover_at: 77.5
   preview_start: 60
@@ -3108,7 +3168,7 @@
   genre: Music video
   runtime: '3:23'
   build: Agent swarm, two revisions
-  description: A portrait music video about the history of money, with about 75 painterly shots cut on the beat, from ship-borne coin hoards and spear-bearing guards to Executive Order 6102, a caged gold coin and a glowing Bitcoin sun. Opus 5.5 storyboarded and coded every shot in a brushstroke style, with the song from ElevenLabs.
+  description: A painted history of money cuts from ships full of coins to a caged gold piece and a rising Bitcoin sun.
   model_evidence: 'Creator on X: "I told Opus 5.5 to read my Bitcoin & monetary-history wikis & make a music video with code only. it used ElevenLabs for the track. Then a swarm of agents storyboarded and coded a 3:23 portrait reel. ~75 shots cut on the beats."'
   cover_at: 183
   preview_start: 175.5
@@ -3127,7 +3187,7 @@
   genre: Kinetic typography
   runtime: '0:30'
   build: One prompt
-  description: A Bauhaus poster spelling FORM breaks out of its grid, tilting into 3D, spilling red, yellow and blue shapes across a perspective floor and collapsing into a crash of NO FRAME type. Animation, camera moves, sound design and the beat-synced soundtrack were all composed in code.
+  description: A Bauhaus poster tips forward. Red, yellow and blue shapes spill out of the grid and across the floor.
   model_evidence: 'Creator on X: "Opus 5.5 is insanely good at motion design. I gave it one prompt: \"create a motion design video of a poster breaking out of its own frame.\" The animation, the camera moves, the sound design, even the music. It composed the whole soundtrack itself and synced every hit to the beat."'
   cover_at: 24
   preview_start: 21.5
@@ -3146,7 +3206,7 @@
   genre: Cartoon short
   runtime: '0:35'
   build: A few attempts on max effort, about 20 minutes
-  description: When the nutritionist cat goes to bed early, a pig in sunglasses, a pug and a duck sneak to the pantry and binge on snacks through the night. The vertical cartoon ends on a love note photo strip of the evidence, all animated by Opus 5.5.
+  description: The cat is a nutritionist. As soon as she goes to bed, a pig, a pug and a duck raid the pantry.
   model_evidence: 'Creator on X: "yes this was made completely with opus 5.5 on max in a few attempts (20 minutes)"'
   cover_at: 33.5
   preview_start: 19.5
@@ -3165,7 +3225,7 @@
   genre: Animated short
   runtime: '3:12'
   build: One request
-  description: An old lighthouse keeper climbs the tower every night, tallying each night on the wall, while a girl across the water flashes a torch back at his beam until she grows up, moves to the city and returns to take the lever beside him. The moonlit, softly lit short was animated entirely in code by Opus 5.5.
+  description: Each night a girl answers the lighthouse beam with her torch. The keeper counts the nights on the wall.
   model_evidence: 'Creator on X: "I asked Opus 5.5 to make an animated short film entirely in code. The result is pretty damn incredible."'
   cover_at: 61.5
   preview_start: 86
@@ -3184,7 +3244,7 @@
   genre: Demoscene intro
   runtime: 0:43
   build: Open-ended request
-  description: A demoscene intro that moves from a raymarched chrome blob through a flight over snowy peaks and a neon tunnel to a Doppler-lit black hole. Every pixel and sound comes from one 280 KB HTML file Opus 5.5 wrote with no assets or libraries.
+  description: Fly over snowy peaks and through a neon tunnel into a black hole. The entire trip fits in a 280 KB web page.
   model_evidence: 'Creator on X: "I asked Claude Opus 5.5 to make the most impressive demo of itself and gave it zero direction. ... Every pixel and every sound comes from one 280 KB HTML file. No images, audio files, 3D models, or libraries."'
   cover_at: 21
   preview_start: 13.5
@@ -3203,7 +3263,7 @@
   genre: Animated short
   runtime: '1:18'
   build: One index.html
-  description: Through one grainy train window beside a glass of water, fields at sunset give way to a night city, a passing train, fireworks, rain and a rainbow over the mountains. Opus 5.5 drew every frame and sound in Canvas 2D and Web Audio.
+  description: A glass of water stays still as fields, fireworks and rain pass the train window.
   model_evidence: 'Creator on X: "Claude Opus 5.5 built this entire 78-second animated film in ~45 minutes. One index.html file. No images. No video files. No libraries."'
   cover_at: 19
   preview_start: 29.5
@@ -3222,7 +3282,7 @@
   genre: Animated short
   runtime: '1:28'
   build: One request
-  description: In an empty city in 2076 a small robot sweeps a courtyard and plays hopscotch beside the painted shadows of the people who are gone. Opus 5.5 wrote the story, animation, sound effects and music in JavaScript.
+  description: A little robot sweeps a deserted courtyard, then plays hopscotch beside the shadows of people long gone.
   model_evidence: 'Creator on X: "I asked Opus 5.5 to picture a world in 2076 when AI had wiped out humanity. this is the story it told. animation, story, sound effects, and music all made by Claude. the video is coded in JavaScript."'
   cover_at: 64.5
   preview_start: 77
@@ -3241,7 +3301,7 @@
   genre: Watercolour short
   runtime: 0:46
   build: Iterated, 163 model calls
-  description: A tired office worker is cheered up by a small flying paper lantern that follows her through a watercolour city until the night sky fills with hearts. Every brushstroke, wash and sound effect was generated in code by Opus 5.5.
+  description: A flying paper lantern follows a woman on her walk home from work through a watercolour city.
   model_evidence: 'Creator on X: "I made a 45-second hand-painted animated short-film with Opus 5.5. No animation software. Every brushstroke, watercolour wash and sound effect is generated in code."'
   cover_at: 21
   preview_start: 14
@@ -3260,7 +3320,7 @@
   genre: Music video
   runtime: '3:26'
   build: One prompt
-  description: A watercolour music video that follows a couple from first walks and a snowman through old age, ending with one of them waiting under the kitchen light. Opus 5.5 built the watercolour renderer, drew every scene from the Suno song's lyrics and rendered the video.
+  description: A couple grow old in watercolour, from building a snowman together to waiting under the kitchen light.
   model_evidence: 'Creator on X: "i gave @claude opus 5.5 a song i made in @suno and one prompt. it built a watercolor renderer from scratch, drew every scene from the lyrics, and rendered the entire video itself in under an hour..."'
   cover_at: 115.5
   preview_start: 137
@@ -3279,7 +3339,7 @@
   genre: Music video
   runtime: '4:17'
   build: Two rounds of direction
-  description: A low-poly pixel-art night drive set to Kavinsky's Nightcall, cutting between a car radio, rain-streaked freeways, a phone booth and a rear-view mirror. Opus 5.5 drove Blender for consistent geometry and rotoscoped it into an Another World-style realtime demo.
+  description: A pixel-art drive through the rain to Kavinsky’s “Nightcall”, seen in flashes through the rear-view mirror.
   model_evidence: 'Creator on X: "I got Opus 5.5 to generate this pixelart realtime demo to accompany Nightcall by Kavinsky. I told it to use Blender MCP to have consistent geometry to rotoscope."'
   cover_at: 214
   preview_start: 60
@@ -3298,7 +3358,7 @@
   genre: Animated short
   runtime: '1:04'
   build: Six instructions
-  description: A boxy desk robot learns to make one inventor smile, then copies itself across a pastel town as its smile counter climbs into the millions. Opus 5.5 drew every frame in code with no image assets.
+  description: A desk robot learns how to make its inventor smile, then makes enough copies to try it on the whole town.
   model_evidence: 'Creator on X: "この1分のアニメ、絵はすべてコードで描かれています。Claude Opus 5.5（effort max）に、画像素材を使わず1コマずつ描いてもらいました。"'
   cover_at: 28.5
   preview_start: 7.5
@@ -3317,7 +3377,7 @@
   genre: Anime trailer
   runtime: '1:41'
   build: One prompt
-  description: An anime trailer in which Claude and ChatGPT duel over a neon city and summon giant mechs, until a user just asks for help with an email. Opus 5.5 downloaded the fonts, made the audio and drew each frame in JavaScript.
+  description: Claude and ChatGPT summon giant mechs above a neon city. Someone needs help with an email.
   model_evidence: 'Creator on X: "Opus 5.5 made an anime trailer. It downloaded the fonts, created the audio, and generated each frame using JavaScript. This was one-shot."'
   cover_at: 80
   preview_start: 27.5
@@ -3336,7 +3396,7 @@
   genre: 3D fight animation
   runtime: '1:00'
   build: Three prompts
-  description: A brick fighter and a blue bubble robot trade blows across a floating tile arena that shatters, then finish the fight in a neon void. Opus 5.5 built the characters and the cinematic fight in about 2,000 lines of Three.js.
+  description: A brick fighter and a bubble robot keep sparring even as the tiled arena shatters beneath them.
   model_evidence: 'Creator on X: "Opus 5.5仅用了2000行代码就实现了这个1分钟的打斗动画！"'
   cover_at: 55.5
   preview_start: 53.5
@@ -3355,7 +3415,7 @@
   genre: Music video
   runtime: '5:40'
   build: One prompt
-  description: A silhouetted band's story plays out across parking lots, spotlit stages, merch tables and an endless hallway, ending under the northern lights, with the lyrics set in kinetic type. Opus 5.5 animated the whole video in code for the creator's Suno song.
+  description: Follow a band from the car park to the stage and out under the northern lights. The lyrics move with them.
   model_evidence: 'Creator on X: "I challenged Opus 5.5 to make a music video for ''we''ll live forever (and still run out of time)'' ... this was a one-shot prompt type of situation, and uhhh, wow?"'
   cover_at: 225
   preview_start: 312.5
@@ -3374,7 +3434,7 @@
   genre: Animated short
   runtime: '0:30'
   build: One prompt
-  description: From a cozy carriage in the style of The Grand Budapest Hotel, spring, summer, autumn and winter slide past the window beside a cup of coffee, each season swept in by a passing train or a tunnel. Opus 5.5 drew the layered scenery in about 2,800 lines of code and synthesized the soundtrack, with each rail click timed to the coffee's ripples.
+  description: Every tunnel brings a new season. Look closely at the coffee rippling in time with the rails.
   model_evidence: 'Creator on X: "Anthropic has no image or video model, yet Opus 5.5 just made me this 30 second animated film using nothing but 2,800 lines of code (yes, this is 100% Claude Code with no other AI tools, connectors, or reference images)"'
   cover_at: 10.5
   preview_start: 7
@@ -3393,7 +3453,7 @@
   genre: Animated short
   runtime: '0:29'
   build: Dynamic Workflows
-  description: A crew of spiky orange Claude critters shoots a stunt film, splitting into camera, lighting and motorbike teams while a usage gauge creeps toward its limit, until the set blows up and the director shouts for another take. Opus 5.5 ran the writer's room, built the characters, sets and render pipeline with parallel agents, and wrote the soundtrack in Python.
+  description: A film crew stages a motorbike stunt as the usage meter creeps up. The director wants another take.
   model_evidence: 'Creator on X: "I asked Opus 5.5 to make an animation about using ''Ultracode'' and ''Dynamic Workflows'' in Claude Code without destroying your usage limits. Opus 5.5 generated every pixel of this video, using Dynamic Workflows"'
   cover_at: 10.8
   preview_start: 7.5
@@ -3412,7 +3472,7 @@
   genre: Generative cosmic short
   runtime: '1:37'
   build: Ultracode
-  description: The word LIGHT cracks open into glowing filaments, a cosmic web, a spiral galaxy, star-forming nebula pillars and a living planet whose night side spells the word back before the universe settles on "and there was light". Opus 5.5 wrote the whole piece as one self-contained web page that draws every frame and plays every note live from the word the viewer types.
+  description: The word LIGHT cracks into filaments and stars. A planet spells it back in the lights of its cities.
   model_evidence: 'Creator on X: "Built by Opus 5.5 (Ultracode) Created by its own creativity. No images, no video, no audio files. Every frame and every note is generated by code, live, from the word you type."'
   cover_at: 13
   preview_start: 54.5
@@ -3431,7 +3491,7 @@
   genre: Animated short
   runtime: '0:45'
   build: Prompted
-  description: A little orange Claude critter hops across a crayon-shaded piano under a lamp while a black cat dozes on top, until the cat climbs down to join in on the keys. Opus 5.5 composed the piano piece and drew every coloured-pencil frame in JavaScript.
+  description: A black cat sleeps through the first bars of a piano piece, then climbs down to play a duet.
   model_evidence: 'Creator on X: "I asked Claude Opus 5.5 to compose piano music. Animation drawn using JavaScript."'
   cover_at: 22.5
   preview_start: 22
@@ -3450,7 +3510,7 @@
   genre: Kinetic typography
   runtime: '0:26'
   build: Claude Code
-  description: Three frontier models get a title sequence each, from a warp-speed particle orb to a sliding blue wordmark and a split-flap Fable card, before three beams of light line them up under one marquee. Opus 5.5 built the typography, transitions and lighting in Claude Code in about fifteen minutes.
+  description: Three opening titles share a marquee. One spins out of a cloud of particles, another flips like a railway board.
   model_evidence: 'Creator on X: "Motion designers are cooked lol I just made this with Opus 5.5 in Claude Code in just 15 minutes."'
   cover_at: 18
   preview_start: 8.5
@@ -3469,7 +3529,7 @@
   genre: Generative explainer
   runtime: '2:25'
   build: Prompted
-  description: '"In the beginning was the word" dissolves into star-field embeddings, arcing attention heads, a glowing residual stream and a loss landscape, tracing how a language model writes one token at a time. Opus 5.5 drew the particle fields, grids and camera moves in code.'
+  description: A sentence dissolves into a field of stars. Follow one token through a language model.
   model_evidence: 'Creator on X: "opus 5.5 is actually ridiculous like wtf. this took almost no effort to make and barely made a dent in my usage"'
   cover_at: 61.5
   preview_start: 49.5
@@ -3488,7 +3548,7 @@
   genre: Animated music piece
   runtime: '1:02'
   build: Prompted
-  description: A figure sits on a bare hill as an ink tree grows beside them, leaves in and drops them again while a watercolour sun swells to a fortissimo and fades to a Picardy third. Opus 5.5 composed the violin score and painted every frame to follow its dynamics bar by bar.
+  description: A tree grows and sheds its leaves in time with a violin. The last chord changes the light on the hill.
   model_evidence: 'Creator on X: "I asked Opus 5.5 to compose an emotional violin score and animation. never been this shocked by a model''s taste."'
   cover_at: 41
   preview_start: 38.5
@@ -3507,7 +3567,7 @@
   genre: History short
   runtime: '0:53'
   build: Prompted
-  description: Eight presidents across 81 years play out over a dot-matrix map of the archipelago, opening on the 1945 Proklamasi typed on a virtual typewriter and closing on Bhinneka Tunggal Ika. Opus 5.5 storyboarded it, built the 42,000-point map, composed a gamelan score in slendro tuning and rendered 1,584 frames with motion blur.
+  description: A typewriter taps out Indonesia’s proclamation of independence. Eight presidencies unfold on a dotted map to a gamelan score.
   model_evidence: 'Creator on X: "I asked Opus 5.5 for the history of Indonesia. It: > storyboarded 8 presidents across 81 years > built a dot-matrix map from 42,000 points > typed the 1945 Proklamasi on a virtual typewriter > composed a gamelan score in slendro tuning, gongs beating like the real ones > rendered 1,584 frames with motion blur. No video model. No stock footage."'
   cover_at: 23.5
   preview_start: 20
@@ -3526,7 +3586,7 @@
   genre: Generative nature short
   runtime: '0:32'
   build: Prompted
-  description: A spiral of golden seeds opens into a sunflower field, then honeycomb, a falling raindrop, a murmuration, an autumn tree, a fern forest, an aurora and a spiral galaxy before a single sprout pushes up through the soil. Opus 5.5 drew the whole run of patterns in code in under four hours.
+  description: The spiral in a sunflower reappears in a flock of birds and a galaxy before a sprout breaks the soil.
   model_evidence: 'Creator on X: "wow, Opus 5.5 (high) made this insane animation in less than 4h"'
   cover_at: 3
   preview_start: 2.5
@@ -3545,7 +3605,7 @@
   genre: Animated music video
   runtime: '5:04'
   build: Researched with Claude
-  description: Pencil-line sketches on grey paper walk through documented moments of the war in Ukraine, from a Kyiv-region road and the Mariupol theatre to the Kramatorsk station, ending on a lit window and a list of names. Opus 5.5 researched every line with the builder and drew the animation frame by frame in code over a Suno song.
+  description: Pencil sketches of the war in Ukraine move from the Mariupol theatre to Kramatorsk station and a list of names.
   model_evidence: 'Creator on X: "I made a song and a film about it, \"Big Enough to See\", working with Opus 5.5. We started with research: every line is based on documented facts, and the sources are listed. The music was made in Suno. The animation was generated by Claude as code that draws it frame by frame. There is no generative video."'
   cover_at: 112
   preview_start: 26
@@ -3564,7 +3624,7 @@
   genre: Animated nature-doc parody
   runtime: '7:40'
   build: One prompt
-  description: A BBC-style nature documentary follows a herd of programmer wildebeest migrating between AI subscriptions, past a crocodile offering a 50% retention discount, vultures reselling tokens and watering holes signed Overloaded. Opus 5.5 turned the builder's script into a narrated 2D animation with music, sound and bilingual subtitles from a one-line prompt.
+  description: A herd of programmers migrates between AI subscriptions. At the river, a crocodile offers 50% off.
   model_evidence: 'Creator on X: "Opus 5.5 到底是被喂了什么黑魔法？！！ 我用的提示词简单到只有一句： 把它做成 2D 动画视频吧，用BBC那种音色，英文讲解中英文双语字幕"'
   cover_at: 110.5
   preview_start: 36.5
@@ -3583,7 +3643,221 @@
   genre: History short
   runtime: '2:15'
   build: Prompted
-  description: A single ember travels through Chinese civilization in ink line drawings on rice-paper tones, from oracle-bone glyphs for fire and the camera obscura to paper, Chang'an, high-speed rail and a rover on the far side of the moon. Opus 5.5 built every scene in HyperFrames and three.js and cut it to a library track.
+  description: One ember crosses centuries of Chinese history, from the oracle-bone sign for fire to a rover on the Moon.
   model_evidence: 'Creator on X: "下面是Claude Opus 5.5 完成的关于神秘东方文明的介绍👇 用到的技术： 1. HyperFrames（HTML 渲染视频） 2. three.js 3d效果 3. HeyGen 曲库配乐 4. ffmpeg 合成视频"'
   cover_at: 88
   preview_start: 73
+
+- id: full-moon-full-table
+  kind: film
+  title: Full Moon, Full Table
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  watch_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/midautumn/short/index.html
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Paper collage
+  engine: Canvas 2D and Web Audio
+  runtime: '1:00'
+  description: Working late on the eve of the Mid-Autumn Festival, a woman gets a message from home. A train is still running.
+  controls: Click the picture to begin. Space pauses and the arrows skip five seconds. Chinese text.
+  model_evidence: OpenVGLab credits Claude Opus 5.5 for every part of its Mid-Autumn series, from torn paper textures to the synthesized score.
+
+- id: who-bit-the-moon
+  kind: film
+  title: Who Bit the Moon?
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: OpenVGLab
+  date: '2026-09-24'
+  watch_url: https://openvglab.github.io/awesome-opus5.5-frontend-showcases/midautumn/theater/
+  repo_url: https://github.com/OpenVGLab/awesome-opus5.5-frontend-showcases
+  genre: Comedy
+  engine: Canvas 2D and Web Audio
+  runtime: '0:45'
+  description: A rabbit takes a bite out of the mooncake hanging in the sky. A child on Earth spots the missing piece.
+  controls: Tap to start. Vertical film with Chinese dialogue.
+  model_evidence: OpenVGLab names Claude Opus 5.5 on the Mid-Autumn collection page and publishes the animation script and sound design.
+
+- id: city-lights-1987
+  kind: film
+  title: City Lights, 1987
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-09-26'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/cel-anime-80s/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/cel-anime-80s/demo/CREDITS
+  engine: Canvas 2D and WebGL
+  genre: Cel animation
+  runtime: '0:59'
+  description: A courier races the sunrise through neon streets. There’s a cassette on the bike and a launch crew waiting.
+  model_evidence: Lemomo credits Claude Opus 5.5 for the film. The production credits trace the drawings, animation and analog tape effects to Canvas and WebGL.
+  cover_at: 17
+  preview_start: 13
+
+- id: the-last-night-train
+  kind: film
+  title: The Last Night Train
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-10-31'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/paper-lantern/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/paper-lantern/demo/CREDITS
+  engine: Canvas 2D and Three.js
+  genre: Paper cutout
+  runtime: '0:51'
+  description: A train makes its last trip from the snowy mountains to the sea. Count the lit windows as it pulls in.
+  model_evidence: LemoLab credits Claude Opus 5.5 with the original story, paper layers, train, stations, music and sound, all made in code.
+  cover_at: 9
+  preview_start: 6
+
+- id: coffee-cup-chase
+  kind: film
+  title: Coffee Cup Chase
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-09-26'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/rubber-hose/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/rubber-hose/demo/CREDITS
+  engine: Canvas 2D
+  genre: Comedy
+  runtime: '0:50'
+  description: A sugar cube makes a break for it. A coffee cup gives chase across the kitchen to a hot jazz score.
+  model_evidence: LemoLab credits Claude Opus 5.5 for the film, down to drawing scratches on the film stock in Canvas.
+  cover_at: 11
+  preview_start: 8
+
+- id: the-colour-of-rain
+  kind: film
+  title: The Colour of Rain
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-09-26'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/impasto/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/impasto/demo/CREDITS
+  genre: Music short
+  runtime: '0:40'
+  description: One red umbrella opens in a grey square. A waltz fills the cobbles with thick strokes of paint.
+  model_evidence: Lemomo’s film page names Claude Opus 5.5. The credits identify the two JavaScript painting routines and the original score.
+  cover_at: 25
+  preview_start: 19
+
+- id: the-bell-founder
+  kind: film
+  title: The Bell Founder
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-09-26'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/woodcut/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/woodcut/demo/CREDITS
+  genre: Woodcut animation
+  runtime: '0:59'
+  description: A village spends a winter casting one bell. Every patch of light looks carved out of black wood.
+  model_evidence: LemoLab names Claude Opus 5.5 in the film credits. JavaScript draws the relief prints and numerical synthesis gives the bell its ring.
+  cover_at: 34
+  preview_start: 30
+
+- id: sunday-ride
+  kind: film
+  title: Sunday Ride
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-09-26'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/risograph/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/risograph/demo/CREDITS
+  genre: Print animation
+  runtime: '0:40'
+  description: A pigeon hitches a ride in a bicycle basket. Blue, yellow and pink inks overlap as the city wakes up.
+  model_evidence: Lemomo names Claude Opus 5.5 on the film page. The artwork, bossa nova and bicycle bell all come from code.
+  cover_at: 26
+  preview_start: 22
+
+- id: toward-the-mountain
+  kind: film
+  title: Toward the Mountain
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-09-26'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/ukiyoe/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/ukiyoe/demo/CREDITS
+  genre: Woodblock animation
+  runtime: '0:44'
+  description: A traveller follows a distant peak through a series of woodblock prints that unroll into one long landscape.
+  model_evidence: Lemomo names Claude Opus 5.5 on the film page. The print engine draws each ink layer, the wood grain and even the marks from rubbing the paper.
+  cover_at: 25
+  preview_start: 22
+
+- id: borrowed-light
+  kind: film
+  title: Borrowed Light
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Lemomo
+  creator_handle: lemomo_ai
+  date: '2026-11-12'
+  watch_url: https://lemomo-ai.github.io/lemo-opuscar/styles/gilded-illumination/
+  repo_url: https://github.com/lemomo-ai/lemo-opuscar
+  credits_url: https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/gilded-illumination/demo/CREDITS
+  engine: Canvas 2D
+  genre: Fable
+  runtime: '0:47'
+  description: When the sun goes out, a girl carries the last lamp up a mountain in the margins of a gilded book.
+  model_evidence: Lemomo credits Claude Opus 5.5 on the film page. The credits document how Canvas draws the gold leaf, figures, pigments and borders.
+  cover_at: 31
+  preview_start: 25
+
+- id: austerlitz
+  kind: film
+  title: Austerlitz
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Winter
+  creator_handle: WinterArc2125
+  post_url: https://x.com/WinterArc2125/status/2103116235009347650
+  post_likes: 2629
+  date: '2026-09-24'
+  genre: History
+  runtime: '5:01'
+  description: A map of Austerlitz dissolves into the hills themselves as the sun rises on 2 December 1805.
+  model_evidence: Winter credits Opus 5.5 with the engine, figures, score and narration. The terrain is built from satellite elevation data.
+  cover_at: 163
+  preview_start: 159
+
+- id: learning-digits
+  kind: film
+  title: Learning Digits
+  model: claude-opus-5.5
+  tier: watch
+  creator_name: Carlos Santana
+  creator_handle: DotCSV
+  post_url: https://x.com/DotCSV/status/2102737776219168939
+  post_likes: 9315
+  date: '2026-09-23'
+  genre: Pixel art
+  runtime: '0:56'
+  description: A handwritten digit lights a path through a neural network. Watch the errors travel back in red.
+  model_evidence: Carlos Santana says he asked Opus 5.5 to animate a neural network learning in pixel art.
+  cover_at: 14
+  preview_start: 12

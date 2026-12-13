@@ -911,17 +911,6 @@ neon-wake:
   confidence: medium
   model: claude-opus-5-5
   rated_at: 2026-09-24
-tidebreak-corsair-run:
-  visuals: 5
-  gameplay: 4
-  polish: 6
-  ambition: 5
-  story: null
-  overall: 4.8
-  summary: Clean title over turquoise water and a start gate; the boat combat itself is not shown.
-  confidence: low
-  model: claude-opus-5-5
-  rated_at: 2026-09-24
 breach:
   visuals: 4
   gameplay: 4
@@ -941,17 +930,6 @@ gpt-6-astra-11-09-2026:
   story: null
   overall: 4.3
   summary: Bold title screen over a plain container terminal arena; combat is only described.
-  confidence: low
-  model: claude-opus-5-5
-  rated_at: 2026-09-24
-lumen-rally:
-  visuals: 6
-  gameplay: 5
-  polish: 6
-  ambition: 5
-  story: null
-  overall: 5.4
-  summary: Pastel floating-island circuit with glowing rails, drift charge, item slot and minimap mid-race.
   confidence: low
   model: claude-opus-5-5
   rated_at: 2026-09-24
