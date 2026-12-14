@@ -2,7 +2,161 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (20)](#claude-fable-52) · [Claude Fable 5.1 (4)](#claude-fable-51) · [Claude Opus 5.5 (18)](#claude-opus-55) · [GPT-6.3 Astra (9)](#gpt-63-astra) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [GPT-6 Astra (3)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
+[GPT-6.3 Astra (9)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [Claude Fable 5.2 (20)](#claude-fable-52) · [Claude Opus 5.5 (18)](#claude-opus-55) · [GPT-6 Astra (3)](#gpt-6-astra) · [Claude Fable 5.1 (4)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-twin-gravity"></a>[Play Twin Gravity](https://hiloki.ai/fall/)
+
+By [@lokichris2046](https://x.com/lokichris2046) · GPT-6.3 Astra · Arcade
+
+[![Twin Gravity](../media/twin-gravity/preview.webp)](https://hiloki.ai/fall/)
+
+A pair of bright orbs pulls debris into a growing spiral. Build a chain of collisions and keep the system stable until the boss arrives.
+
+**Controls:** Select 开始游戏. Move with WASD, hold and release Space to charge gravity and use Shift to split. Chinese menus.
+
+[Footage](https://video.twimg.com/amplify_video/2131859004603383808/vid/avc1/1080x1920/EXrbO1n-6ih8Sa9z.mp4) · [Post](https://x.com/lokichris2046/status/2131917015191560285)
+
+### <a name="work-break-rooftop-hunt"></a>[Play Break: Rooftop Hunt](https://action-3d.cheekygleam4096.chatgpt.site/)
+
+By [@ice\_n\_game](https://x.com/ice_n_game) · GPT-6.3 Astra · Arcade
+
+[![Break: Rooftop Hunt](../media/break-rooftop-hunt/preview.webp)](https://action-3d.cheekygleam4096.chatgpt.site/)
+
+Dash between rooftops above the neon streets. Clear waves of scouts without falling from the towers.
+
+**Controls:** Shift to dash, J and K to attack, E for a special move.
+
+[Footage](https://video.twimg.com/amplify_video/2131776180252798976/vid/avc1/1920x960/rWs0xP2JCThyzeZR.mp4) · [Post](https://x.com/ice_n_game/status/2131776728871887106)
+
+### <a name="work-iron-harbor-city"></a>[Play Iron Harbor City](https://iron-harbor-city.notf0208.chatgpt.site/)
+
+By [@notf](https://x.com/notf) · GPT-6.3 Astra · Destruction
+
+[![Iron Harbor City](../media/iron-harbor-city/preview.webp)](https://iron-harbor-city.notf0208.chatgpt.site/)
+
+Knock a building apart, pick up a chunk of rubble and throw it through the next one. Even the debris can shatter.
+
+**Controls:** WASD to move, drag to aim, Space to leap, E to grab or throw.
+
+[Footage](https://video.twimg.com/amplify_video/2131562435266150400/vid/avc1/1280x720/YV9W7KdTvROuFK34.mp4) · [Post](https://x.com/notf/status/2131562506388955328)
+
+### <a name="work-pelican-run"></a>[Play Pelican Run](https://pelicanrun.pages.dev/)
+
+By [@MacArray](https://x.com/MacArray) · GPT-6.3 Astra · Runner
+
+[![Pelican Run](../media/pelican-run/preview.webp)](https://pelicanrun.pages.dev/)
+
+Help a pelican escape the lab where it’s spent years testing bicycles. There’s only one problem: the road never ends.
+
+[Footage](https://video.twimg.com/amplify_video/2131736921206571008/vid/avc1/720x1290/_b1YTvj6-XymU8El.mp4) · [Post](https://x.com/MacArray/status/2131737379740496167)
+
+### <a name="work-jazz-solo"></a>[Play Jazz Solo](https://jazz-solo.vercel.app/)
+
+By [@gavinpurcell](https://x.com/gavinpurcell) · GPT-6.3 Astra · Rhythm
+
+[![Jazz Solo](../media/jazz-solo/preview.webp)](https://jazz-solo.vercel.app/)
+
+Play a solo with a jazz quartet. Follow the falling notes and listen for your place in the groove.
+
+[Footage](https://video.twimg.com/amplify_video/2131652140938739712/vid/avc1/720x1280/5aeTRbcAiuGfFUUm.mp4) · [Post](https://x.com/gavinpurcell/status/2131652240817701081)
+
+### <a name="work-skybound-starwake"></a>[Play Skybound: Starwake](https://skybound-starwake.tinyrain33.chatgpt.site/)
+
+By [@CyberSlopFM](https://x.com/CyberSlopFM) · GPT-6.3 Astra · Arcade
+
+[![Skybound: Starwake](../media/skybound-starwake/preview.webp)](https://skybound-starwake.tinyrain33.chatgpt.site/)
+
+Dive through the rings of a collapsing star and steer past obstacles as the light closes in.
+
+[Footage](https://video.twimg.com/amplify_video/2131667246259036160/vid/avc1/540x1080/J_xIh2A-v_4rj4oA.mp4) · [Post](https://x.com/CyberSlopFM/status/2131668538020794438)
+
+### <a name="work-paku-paku-planet"></a>[Play Paku Paku Planet](https://paku-planet-8fq.steady-tick-1548.chatgpt.site/)
+
+By [@e1BUJFuLHs35830](https://x.com/e1BUJFuLHs35830) · GPT-6.3 Astra · Arcade
+
+[![Paku Paku Planet](../media/paku-paku-planet/preview.webp)](https://paku-planet-8fq.steady-tick-1548.chatgpt.site/)
+
+Start as a scrap of plankton and eat your way up the food chain until even Earth is on the menu.
+
+**Controls:** Japanese menus.
+
+[Post](https://x.com/e1BUJFuLHs35830/status/2131681116440719707)
+
+### <a name="work-kizil-sancak-yamanin-destani"></a>[Play Kızıl Sancak: Yaman’ın Destanı](https://kizil-sancak.ozan.chatgpt.site/)
+
+By [@sonic0828](https://x.com/sonic0828) · GPT-6.3 Astra · Platformer
+
+[![Kızıl Sancak: Yaman’ın Destanı](../media/kizil-sancak-yamanin-destani/preview.webp)](https://kizil-sancak.ozan.chatgpt.site/)
+
+Leap from rooftop to rooftop above a city of orange domes and dark red towers.
+
+[Footage](https://video.twimg.com/amplify_video/2131679091392733184/vid/avc1/1536x864/Ll4ropcnvNyBUyQm.mp4) · [Post](https://x.com/sonic0828/status/2131722587638210725)
+
+### <a name="work-ropebound"></a>[Play Ropebound](https://jerryliu369.github.io/43gg/?app=ropebound)
+
+By [JerryLiu369](https://github.com/JerryLiu369) · GPT-6.3 Astra · Arcade
+
+[![Ropebound](../media/ropebound/preview.webp)](https://jerryliu369.github.io/43gg/?app=ropebound)
+
+The creatures hunt you until you close the loop. Double back to your golden starting point to trap them in your trail.
+
+**Controls:** Arrows or WASD move. Drag on touchscreens. Chinese interface.
+
+[Source](https://github.com/JerryLiu369/43gg)
+
+## Gemini 4 Neon
+
+### <a name="work-ember-forge"></a>[Play Ember Forge](https://jerryliu369.github.io/43gg/?app=ember-forge)
+
+By [JerryLiu369](https://github.com/JerryLiu369) · Gemini 4 Neon · Pinball
+
+[![Ember Forge](../media/ember-forge/preview.webp)](https://jerryliu369.github.io/43gg/?app=ember-forge)
+
+Bounce a hot metal ball through a forest of bronze pegs. Give it a magnetic shove in midair to extend a combo.
+
+**Controls:** Aim and click to launch. On phones, tap the launch button. Chinese interface.
+
+[Source](https://github.com/JerryLiu369/43gg)
+
+## GPT-6.2 Astra
+
+### <a name="work-feline-havoc-tree-defense"></a>[Play Feline Havoc: Tree Defense](https://jakozaur.github.io/advent-of-slop-09-feline-havoc/)
+
+By [jakozaur](https://github.com/jakozaur) · GPT-6.2 Astra · Arcade
+
+[![Feline Havoc: Tree Defense](../media/feline-havoc-tree-defense/preview.webp)](https://jakozaur.github.io/advent-of-slop-09-feline-havoc/)
+
+The cat is after twelve ornaments. Distract him with treats and catch falling baubles to save at least seven in a minute.
+
+**Controls:** Tap the cat twice to chase him off. Select Catch to rescue a falling ornament.
+
+[Source](https://github.com/jakozaur/advent-of-slop-09-feline-havoc)
+
+### <a name="work-the-chalk-yard"></a>[Play The Chalk Yard](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html)
+
+By [MiaAI-Lab](https://github.com/MiaAI-Lab) · GPT-6.2 Astra · Timing
+
+[![The Chalk Yard](../media/the-chalk-yard/preview.webp)](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html)
+
+Drop a moving slab onto the stack. Anything that hangs over the edge shears off, leaving less room for the next delivery.
+
+**Controls:** Click Drop slab when the stone lines up.
+
+[Source](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files)
+
+### <a name="work-the-patient-egg"></a>[Play The Patient Egg](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html)
+
+By [MiaAI-Lab](https://github.com/MiaAI-Lab) · GPT-6.2 Astra · Physics
+
+[![The Patient Egg](../media/the-patient-egg/preview.webp)](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html)
+
+Tip a beam just far enough to roll an egg into its nest. Keep it there for two seconds without sending it over the edge.
+
+**Controls:** Use the left and right arrows to tilt the beam.
+
+[Source](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files)
 
 ## Claude Fable 5.2
 
@@ -236,52 +390,6 @@ Drop strawberry and chocolate scoops onto a single cone. A lean that starts at t
 
 [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
 
-## Claude Fable 5.1
-
-### <a name="work-rail-rush"></a>[Play Rail Rush](https://sorrycc.github.io/fable-arcade/games/subway-runner/)
-
-By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Runner
-
-[![Rail Rush](../media/rail-rush/preview.webp)](https://sorrycc.github.io/fable-arcade/games/subway-runner/)
-
-Switch tracks, jump the barriers and roll beneath the signs. A hoverboard buys you one mistake.
-
-[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner)
-
-### <a name="work-ebru"></a>[Play Ebru](https://furkiozknn.github.io/ebru/?noassets)
-
-By [Furkiozknn](https://github.com/Furkiozknn) · Claude Fable 5.1 · Marbling
-
-[![Ebru](../media/ebru/preview.webp)](https://furkiozknn.github.io/ebru/?noassets)
-
-Float drops of pigment on a tray of water. Draw a comb through the colors and lift the pattern onto paper.
-
-**Controls:** Choose Play for lessons or Free tray to experiment. This link uses the procedural version without mascot pictures.
-
-[Creator prompt](https://github.com/Furkiozknn/ebru#made-with-claude-code) · [Source](https://github.com/Furkiozknn/ebru)
-
-### <a name="work-crossy-farm"></a>[Play Crossy Farm](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
-
-By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Arcade
-
-[![Crossy Farm](../media/crossy-farm/preview.webp)](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
-
-You’re the car this time. Hop across country roads and squeeze between the herds before the clock runs out.
-
-[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car)
-
-### <a name="work-martian-shooter"></a>[Play Martian Shooter](https://loco306.github.io/martian-shooter/)
-
-By [loco306](https://github.com/loco306) · Claude Fable 5.1 · Arcade
-
-[![Martian Shooter](../media/martian-shooter/preview.webp)](https://loco306.github.io/martian-shooter/)
-
-The first five levels are a test of reflexes against falling targets. On Mars, the targets start to dodge.
-
-**Controls:** Desktop browser. Choose a level and click Play.
-
-[Source](https://github.com/loco306/martian-shooter)
-
 ## Claude Opus 5.5
 
 ### <a name="work-game-center-nova"></a>[Play Game Center NOVA](https://haruka-apps-games.itch.io/neon-arcade-pinball-game-center-nova)
@@ -500,146 +608,6 @@ Knock holes in five walls of neon bricks. Catch a falling power-up to split the 
 
 [Source](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files)
 
-## GPT-6.3 Astra
-
-### <a name="work-twin-gravity"></a>[Play Twin Gravity](https://hiloki.ai/fall/)
-
-By [@lokichris2046](https://x.com/lokichris2046) · GPT-6.3 Astra · Arcade
-
-[![Twin Gravity](../media/twin-gravity/preview.webp)](https://hiloki.ai/fall/)
-
-A pair of bright orbs pulls debris into a growing spiral. Build a chain of collisions and keep the system stable until the boss arrives.
-
-**Controls:** Select 开始游戏. Move with WASD, hold and release Space to charge gravity and use Shift to split. Chinese menus.
-
-[Footage](https://video.twimg.com/amplify_video/2131859004603383808/vid/avc1/1080x1920/EXrbO1n-6ih8Sa9z.mp4) · [Post](https://x.com/lokichris2046/status/2131917015191560285)
-
-### <a name="work-break-rooftop-hunt"></a>[Play Break: Rooftop Hunt](https://action-3d.cheekygleam4096.chatgpt.site/)
-
-By [@ice\_n\_game](https://x.com/ice_n_game) · GPT-6.3 Astra · Arcade
-
-[![Break: Rooftop Hunt](../media/break-rooftop-hunt/preview.webp)](https://action-3d.cheekygleam4096.chatgpt.site/)
-
-Dash between rooftops above the neon streets. Clear waves of scouts without falling from the towers.
-
-**Controls:** Shift to dash, J and K to attack, E for a special move.
-
-[Footage](https://video.twimg.com/amplify_video/2131776180252798976/vid/avc1/1920x960/rWs0xP2JCThyzeZR.mp4) · [Post](https://x.com/ice_n_game/status/2131776728871887106)
-
-### <a name="work-iron-harbor-city"></a>[Play Iron Harbor City](https://iron-harbor-city.notf0208.chatgpt.site/)
-
-By [@notf](https://x.com/notf) · GPT-6.3 Astra · Destruction
-
-[![Iron Harbor City](../media/iron-harbor-city/preview.webp)](https://iron-harbor-city.notf0208.chatgpt.site/)
-
-Knock a building apart, pick up a chunk of rubble and throw it through the next one. Even the debris can shatter.
-
-**Controls:** WASD to move, drag to aim, Space to leap, E to grab or throw.
-
-[Footage](https://video.twimg.com/amplify_video/2131562435266150400/vid/avc1/1280x720/YV9W7KdTvROuFK34.mp4) · [Post](https://x.com/notf/status/2131562506388955328)
-
-### <a name="work-pelican-run"></a>[Play Pelican Run](https://pelicanrun.pages.dev/)
-
-By [@MacArray](https://x.com/MacArray) · GPT-6.3 Astra · Runner
-
-[![Pelican Run](../media/pelican-run/preview.webp)](https://pelicanrun.pages.dev/)
-
-Help a pelican escape the lab where it’s spent years testing bicycles. There’s only one problem: the road never ends.
-
-[Footage](https://video.twimg.com/amplify_video/2131736921206571008/vid/avc1/720x1290/_b1YTvj6-XymU8El.mp4) · [Post](https://x.com/MacArray/status/2131737379740496167)
-
-### <a name="work-jazz-solo"></a>[Play Jazz Solo](https://jazz-solo.vercel.app/)
-
-By [@gavinpurcell](https://x.com/gavinpurcell) · GPT-6.3 Astra · Rhythm
-
-[![Jazz Solo](../media/jazz-solo/preview.webp)](https://jazz-solo.vercel.app/)
-
-Play a solo with a jazz quartet. Follow the falling notes and listen for your place in the groove.
-
-[Footage](https://video.twimg.com/amplify_video/2131652140938739712/vid/avc1/720x1280/5aeTRbcAiuGfFUUm.mp4) · [Post](https://x.com/gavinpurcell/status/2131652240817701081)
-
-### <a name="work-skybound-starwake"></a>[Play Skybound: Starwake](https://skybound-starwake.tinyrain33.chatgpt.site/)
-
-By [@CyberSlopFM](https://x.com/CyberSlopFM) · GPT-6.3 Astra · Arcade
-
-[![Skybound: Starwake](../media/skybound-starwake/preview.webp)](https://skybound-starwake.tinyrain33.chatgpt.site/)
-
-Dive through the rings of a collapsing star and steer past obstacles as the light closes in.
-
-[Footage](https://video.twimg.com/amplify_video/2131667246259036160/vid/avc1/540x1080/J_xIh2A-v_4rj4oA.mp4) · [Post](https://x.com/CyberSlopFM/status/2131668538020794438)
-
-### <a name="work-paku-paku-planet"></a>[Play Paku Paku Planet](https://paku-planet-8fq.steady-tick-1548.chatgpt.site/)
-
-By [@e1BUJFuLHs35830](https://x.com/e1BUJFuLHs35830) · GPT-6.3 Astra · Arcade
-
-[![Paku Paku Planet](../media/paku-paku-planet/preview.webp)](https://paku-planet-8fq.steady-tick-1548.chatgpt.site/)
-
-Start as a scrap of plankton and eat your way up the food chain until even Earth is on the menu.
-
-**Controls:** Japanese menus.
-
-[Post](https://x.com/e1BUJFuLHs35830/status/2131681116440719707)
-
-### <a name="work-kizil-sancak-yamanin-destani"></a>[Play Kızıl Sancak: Yaman’ın Destanı](https://kizil-sancak.ozan.chatgpt.site/)
-
-By [@sonic0828](https://x.com/sonic0828) · GPT-6.3 Astra · Platformer
-
-[![Kızıl Sancak: Yaman’ın Destanı](../media/kizil-sancak-yamanin-destani/preview.webp)](https://kizil-sancak.ozan.chatgpt.site/)
-
-Leap from rooftop to rooftop above a city of orange domes and dark red towers.
-
-[Footage](https://video.twimg.com/amplify_video/2131679091392733184/vid/avc1/1536x864/Ll4ropcnvNyBUyQm.mp4) · [Post](https://x.com/sonic0828/status/2131722587638210725)
-
-### <a name="work-ropebound"></a>[Play Ropebound](https://jerryliu369.github.io/43gg/?app=ropebound)
-
-By [JerryLiu369](https://github.com/JerryLiu369) · GPT-6.3 Astra · Arcade
-
-[![Ropebound](../media/ropebound/preview.webp)](https://jerryliu369.github.io/43gg/?app=ropebound)
-
-The creatures hunt you until you close the loop. Double back to your golden starting point to trap them in your trail.
-
-**Controls:** Arrows or WASD move. Drag on touchscreens. Chinese interface.
-
-[Source](https://github.com/JerryLiu369/43gg)
-
-## GPT-6.2 Astra
-
-### <a name="work-feline-havoc-tree-defense"></a>[Play Feline Havoc: Tree Defense](https://jakozaur.github.io/advent-of-slop-09-feline-havoc/)
-
-By [jakozaur](https://github.com/jakozaur) · GPT-6.2 Astra · Arcade
-
-[![Feline Havoc: Tree Defense](../media/feline-havoc-tree-defense/preview.webp)](https://jakozaur.github.io/advent-of-slop-09-feline-havoc/)
-
-The cat is after twelve ornaments. Distract him with treats and catch falling baubles to save at least seven in a minute.
-
-**Controls:** Tap the cat twice to chase him off. Select Catch to rescue a falling ornament.
-
-[Source](https://github.com/jakozaur/advent-of-slop-09-feline-havoc)
-
-### <a name="work-the-chalk-yard"></a>[Play The Chalk Yard](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html)
-
-By [MiaAI-Lab](https://github.com/MiaAI-Lab) · GPT-6.2 Astra · Timing
-
-[![The Chalk Yard](../media/the-chalk-yard/preview.webp)](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/042-chalk-quarry.html)
-
-Drop a moving slab onto the stack. Anything that hangs over the edge shears off, leaving less room for the next delivery.
-
-**Controls:** Click Drop slab when the stone lines up.
-
-[Source](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files)
-
-### <a name="work-the-patient-egg"></a>[Play The Patient Egg](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html)
-
-By [MiaAI-Lab](https://github.com/MiaAI-Lab) · GPT-6.2 Astra · Physics
-
-[![The Patient Egg](../media/the-patient-egg/preview.webp)](https://miaai-lab.github.io/GPT-6.2-Astra-100-HTML-Files/074-egg-balance.html)
-
-Tip a beam just far enough to roll an egg into its nest. Keep it there for two seconds without sending it over the edge.
-
-**Controls:** Use the left and right arrows to tilt the beam.
-
-[Source](https://github.com/MiaAI-Lab/GPT-6.2-Astra-100-HTML-Files)
-
 ## GPT-6 Astra
 
 ### <a name="work-one-more-vine"></a>[Play One More Vine — Into the Wild](https://onemorevine.bennash.dev/)
@@ -674,18 +642,50 @@ Escort a fleet out of lunar orbit and break into the enemy base. Five stages tak
 
 [Footage](https://video.twimg.com/amplify_video/2096311660084621313/vid/avc1/1920x1080/oLh0KRef7sfgIkL8.mp4) · [Post](https://x.com/kiyoshi_shin/status/2096312253918421028)
 
-## Gemini 4 Neon
+## Claude Fable 5.1
 
-### <a name="work-ember-forge"></a>[Play Ember Forge](https://jerryliu369.github.io/43gg/?app=ember-forge)
+### <a name="work-rail-rush"></a>[Play Rail Rush](https://sorrycc.github.io/fable-arcade/games/subway-runner/)
 
-By [JerryLiu369](https://github.com/JerryLiu369) · Gemini 4 Neon · Pinball
+By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Runner
 
-[![Ember Forge](../media/ember-forge/preview.webp)](https://jerryliu369.github.io/43gg/?app=ember-forge)
+[![Rail Rush](../media/rail-rush/preview.webp)](https://sorrycc.github.io/fable-arcade/games/subway-runner/)
 
-Bounce a hot metal ball through a forest of bronze pegs. Give it a magnetic shove in midair to extend a combo.
+Switch tracks, jump the barriers and roll beneath the signs. A hoverboard buys you one mistake.
 
-**Controls:** Aim and click to launch. On phones, tap the launch button. Chinese interface.
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/subway-runner)
 
-[Source](https://github.com/JerryLiu369/43gg)
+### <a name="work-ebru"></a>[Play Ebru](https://furkiozknn.github.io/ebru/?noassets)
+
+By [Furkiozknn](https://github.com/Furkiozknn) · Claude Fable 5.1 · Marbling
+
+[![Ebru](../media/ebru/preview.webp)](https://furkiozknn.github.io/ebru/?noassets)
+
+Float drops of pigment on a tray of water. Draw a comb through the colors and lift the pattern onto paper.
+
+**Controls:** Choose Play for lessons or Free tray to experiment. This link uses the procedural version without mascot pictures.
+
+[Creator prompt](https://github.com/Furkiozknn/ebru#made-with-claude-code) · [Source](https://github.com/Furkiozknn/ebru)
+
+### <a name="work-crossy-farm"></a>[Play Crossy Farm](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
+
+By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Arcade
+
+[![Crossy Farm](../media/crossy-farm/preview.webp)](https://sorrycc.github.io/fable-arcade/games/crossy-farm-car/)
+
+You’re the car this time. Hop across country roads and squeeze between the herds before the clock runs out.
+
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/crossy-farm-car)
+
+### <a name="work-martian-shooter"></a>[Play Martian Shooter](https://loco306.github.io/martian-shooter/)
+
+By [loco306](https://github.com/loco306) · Claude Fable 5.1 · Arcade
+
+[![Martian Shooter](../media/martian-shooter/preview.webp)](https://loco306.github.io/martian-shooter/)
+
+The first five levels are a test of reflexes against falling targets. On Mars, the targets start to dodge.
+
+**Controls:** Desktop browser. Choose a level and click Play.
+
+[Source](https://github.com/loco306/martian-shooter)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

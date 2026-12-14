@@ -2,7 +2,155 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Fable 5.1 (2)](#claude-fable-51) · [Claude Opus 5.5 (26)](#claude-opus-55) · [GPT-6.3 Astra (8)](#gpt-63-astra) · [GPT-6.2 Astra (5)](#gpt-62-astra) · [GPT-6 Astra (10)](#gpt-6-astra)
+[GPT-6.3 Astra (8)](#gpt-63-astra) · [GPT-6.2 Astra (5)](#gpt-62-astra) · [Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Opus 5.5 (26)](#claude-opus-55) · [GPT-6 Astra (10)](#gpt-6-astra) · [Claude Fable 5.1 (2)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-konbini"></a>[Play Konbini](https://www.bubbbly.com/games/konbini.html)
+
+By [@ann\_nnng](https://x.com/ann_nnng) · GPT-6.3 Astra · Shop simulator
+
+[![Konbini](../media/konbini/preview.webp)](https://www.bubbbly.com/games/konbini.html)
+
+Work a shift in a seaside convenience store, among bright drink fridges and tiny animated customers.
+
+**Controls:** WASD to move, E to enter the store and B for the basket.
+
+[Footage](https://video.twimg.com/amplify_video/2131696526909190145/vid/avc1/1300x720/EhX0HCynAfXXpRbk.mp4) · [Post](https://x.com/ann_nnng/status/2131697001763148184)
+
+### <a name="work-truco-argentino"></a>[Play Truco Argentino](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
+
+By [@maxifirtman](https://x.com/maxifirtman) · GPT-6.3 Astra · Cards
+
+[![Truco Argentino](../media/truco-argentino/preview.webp)](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
+
+Call a bluff in a round of Argentine Truco, presented like a cabinet from a 1980s arcade.
+
+[Post](https://x.com/maxifirtman/status/2131502071002063281)
+
+### <a name="work-summit-valley"></a>[Play Summit Valley](https://www.playsummitvalley.com/)
+
+By [@nateliason](https://x.com/nateliason) · GPT-6.3 Astra · Management
+
+[![Summit Valley](../media/summit-valley/preview.webp)](https://www.playsummitvalley.com/)
+
+Design runs and connect them with lifts, then ski your own resort in first person. The first level is free.
+
+**Controls:** First level free. The full game costs $10.
+
+[Footage](https://video.twimg.com/amplify_video/2131740594300928000/vid/avc1/1920x1080/pkCb4cOwNEwxIsGy.mp4) · [Post](https://x.com/nateliason/status/2131740942574973122)
+
+### <a name="work-vertical"></a>[Play Vertical](https://vertical-tower-rpn.rpn24.chatgpt.site/)
+
+By [@rpnickson](https://x.com/rpnickson) · GPT-6.3 Astra · Management
+
+[![Vertical](../media/vertical/preview.webp)](https://vertical-tower-rpn.rpn24.chatgpt.site/)
+
+Build thirty floors of offices and homes, collect rent and keep a growing tower moving.
+
+[Footage](https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4) · [Post](https://x.com/rpnickson/status/2131504090370970072)
+
+### <a name="work-banners-of-1582"></a>[Play Banners of 1582](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Strategy
+
+[![Banners of 1582](../media/banners-of-1582/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html)
+
+Rewrite a year in which the fire at Honnō-ji never happened. Protect your castles and grow a trading power across the sea.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-last-train"></a>[Play Last Train](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Strategy
+
+[![Last Train](../media/last-train/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html)
+
+Flip pairs of carriages to direct power through a steam train. What you assemble at the station has to survive the ride east.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-the-windborne-kingdom"></a>[Play The Windborne Kingdom](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Management
+
+[![The Windborne Kingdom](../media/the-windborne-kingdom/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html)
+
+Start with six villagers on a floating island. Set the morning route and ring the bell to send everyone to work.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-lieve-by-starlight"></a>[Play Lieve by Starlight](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · City builder
+
+[![Lieve by Starlight](../media/lieve-by-starlight/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html)
+
+A baker wants flowers by the shop. Grant the townsfolk’s wishes, connect their homes and see who moves in next.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+## GPT-6.2 Astra
+
+### <a name="work-crownfall-the-broken-diadem"></a>[Play Crownfall: The Broken Diadem](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Strategy
+
+[![Crownfall: The Broken Diadem](../media/crownfall-the-broken-diadem/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/)
+
+Take three champions across a pair of sky bridges. Protect your lanes while closing in on the rival Crown Engine.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/crownfall)
+
+### <a name="work-last-protocol"></a>[Play Last Protocol](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Team tactics
+
+[![Last Protocol](../media/last-protocol/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/)
+
+Lead a squad of five through a contest over two vaults in a sprawling industrial annex. First team to three rounds wins.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/protocol)
+
+### <a name="work-shardfront"></a>[Play Shardfront](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Real-time strategy
+
+[![Shardfront](../media/shardfront/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/)
+
+Choose between two factions and manage a pair of resources while fighting for the bridges over Glass Ravine.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/shardfront)
+
+### <a name="work-realmforge-ii-world"></a>[Play Realmforge II: World](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.2 Astra · Strategy
+
+[![Realmforge II: World](../media/realmforge-ii-world/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
+
+Send tools to a neighboring chief and see what comes back. Five factions keep an eye on how you treat their neighbors.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-meridian-run"></a>[Play Meridian Run](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Delivery
+
+[![Meridian Run](../media/meridian-run/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
+
+Run a courier route through South Quay. Collect a grade for your shift, then take your time exploring the harbor.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/meridian)
 
 ## Claude Fable 5.2
 
@@ -153,30 +301,6 @@ Connect two San Francisco stations under a real city. Choose an alignment, secur
 **Controls:** Click the map to plot a route. Drag to pan and use the wheel to zoom.
 
 [Source](https://github.com/jakozaur/sf_bay_area_transit_fable_5_2_game)
-
-## Claude Fable 5.1
-
-### <a name="work-hollowmere"></a>[Play Hollowmere](https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/)
-
-By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Sandbox
-
-[![Hollowmere](../media/hollowmere/preview.webp)](https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/)
-
-Dig beneath the wooded hills of a side-scrolling pixel world and build a shelter before night falls.
-
-[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox)
-
-### <a name="work-echoes-below"></a>[Play Echoes Below](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/)
-
-By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Sandbox
-
-[![Echoes Below](../media/echoes-below/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/)
-
-Start in Pinewild with a pickaxe. Build a workbench, smelt iron and look for the moonstone that wakes the shrine.
-
-**Controls:** A/D move, Space jumps, click to mine and E opens your inventory.
-
-[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
 ## Claude Opus 5.5
 
@@ -484,154 +608,6 @@ Share a chessboard on one screen. Flip it between turns and watch the score shee
 
 [Source](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files)
 
-## GPT-6.3 Astra
-
-### <a name="work-konbini"></a>[Play Konbini](https://www.bubbbly.com/games/konbini.html)
-
-By [@ann\_nnng](https://x.com/ann_nnng) · GPT-6.3 Astra · Shop simulator
-
-[![Konbini](../media/konbini/preview.webp)](https://www.bubbbly.com/games/konbini.html)
-
-Work a shift in a seaside convenience store, among bright drink fridges and tiny animated customers.
-
-**Controls:** WASD to move, E to enter the store and B for the basket.
-
-[Footage](https://video.twimg.com/amplify_video/2131696526909190145/vid/avc1/1300x720/EhX0HCynAfXXpRbk.mp4) · [Post](https://x.com/ann_nnng/status/2131697001763148184)
-
-### <a name="work-truco-argentino"></a>[Play Truco Argentino](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
-
-By [@maxifirtman](https://x.com/maxifirtman) · GPT-6.3 Astra · Cards
-
-[![Truco Argentino](../media/truco-argentino/preview.webp)](https://truco-argentino-pampa-arcade.firt.chatgpt.site/)
-
-Call a bluff in a round of Argentine Truco, presented like a cabinet from a 1980s arcade.
-
-[Post](https://x.com/maxifirtman/status/2131502071002063281)
-
-### <a name="work-summit-valley"></a>[Play Summit Valley](https://www.playsummitvalley.com/)
-
-By [@nateliason](https://x.com/nateliason) · GPT-6.3 Astra · Management
-
-[![Summit Valley](../media/summit-valley/preview.webp)](https://www.playsummitvalley.com/)
-
-Design runs and connect them with lifts, then ski your own resort in first person. The first level is free.
-
-**Controls:** First level free. The full game costs $10.
-
-[Footage](https://video.twimg.com/amplify_video/2131740594300928000/vid/avc1/1920x1080/pkCb4cOwNEwxIsGy.mp4) · [Post](https://x.com/nateliason/status/2131740942574973122)
-
-### <a name="work-vertical"></a>[Play Vertical](https://vertical-tower-rpn.rpn24.chatgpt.site/)
-
-By [@rpnickson](https://x.com/rpnickson) · GPT-6.3 Astra · Management
-
-[![Vertical](../media/vertical/preview.webp)](https://vertical-tower-rpn.rpn24.chatgpt.site/)
-
-Build thirty floors of offices and homes, collect rent and keep a growing tower moving.
-
-[Footage](https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4) · [Post](https://x.com/rpnickson/status/2131504090370970072)
-
-### <a name="work-banners-of-1582"></a>[Play Banners of 1582](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Strategy
-
-[![Banners of 1582](../media/banners-of-1582/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game30/index.html)
-
-Rewrite a year in which the fire at Honnō-ji never happened. Protect your castles and grow a trading power across the sea.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-last-train"></a>[Play Last Train](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Strategy
-
-[![Last Train](../media/last-train/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game34/index.html)
-
-Flip pairs of carriages to direct power through a steam train. What you assemble at the station has to survive the ride east.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-the-windborne-kingdom"></a>[Play The Windborne Kingdom](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Management
-
-[![The Windborne Kingdom](../media/the-windborne-kingdom/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game37/index.html)
-
-Start with six villagers on a floating island. Set the morning route and ring the bell to send everyone to work.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-lieve-by-starlight"></a>[Play Lieve by Starlight](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · City builder
-
-[![Lieve by Starlight](../media/lieve-by-starlight/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game40/index.html)
-
-A baker wants flowers by the shop. Grant the townsfolk’s wishes, connect their homes and see who moves in next.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-## GPT-6.2 Astra
-
-### <a name="work-crownfall-the-broken-diadem"></a>[Play Crownfall: The Broken Diadem](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Strategy
-
-[![Crownfall: The Broken Diadem](../media/crownfall-the-broken-diadem/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/crownfall/)
-
-Take three champions across a pair of sky bridges. Protect your lanes while closing in on the rival Crown Engine.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/crownfall)
-
-### <a name="work-last-protocol"></a>[Play Last Protocol](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Team tactics
-
-[![Last Protocol](../media/last-protocol/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/protocol/)
-
-Lead a squad of five through a contest over two vaults in a sprawling industrial annex. First team to three rounds wins.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/protocol)
-
-### <a name="work-shardfront"></a>[Play Shardfront](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Real-time strategy
-
-[![Shardfront](../media/shardfront/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/shardfront/)
-
-Choose between two factions and manage a pair of resources while fighting for the bridges over Glass Ravine.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/shardfront)
-
-### <a name="work-realmforge-ii-world"></a>[Play Realmforge II: World](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.2 Astra · Strategy
-
-[![Realmforge II: World](../media/realmforge-ii-world/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game24/index.html)
-
-Send tools to a neighboring chief and see what comes back. Five factions keep an eye on how you treat their neighbors.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-meridian-run"></a>[Play Meridian Run](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Delivery
-
-[![Meridian Run](../media/meridian-run/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/meridian/)
-
-Run a courier route through South Quay. Collect a grade for your shift, then take your time exploring the harbor.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/meridian)
-
 ## GPT-6 Astra
 
 ### <a name="work-vibecode-wilderland"></a>[Play Wilderland](https://senko.net/vibecode-bench/2026/rts-gpt-6-astra.html)
@@ -733,5 +709,29 @@ By [@mustafaakin](https://x.com/mustafaakin) · GPT-6 Astra · Single-player rts
 Command a single-player RTS army, build a base, capture sites and coordinate ground and air forces.
 
 [Clip](../media/dust-front/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2097658272526282752/vid/avc1/1100x720/RS6rK3t82LPzkNhe.mp4) · [Post](https://x.com/mustafaakin/status/2097658461228069121)
+
+## Claude Fable 5.1
+
+### <a name="work-hollowmere"></a>[Play Hollowmere](https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/)
+
+By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Sandbox
+
+[![Hollowmere](../media/hollowmere/preview.webp)](https://sorrycc.github.io/fable-arcade/games/terraria-sandbox/)
+
+Dig beneath the wooded hills of a side-scrolling pixel world and build a shelter before night falls.
+
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/terraria-sandbox)
+
+### <a name="work-echoes-below"></a>[Play Echoes Below](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/)
+
+By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Sandbox
+
+[![Echoes Below](../media/echoes-below/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/05-echoes-below/dist/)
+
+Start in Pinewild with a pickaxe. Build a workbench, smelt iron and look for the moonstone that wakes the shrine.
+
+**Controls:** A/D move, Space jumps, click to mine and E opens your inventory.
+
+[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

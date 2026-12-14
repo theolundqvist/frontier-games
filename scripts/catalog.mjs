@@ -145,7 +145,7 @@ export function writeCatalog(site, models, url, limit) {
 
   const shelfLinks = Object.entries(browser).map(([key, shelf]) => `- ${link(`${shelf.title} (${pages.get(key).length})`, `catalog/${key}.md`)}`);
   const latest = site.reduce((date, g) => g.added > date ? g.added : date, "");
-  const prompts = entries.filter(({ g }) => g.prompt_url);
+  const prompts = all.flatMap(([, works]) => works.filter(({ g }) => g.prompt_url));
   const values = {
     ...counts, total: entries.length, games: counts.play + counts.download + counts.watch,
     demoTotal: counts.explore + counts.demos, filmTotal: counts.films + counts.runway,

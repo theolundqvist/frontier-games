@@ -2,7 +2,117 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (10)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (15)](#claude-opus-55) · [GPT-6.3 Astra (7)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [GPT-6 Astra (17)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
+[GPT-6.3 Astra (7)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [Claude Fable 5.2 (10)](#claude-fable-52) · [Claude Opus 5.5 (15)](#claude-opus-55) · [GPT-6 Astra (17)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-black-rain-requiem"></a>[Play Black Rain: Requiem](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/)
+
+By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Action
+
+[![Black Rain: Requiem](../media/black-rain-requiem/preview.webp)](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/)
+
+Survive the first wave of twelve infected as rain pours down on a burning city. A flash of lightning gives away their approach.
+
+**Controls:** Click Deploy to start the first wave.
+
+[Footage](https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/1280x720/Ju_9i1ZaXd1yvLEK.mp4) · [Post](https://x.com/TokenGremlin/status/2131546330287784256)
+
+### <a name="work-kowloon-afterimage"></a>[Play Kowloon Afterimage](https://kowloon-afterimage.vercel.app/)
+
+By [@0xTanlang](https://x.com/0xTanlang) · GPT-6.3 Astra · Action
+
+[![Kowloon Afterimage](../media/kowloon-afterimage/preview.webp)](https://kowloon-afterimage.vercel.app/)
+
+Photograph the figures that appear in a rain-soaked Kowloon. Keep an eye on how much film is left.
+
+[Footage](https://video.twimg.com/amplify_video/2131690210455154688/vid/avc1/1920x1080/qtM5rD2PXagm7b3K.mp4) · [Post](https://x.com/0xTanlang/status/2131690583085527332)
+
+### <a name="work-bajamar-estacion-09"></a>[Play Bajamar: Estación 09](https://juanjosc.es/bajamar/Bajamar.html)
+
+By [@JuanjoSC](https://x.com/JuanjoSC) · GPT-6.3 Astra · Action
+
+[![Bajamar: Estación 09](../media/bajamar-estacion-09/preview.webp)](https://juanjosc.es/bajamar/Bajamar.html)
+
+Explore a coastal industrial station at dusk, threading between freight containers and metal stairs.
+
+[Footage](https://video.twimg.com/amplify_video/2131677325741694976/vid/avc1/1920x816/ECZX8GrXzUSoZbMR.mp4) · [Post](https://x.com/JuanjoSC/status/2131678778355077358)
+
+### <a name="work-rogue-signal"></a>[Play Rogue Signal](https://rs.devsecai.sh/)
+
+By [@devsec\_ai](https://x.com/devsec_ai) · GPT-6.3 Astra · Shooter
+
+[![Rogue Signal](../media/rogue-signal/preview.webp)](https://rs.devsecai.sh/)
+
+Track down hostile machines in a first-person science-fiction arena built around a stark red glow.
+
+[Footage](https://video.twimg.com/amplify_video/2131572392329957376/vid/avc1/1284x720/4wldgE53IC84LIo7.mp4) · [Post](https://x.com/devsec_ai/status/2131572938478616877)
+
+### <a name="work-second-sun-blackout-in-naples"></a>[Play Second Sun: Blackout in Naples](https://second-sun-play.jimalos.chatgpt.site/)
+
+By [@TawohAwa](https://x.com/TawohAwa) · GPT-6.3 Astra · Action
+
+[![Second Sun: Blackout in Naples](../media/second-sun-blackout-in-naples/preview.webp)](https://second-sun-play.jimalos.chatgpt.site/)
+
+Step into a narrow sunlit street with stone balconies overhead and opponents at the far end.
+
+[Footage](https://video.twimg.com/amplify_video/2131725718903980032/vid/avc1/1920x1080/vLz5FE3lhNBo6oF1.mp4) · [Post](https://x.com/TawohAwa/status/2131726071565365317)
+
+### <a name="work-sunbreak-ultra"></a>[Play Sunbreak Ultra](https://sunbreak-arcade.jay-2fd.workers.dev/ultra/)
+
+By [@owendesign](https://x.com/owendesign) · GPT-6.3 Astra · Action
+
+[![Sunbreak Ultra](../media/sunbreak-ultra/preview.webp)](https://sunbreak-arcade.jay-2fd.workers.dev/ultra/)
+
+Run and jump across a tropical shoreline as the sun drops behind the palms.
+
+[Footage](https://video.twimg.com/amplify_video/2131573496576704512/vid/avc1/1920x1080/lM2PVwOdDkrYvyZw.mp4) · [Post](https://x.com/owendesign/status/2131575410236465263)
+
+### <a name="work-chicken-run-rooftop-rumble"></a>[Play Chicken Run: Rooftop Rumble](https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/)
+
+By [@essjaykay755](https://x.com/essjaykay755) · GPT-6.3 Astra · Arena
+
+[![Chicken Run: Rooftop Rumble](../media/chicken-run-rooftop-rumble/preview.webp)](https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/)
+
+A rooftop full of chickens has room for only one winner. Stay on the tiles as the flock thins out.
+
+**Controls:** WASD to move, Space to jump.
+
+[Footage](https://video.twimg.com/amplify_video/2131683287039135744/vid/avc1/1920x1080/bpqvJW73UJErSMzb.mp4) · [Post](https://x.com/essjaykay755/status/2131683347063845322)
+
+## Gemini 4 Neon
+
+### <a name="work-shadow-arena"></a>[Play Shadow Arena](https://shadow-war-1.cloud.run/)
+
+By [@KrivOnee](https://x.com/KrivOnee) · Gemini 4 Neon · Fighting
+
+[![Shadow Arena](../media/shadow-arena/preview.webp)](https://shadow-war-1.cloud.run/)
+
+Pick one of eight elemental fighters and face off in silhouette against the lights of the city.
+
+[Footage](https://video.twimg.com/amplify_video/2127505180531023872/vid/avc1/1488x720/MLIINKset8MH8cCn.mp4) · [Post](https://x.com/KrivOnee/status/2127508106892755325)
+
+## GPT-6.2 Astra
+
+### <a name="work-black-mass"></a>[Play Black Mass](https://black-mass-survivor.openai.chatgpt.site/)
+
+By [@Dimillian](https://x.com/Dimillian) · GPT-6.2 Astra · Action
+
+[![Black Mass](../media/black-mass/preview.webp)](https://black-mass-survivor.openai.chatgpt.site/)
+
+Step into a cathedral crawling with creatures. The flat sprites in this retro action game began as models in Blender.
+
+[Footage](https://video.twimg.com/amplify_video/2122316915129368576/vid/avc1/1280x720/dNYicpgHmWn8AGzH.mp4) · [Post](https://x.com/Dimillian/status/2122920777276162489)
+
+### <a name="work-breachline"></a>[Play Breachline](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Team action
+
+[![Breachline](../media/breachline/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/)
+
+Two teams of six compete for control of a relay station in the shadow of a giant satellite dish.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/breachline)
 
 ## Claude Fable 5.2
 
@@ -119,20 +229,6 @@ At 3:07 a.m. the pager goes off. Chase runaway processes through four servers, t
 **Controls:** Press Enter to acknowledge the alert. Keyboard and mouse required. Phones can watch autopilot.
 
 [Creator prompt](https://github.com/Petyok/blameless#blameless) · [Source](https://github.com/Petyok/blameless)
-
-## Claude Fable 5.1
-
-### <a name="work-boom-brigade"></a>[Play Boom Brigade](https://boom-brigade.vercel.app/)
-
-By [abg5f](https://github.com/abg5f) · Claude Fable 5.1 · Action
-
-[![Boom Brigade](../media/boom-brigade/preview.webp)](https://boom-brigade.vercel.app/)
-
-Break through the scenery to free hostages. Each rescue adds another hero to the roster for the next mission.
-
-**Controls:** Arrows move, Space jumps. Touch controls and remappable keys.
-
-[Source](https://github.com/abg5f/boom-brigade)
 
 ## Claude Opus 5.5
 
@@ -310,104 +406,6 @@ Watch your rival’s stance, step out of a feint and time a guard in a duel abov
 
 [Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
 
-## GPT-6.3 Astra
-
-### <a name="work-black-rain-requiem"></a>[Play Black Rain: Requiem](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/)
-
-By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Action
-
-[![Black Rain: Requiem](../media/black-rain-requiem/preview.webp)](https://blackrain-last-district-7gz.tokengremlin.chatgpt.site/)
-
-Survive the first wave of twelve infected as rain pours down on a burning city. A flash of lightning gives away their approach.
-
-**Controls:** Click Deploy to start the first wave.
-
-[Footage](https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/1280x720/Ju_9i1ZaXd1yvLEK.mp4) · [Post](https://x.com/TokenGremlin/status/2131546330287784256)
-
-### <a name="work-kowloon-afterimage"></a>[Play Kowloon Afterimage](https://kowloon-afterimage.vercel.app/)
-
-By [@0xTanlang](https://x.com/0xTanlang) · GPT-6.3 Astra · Action
-
-[![Kowloon Afterimage](../media/kowloon-afterimage/preview.webp)](https://kowloon-afterimage.vercel.app/)
-
-Photograph the figures that appear in a rain-soaked Kowloon. Keep an eye on how much film is left.
-
-[Footage](https://video.twimg.com/amplify_video/2131690210455154688/vid/avc1/1920x1080/qtM5rD2PXagm7b3K.mp4) · [Post](https://x.com/0xTanlang/status/2131690583085527332)
-
-### <a name="work-bajamar-estacion-09"></a>[Play Bajamar: Estación 09](https://juanjosc.es/bajamar/Bajamar.html)
-
-By [@JuanjoSC](https://x.com/JuanjoSC) · GPT-6.3 Astra · Action
-
-[![Bajamar: Estación 09](../media/bajamar-estacion-09/preview.webp)](https://juanjosc.es/bajamar/Bajamar.html)
-
-Explore a coastal industrial station at dusk, threading between freight containers and metal stairs.
-
-[Footage](https://video.twimg.com/amplify_video/2131677325741694976/vid/avc1/1920x816/ECZX8GrXzUSoZbMR.mp4) · [Post](https://x.com/JuanjoSC/status/2131678778355077358)
-
-### <a name="work-rogue-signal"></a>[Play Rogue Signal](https://rs.devsecai.sh/)
-
-By [@devsec\_ai](https://x.com/devsec_ai) · GPT-6.3 Astra · Shooter
-
-[![Rogue Signal](../media/rogue-signal/preview.webp)](https://rs.devsecai.sh/)
-
-Track down hostile machines in a first-person science-fiction arena built around a stark red glow.
-
-[Footage](https://video.twimg.com/amplify_video/2131572392329957376/vid/avc1/1284x720/4wldgE53IC84LIo7.mp4) · [Post](https://x.com/devsec_ai/status/2131572938478616877)
-
-### <a name="work-second-sun-blackout-in-naples"></a>[Play Second Sun: Blackout in Naples](https://second-sun-play.jimalos.chatgpt.site/)
-
-By [@TawohAwa](https://x.com/TawohAwa) · GPT-6.3 Astra · Action
-
-[![Second Sun: Blackout in Naples](../media/second-sun-blackout-in-naples/preview.webp)](https://second-sun-play.jimalos.chatgpt.site/)
-
-Step into a narrow sunlit street with stone balconies overhead and opponents at the far end.
-
-[Footage](https://video.twimg.com/amplify_video/2131725718903980032/vid/avc1/1920x1080/vLz5FE3lhNBo6oF1.mp4) · [Post](https://x.com/TawohAwa/status/2131726071565365317)
-
-### <a name="work-sunbreak-ultra"></a>[Play Sunbreak Ultra](https://sunbreak-arcade.jay-2fd.workers.dev/ultra/)
-
-By [@owendesign](https://x.com/owendesign) · GPT-6.3 Astra · Action
-
-[![Sunbreak Ultra](../media/sunbreak-ultra/preview.webp)](https://sunbreak-arcade.jay-2fd.workers.dev/ultra/)
-
-Run and jump across a tropical shoreline as the sun drops behind the palms.
-
-[Footage](https://video.twimg.com/amplify_video/2131573496576704512/vid/avc1/1920x1080/lM2PVwOdDkrYvyZw.mp4) · [Post](https://x.com/owendesign/status/2131575410236465263)
-
-### <a name="work-chicken-run-rooftop-rumble"></a>[Play Chicken Run: Rooftop Rumble](https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/)
-
-By [@essjaykay755](https://x.com/essjaykay755) · GPT-6.3 Astra · Arena
-
-[![Chicken Run: Rooftop Rumble](../media/chicken-run-rooftop-rumble/preview.webp)](https://chicken-run-rooftop-rumble-sjk.essjaykay75580824.chatgpt.site/)
-
-A rooftop full of chickens has room for only one winner. Stay on the tiles as the flock thins out.
-
-**Controls:** WASD to move, Space to jump.
-
-[Footage](https://video.twimg.com/amplify_video/2131683287039135744/vid/avc1/1920x1080/bpqvJW73UJErSMzb.mp4) · [Post](https://x.com/essjaykay755/status/2131683347063845322)
-
-## GPT-6.2 Astra
-
-### <a name="work-black-mass"></a>[Play Black Mass](https://black-mass-survivor.openai.chatgpt.site/)
-
-By [@Dimillian](https://x.com/Dimillian) · GPT-6.2 Astra · Action
-
-[![Black Mass](../media/black-mass/preview.webp)](https://black-mass-survivor.openai.chatgpt.site/)
-
-Step into a cathedral crawling with creatures. The flat sprites in this retro action game began as models in Blender.
-
-[Footage](https://video.twimg.com/amplify_video/2122316915129368576/vid/avc1/1280x720/dNYicpgHmWn8AGzH.mp4) · [Post](https://x.com/Dimillian/status/2122920777276162489)
-
-### <a name="work-breachline"></a>[Play Breachline](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Team action
-
-[![Breachline](../media/breachline/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/breachline/)
-
-Two teams of six compete for control of a relay station in the shadow of a giant satellite dish.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/breachline)
-
 ## GPT-6 Astra
 
 ### <a name="work-universe-duel"></a>[Play Universe Duel](https://universe-duel.vercel.app)
@@ -580,16 +578,18 @@ Computer viruses swarm a courtyard drawn entirely in type. Slide through the gap
 
 [Footage](https://video.twimg.com/amplify_video/2097542446540300288/vid/avc1/1280x720/9fs0pZnz2djJdhLZ.mp4) · [Post](https://x.com/acker_code/status/2097542957070975286)
 
-## Gemini 4 Neon
+## Claude Fable 5.1
 
-### <a name="work-shadow-arena"></a>[Play Shadow Arena](https://shadow-war-1.cloud.run/)
+### <a name="work-boom-brigade"></a>[Play Boom Brigade](https://boom-brigade.vercel.app/)
 
-By [@KrivOnee](https://x.com/KrivOnee) · Gemini 4 Neon · Fighting
+By [abg5f](https://github.com/abg5f) · Claude Fable 5.1 · Action
 
-[![Shadow Arena](../media/shadow-arena/preview.webp)](https://shadow-war-1.cloud.run/)
+[![Boom Brigade](../media/boom-brigade/preview.webp)](https://boom-brigade.vercel.app/)
 
-Pick one of eight elemental fighters and face off in silhouette against the lights of the city.
+Break through the scenery to free hostages. Each rescue adds another hero to the roster for the next mission.
 
-[Footage](https://video.twimg.com/amplify_video/2127505180531023872/vid/avc1/1488x720/MLIINKset8MH8cCn.mp4) · [Post](https://x.com/KrivOnee/status/2127508106892755325)
+**Controls:** Arrows move, Space jumps. Touch controls and remappable keys.
+
+[Source](https://github.com/abg5f/boom-brigade)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

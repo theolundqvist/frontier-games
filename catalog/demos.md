@@ -2,7 +2,273 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6.3 Astra (22)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (7)](#gpt-6-astra) · [Gemini 4 Neon (3)](#gemini-4-neon)
+[GPT-6.3 Astra (22)](#gpt-63-astra) · [Gemini 4 Neon (3)](#gemini-4-neon) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6 Astra (7)](#gpt-6-astra)
+
+## GPT-6.3 Astra
+
+### <a name="work-the-wandering-house"></a>[Watch The Wandering House](https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4)
+
+By [@BlendiByl](https://x.com/BlendiByl) · GPT-6.3 Astra · Exploration
+
+[![The Wandering House](../media/the-wandering-house/preview.webp)](https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4)
+
+Watch a red-roofed house pick its way across a grassy hillside on a set of spindly legs.
+
+[Post](https://x.com/BlendiByl/status/2131625330167402954)
+
+### <a name="work-city-traffic"></a>[Watch City Traffic](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
+
+By [@kimmonismus](https://x.com/kimmonismus) · GPT-6.3 Astra · Driving
+
+[![City Traffic](../media/city-traffic/preview.webp)](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
+
+Cruise a sunlit grid of city streets. All thirty-five models were built from scratch with Python in Blender.
+
+[Post](https://x.com/kimmonismus/status/2131522912675156443)
+
+### <a name="work-the-long-walk-home"></a>[Watch The Long Walk Home](https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4)
+
+By [@alexfredo87](https://x.com/alexfredo87) · GPT-6.3 Astra · Adventure
+
+[![The Long Walk Home](../media/the-long-walk-home/preview.webp)](https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4)
+
+Walk the hillside streets of a small town drawn in the low-poly style of the Dreamcast era.
+
+[Post](https://x.com/alexfredo87/status/2131530143692636231)
+
+### <a name="work-c172-first-departure"></a>[Watch C172: First Departure](https://video.twimg.com/amplify_video/2131746620874133504/vid/avc1/1280x720/cZp1JlxEzJ7KpAYA.mp4)
+
+By [@mert](https://x.com/mert) · GPT-6.3 Astra · Flight simulation
+
+[![C172: First Departure](../media/c172-first-departure/preview.webp)](https://video.twimg.com/amplify_video/2131746620874133504/vid/avc1/1280x720/cZp1JlxEzJ7KpAYA.mp4)
+
+Follow a small plane from its takeoff roll into the sky in this trailer for a native Mac flight simulator.
+
+[Post](https://x.com/mert/status/2131746682681405691)
+
+### <a name="work-slipstream"></a>[Watch Slipstream](https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4)
+
+By [@reczko\_konrad](https://x.com/reczko_konrad) · GPT-6.3 Astra · Flight
+
+[![Slipstream](../media/slipstream/preview.webp)](https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4)
+
+Fly low over a winding river. A phone acts as the flight stick while a second screen shows the cockpit.
+
+[Post](https://x.com/reczko_konrad/status/2131610510432842090)
+
+### <a name="work-hand-study"></a>[Watch Hand Study](https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4)
+
+By [@korodesign](https://x.com/korodesign) · GPT-6.3 Astra · Anatomy
+
+[![Hand Study](../media/hand-study/preview.webp)](https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4)
+
+Rotate a three-dimensional hand and inspect the way light catches the skin and the creases around each joint.
+
+[Post](https://x.com/korodesign/status/2131712937610154175)
+
+### <a name="work-starfall-vale"></a>[Watch Starfall Vale](https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4)
+
+By [@rehan\_shei](https://x.com/rehan_shei) · GPT-6.3 Astra · Exploration
+
+[![Starfall Vale](../media/starfall-vale/preview.webp)](https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4)
+
+Walk across a wildflower meadow to a windmill and take a look through the portal nearby.
+
+[Post](https://x.com/rehan_shei/status/2131525096200437919)
+
+### <a name="work-winter-mech"></a>[Watch Winter Mech](https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4)
+
+By [@op7418](https://x.com/op7418) · GPT-6.3 Astra · Action
+
+[![Winter Mech](../media/winter-mech/preview.webp)](https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4)
+
+A giant mechanical warrior crosses a snowy bridge over glowing red fissures in this Chinese fantasy prototype.
+
+[Post](https://x.com/op7418/status/2131779460785680877)
+
+### <a name="work-pixel-spellbook"></a>[Watch Pixel Spellbook](https://video.twimg.com/amplify_video/2131504227729997825/vid/avc1/1440x810/72SaQgZD_j62sMee.mp4)
+
+By [@\_mtrx\_](https://x.com/_mtrx_) · GPT-6.3 Astra · Effects demo
+
+[![Pixel Spellbook](../media/pixel-spellbook/preview.webp)](https://video.twimg.com/amplify_video/2131504227729997825/vid/avc1/1440x810/72SaQgZD_j62sMee.mp4)
+
+A pixel figure casts a spell that bends a ribbon of purple light into a spinning vortex.
+
+[Post](https://x.com/_mtrx_/status/2131504916921225414)
+
+### <a name="work-oneill-cylinder"></a>[Watch O’Neill Cylinder](https://video.twimg.com/amplify_video/2131691789954260992/vid/avc1/1388x720/ZzBSpgvHp7S5Jcf1.mp4)
+
+By [@AndrewHart](https://x.com/AndrewHart) · GPT-6.3 Astra · Space simulation
+
+[![O’Neill Cylinder](../media/oneill-cylinder/preview.webp)](https://video.twimg.com/amplify_video/2131691789954260992/vid/avc1/1388x720/ZzBSpgvHp7S5Jcf1.mp4)
+
+Step into a rotating space habitat, where the ground curves up and around until it’s overhead.
+
+[Post](https://x.com/AndrewHart/status/2131692248316473567)
+
+### <a name="work-kailasa-temple"></a>[Watch Kailasa Temple](https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4)
+
+By [@sansynx](https://x.com/sansynx) · GPT-6.3 Astra · History
+
+[![Kailasa Temple](../media/kailasa-temple/preview.webp)](https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4)
+
+Explore how an entire temple complex at Ellora could be carved downward out of a single mass of rock.
+
+[Post](https://x.com/sansynx/status/2131654174882632118)
+
+### <a name="work-biblioteca-vasconcelos"></a>[Watch Biblioteca Vasconcelos](https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4)
+
+By [@camilocbarrera](https://x.com/camilocbarrera) · GPT-6.3 Astra · Architecture
+
+[![Biblioteca Vasconcelos](../media/biblioteca-vasconcelos/preview.webp)](https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4)
+
+Walk between the suspended shelves and narrow bridges inside Mexico City’s monumental library.
+
+[Post](https://x.com/camilocbarrera/status/2131764168717975633)
+
+### <a name="work-a-fleeting-dream"></a>[Watch A Fleeting Dream](https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/1246x720/rZBhIaKmf2FS0LU-.mp4)
+
+By [@CommunismHaruh1](https://x.com/CommunismHaruh1) · GPT-6.3 Astra · Interactive landscape
+
+[![A Fleeting Dream](../media/a-fleeting-dream/preview.webp)](https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/1246x720/rZBhIaKmf2FS0LU-.mp4)
+
+Enter a landscape inspired by classical Chinese poetry. Follow a flowering branch into the mountains.
+
+[Post](https://x.com/CommunismHaruh1/status/2131740688136155509)
+
+### <a name="work-five-times"></a>[Watch Five Times](https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4)
+
+By [@Jessie19\_0509](https://x.com/Jessie19_0509) · GPT-6.3 Astra · Physics demo
+
+[![Five Times](../media/five-times/preview.webp)](https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4)
+
+Move through five moments in the same study. Drop a book or send a Morse code message into the past.
+
+[Post](https://x.com/Jessie19_0509/status/2131753070132617564)
+
+### <a name="work-duck-simulator"></a>[Watch Duck Simulator](https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4)
+
+By [@validatedev](https://x.com/validatedev) · GPT-6.3 Astra · Simulation
+
+[![Duck Simulator](../media/duck-simulator/preview.webp)](https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4)
+
+Pick up the phone and call another duck. It can quack back or just hang up on you.
+
+[Post](https://x.com/validatedev/status/2131542126462751098)
+
+### <a name="work-mistcrown"></a>[Watch Mistcrown](https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4)
+
+By [@blueskylh1](https://x.com/blueskylh1) · GPT-6.3 Astra · Town simulation
+
+[![Mistcrown](../media/mistcrown/preview.webp)](https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4)
+
+Watch a miniature castle town change with the seasons, from the stone bridges to the forest beyond its walls.
+
+[Post](https://x.com/blueskylh1/status/2131648594050765156)
+
+### <a name="work-prism-fall"></a>[Watch Prism Fall](https://video.twimg.com/amplify_video/2131741584396017664/vid/avc1/1920x1080/n1aLrqX0L4yWAsCt.mp4)
+
+By [@saitopatopo](https://x.com/saitopatopo) · GPT-6.3 Astra · Graphics demo
+
+[![Prism Fall](../media/prism-fall/preview.webp)](https://video.twimg.com/amplify_video/2131741584396017664/vid/avc1/1920x1080/n1aLrqX0L4yWAsCt.mp4)
+
+Switch between comic ink, halftone print and shaded metal as a car races past red gates.
+
+[Post](https://x.com/saitopatopo/status/2131741736406024237)
+
+### <a name="work-solar-observatory"></a>[Watch Solar Observatory](https://video.twimg.com/amplify_video/2131767418003574784/vid/avc1/1280x720/H3l_qW4AlQaHvcKb.mp4)
+
+By [@VIX8795](https://x.com/VIX8795) · GPT-6.3 Astra · Science
+
+[![Solar Observatory](../media/solar-observatory/preview.webp)](https://video.twimg.com/amplify_video/2131767418003574784/vid/avc1/1280x720/H3l_qW4AlQaHvcKb.mp4)
+
+Zoom in on a churning model of the Sun to see the corona, plasma and looping magnetic fields.
+
+[Post](https://x.com/VIX8795/status/2131767838293827828)
+
+### <a name="work-abyssal-glow"></a>[Watch Abyssal Glow](https://video.twimg.com/amplify_video/2131678597786296321/vid/avc1/1920x1080/a0_yy_40nli-H5Ss.mp4)
+
+By [@oneruofeng](https://x.com/oneruofeng) · GPT-6.3 Astra · Interactive aquarium
+
+[![Abyssal Glow](../media/abyssal-glow/preview.webp)](https://video.twimg.com/amplify_video/2131678597786296321/vid/avc1/1920x1080/a0_yy_40nli-H5Ss.mp4)
+
+Draw trails of light to lead a colony of jellyfish through the deep. Hold a spot to gather them around it.
+
+[Post](https://x.com/oneruofeng/status/2131678885054157310)
+
+### <a name="work-beyond-the-blue"></a>[Watch Beyond the Blue](https://video.twimg.com/amplify_video/2131735120436674560/vid/avc1/1600x900/cnz_aBDgAhgnRA6d.mp4)
+
+By [@LimdoJ40702](https://x.com/LimdoJ40702) · GPT-6.3 Astra · Train ride
+
+[![Beyond the Blue](../media/beyond-the-blue/preview.webp)](https://video.twimg.com/amplify_video/2131735120436674560/vid/avc1/1600x900/cnz_aBDgAhgnRA6d.mp4)
+
+Ride a train across the sea. Lean out of the window as daylight fades and the northern lights appear.
+
+[Post](https://x.com/LimdoJ40702/status/2131735537992278441)
+
+### <a name="work-aether-the-celestial-leviathan"></a>[Watch Aether: The Celestial Leviathan](https://video.twimg.com/amplify_video/2131763521738231808/vid/avc1/1808x1208/hSN77G03lUBgRXhi.mp4)
+
+By [@thatsavant](https://x.com/thatsavant) · GPT-6.3 Astra · Exploration
+
+[![Aether: The Celestial Leviathan](../media/aether-the-celestial-leviathan/preview.webp)](https://video.twimg.com/amplify_video/2131763521738231808/vid/avc1/1808x1208/hSN77G03lUBgRXhi.mp4)
+
+Follow a luminous creature through a sea of stars. The entire scene is drawn in a single HTML file.
+
+[Post](https://x.com/thatsavant/status/2131765279717790060)
+
+### <a name="work-genesis"></a>[Watch Genesis](https://video.twimg.com/amplify_video/2131760902231998464/vid/avc1/1280x720/dBr4p-7-23T4D6lb.mp4)
+
+By [@\_shinichikun\_ai](https://x.com/_shinichikun_ai) · GPT-6.3 Astra · Simulation
+
+[![Genesis](../media/genesis/preview.webp)](https://video.twimg.com/amplify_video/2131760902231998464/vid/avc1/1280x720/dBr4p-7-23T4D6lb.mp4)
+
+Build a universe from a scattering of luminous particles and watch the stars gather into spirals.
+
+[Post](https://x.com/_shinichikun_ai/status/2131760969638727887)
+
+## Gemini 4 Neon
+
+### <a name="work-water-lilies"></a>[Watch Water Lilies](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4)
+
+By [@tigerjpeg](https://x.com/tigerjpeg) · Gemini 4 Neon · Interactive landscape
+
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/water-lilies/preview.webp">![Water Lilies](previews/water-lilies.webp)</picture>](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4)
+
+Walk across Monet’s Japanese bridge and down to the edge of the pond. Code generates every brushstroke and sound.
+
+[Post](https://x.com/tigerjpeg/status/2126614550221062304)
+
+### <a name="work-backwater"></a>[Watch Backwater](https://video.twimg.com/amplify_video/2127595279046381568/vid/avc1/1920x1080/93mfDBwoL9cTOC2L.mp4)
+
+By [@btn0s](https://x.com/btn0s) · Gemini 4 Neon · Interactive landscape
+
+[![Backwater](../media/backwater/preview.webp)](https://video.twimg.com/amplify_video/2127595279046381568/vid/avc1/1920x1080/93mfDBwoL9cTOC2L.mp4)
+
+A still stretch of water winds between weathered houses and trees in this browser landscape.
+
+[Post](https://x.com/btn0s/status/2127595681909186616)
+
+### <a name="work-breakout-on-silicon"></a>[Watch Breakout on Silicon](https://video.twimg.com/amplify_video/2124923168351817728/vid/avc1/1920x1080/3IMunl2jj2OmgNGn.mp4)
+
+By [@caffine\_code](https://x.com/caffine_code) · Gemini 4 Neon · Simulation
+
+[![Breakout on Silicon](../media/breakout-on-silicon/preview.webp)](https://video.twimg.com/amplify_video/2124923168351817728/vid/avc1/1920x1080/3IMunl2jj2OmgNGn.mp4)
+
+Follow a bouncing ball down to the logic gates of the simulated computer running the game. Cut a trace and see what breaks.
+
+[Post](https://x.com/caffine_code/status/2124923310597349627)
+
+## GPT-6.2 Astra
+
+### <a name="work-manhattan-brooklyn"></a>[Watch Manhattan & Brooklyn](https://video.twimg.com/amplify_video/2122778960467734528/vid/avc1/1920x1080/TO9ZKLK99dUEIuKO.mp4)
+
+By [@DeryaTR\_](https://x.com/DeryaTR_) · GPT-6.2 Astra · Interactive map
+
+[![Manhattan & Brooklyn](../media/manhattan-brooklyn/preview.webp)](https://video.twimg.com/amplify_video/2122778960467734528/vid/avc1/1920x1080/TO9ZKLK99dUEIuKO.mp4)
+
+Explore New York in miniature, from the blocks of the Manhattan skyline to the streets on the other side of the river.
+
+[Post](https://x.com/DeryaTR_/status/2122779376769171510)
 
 ## Claude Fable 5.2
 
@@ -298,240 +564,6 @@ A handful of spinning tops bounce off the rim of a glowing bowl. Watch the pack 
 
 [Post](https://x.com/lochan_twt/status/2115760320232976839)
 
-## GPT-6.3 Astra
-
-### <a name="work-the-wandering-house"></a>[Watch The Wandering House](https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4)
-
-By [@BlendiByl](https://x.com/BlendiByl) · GPT-6.3 Astra · Exploration
-
-[![The Wandering House](../media/the-wandering-house/preview.webp)](https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/1280x720/nkzJaxcYrh_jyCD9.mp4)
-
-Watch a red-roofed house pick its way across a grassy hillside on a set of spindly legs.
-
-[Post](https://x.com/BlendiByl/status/2131625330167402954)
-
-### <a name="work-city-traffic"></a>[Watch City Traffic](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
-
-By [@kimmonismus](https://x.com/kimmonismus) · GPT-6.3 Astra · Driving
-
-[![City Traffic](../media/city-traffic/preview.webp)](https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4)
-
-Cruise a sunlit grid of city streets. All thirty-five models were built from scratch with Python in Blender.
-
-[Post](https://x.com/kimmonismus/status/2131522912675156443)
-
-### <a name="work-the-long-walk-home"></a>[Watch The Long Walk Home](https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4)
-
-By [@alexfredo87](https://x.com/alexfredo87) · GPT-6.3 Astra · Adventure
-
-[![The Long Walk Home](../media/the-long-walk-home/preview.webp)](https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4)
-
-Walk the hillside streets of a small town drawn in the low-poly style of the Dreamcast era.
-
-[Post](https://x.com/alexfredo87/status/2131530143692636231)
-
-### <a name="work-c172-first-departure"></a>[Watch C172: First Departure](https://video.twimg.com/amplify_video/2131746620874133504/vid/avc1/1280x720/cZp1JlxEzJ7KpAYA.mp4)
-
-By [@mert](https://x.com/mert) · GPT-6.3 Astra · Flight simulation
-
-[![C172: First Departure](../media/c172-first-departure/preview.webp)](https://video.twimg.com/amplify_video/2131746620874133504/vid/avc1/1280x720/cZp1JlxEzJ7KpAYA.mp4)
-
-Follow a small plane from its takeoff roll into the sky in this trailer for a native Mac flight simulator.
-
-[Post](https://x.com/mert/status/2131746682681405691)
-
-### <a name="work-slipstream"></a>[Watch Slipstream](https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4)
-
-By [@reczko\_konrad](https://x.com/reczko_konrad) · GPT-6.3 Astra · Flight
-
-[![Slipstream](../media/slipstream/preview.webp)](https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4)
-
-Fly low over a winding river. A phone acts as the flight stick while a second screen shows the cockpit.
-
-[Post](https://x.com/reczko_konrad/status/2131610510432842090)
-
-### <a name="work-hand-study"></a>[Watch Hand Study](https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4)
-
-By [@korodesign](https://x.com/korodesign) · GPT-6.3 Astra · Anatomy
-
-[![Hand Study](../media/hand-study/preview.webp)](https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4)
-
-Rotate a three-dimensional hand and inspect the way light catches the skin and the creases around each joint.
-
-[Post](https://x.com/korodesign/status/2131712937610154175)
-
-### <a name="work-starfall-vale"></a>[Watch Starfall Vale](https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4)
-
-By [@rehan\_shei](https://x.com/rehan_shei) · GPT-6.3 Astra · Exploration
-
-[![Starfall Vale](../media/starfall-vale/preview.webp)](https://video.twimg.com/amplify_video/2131517370250514432/vid/avc1/1920x1080/j3fzSy83xB5RQSLU.mp4)
-
-Walk across a wildflower meadow to a windmill and take a look through the portal nearby.
-
-[Post](https://x.com/rehan_shei/status/2131525096200437919)
-
-### <a name="work-winter-mech"></a>[Watch Winter Mech](https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4)
-
-By [@op7418](https://x.com/op7418) · GPT-6.3 Astra · Action
-
-[![Winter Mech](../media/winter-mech/preview.webp)](https://video.twimg.com/amplify_video/2131778790607257600/vid/avc1/1744x1080/cy9xcTjhYlEnjdld.mp4)
-
-A giant mechanical warrior crosses a snowy bridge over glowing red fissures in this Chinese fantasy prototype.
-
-[Post](https://x.com/op7418/status/2131779460785680877)
-
-### <a name="work-pixel-spellbook"></a>[Watch Pixel Spellbook](https://video.twimg.com/amplify_video/2131504227729997825/vid/avc1/1440x810/72SaQgZD_j62sMee.mp4)
-
-By [@\_mtrx\_](https://x.com/_mtrx_) · GPT-6.3 Astra · Effects demo
-
-[![Pixel Spellbook](../media/pixel-spellbook/preview.webp)](https://video.twimg.com/amplify_video/2131504227729997825/vid/avc1/1440x810/72SaQgZD_j62sMee.mp4)
-
-A pixel figure casts a spell that bends a ribbon of purple light into a spinning vortex.
-
-[Post](https://x.com/_mtrx_/status/2131504916921225414)
-
-### <a name="work-oneill-cylinder"></a>[Watch O’Neill Cylinder](https://video.twimg.com/amplify_video/2131691789954260992/vid/avc1/1388x720/ZzBSpgvHp7S5Jcf1.mp4)
-
-By [@AndrewHart](https://x.com/AndrewHart) · GPT-6.3 Astra · Space simulation
-
-[![O’Neill Cylinder](../media/oneill-cylinder/preview.webp)](https://video.twimg.com/amplify_video/2131691789954260992/vid/avc1/1388x720/ZzBSpgvHp7S5Jcf1.mp4)
-
-Step into a rotating space habitat, where the ground curves up and around until it’s overhead.
-
-[Post](https://x.com/AndrewHart/status/2131692248316473567)
-
-### <a name="work-kailasa-temple"></a>[Watch Kailasa Temple](https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4)
-
-By [@sansynx](https://x.com/sansynx) · GPT-6.3 Astra · History
-
-[![Kailasa Temple](../media/kailasa-temple/preview.webp)](https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4)
-
-Explore how an entire temple complex at Ellora could be carved downward out of a single mass of rock.
-
-[Post](https://x.com/sansynx/status/2131654174882632118)
-
-### <a name="work-biblioteca-vasconcelos"></a>[Watch Biblioteca Vasconcelos](https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4)
-
-By [@camilocbarrera](https://x.com/camilocbarrera) · GPT-6.3 Astra · Architecture
-
-[![Biblioteca Vasconcelos](../media/biblioteca-vasconcelos/preview.webp)](https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4)
-
-Walk between the suspended shelves and narrow bridges inside Mexico City’s monumental library.
-
-[Post](https://x.com/camilocbarrera/status/2131764168717975633)
-
-### <a name="work-a-fleeting-dream"></a>[Watch A Fleeting Dream](https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/1246x720/rZBhIaKmf2FS0LU-.mp4)
-
-By [@CommunismHaruh1](https://x.com/CommunismHaruh1) · GPT-6.3 Astra · Interactive landscape
-
-[![A Fleeting Dream](../media/a-fleeting-dream/preview.webp)](https://video.twimg.com/amplify_video/2131739362249543680/vid/avc1/1246x720/rZBhIaKmf2FS0LU-.mp4)
-
-Enter a landscape inspired by classical Chinese poetry. Follow a flowering branch into the mountains.
-
-[Post](https://x.com/CommunismHaruh1/status/2131740688136155509)
-
-### <a name="work-five-times"></a>[Watch Five Times](https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4)
-
-By [@Jessie19\_0509](https://x.com/Jessie19_0509) · GPT-6.3 Astra · Physics demo
-
-[![Five Times](../media/five-times/preview.webp)](https://video.twimg.com/amplify_video/2131752382686199808/vid/avc1/1920x1080/XFxLoKOPw2CZyL_q.mp4)
-
-Move through five moments in the same study. Drop a book or send a Morse code message into the past.
-
-[Post](https://x.com/Jessie19_0509/status/2131753070132617564)
-
-### <a name="work-duck-simulator"></a>[Watch Duck Simulator](https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4)
-
-By [@validatedev](https://x.com/validatedev) · GPT-6.3 Astra · Simulation
-
-[![Duck Simulator](../media/duck-simulator/preview.webp)](https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4)
-
-Pick up the phone and call another duck. It can quack back or just hang up on you.
-
-[Post](https://x.com/validatedev/status/2131542126462751098)
-
-### <a name="work-mistcrown"></a>[Watch Mistcrown](https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4)
-
-By [@blueskylh1](https://x.com/blueskylh1) · GPT-6.3 Astra · Town simulation
-
-[![Mistcrown](../media/mistcrown/preview.webp)](https://video.twimg.com/amplify_video/2131640908055793664/vid/avc1/1920x1080/d1Vd6iM7oUrfWvp_.mp4)
-
-Watch a miniature castle town change with the seasons, from the stone bridges to the forest beyond its walls.
-
-[Post](https://x.com/blueskylh1/status/2131648594050765156)
-
-### <a name="work-prism-fall"></a>[Watch Prism Fall](https://video.twimg.com/amplify_video/2131741584396017664/vid/avc1/1920x1080/n1aLrqX0L4yWAsCt.mp4)
-
-By [@saitopatopo](https://x.com/saitopatopo) · GPT-6.3 Astra · Graphics demo
-
-[![Prism Fall](../media/prism-fall/preview.webp)](https://video.twimg.com/amplify_video/2131741584396017664/vid/avc1/1920x1080/n1aLrqX0L4yWAsCt.mp4)
-
-Switch between comic ink, halftone print and shaded metal as a car races past red gates.
-
-[Post](https://x.com/saitopatopo/status/2131741736406024237)
-
-### <a name="work-solar-observatory"></a>[Watch Solar Observatory](https://video.twimg.com/amplify_video/2131767418003574784/vid/avc1/1280x720/H3l_qW4AlQaHvcKb.mp4)
-
-By [@VIX8795](https://x.com/VIX8795) · GPT-6.3 Astra · Science
-
-[![Solar Observatory](../media/solar-observatory/preview.webp)](https://video.twimg.com/amplify_video/2131767418003574784/vid/avc1/1280x720/H3l_qW4AlQaHvcKb.mp4)
-
-Zoom in on a churning model of the Sun to see the corona, plasma and looping magnetic fields.
-
-[Post](https://x.com/VIX8795/status/2131767838293827828)
-
-### <a name="work-abyssal-glow"></a>[Watch Abyssal Glow](https://video.twimg.com/amplify_video/2131678597786296321/vid/avc1/1920x1080/a0_yy_40nli-H5Ss.mp4)
-
-By [@oneruofeng](https://x.com/oneruofeng) · GPT-6.3 Astra · Interactive aquarium
-
-[![Abyssal Glow](../media/abyssal-glow/preview.webp)](https://video.twimg.com/amplify_video/2131678597786296321/vid/avc1/1920x1080/a0_yy_40nli-H5Ss.mp4)
-
-Draw trails of light to lead a colony of jellyfish through the deep. Hold a spot to gather them around it.
-
-[Post](https://x.com/oneruofeng/status/2131678885054157310)
-
-### <a name="work-beyond-the-blue"></a>[Watch Beyond the Blue](https://video.twimg.com/amplify_video/2131735120436674560/vid/avc1/1600x900/cnz_aBDgAhgnRA6d.mp4)
-
-By [@LimdoJ40702](https://x.com/LimdoJ40702) · GPT-6.3 Astra · Train ride
-
-[![Beyond the Blue](../media/beyond-the-blue/preview.webp)](https://video.twimg.com/amplify_video/2131735120436674560/vid/avc1/1600x900/cnz_aBDgAhgnRA6d.mp4)
-
-Ride a train across the sea. Lean out of the window as daylight fades and the northern lights appear.
-
-[Post](https://x.com/LimdoJ40702/status/2131735537992278441)
-
-### <a name="work-aether-the-celestial-leviathan"></a>[Watch Aether: The Celestial Leviathan](https://video.twimg.com/amplify_video/2131763521738231808/vid/avc1/1808x1208/hSN77G03lUBgRXhi.mp4)
-
-By [@thatsavant](https://x.com/thatsavant) · GPT-6.3 Astra · Exploration
-
-[![Aether: The Celestial Leviathan](../media/aether-the-celestial-leviathan/preview.webp)](https://video.twimg.com/amplify_video/2131763521738231808/vid/avc1/1808x1208/hSN77G03lUBgRXhi.mp4)
-
-Follow a luminous creature through a sea of stars. The entire scene is drawn in a single HTML file.
-
-[Post](https://x.com/thatsavant/status/2131765279717790060)
-
-### <a name="work-genesis"></a>[Watch Genesis](https://video.twimg.com/amplify_video/2131760902231998464/vid/avc1/1280x720/dBr4p-7-23T4D6lb.mp4)
-
-By [@\_shinichikun\_ai](https://x.com/_shinichikun_ai) · GPT-6.3 Astra · Simulation
-
-[![Genesis](../media/genesis/preview.webp)](https://video.twimg.com/amplify_video/2131760902231998464/vid/avc1/1280x720/dBr4p-7-23T4D6lb.mp4)
-
-Build a universe from a scattering of luminous particles and watch the stars gather into spirals.
-
-[Post](https://x.com/_shinichikun_ai/status/2131760969638727887)
-
-## GPT-6.2 Astra
-
-### <a name="work-manhattan-brooklyn"></a>[Watch Manhattan & Brooklyn](https://video.twimg.com/amplify_video/2122778960467734528/vid/avc1/1920x1080/TO9ZKLK99dUEIuKO.mp4)
-
-By [@DeryaTR\_](https://x.com/DeryaTR_) · GPT-6.2 Astra · Interactive map
-
-[![Manhattan & Brooklyn](../media/manhattan-brooklyn/preview.webp)](https://video.twimg.com/amplify_video/2122778960467734528/vid/avc1/1920x1080/TO9ZKLK99dUEIuKO.mp4)
-
-Explore New York in miniature, from the blocks of the Manhattan skyline to the streets on the other side of the river.
-
-[Post](https://x.com/DeryaTR_/status/2122779376769171510)
-
 ## GPT-6 Astra
 
 ### <a name="work-titan-x"></a>[Watch Titan-X](https://video.twimg.com/amplify_video/2095984847248306178/vid/avc1/1280x720/CkJ8W9pWAh6V2lpy.mp4)
@@ -603,37 +635,5 @@ By [@naveedullah600](https://x.com/naveedullah600) · GPT-6 Astra · Exploration
 Move through an underwater enclosure of glass and metal, with the seabed stretching away beyond the walls.
 
 [Post](https://x.com/naveedullah600/status/2095809708712198478)
-
-## Gemini 4 Neon
-
-### <a name="work-water-lilies"></a>[Watch Water Lilies](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4)
-
-By [@tigerjpeg](https://x.com/tigerjpeg) · Gemini 4 Neon · Interactive landscape
-
-[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/water-lilies/preview.webp">![Water Lilies](previews/water-lilies.webp)</picture>](https://video.twimg.com/amplify_video/2126612219907723264/vid/avc1/1920x1080/GpAN_048vnlWnF8r.mp4)
-
-Walk across Monet’s Japanese bridge and down to the edge of the pond. Code generates every brushstroke and sound.
-
-[Post](https://x.com/tigerjpeg/status/2126614550221062304)
-
-### <a name="work-backwater"></a>[Watch Backwater](https://video.twimg.com/amplify_video/2127595279046381568/vid/avc1/1920x1080/93mfDBwoL9cTOC2L.mp4)
-
-By [@btn0s](https://x.com/btn0s) · Gemini 4 Neon · Interactive landscape
-
-[![Backwater](../media/backwater/preview.webp)](https://video.twimg.com/amplify_video/2127595279046381568/vid/avc1/1920x1080/93mfDBwoL9cTOC2L.mp4)
-
-A still stretch of water winds between weathered houses and trees in this browser landscape.
-
-[Post](https://x.com/btn0s/status/2127595681909186616)
-
-### <a name="work-breakout-on-silicon"></a>[Watch Breakout on Silicon](https://video.twimg.com/amplify_video/2124923168351817728/vid/avc1/1920x1080/3IMunl2jj2OmgNGn.mp4)
-
-By [@caffine\_code](https://x.com/caffine_code) · Gemini 4 Neon · Simulation
-
-[![Breakout on Silicon](../media/breakout-on-silicon/preview.webp)](https://video.twimg.com/amplify_video/2124923168351817728/vid/avc1/1920x1080/3IMunl2jj2OmgNGn.mp4)
-
-Follow a bouncing ball down to the logic gates of the simulated computer running the game. Cut a trace and see what breaks.
-
-[Post](https://x.com/caffine_code/status/2124923310597349627)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

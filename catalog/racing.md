@@ -2,7 +2,91 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Fable 5.1 (3)](#claude-fable-51) · [Claude Opus 5.5 (11)](#claude-opus-55) · [GPT-6.3 Astra (5)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (12)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
+[GPT-6.3 Astra (5)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Opus 5.5 (11)](#claude-opus-55) · [GPT-6 Astra (12)](#gpt-6-astra) · [Claude Fable 5.1 (3)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-windloom-ridge"></a>[Play Windloom Ridge](https://lambent-frangollo-b5122a.netlify.app/)
+
+By [@YFeng2022](https://x.com/YFeng2022) · GPT-6.3 Astra · Cycling
+
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/windloom-ridge/preview.webp">![Windloom Ridge](previews/windloom-ridge.webp)</picture>](https://lambent-frangollo-b5122a.netlify.app/)
+
+Ride along forest roads and past sunflower fields. Pick a line between the trees and keep your speed through the bends.
+
+**Controls:** W to pedal, A/D to steer, S to brake, Shift to boost. Chinese menus.
+
+[Footage](https://video.twimg.com/amplify_video/2131673251663228928/vid/avc1/1280x720/LNC0LHUQHUBqo71m.mp4) · [Post](https://x.com/YFeng2022/status/2131673569138479267)
+
+### <a name="work-afterburn-rocket-racing"></a>[Play Afterburn: Rocket Racing](https://afterburn-racing.vercel.app/)
+
+By [@akshdeeps\_001](https://x.com/akshdeeps_001) · GPT-6.3 Astra · Racing
+
+[![Afterburn: Rocket Racing](../media/afterburn-rocket-racing/preview.webp)](https://afterburn-racing.vercel.app/)
+
+Pick one of five courses, from Azure Coast to Midnight Pass. A well-timed rocket boost can send the car into a flip.
+
+**Controls:** Use the arrow keys to select a course and Enter to start the race.
+
+[Footage](https://video.twimg.com/amplify_video/2131787488469606400/vid/avc1/1920x1080/Y_9Z2e_8CElH5mW2.mp4) · [Post](https://x.com/akshdeeps_001/status/2131787642203451597)
+
+### <a name="work-sunskip"></a>[Play Sunskip](https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html)
+
+By [@JoshSeriesAI](https://x.com/JoshSeriesAI) · GPT-6.3 Astra · Racing
+
+[![Sunskip](../media/sunskip/preview.webp)](https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html)
+
+Thread an asteroid belt at racing speed, clearing rocks out of your flight path as you go.
+
+[Footage](https://video.twimg.com/amplify_video/2131543374171918336/vid/avc1/1920x1080/9XyAINe6SqyhFgTW.mp4) · [Post](https://x.com/JoshSeriesAI/status/2131544352640122888)
+
+### <a name="work-pelican-ride"></a>[Play Pelican Ride](https://pelican-ride-3d-7rd.pages.dev/)
+
+By [@yangtingxiao](https://x.com/yangtingxiao) · GPT-6.3 Astra · Cycling
+
+[![Pelican Ride](../media/pelican-ride/preview.webp)](https://pelican-ride-3d-7rd.pages.dev/)
+
+Pedal a pelican along the coast. Collect fish on the road and try to reach the next level.
+
+**Controls:** Chinese menus.
+
+[Post](https://x.com/yangtingxiao/status/2131608054420701636)
+
+### <a name="work-harbor-gt"></a>[Play Harbor GT](https://harbor-gt-production.up.railway.app/)
+
+By [@Famingg1](https://x.com/Famingg1) · GPT-6.3 Astra · Racing
+
+[![Harbor GT](../media/harbor-gt/preview.webp)](https://harbor-gt-production.up.railway.app/)
+
+Race the waterfront after dark, tracing a line between illuminated towers and the harbor.
+
+[Footage](https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4) · [Post](https://x.com/Famingg1/status/2131559216179769812)
+
+## Gemini 4 Neon
+
+### <a name="work-chrome-carnage"></a>[Play Chrome Carnage](https://smashi.app/arcade/chrome-carnage-neon/)
+
+By [Mythfinity](https://github.com/Mythfinity) · Gemini 4 Neon · Driving
+
+[![Chrome Carnage](../media/chrome-carnage/preview.webp)](https://smashi.app/arcade/chrome-carnage-neon/)
+
+Win by completing three laps, outlasting five rival cars or clearing every crash bot from an industrial district.
+
+**Controls:** WASD or arrows drive, Space drifts and Shift boosts. Touch controls available.
+
+[Source](https://github.com/Mythfinity/carmageddon-neon-4-extra)
+
+## GPT-6.2 Astra
+
+### <a name="work-farestorm"></a>[Play Farestorm](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Driving
+
+[![Farestorm](../media/farestorm/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/)
+
+Pick up fares along the Galeport waterfront and string together stylish maneuvers before your taxi shift ends.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/farestorm)
 
 ## Claude Fable 5.2
 
@@ -144,44 +228,6 @@ Race your own ghost through Candy Dash, then try to keep your footing in Sky Scr
 
 [Source](https://github.com/stekhub/webrtc-games)
 
-## Claude Fable 5.1
-
-### <a name="work-turbo-kart-rush"></a>[Play Turbo Kart Rush](https://bridge-mind.github.io/turbo-kart-rush/)
-
-By [@bridgemindai](https://x.com/bridgemindai) · Claude Fable 5.1 · Racing
-
-[![Turbo Kart Rush](../media/turbo-kart-rush/preview.webp)](https://bridge-mind.github.io/turbo-kart-rush/)
-
-Hold a drift until the sparks turn purple. Release it to chase down seven rivals on a sunlit circuit.
-
-**Controls:** Enter to start. WASD or arrows to steer, Space or Shift to drift and E to use an item.
-
-[Source](https://github.com/bridge-mind/turbo-kart-rush)
-
-### <a name="work-apex-formula"></a>[Play Apex Formula](https://bridge-mind.github.io/apex-formula/)
-
-By [@bridgemindai](https://x.com/bridgemindai) · Claude Fable 5.1 · Racing
-
-[![Apex Formula](../media/apex-formula/preview.webp)](https://bridge-mind.github.io/apex-formula/)
-
-Take a seat on a twenty-car grid. Learn six circuits, qualify for pole and time a pit stop around the changing weather.
-
-**Controls:** Press Enter to start and confirm your choices. Keyboard or gamepad. Allow time for the circuit to load.
-
-[Source](https://github.com/bridge-mind/apex-formula)
-
-### <a name="work-mini-open-world"></a>[Play Mini Open World](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/)
-
-By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Driving
-
-[![Mini Open World](../media/mini-open-world/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/)
-
-Walk to the dispatch depot and pick up the orange van. A timed delivery gets harder if the police spot a collision.
-
-**Controls:** WASD or arrows to move and drive. E gets in or out, Space brakes.
-
-[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
-
 ## Claude Opus 5.5
 
 ### <a name="work-turbo-kart-rally"></a>[Play Turbo Kart Rally](https://bridge-mind.github.io/turbo-kart-rally/)
@@ -312,76 +358,6 @@ Race between folded trees and pop-up scenery. Four chapters of the paper world m
 
 [Source](https://github.com/BurakErdemci/kagit-kart)
 
-## GPT-6.3 Astra
-
-### <a name="work-windloom-ridge"></a>[Play Windloom Ridge](https://lambent-frangollo-b5122a.netlify.app/)
-
-By [@YFeng2022](https://x.com/YFeng2022) · GPT-6.3 Astra · Cycling
-
-[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/windloom-ridge/preview.webp">![Windloom Ridge](previews/windloom-ridge.webp)</picture>](https://lambent-frangollo-b5122a.netlify.app/)
-
-Ride along forest roads and past sunflower fields. Pick a line between the trees and keep your speed through the bends.
-
-**Controls:** W to pedal, A/D to steer, S to brake, Shift to boost. Chinese menus.
-
-[Footage](https://video.twimg.com/amplify_video/2131673251663228928/vid/avc1/1280x720/LNC0LHUQHUBqo71m.mp4) · [Post](https://x.com/YFeng2022/status/2131673569138479267)
-
-### <a name="work-afterburn-rocket-racing"></a>[Play Afterburn: Rocket Racing](https://afterburn-racing.vercel.app/)
-
-By [@akshdeeps\_001](https://x.com/akshdeeps_001) · GPT-6.3 Astra · Racing
-
-[![Afterburn: Rocket Racing](../media/afterburn-rocket-racing/preview.webp)](https://afterburn-racing.vercel.app/)
-
-Pick one of five courses, from Azure Coast to Midnight Pass. A well-timed rocket boost can send the car into a flip.
-
-**Controls:** Use the arrow keys to select a course and Enter to start the race.
-
-[Footage](https://video.twimg.com/amplify_video/2131787488469606400/vid/avc1/1920x1080/Y_9Z2e_8CElH5mW2.mp4) · [Post](https://x.com/akshdeeps_001/status/2131787642203451597)
-
-### <a name="work-sunskip"></a>[Play Sunskip](https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html)
-
-By [@JoshSeriesAI](https://x.com/JoshSeriesAI) · GPT-6.3 Astra · Racing
-
-[![Sunskip](../media/sunskip/preview.webp)](https://josh-english-2k18.github.io/webgl-games/experiments/games/space-combat/asteroids/codex/gpt-6-sunskip/index.html)
-
-Thread an asteroid belt at racing speed, clearing rocks out of your flight path as you go.
-
-[Footage](https://video.twimg.com/amplify_video/2131543374171918336/vid/avc1/1920x1080/9XyAINe6SqyhFgTW.mp4) · [Post](https://x.com/JoshSeriesAI/status/2131544352640122888)
-
-### <a name="work-pelican-ride"></a>[Play Pelican Ride](https://pelican-ride-3d-7rd.pages.dev/)
-
-By [@yangtingxiao](https://x.com/yangtingxiao) · GPT-6.3 Astra · Cycling
-
-[![Pelican Ride](../media/pelican-ride/preview.webp)](https://pelican-ride-3d-7rd.pages.dev/)
-
-Pedal a pelican along the coast. Collect fish on the road and try to reach the next level.
-
-**Controls:** Chinese menus.
-
-[Post](https://x.com/yangtingxiao/status/2131608054420701636)
-
-### <a name="work-harbor-gt"></a>[Play Harbor GT](https://harbor-gt-production.up.railway.app/)
-
-By [@Famingg1](https://x.com/Famingg1) · GPT-6.3 Astra · Racing
-
-[![Harbor GT](../media/harbor-gt/preview.webp)](https://harbor-gt-production.up.railway.app/)
-
-Race the waterfront after dark, tracing a line between illuminated towers and the harbor.
-
-[Footage](https://video.twimg.com/amplify_video/2131559140782649344/vid/avc1/1920x1080/DkId95rNQr3DCiaW.mp4) · [Post](https://x.com/Famingg1/status/2131559216179769812)
-
-## GPT-6.2 Astra
-
-### <a name="work-farestorm"></a>[Play Farestorm](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Driving
-
-[![Farestorm](../media/farestorm/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/farestorm/)
-
-Pick up fares along the Galeport waterfront and string together stylish maneuvers before your taxi shift ends.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/farestorm)
-
 ## GPT-6 Astra
 
 ### <a name="work-nightshift-the-last-drop"></a>[Play Nightshift: The Last Drop](https://nightshift-arena.vercel.app/)
@@ -508,18 +484,42 @@ Race through Bengaluru's Outer Ring Road from Bellandur to Marathahalli, dodging
 
 [Clip](../media/bengaluru-orr-rush/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2097180643365146624/vid/avc1/1426x720/AW5J4IjjoWCO4y3S.mp4) · [Post](https://x.com/ravithejads/status/2097181044625887392)
 
-## Gemini 4 Neon
+## Claude Fable 5.1
 
-### <a name="work-chrome-carnage"></a>[Play Chrome Carnage](https://smashi.app/arcade/chrome-carnage-neon/)
+### <a name="work-turbo-kart-rush"></a>[Play Turbo Kart Rush](https://bridge-mind.github.io/turbo-kart-rush/)
 
-By [Mythfinity](https://github.com/Mythfinity) · Gemini 4 Neon · Driving
+By [@bridgemindai](https://x.com/bridgemindai) · Claude Fable 5.1 · Racing
 
-[![Chrome Carnage](../media/chrome-carnage/preview.webp)](https://smashi.app/arcade/chrome-carnage-neon/)
+[![Turbo Kart Rush](../media/turbo-kart-rush/preview.webp)](https://bridge-mind.github.io/turbo-kart-rush/)
 
-Win by completing three laps, outlasting five rival cars or clearing every crash bot from an industrial district.
+Hold a drift until the sparks turn purple. Release it to chase down seven rivals on a sunlit circuit.
 
-**Controls:** WASD or arrows drive, Space drifts and Shift boosts. Touch controls available.
+**Controls:** Enter to start. WASD or arrows to steer, Space or Shift to drift and E to use an item.
 
-[Source](https://github.com/Mythfinity/carmageddon-neon-4-extra)
+[Source](https://github.com/bridge-mind/turbo-kart-rush)
+
+### <a name="work-apex-formula"></a>[Play Apex Formula](https://bridge-mind.github.io/apex-formula/)
+
+By [@bridgemindai](https://x.com/bridgemindai) · Claude Fable 5.1 · Racing
+
+[![Apex Formula](../media/apex-formula/preview.webp)](https://bridge-mind.github.io/apex-formula/)
+
+Take a seat on a twenty-car grid. Learn six circuits, qualify for pole and time a pit stop around the changing weather.
+
+**Controls:** Press Enter to start and confirm your choices. Keyboard or gamepad. Allow time for the circuit to load.
+
+[Source](https://github.com/bridge-mind/apex-formula)
+
+### <a name="work-mini-open-world"></a>[Play Mini Open World](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/)
+
+By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Driving
+
+[![Mini Open World](../media/mini-open-world/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/01-mini-open-world/dist/)
+
+Walk to the dispatch depot and pick up the orange van. A timed delivery gets harder if the police spot a collision.
+
+**Controls:** WASD or arrows to move and drive. E gets in or out, Space brakes.
+
+[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

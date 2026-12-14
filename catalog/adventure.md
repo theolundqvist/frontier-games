@@ -2,7 +2,203 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (11)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (16)](#claude-opus-55) · [GPT-6.3 Astra (13)](#gpt-63-astra) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [GPT-6 Astra (5)](#gpt-6-astra) · [Gemini 4 Neon (1)](#gemini-4-neon)
+[GPT-6.3 Astra (13)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [Claude Fable 5.2 (11)](#claude-fable-52) · [Claude Opus 5.5 (16)](#claude-opus-55) · [GPT-6 Astra (5)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-emberfall-the-hollow-below"></a>[Play Emberfall: The Hollow Below](https://emberfall-hollow-playtest.openai.chatgpt.site/)
+
+By [@Dimillian](https://x.com/Dimillian) · GPT-6.3 Astra · Action RPG
+
+[![Emberfall: The Hollow Below](../media/emberfall-the-hollow-below/preview.webp)](https://emberfall-hollow-playtest.openai.chatgpt.site/)
+
+Pick a warrior, wizard or ranger. Visit the blacksmith or fish off the pier before stepping through the blue gate into the Hollow.
+
+**Controls:** Name your character and select Enter World. Move with WASD and press E to interact.
+
+[Footage](https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/1280x720/m-WZ4YdGcNsvWyR-.mp4) · [Post](https://x.com/Dimillian/status/2131495034520297508)
+
+### <a name="work-vespers-of-the-drowned"></a>[Play Vespers of the Drowned](https://vespers-requiem.tokengremlin.chatgpt.site/)
+
+By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Action RPG
+
+[![Vespers of the Drowned](../media/vespers-of-the-drowned/preview.webp)](https://vespers-requiem.tokengremlin.chatgpt.site/)
+
+Find and light three blue flames in a flooded cathedral. The Sunken Abbot waits on the far side of the courtyard.
+
+**Controls:** Press R to drink from the Vesper Flask. Desktop graphics recommended.
+
+[Footage](https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/1280x720/tkqU0r84Bgmc682e.mp4) · [Post](https://x.com/TokenGremlin/status/2131539183445446770)
+
+### <a name="work-normal-service"></a>[Play Normal Service](https://skibitsky.github.io/normal-service/)
+
+By [skibitsky](https://github.com/skibitsky) · GPT-6.3 Astra · Narrative
+
+[![Normal Service](../media/normal-service/preview.webp)](https://skibitsky.github.io/normal-service/)
+
+A radio producer wants the sound of twelve people buying bread. It’s 1945 in northern Italy, and the bakery has no flour.
+
+**Controls:** Keyboard and mouse or gamepad. WebGL 2 required.
+
+[Source](https://github.com/skibitsky/normal-service)
+
+### <a name="work-whisker-bay"></a>[Play Whisker Bay](https://play.blcnyy.dev/whisker-bay)
+
+By [@BLCNYY](https://x.com/BLCNYY) · GPT-6.3 Astra · Adventure
+
+[![Whisker Bay](../media/whisker-bay/preview.webp)](https://play.blcnyy.dev/whisker-bay)
+
+See a seaside market from a cat’s point of view. There’s a whole waterfront beyond the stalls.
+
+[Footage](https://video.twimg.com/amplify_video/2131510453503250432/vid/avc1/1920x1080/E09J0dgw-zAX1j9R.mp4) · [Post](https://x.com/BLCNYY/status/2131511491702518091)
+
+### <a name="work-last-light-manhattan"></a>[Play Last Light: Manhattan](https://play-last-light.kumodeckreview.chatgpt.site/)
+
+By [@notf](https://x.com/notf) · GPT-6.3 Astra · Survival
+
+[![Last Light: Manhattan](../media/last-light-manhattan/preview.webp)](https://play-last-light.kumodeckreview.chatgpt.site/)
+
+Pick your way along an abandoned Manhattan avenue as zombies spill out between the parked cars.
+
+[Footage](https://video.twimg.com/amplify_video/2131515499423072256/vid/avc1/1920x1080/uGdW3yarY_nI5zaO.mp4) · [Post](https://x.com/notf/status/2131515537612214365)
+
+### <a name="work-last-train-03-17"></a>[Play Last Train 03:17](https://tomlee2013.github.io/last-train-0317/)
+
+By [@lixf888](https://x.com/lixf888) · GPT-6.3 Astra · Survival
+
+[![Last Train 03:17](../media/last-train-03-17/preview.webp)](https://tomlee2013.github.io/last-train-0317/)
+
+The last train arrives at 03:27. You have ten minutes to restore power, send a distress call and survive the crowd on the platform.
+
+**Controls:** Press Enter to reach the station. Look for the yellow power box beneath a leaking pipe. Chinese interface, desktop recommended.
+
+[Footage](https://video.twimg.com/amplify_video/2132047164172009472/vid/avc1/1920x1080/DbokDXM6XB0aZyMA.mp4) · [Post](https://x.com/lixf888/status/2132047471564206338)
+
+### <a name="work-orbital-meridian-expedition"></a>[Play Orbital: Meridian Expedition](https://orbital-meridian-expedition.jakob.chatgpt.site/)
+
+By [@FeatureCrewPod](https://x.com/FeatureCrewPod) · GPT-6.3 Astra · Space exploration
+
+[![Orbital: Meridian Expedition](../media/orbital-meridian-expedition/preview.webp)](https://orbital-meridian-expedition.jakob.chatgpt.site/)
+
+Leave orbit in a small ship and explore the planets beyond the first blue world.
+
+[Footage](https://video.twimg.com/amplify_video/2131626964137951232/vid/avc1/1280x720/5qkV2MAosAIbWKah.mp4) · [Post](https://x.com/FeatureCrewPod/status/2131627833118134427)
+
+### <a name="work-moonpaws"></a>[Play Moonpaws](https://moonpaws-northern-forest.alina3am.chatgpt.site/)
+
+By [@alina\_aalx](https://x.com/alina_aalx) · GPT-6.3 Astra · Action RPG
+
+[![Moonpaws](../media/moonpaws/preview.webp)](https://moonpaws-northern-forest.alina3am.chatgpt.site/)
+
+A wolf cub and a little robot called Chatty face waves of shadows beneath the northern lights.
+
+**Controls:** Russian menus.
+
+[Footage](https://video.twimg.com/amplify_video/2131531826418143232/vid/avc1/1440x900/9jSERO1G6Y4Buchw.mp4) · [Post](https://x.com/alina_aalx/status/2131531872941355413)
+
+### <a name="work-again-the-pelican-test"></a>[Play Again: The Pelican Test](https://again-the-pelican-test.vercel.app/)
+
+By [@PikoCosmicPanda](https://x.com/PikoCosmicPanda) · GPT-6.3 Astra · Horror
+
+[![Again: The Pelican Test](../media/again-the-pelican-test/preview.webp)](https://again-the-pelican-test.vercel.app/)
+
+Something has gone wrong in the benchmark lab. Its long-suffering pelican has had enough.
+
+[Footage](https://video.twimg.com/amplify_video/2131619129929105408/vid/avc1/1920x1080/MTCd-1ILdt6D31NS.mp4) · [Post](https://x.com/PikoCosmicPanda/status/2131619270828454092)
+
+### <a name="work-a-dragon-under-the-sky"></a>[Play A Dragon Under the Sky](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Adventure
+
+[![A Dragon Under the Sky](../media/a-dragon-under-the-sky/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html)
+
+Take a little dragon through five underground skies. Smash golden fruit and follow the light as it travels along the vines.
+
+**Controls:** Keyboard and mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-the-star-weaver"></a>[Play The Star Weaver](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Spellcraft
+
+[![The Star Weaver](../media/the-star-weaver/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html)
+
+Weave two symbols together above a tower. Reverse their order to discover a different spell and restore four constellations.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-underwater-photo-studio"></a>[Play Underwater Photo Studio](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Photography
+
+[![Underwater Photo Studio](../media/underwater-photo-studio/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html)
+
+Ring a bell to attract striped fish and puff up a pufferfish. Help Milo the diving cat fill a photo album across five seas.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-youyuan-suzhou-by-lantern"></a>[Play Youyuan: Suzhou by Lantern](https://justaboringname.github.io/youyuan/)
+
+By [Justaboringname](https://github.com/Justaboringname) · GPT-6.3 Astra · Exploration
+
+[![Youyuan: Suzhou by Lantern](../media/youyuan-suzhou-by-lantern/preview.webp)](https://justaboringname.github.io/youyuan/)
+
+Carry a lantern through a moonlit garden. Light all fourteen stops, from the gatehouse to the pavilions across the pond.
+
+**Controls:** Enter the garden, then use WASD and drag to look. Chinese menus.
+
+[Source](https://github.com/Justaboringname/youyuan)
+
+## Gemini 4 Neon
+
+### <a name="work-torchlight-depths"></a>[Play Torchlight Depths](https://kevintngo.github.io/dungeon-game/)
+
+By [@kevin\_t\_ngo](https://x.com/kevin_t_ngo) · Gemini 4 Neon · Dungeon crawler
+
+[![Torchlight Depths](../media/torchlight-depths/preview.webp)](https://kevintngo.github.io/dungeon-game/)
+
+Explore a dimly lit dungeon one room at a time. Shaders draw the whole isometric world in a tiny HTML file.
+
+**Controls:** WASD or arrows to take over from automatic play.
+
+[Footage](https://video.twimg.com/amplify_video/2125000303015854081/vid/avc1/1064x746/4aOhASruiaG1R2pO.mp4) · [Post](https://x.com/kevin_t_ngo/status/2125001629850345678)
+
+## GPT-6.2 Astra
+
+### <a name="work-ashfall-covenant"></a>[Play Ashfall Covenant](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Action RPG
+
+[![Ashfall Covenant](../media/ashfall-covenant/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/)
+
+Cross the Soot March with two Wardens. Forge better equipment on the way to silence the Orison Engine.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/ashfall)
+
+### <a name="work-skybreak-the-highwake"></a>[Play Skybreak: The Highwake](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/)
+
+By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Survival
+
+[![Skybreak: The Highwake](../media/skybreak-the-highwake/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/)
+
+Glide into a wind-powered abbey on a floating island. Find supplies and outlast twenty-three rivals as the safe area shrinks.
+
+[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/skybreak)
+
+### <a name="work-saltwake-the-drowned-abbey"></a>[Play Saltwake: The Drowned Abbey](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
+
+By [chojondocho](https://github.com/chojondocho) · GPT-6.2 Astra · Horror
+
+[![Saltwake: The Drowned Abbey](../media/saltwake-the-drowned-abbey/preview.webp)](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
+
+Descend into a drowned abbey and ring three bells as you search for your missing sister.
+
+[Source](https://github.com/chojondocho/single-html-game-bench)
 
 ## Claude Fable 5.2
 
@@ -127,20 +323,6 @@ Lightning has brought fifty little machines to life. Gather six fuses and reach 
 **Controls:** Arrows move, Z confirms, X goes back and Enter opens the menu. Spanish.
 
 [Source](https://github.com/gavilanbe/makinamon-pulso)
-
-## Claude Fable 5.1
-
-### <a name="work-customs-escape-raid"></a>[Play Customs: Escape Raid](https://inonono66.github.io/tarkov-customs/)
-
-By [INONONO66](https://github.com/INONONO66) · Claude Fable 5.1 · Survival
-
-[![Customs: Escape Raid](../media/customs-escape-raid/preview.webp)](https://inonono66.github.io/tarkov-customs/)
-
-Search the dorms and rail yard, then find an exit before the raid clock runs out. Only what you bring home goes into your stash.
-
-**Controls:** WASD moves, F interacts and Tab opens the inventory.
-
-[Source](https://github.com/INONONO66/tarkov-customs)
 
 ## Claude Opus 5.5
 
@@ -318,188 +500,6 @@ Take a light into a dark, stone-lined dungeon. Try a fresh descent or see how fa
 
 [Source](https://github.com/chojondocho/single-html-game-bench)
 
-## GPT-6.3 Astra
-
-### <a name="work-emberfall-the-hollow-below"></a>[Play Emberfall: The Hollow Below](https://emberfall-hollow-playtest.openai.chatgpt.site/)
-
-By [@Dimillian](https://x.com/Dimillian) · GPT-6.3 Astra · Action RPG
-
-[![Emberfall: The Hollow Below](../media/emberfall-the-hollow-below/preview.webp)](https://emberfall-hollow-playtest.openai.chatgpt.site/)
-
-Pick a warrior, wizard or ranger. Visit the blacksmith or fish off the pier before stepping through the blue gate into the Hollow.
-
-**Controls:** Name your character and select Enter World. Move with WASD and press E to interact.
-
-[Footage](https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/1280x720/m-WZ4YdGcNsvWyR-.mp4) · [Post](https://x.com/Dimillian/status/2131495034520297508)
-
-### <a name="work-vespers-of-the-drowned"></a>[Play Vespers of the Drowned](https://vespers-requiem.tokengremlin.chatgpt.site/)
-
-By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Action RPG
-
-[![Vespers of the Drowned](../media/vespers-of-the-drowned/preview.webp)](https://vespers-requiem.tokengremlin.chatgpt.site/)
-
-Find and light three blue flames in a flooded cathedral. The Sunken Abbot waits on the far side of the courtyard.
-
-**Controls:** Press R to drink from the Vesper Flask. Desktop graphics recommended.
-
-[Footage](https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/1280x720/tkqU0r84Bgmc682e.mp4) · [Post](https://x.com/TokenGremlin/status/2131539183445446770)
-
-### <a name="work-normal-service"></a>[Play Normal Service](https://skibitsky.github.io/normal-service/)
-
-By [skibitsky](https://github.com/skibitsky) · GPT-6.3 Astra · Narrative
-
-[![Normal Service](../media/normal-service/preview.webp)](https://skibitsky.github.io/normal-service/)
-
-A radio producer wants the sound of twelve people buying bread. It’s 1945 in northern Italy, and the bakery has no flour.
-
-**Controls:** Keyboard and mouse or gamepad. WebGL 2 required.
-
-[Source](https://github.com/skibitsky/normal-service)
-
-### <a name="work-whisker-bay"></a>[Play Whisker Bay](https://play.blcnyy.dev/whisker-bay)
-
-By [@BLCNYY](https://x.com/BLCNYY) · GPT-6.3 Astra · Adventure
-
-[![Whisker Bay](../media/whisker-bay/preview.webp)](https://play.blcnyy.dev/whisker-bay)
-
-See a seaside market from a cat’s point of view. There’s a whole waterfront beyond the stalls.
-
-[Footage](https://video.twimg.com/amplify_video/2131510453503250432/vid/avc1/1920x1080/E09J0dgw-zAX1j9R.mp4) · [Post](https://x.com/BLCNYY/status/2131511491702518091)
-
-### <a name="work-last-light-manhattan"></a>[Play Last Light: Manhattan](https://play-last-light.kumodeckreview.chatgpt.site/)
-
-By [@notf](https://x.com/notf) · GPT-6.3 Astra · Survival
-
-[![Last Light: Manhattan](../media/last-light-manhattan/preview.webp)](https://play-last-light.kumodeckreview.chatgpt.site/)
-
-Pick your way along an abandoned Manhattan avenue as zombies spill out between the parked cars.
-
-[Footage](https://video.twimg.com/amplify_video/2131515499423072256/vid/avc1/1920x1080/uGdW3yarY_nI5zaO.mp4) · [Post](https://x.com/notf/status/2131515537612214365)
-
-### <a name="work-last-train-03-17"></a>[Play Last Train 03:17](https://tomlee2013.github.io/last-train-0317/)
-
-By [@lixf888](https://x.com/lixf888) · GPT-6.3 Astra · Survival
-
-[![Last Train 03:17](../media/last-train-03-17/preview.webp)](https://tomlee2013.github.io/last-train-0317/)
-
-The last train arrives at 03:27. You have ten minutes to restore power, send a distress call and survive the crowd on the platform.
-
-**Controls:** Press Enter to reach the station. Look for the yellow power box beneath a leaking pipe. Chinese interface, desktop recommended.
-
-[Footage](https://video.twimg.com/amplify_video/2132047164172009472/vid/avc1/1920x1080/DbokDXM6XB0aZyMA.mp4) · [Post](https://x.com/lixf888/status/2132047471564206338)
-
-### <a name="work-orbital-meridian-expedition"></a>[Play Orbital: Meridian Expedition](https://orbital-meridian-expedition.jakob.chatgpt.site/)
-
-By [@FeatureCrewPod](https://x.com/FeatureCrewPod) · GPT-6.3 Astra · Space exploration
-
-[![Orbital: Meridian Expedition](../media/orbital-meridian-expedition/preview.webp)](https://orbital-meridian-expedition.jakob.chatgpt.site/)
-
-Leave orbit in a small ship and explore the planets beyond the first blue world.
-
-[Footage](https://video.twimg.com/amplify_video/2131626964137951232/vid/avc1/1280x720/5qkV2MAosAIbWKah.mp4) · [Post](https://x.com/FeatureCrewPod/status/2131627833118134427)
-
-### <a name="work-moonpaws"></a>[Play Moonpaws](https://moonpaws-northern-forest.alina3am.chatgpt.site/)
-
-By [@alina\_aalx](https://x.com/alina_aalx) · GPT-6.3 Astra · Action RPG
-
-[![Moonpaws](../media/moonpaws/preview.webp)](https://moonpaws-northern-forest.alina3am.chatgpt.site/)
-
-A wolf cub and a little robot called Chatty face waves of shadows beneath the northern lights.
-
-**Controls:** Russian menus.
-
-[Footage](https://video.twimg.com/amplify_video/2131531826418143232/vid/avc1/1440x900/9jSERO1G6Y4Buchw.mp4) · [Post](https://x.com/alina_aalx/status/2131531872941355413)
-
-### <a name="work-again-the-pelican-test"></a>[Play Again: The Pelican Test](https://again-the-pelican-test.vercel.app/)
-
-By [@PikoCosmicPanda](https://x.com/PikoCosmicPanda) · GPT-6.3 Astra · Horror
-
-[![Again: The Pelican Test](../media/again-the-pelican-test/preview.webp)](https://again-the-pelican-test.vercel.app/)
-
-Something has gone wrong in the benchmark lab. Its long-suffering pelican has had enough.
-
-[Footage](https://video.twimg.com/amplify_video/2131619129929105408/vid/avc1/1920x1080/MTCd-1ILdt6D31NS.mp4) · [Post](https://x.com/PikoCosmicPanda/status/2131619270828454092)
-
-### <a name="work-a-dragon-under-the-sky"></a>[Play A Dragon Under the Sky](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Adventure
-
-[![A Dragon Under the Sky](../media/a-dragon-under-the-sky/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game36/index.html)
-
-Take a little dragon through five underground skies. Smash golden fruit and follow the light as it travels along the vines.
-
-**Controls:** Keyboard and mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-the-star-weaver"></a>[Play The Star Weaver](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Spellcraft
-
-[![The Star Weaver](../media/the-star-weaver/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game38/index.html)
-
-Weave two symbols together above a tower. Reverse their order to discover a different spell and restore four constellations.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-underwater-photo-studio"></a>[Play Underwater Photo Studio](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Photography
-
-[![Underwater Photo Studio](../media/underwater-photo-studio/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game39/index.html)
-
-Ring a bell to attract striped fish and puff up a pufferfish. Help Milo the diving cat fill a photo album across five seas.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-youyuan-suzhou-by-lantern"></a>[Play Youyuan: Suzhou by Lantern](https://justaboringname.github.io/youyuan/)
-
-By [Justaboringname](https://github.com/Justaboringname) · GPT-6.3 Astra · Exploration
-
-[![Youyuan: Suzhou by Lantern](../media/youyuan-suzhou-by-lantern/preview.webp)](https://justaboringname.github.io/youyuan/)
-
-Carry a lantern through a moonlit garden. Light all fourteen stops, from the gatehouse to the pavilions across the pond.
-
-**Controls:** Enter the garden, then use WASD and drag to look. Chinese menus.
-
-[Source](https://github.com/Justaboringname/youyuan)
-
-## GPT-6.2 Astra
-
-### <a name="work-ashfall-covenant"></a>[Play Ashfall Covenant](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Action RPG
-
-[![Ashfall Covenant](../media/ashfall-covenant/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/ashfall/)
-
-Cross the Soot March with two Wardens. Forge better equipment on the way to silence the Orison Engine.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/ashfall)
-
-### <a name="work-skybreak-the-highwake"></a>[Play Skybreak: The Highwake](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/)
-
-By [JamesTsetsekas](https://github.com/JamesTsetsekas) · GPT-6.2 Astra · Survival
-
-[![Skybreak: The Highwake](../media/skybreak-the-highwake/preview.webp)](https://jamestsetsekas.github.io/oneshot-arcade/play/gpt-6.2-astra-high/skybreak/)
-
-Glide into a wind-powered abbey on a floating island. Find supplies and outlast twenty-three rivals as the safe area shrinks.
-
-[Source](https://github.com/JamesTsetsekas/oneshot-arcade/tree/main/builds/gpt-6.2-astra-high/skybreak)
-
-### <a name="work-saltwake-the-drowned-abbey"></a>[Play Saltwake: The Drowned Abbey](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
-
-By [chojondocho](https://github.com/chojondocho) · GPT-6.2 Astra · Horror
-
-[![Saltwake: The Drowned Abbey](../media/saltwake-the-drowned-abbey/preview.webp)](https://chojondocho.github.io/single-html-game-bench/codex-gpt-6-2-astra-max.html)
-
-Descend into a drowned abbey and ring three bells as you search for your missing sister.
-
-[Source](https://github.com/chojondocho/single-html-game-bench)
-
 ## GPT-6 Astra
 
 ### <a name="work-zork-in-3d"></a>[Play Zork in 3D (Underground Empire)](https://zork-underground-empire.netlify.app/)
@@ -552,18 +552,18 @@ Set sail without a race clock. Keep the shore in sight or head out and watch the
 
 [Clip](../media/sundrift/preview.webp) · [Footage](https://video.twimg.com/amplify_video/2100041486440058881/vid/avc1/1280x1280/Iz4LgjEKlaNxT4zt.mp4) · [Post](https://x.com/WescheNex1q/status/2100043868565561533)
 
-## Gemini 4 Neon
+## Claude Fable 5.1
 
-### <a name="work-torchlight-depths"></a>[Play Torchlight Depths](https://kevintngo.github.io/dungeon-game/)
+### <a name="work-customs-escape-raid"></a>[Play Customs: Escape Raid](https://inonono66.github.io/tarkov-customs/)
 
-By [@kevin\_t\_ngo](https://x.com/kevin_t_ngo) · Gemini 4 Neon · Dungeon crawler
+By [INONONO66](https://github.com/INONONO66) · Claude Fable 5.1 · Survival
 
-[![Torchlight Depths](../media/torchlight-depths/preview.webp)](https://kevintngo.github.io/dungeon-game/)
+[![Customs: Escape Raid](../media/customs-escape-raid/preview.webp)](https://inonono66.github.io/tarkov-customs/)
 
-Explore a dimly lit dungeon one room at a time. Shaders draw the whole isometric world in a tiny HTML file.
+Search the dorms and rail yard, then find an exit before the raid clock runs out. Only what you bring home goes into your stash.
 
-**Controls:** WASD or arrows to take over from automatic play.
+**Controls:** WASD moves, F interacts and Tab opens the inventory.
 
-[Footage](https://video.twimg.com/amplify_video/2125000303015854081/vid/avc1/1064x746/4aOhASruiaG1R2pO.mp4) · [Post](https://x.com/kevin_t_ngo/status/2125001629850345678)
+[Source](https://github.com/INONONO66/tarkov-customs)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

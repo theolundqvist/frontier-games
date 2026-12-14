@@ -2,7 +2,373 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (9)](#claude-fable-52) · [Claude Opus 5.5 (99)](#claude-opus-55) · [GPT-6.3 Astra (33)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (8)](#gpt-6-astra) · [Gemini 4 Neon (2)](#gemini-4-neon)
+[GPT-6.3 Astra (33)](#gpt-63-astra) · [Gemini 4 Neon (2)](#gemini-4-neon) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (9)](#claude-fable-52) · [Claude Opus 5.5 (99)](#claude-opus-55) · [GPT-6 Astra (8)](#gpt-6-astra)
+
+## GPT-6.3 Astra
+
+### <a name="work-the-sea-next-door"></a>[Watch The Sea Next Door](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
+
+By [@gengdaJ](https://x.com/gengdaJ) · GPT-6.3 Astra · Science fiction · 1:30
+
+[![The Sea Next Door](../media/the-sea-next-door/preview.webp)](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
+
+A view of what comes after humanity reaches the limits of technology, seen across vast, storm-dark structures.
+
+[Post](https://x.com/gengdaJ/status/2131622534596718738)
+
+### <a name="work-free-and-easy-wandering"></a>[Watch Free and Easy Wandering](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4)
+
+By [@lanshu](https://x.com/lanshu) · GPT-6.3 Astra · Mythology · 0:58
+
+[![Free and Easy Wandering](../media/free-and-easy-wandering/preview.webp)](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4)
+
+Zhuangzi’s tale of a great fish and a giant bird moves from deep water into towering clouds.
+
+[Post](https://x.com/lanshu/status/2131498828822085869)
+
+### <a name="work-yuanmingyuan"></a>[Watch Yuanmingyuan](https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/1920x1080/YxZ4xH2bn4LVjHS_.mp4)
+
+By [@Delroy715](https://x.com/Delroy715) · GPT-6.3 Astra · History · 7:00
+
+[![Yuanmingyuan](../media/yuanmingyuan/preview.webp)](https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/1920x1080/YxZ4xH2bn4LVjHS_.mp4)
+
+A walk through a reconstruction of Beijing’s Old Summer Palace before its destruction, based on historical paintings.
+
+[Post](https://x.com/Delroy715/status/2131678339857625329)
+
+### <a name="work-lanternfall"></a>[Watch Lanternfall](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4)
+
+By [@RezAIT00](https://x.com/RezAIT00) · GPT-6.3 Astra · Science fiction · 0:48
+
+[![Lanternfall](../media/lanternfall/preview.webp)](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4)
+
+An interplanetary journey through clouds of luminous debris, rendered in JavaScript and WebGL.
+
+[Post](https://x.com/RezAIT00/status/2131537596882825381)
+
+### <a name="work-reverse-engineering-life"></a>[Watch Reverse Engineering Life](https://video.twimg.com/amplify_video/2131839052340973568/vid/avc1/1920x1080/5KFpEqxXUPCqUU1y.mp4)
+
+By [@gokayfem](https://x.com/gokayfem) · GPT-6.3 Astra · Science fiction · 10:00
+
+[![Reverse Engineering Life](../media/reverse-engineering-life/preview.webp)](https://video.twimg.com/amplify_video/2131839052340973568/vid/avc1/1920x1080/5KFpEqxXUPCqUU1y.mp4)
+
+A sweep through the darkness of space opens a search for the underlying rules of life.
+
+[Post](https://x.com/gokayfem/status/2131840435026821544)
+
+### <a name="work-humanitys-last-fleet"></a>[Watch Humanity’s Last Fleet](https://video.twimg.com/amplify_video/2131738575826026496/vid/avc1/1280x720/nDqRuFo3pexf0098.mp4)
+
+By [@qtdevlop](https://x.com/qtdevlop) · GPT-6.3 Astra · Science fiction · 0:30
+
+[![Humanity’s Last Fleet](../media/humanitys-last-fleet/preview.webp)](https://video.twimg.com/amplify_video/2131738575826026496/vid/avc1/1280x720/nDqRuFo3pexf0098.mp4)
+
+The camera follows the last human fleet through space in a single unbroken shot.
+
+[Post](https://x.com/qtdevlop/status/2131739713346380252)
+
+### <a name="work-hush-winter-wind"></a>[Watch Hush, Winter Wind](https://video.twimg.com/amplify_video/2131698912176033792/vid/avc1/1080x1920/Tu552RcqWpZvpiPg.mp4)
+
+By [@alexgetmancom](https://x.com/alexgetmancom) · GPT-6.3 Astra · Fairy tale · 0:55
+
+[![Hush, Winter Wind](../media/hush-winter-wind/preview.webp)](https://video.twimg.com/amplify_video/2131698912176033792/vid/avc1/1080x1920/Tu552RcqWpZvpiPg.mp4)
+
+Three voices tell a winter story. Each one comes from a speech synthesizer written specifically for the film.
+
+[Post](https://x.com/alexgetmancom/status/2131699074248097877)
+
+### <a name="work-folding-city"></a>[Watch Folding City](https://video.twimg.com/amplify_video/2131763742782492672/vid/avc1/1280x720/4ZZmRlttPiIEunb_.mp4)
+
+By [@Densitylucky](https://x.com/Densitylucky) · GPT-6.3 Astra · Animation · 0:50
+
+[![Folding City](../media/folding-city/preview.webp)](https://video.twimg.com/amplify_video/2131763742782492672/vid/avc1/1280x720/4ZZmRlttPiIEunb_.mp4)
+
+A paper plane glides toward a city that folds back on itself, with buildings curving over the horizon.
+
+[Post](https://x.com/Densitylucky/status/2131765101678190801)
+
+### <a name="work-the-noon-train"></a>[Watch The Noon Train](https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4)
+
+By [@jev\_chat](https://x.com/jev_chat) · GPT-6.3 Astra · Science fiction · 0:30
+
+[![The Noon Train](../media/the-noon-train/preview.webp)](https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4)
+
+A last train races along the rails against a blazing sun. Even the clatter of the machinery comes from code.
+
+[Post](https://x.com/jev_chat/status/2131624944245301251)
+
+### <a name="work-christmas-train"></a>[Watch Christmas Train](https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4)
+
+By [@Nik7517](https://x.com/Nik7517) · GPT-6.3 Astra · Animation · 0:33
+
+[![Christmas Train](../media/christmas-train/preview.webp)](https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4)
+
+A decorated train rolls past under the northern lights. The whole scene glows with the colors of the garlands.
+
+[Post](https://x.com/Nik7517/status/2131529372188434932)
+
+### <a name="work-dawnbreak"></a>[Watch Dawnbreak](https://video.twimg.com/amplify_video/2131754479339044864/vid/avc1/1280x720/WHaurAV11OFLZDri.mp4)
+
+By [@JasonWahr](https://x.com/JasonWahr) · GPT-6.3 Astra · Science fiction · 1:30
+
+[![Dawnbreak](../media/dawnbreak/preview.webp)](https://video.twimg.com/amplify_video/2131754479339044864/vid/avc1/1280x720/WHaurAV11OFLZDri.mp4)
+
+From daybreak over a planet to a busy street at night, a science-fiction short rendered in Blender.
+
+[Post](https://x.com/JasonWahr/status/2131754568598114600)
+
+### <a name="work-the-tortoise-and-the-hare"></a>[Watch The Tortoise and the Hare](https://video.twimg.com/amplify_video/2131685113159458816/vid/avc1/1920x1080/s1YKDRJ3yRTqyhDZ.mp4)
+
+By [@ZhengHaoQVQ](https://x.com/ZhengHaoQVQ) · GPT-6.3 Astra · Fable · 0:42
+
+[![The Tortoise and the Hare](../media/the-tortoise-and-the-hare/preview.webp)](https://video.twimg.com/amplify_video/2131685113159458816/vid/avc1/1920x1080/s1YKDRJ3yRTqyhDZ.mp4)
+
+Two unlikely opponents line up to race in a picture-book landscape drawn as a continuous SVG animation.
+
+[Post](https://x.com/ZhengHaoQVQ/status/2131686733419003982)
+
+### <a name="work-the-last-bug"></a>[Watch The Last Bug](https://video.twimg.com/amplify_video/2131599928946520064/vid/avc1/1920x1080/nYcwhiFknSlYQ1CY.mp4)
+
+By [@egao\_dene](https://x.com/egao_dene) · GPT-6.3 Astra · Comedy · 0:24
+
+[![The Last Bug](../media/the-last-bug/preview.webp)](https://video.twimg.com/amplify_video/2131599928946520064/vid/avc1/1920x1080/nYcwhiFknSlYQ1CY.mp4)
+
+It’s 5:59 in the office. What could possibly go wrong when there’s only one last bug to fix?
+
+[Post](https://x.com/egao_dene/status/2131690271704539207)
+
+### <a name="work-mountains-and-rivers-in-one-stroke"></a>[Watch Mountains and Rivers in One Stroke](https://video.twimg.com/amplify_video/2131725455896223744/vid/avc1/1280x600/C91IaQDCr_TPekJY.mp4)
+
+By [@sunnyfionac](https://x.com/sunnyfionac) · GPT-6.3 Astra · Landscape · 0:20
+
+[![Mountains and Rivers in One Stroke](../media/mountains-and-rivers-in-one-stroke/preview.webp)](https://video.twimg.com/amplify_video/2131725455896223744/vid/avc1/1280x600/C91IaQDCr_TPekJY.mp4)
+
+A brushstroke becomes a journey over layered peaks and winding waterways in a Chinese landscape.
+
+[Post](https://x.com/sunnyfionac/status/2131726049620992476)
+
+### <a name="work-a-universe-in-particles"></a>[Watch A Universe in Particles](https://video.twimg.com/amplify_video/2131674291251113984/vid/avc1/1728x720/STAqZcqcvzoO0INE.mp4)
+
+By [@HoweOnAlpha](https://x.com/HoweOnAlpha) · GPT-6.3 Astra · Space · 2:00
+
+[![A Universe in Particles](../media/a-universe-in-particles/preview.webp)](https://video.twimg.com/amplify_video/2131674291251113984/vid/avc1/1728x720/STAqZcqcvzoO0INE.mp4)
+
+Millions of moving points come together to form a universe of glowing nebulae and black holes.
+
+[Post](https://x.com/HoweOnAlpha/status/2131675122142773367)
+
+### <a name="work-the-birth-of-a-cloud"></a>[Watch The Birth of a Cloud](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4)
+
+By [@xlcchun114zp114](https://x.com/xlcchun114zp114) · GPT-6.3 Astra · Science · 1:00
+
+[![The Birth of a Cloud](../media/the-birth-of-a-cloud/preview.webp)](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4)
+
+Follow water from a mountain lake into the sky in a short animated science lesson.
+
+[Post](https://x.com/xlcchun114zp114/status/2131687729834647844)
+
+### <a name="work-the-moon-loop-line"></a>[Watch The Moon Loop Line](https://video.twimg.com/amplify_video/2131707989056995328/vid/avc1/720x1280/3333ISfUOyNKROZ1.mp4)
+
+By [@urea](https://x.com/urea) · GPT-6.3 Astra · Animated short · 0:24
+
+[![The Moon Loop Line](../media/the-moon-loop-line/preview.webp)](https://video.twimg.com/amplify_video/2131707989056995328/vid/avc1/720x1280/3333ISfUOyNKROZ1.mp4)
+
+A short train journey under the moon, scored with music and the rhythm of wheels on the track.
+
+[Post](https://x.com/urea/status/2131708205416014165)
+
+### <a name="work-sunmaker"></a>[Watch Sunmaker](https://video.twimg.com/amplify_video/2131719211559120896/vid/avc1/1718x720/T9Z1bDWdbFsSSkTr.mp4)
+
+By [@LatentCut](https://x.com/LatentCut) · GPT-6.3 Astra · Science fiction · 0:30
+
+[![Sunmaker](../media/sunmaker/preview.webp)](https://video.twimg.com/amplify_video/2131719211559120896/vid/avc1/1718x720/T9Z1bDWdbFsSSkTr.mp4)
+
+A flight through the crowded machinery of a vast structure in space, modeled and rendered in Blender.
+
+[Post](https://x.com/LatentCut/status/2131719770147885432)
+
+### <a name="work-a-pelicans-life"></a>[Watch A Pelican’s Life](https://video.twimg.com/ext_tw_video/2131686455235809280/pu/vid/avc1/1280x720/ieqM759P_tx85Nbd.mp4)
+
+By [@origincoderaiai](https://x.com/origincoderaiai) · GPT-6.3 Astra · Animation · 0:56
+
+[![A Pelican’s Life](../media/a-pelicans-life/preview.webp)](https://video.twimg.com/ext_tw_video/2131686455235809280/pu/vid/avc1/1280x720/ieqM759P_tx85Nbd.mp4)
+
+A pelican hatches, grows up and rides into the future as its world changes from flat drawings into three dimensions.
+
+[Post](https://x.com/origincoderaiai/status/2131686679882719614)
+
+### <a name="work-coastline-63"></a>[Watch Coastline 63](https://video.twimg.com/amplify_video/2131707082554638336/vid/avc1/1280x720/pbh4EjLmhiSt_fd7.mp4)
+
+By [@kinginet88](https://x.com/kinginet88) · GPT-6.3 Astra · Racing film · 0:46
+
+[![Coastline 63](../media/coastline-63/preview.webp)](https://video.twimg.com/amplify_video/2131707082554638336/vid/avc1/1280x720/pbh4EjLmhiSt_fd7.mp4)
+
+A little red rally car takes the long way around a sunlit coast, with the sea just beyond the barriers.
+
+[Post](https://x.com/kinginet88/status/2131707310502457821)
+
+### <a name="work-whales-eye"></a>[Watch Whale’s Eye](https://video.twimg.com/amplify_video/2131712227472535552/vid/avc1/720x1280/rmosRyr6kNFGqjUS.mp4)
+
+By [@lyzbcy](https://x.com/lyzbcy) · GPT-6.3 Astra · Science fiction · 0:15
+
+[![Whale’s Eye](../media/whales-eye/preview.webp)](https://video.twimg.com/amplify_video/2131712227472535552/vid/avc1/720x1280/rmosRyr6kNFGqjUS.mp4)
+
+The motion of a whale and the pull of a black hole meet in a film built around a repeating image.
+
+[Post](https://x.com/lyzbcy/status/2131712399581610044)
+
+### <a name="work-home-at-nightfall"></a>[Watch Home at Nightfall](https://video.twimg.com/amplify_video/2131724549968596992/vid/avc1/1920x810/P7Q0lVDCrvHlx6Sy.mp4)
+
+By [@suandao\_island](https://x.com/suandao_island) · GPT-6.3 Astra · Architecture · 0:24
+
+[![Home at Nightfall](../media/home-at-nightfall/preview.webp)](https://video.twimg.com/amplify_video/2131724549968596992/vid/avc1/1920x810/P7Q0lVDCrvHlx6Sy.mp4)
+
+Walk through the entrance of a Fujian tulou and follow the circular courtyard of this traditional earthen home.
+
+[Post](https://x.com/suandao_island/status/2131724839719411738)
+
+### <a name="work-yingxian-wooden-pagoda"></a>[Watch Yingxian Wooden Pagoda](https://video.twimg.com/amplify_video/2131724962428071936/vid/avc1/1920x810/rboBHi1WtGF_zWSq.mp4)
+
+By [@suandao\_island](https://x.com/suandao_island) · GPT-6.3 Astra · Architecture · 0:36
+
+[![Yingxian Wooden Pagoda](../media/yingxian-wooden-pagoda/preview.webp)](https://video.twimg.com/amplify_video/2131724962428071936/vid/avc1/1920x810/rboBHi1WtGF_zWSq.mp4)
+
+A continuous camera move takes in the timber joinery and Buddhist sculpture of the centuries-old pagoda.
+
+[Post](https://x.com/suandao_island/status/2131725341609898210)
+
+### <a name="work-sanxingdui-the-gaze-of-ancient-shu"></a>[Watch Sanxingdui: The Gaze of Ancient Shu](https://video.twimg.com/amplify_video/2131717001945206785/vid/avc1/1280x720/dW-sg5OGfkp-3kYx.mp4)
+
+By [@fengxia17063046](https://x.com/fengxia17063046) · GPT-6.3 Astra · History · 0:48
+
+[![Sanxingdui: The Gaze of Ancient Shu](../media/sanxingdui-the-gaze-of-ancient-shu/preview.webp)](https://video.twimg.com/amplify_video/2131717001945206785/vid/avc1/1280x720/dW-sg5OGfkp-3kYx.mp4)
+
+A close look at the bronze faces and elaborate forms of the ancient Shu civilization.
+
+[Post](https://x.com/fengxia17063046/status/2131727481707373048)
+
+### <a name="work-the-colosseum"></a>[Watch The Colosseum](https://video.twimg.com/amplify_video/2131728727197593600/vid/avc1/1920x1080/MWTfaEoWgoyClFnX.mp4)
+
+By [@MasonMosen](https://x.com/MasonMosen) · GPT-6.3 Astra · Architecture · 0:30
+
+[![The Colosseum](../media/the-colosseum/preview.webp)](https://video.twimg.com/amplify_video/2131728727197593600/vid/avc1/1920x1080/MWTfaEoWgoyClFnX.mp4)
+
+Circle the tiers of arches on a reconstruction of Rome’s amphitheater, modeled in Blender.
+
+[Post](https://x.com/MasonMosen/status/2131729151136809313)
+
+### <a name="work-dawnline"></a>[Watch Dawnline](https://video.twimg.com/amplify_video/2131737697660317696/vid/avc1/1706x720/wzQTqWUm8-ydLwoT.mp4)
+
+By [@Boris01315514](https://x.com/Boris01315514) · GPT-6.3 Astra · Science fiction · 0:30
+
+[![Dawnline](../media/dawnline/preview.webp)](https://video.twimg.com/amplify_video/2131737697660317696/vid/avc1/1706x720/wzQTqWUm8-ydLwoT.mp4)
+
+A fleet moves into formation above the curve of a planet. The orchestral score and engine sounds were composed for the film.
+
+[Post](https://x.com/Boris01315514/status/2131741714360811980)
+
+### <a name="work-midnight-laundry"></a>[Watch Midnight Laundry](https://video.twimg.com/amplify_video/2131742454315675649/vid/avc1/1280x720/DUG4IP7F318OTNDg.mp4)
+
+By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Music · 0:24
+
+[![Midnight Laundry](../media/midnight-laundry/preview.webp)](https://video.twimg.com/amplify_video/2131742454315675649/vid/avc1/1280x720/DUG4IP7F318OTNDg.mp4)
+
+A row of washing machines turns beneath a pink neon sign in a laundromat after dark.
+
+[Post](https://x.com/221222taexe/status/2131742536721166525)
+
+### <a name="work-orbital-jazz"></a>[Watch Orbital Jazz](https://video.twimg.com/amplify_video/2131742747757555712/vid/avc1/1280x720/1jZ0T4NiuxM12CW8.mp4)
+
+By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Music · 0:20
+
+[![Orbital Jazz](../media/orbital-jazz/preview.webp)](https://video.twimg.com/amplify_video/2131742747757555712/vid/avc1/1280x720/1jZ0T4NiuxM12CW8.mp4)
+
+The planets play a jazz session, spinning along colored orbits to a score composed in Python.
+
+[Post](https://x.com/221222taexe/status/2131742861037338890)
+
+### <a name="work-machine-dreams"></a>[Watch Machine Dreams](https://video.twimg.com/amplify_video/2131742938447437824/vid/avc1/1280x720/mgEvsMouki_wE5uY.mp4)
+
+By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Music · 0:25
+
+[![Machine Dreams](../media/machine-dreams/preview.webp)](https://video.twimg.com/amplify_video/2131742938447437824/vid/avc1/1280x720/mgEvsMouki_wE5uY.mp4)
+
+Glowing gears and mechanical arms move to the beat in an imagined night inside a machine.
+
+[Post](https://x.com/221222taexe/status/2131743008567779529)
+
+### <a name="work-gravity-is-a-lie"></a>[Watch Gravity Is a Lie](https://video.twimg.com/amplify_video/2131745865153089536/vid/avc1/1280x720/0YtRneOZG9u20VlA.mp4)
+
+By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Illusion · 0:48
+
+[![Gravity Is a Lie](../media/gravity-is-a-lie/preview.webp)](https://video.twimg.com/amplify_video/2131745865153089536/vid/avc1/1280x720/0YtRneOZG9u20VlA.mp4)
+
+A red ball keeps rolling down a staircase that never ends, accompanied by a scale that always seems to fall.
+
+[Post](https://x.com/221222taexe/status/2131745976893497667)
+
+### <a name="work-a-flowers-flight"></a>[Watch A Flower’s Flight](https://video.twimg.com/amplify_video/2131747039033864192/vid/avc1/1280x720/NInhB34aLk7OHFzQ.mp4)
+
+By [@CHONGGUANG01](https://x.com/CHONGGUANG01) · GPT-6.3 Astra · Animation · 1:21
+
+[![A Flower’s Flight](../media/a-flowers-flight/preview.webp)](https://video.twimg.com/amplify_video/2131747039033864192/vid/avc1/1280x720/NInhB34aLk7OHFzQ.mp4)
+
+Follow a flower in flight, from a close view of its intricate petals to the world beyond.
+
+[Post](https://x.com/CHONGGUANG01/status/2131748112586907739)
+
+### <a name="work-harbor-of-stars"></a>[Watch Harbor of Stars](https://video.twimg.com/amplify_video/2131764836807712768/vid/avc1/1280x720/ZCEJKqPfRDAwaSVu.mp4)
+
+By [@abhi81i](https://x.com/abhi81i) · GPT-6.3 Astra · Science fiction · 2:00
+
+[![Harbor of Stars](../media/harbor-of-stars/preview.webp)](https://video.twimg.com/amplify_video/2131764836807712768/vid/avc1/1280x720/ZCEJKqPfRDAwaSVu.mp4)
+
+Leave a planet behind for a tour of an entire civilization built in orbit.
+
+[Post](https://x.com/abhi81i/status/2131764868399161784)
+
+### <a name="work-firefly-express-moon-crossing"></a>[Watch Firefly Express: Moon Crossing](https://video.twimg.com/amplify_video/2131767599847403520/vid/avc1/1920x1080/fAvhG6sN_aVHGWM7.mp4)
+
+By [@LanzhiAI](https://x.com/LanzhiAI) · GPT-6.3 Astra · Fantasy · 0:36
+
+[![Firefly Express: Moon Crossing](../media/firefly-express-moon-crossing/preview.webp)](https://video.twimg.com/amplify_video/2131767599847403520/vid/avc1/1920x1080/fAvhG6sN_aVHGWM7.mp4)
+
+A nighttime journey through a forest lit by fireflies, rendered shot by shot in C++.
+
+[Post](https://x.com/LanzhiAI/status/2131767998960546229)
+
+## Gemini 4 Neon
+
+### <a name="work-sculpted-shaders"></a>[Watch Sculpted Shaders](https://video.twimg.com/amplify_video/2123256738065547264/vid/avc1/1280x720/Z30OW83l6WNOhj9y.mp4)
+
+By [@IshanJX](https://x.com/IshanJX) · Gemini 4 Neon · Motion graphics · 0:42
+
+[![Sculpted Shaders](../media/sculpted-shaders/preview.webp)](https://video.twimg.com/amplify_video/2123256738065547264/vid/avc1/1280x720/Z30OW83l6WNOhj9y.mp4)
+
+Type and light sweep through a series of rapid camera moves, rendered in a single HTML file.
+
+[Post](https://x.com/IshanJX/status/2123256843313270910)
+
+### <a name="work-from-a-dot"></a>[Watch From a Dot](https://video.twimg.com/amplify_video/2125601707652419584/vid/avc1/1920x1080/hKUd5G-ZgpnLQrSl.mp4)
+
+By [@ediz\_mercan](https://x.com/ediz_mercan) · Gemini 4 Neon · Animation · 0:20
+
+[![From a Dot](../media/from-a-dot/preview.webp)](https://video.twimg.com/amplify_video/2125601707652419584/vid/avc1/1920x1080/hKUd5G-ZgpnLQrSl.mp4)
+
+A lone dot sets an entire system of spinning, intersecting rings in motion.
+
+[Post](https://x.com/ediz_mercan/status/2125602472022393242)
+
+## GPT-6.2 Astra
+
+### <a name="work-the-critical-line"></a>[Watch The Critical Line](https://video.twimg.com/amplify_video/2126085143211266048/vid/avc1/1920x1080/3ltjnEAd2pPFBZus.mp4)
+
+By [@aiwithadb](https://x.com/aiwithadb) · GPT-6.2 Astra · Mathematics · 1:30
+
+[![The Critical Line](../media/the-critical-line/preview.webp)](https://video.twimg.com/amplify_video/2126085143211266048/vid/avc1/1920x1080/3ltjnEAd2pPFBZus.mp4)
+
+A visual journey into the Riemann hypothesis, using moving three-dimensional diagrams to explore a problem about prime numbers.
+
+[Post](https://x.com/aiwithadb/status/2126327434790215961)
 
 ## Claude Fable 5.2
 
@@ -1096,350 +1462,6 @@ When the sun goes out, a girl carries the last lamp up a mountain in the margins
 
 [Clip](../media/borrowed-light/preview.webp) · [Footage](https://lemomo-ai.github.io/lemo-opuscar-films/gilded-illumination.mp4) · [Source](https://github.com/lemomo-ai/lemo-opuscar) · [Credits](https://github.com/lemomo-ai/lemo-opuscar/blob/main/styles/gilded-illumination/demo/CREDITS)
 
-## GPT-6.3 Astra
-
-### <a name="work-the-sea-next-door"></a>[Watch The Sea Next Door](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
-
-By [@gengdaJ](https://x.com/gengdaJ) · GPT-6.3 Astra · Science fiction · 1:30
-
-[![The Sea Next Door](../media/the-sea-next-door/preview.webp)](https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4)
-
-A view of what comes after humanity reaches the limits of technology, seen across vast, storm-dark structures.
-
-[Post](https://x.com/gengdaJ/status/2131622534596718738)
-
-### <a name="work-free-and-easy-wandering"></a>[Watch Free and Easy Wandering](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4)
-
-By [@lanshu](https://x.com/lanshu) · GPT-6.3 Astra · Mythology · 0:58
-
-[![Free and Easy Wandering](../media/free-and-easy-wandering/preview.webp)](https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/1728x720/eJDYBdyqJaKs2A4i.mp4)
-
-Zhuangzi’s tale of a great fish and a giant bird moves from deep water into towering clouds.
-
-[Post](https://x.com/lanshu/status/2131498828822085869)
-
-### <a name="work-yuanmingyuan"></a>[Watch Yuanmingyuan](https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/1920x1080/YxZ4xH2bn4LVjHS_.mp4)
-
-By [@Delroy715](https://x.com/Delroy715) · GPT-6.3 Astra · History · 7:00
-
-[![Yuanmingyuan](../media/yuanmingyuan/preview.webp)](https://video.twimg.com/amplify_video/2131671063134400512/vid/avc1/1920x1080/YxZ4xH2bn4LVjHS_.mp4)
-
-A walk through a reconstruction of Beijing’s Old Summer Palace before its destruction, based on historical paintings.
-
-[Post](https://x.com/Delroy715/status/2131678339857625329)
-
-### <a name="work-lanternfall"></a>[Watch Lanternfall](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4)
-
-By [@RezAIT00](https://x.com/RezAIT00) · GPT-6.3 Astra · Science fiction · 0:48
-
-[![Lanternfall](../media/lanternfall/preview.webp)](https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4)
-
-An interplanetary journey through clouds of luminous debris, rendered in JavaScript and WebGL.
-
-[Post](https://x.com/RezAIT00/status/2131537596882825381)
-
-### <a name="work-reverse-engineering-life"></a>[Watch Reverse Engineering Life](https://video.twimg.com/amplify_video/2131839052340973568/vid/avc1/1920x1080/5KFpEqxXUPCqUU1y.mp4)
-
-By [@gokayfem](https://x.com/gokayfem) · GPT-6.3 Astra · Science fiction · 10:00
-
-[![Reverse Engineering Life](../media/reverse-engineering-life/preview.webp)](https://video.twimg.com/amplify_video/2131839052340973568/vid/avc1/1920x1080/5KFpEqxXUPCqUU1y.mp4)
-
-A sweep through the darkness of space opens a search for the underlying rules of life.
-
-[Post](https://x.com/gokayfem/status/2131840435026821544)
-
-### <a name="work-humanitys-last-fleet"></a>[Watch Humanity’s Last Fleet](https://video.twimg.com/amplify_video/2131738575826026496/vid/avc1/1280x720/nDqRuFo3pexf0098.mp4)
-
-By [@qtdevlop](https://x.com/qtdevlop) · GPT-6.3 Astra · Science fiction · 0:30
-
-[![Humanity’s Last Fleet](../media/humanitys-last-fleet/preview.webp)](https://video.twimg.com/amplify_video/2131738575826026496/vid/avc1/1280x720/nDqRuFo3pexf0098.mp4)
-
-The camera follows the last human fleet through space in a single unbroken shot.
-
-[Post](https://x.com/qtdevlop/status/2131739713346380252)
-
-### <a name="work-hush-winter-wind"></a>[Watch Hush, Winter Wind](https://video.twimg.com/amplify_video/2131698912176033792/vid/avc1/1080x1920/Tu552RcqWpZvpiPg.mp4)
-
-By [@alexgetmancom](https://x.com/alexgetmancom) · GPT-6.3 Astra · Fairy tale · 0:55
-
-[![Hush, Winter Wind](../media/hush-winter-wind/preview.webp)](https://video.twimg.com/amplify_video/2131698912176033792/vid/avc1/1080x1920/Tu552RcqWpZvpiPg.mp4)
-
-Three voices tell a winter story. Each one comes from a speech synthesizer written specifically for the film.
-
-[Post](https://x.com/alexgetmancom/status/2131699074248097877)
-
-### <a name="work-folding-city"></a>[Watch Folding City](https://video.twimg.com/amplify_video/2131763742782492672/vid/avc1/1280x720/4ZZmRlttPiIEunb_.mp4)
-
-By [@Densitylucky](https://x.com/Densitylucky) · GPT-6.3 Astra · Animation · 0:50
-
-[![Folding City](../media/folding-city/preview.webp)](https://video.twimg.com/amplify_video/2131763742782492672/vid/avc1/1280x720/4ZZmRlttPiIEunb_.mp4)
-
-A paper plane glides toward a city that folds back on itself, with buildings curving over the horizon.
-
-[Post](https://x.com/Densitylucky/status/2131765101678190801)
-
-### <a name="work-the-noon-train"></a>[Watch The Noon Train](https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4)
-
-By [@jev\_chat](https://x.com/jev_chat) · GPT-6.3 Astra · Science fiction · 0:30
-
-[![The Noon Train](../media/the-noon-train/preview.webp)](https://video.twimg.com/amplify_video/2131623367262502912/vid/avc1/1920x960/dUGrRj2cqi8_XWBw.mp4)
-
-A last train races along the rails against a blazing sun. Even the clatter of the machinery comes from code.
-
-[Post](https://x.com/jev_chat/status/2131624944245301251)
-
-### <a name="work-christmas-train"></a>[Watch Christmas Train](https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4)
-
-By [@Nik7517](https://x.com/Nik7517) · GPT-6.3 Astra · Animation · 0:33
-
-[![Christmas Train](../media/christmas-train/preview.webp)](https://video.twimg.com/amplify_video/2131528181622382592/vid/avc1/1920x1080/ymP17B2QZkvjXK6c.mp4)
-
-A decorated train rolls past under the northern lights. The whole scene glows with the colors of the garlands.
-
-[Post](https://x.com/Nik7517/status/2131529372188434932)
-
-### <a name="work-dawnbreak"></a>[Watch Dawnbreak](https://video.twimg.com/amplify_video/2131754479339044864/vid/avc1/1280x720/WHaurAV11OFLZDri.mp4)
-
-By [@JasonWahr](https://x.com/JasonWahr) · GPT-6.3 Astra · Science fiction · 1:30
-
-[![Dawnbreak](../media/dawnbreak/preview.webp)](https://video.twimg.com/amplify_video/2131754479339044864/vid/avc1/1280x720/WHaurAV11OFLZDri.mp4)
-
-From daybreak over a planet to a busy street at night, a science-fiction short rendered in Blender.
-
-[Post](https://x.com/JasonWahr/status/2131754568598114600)
-
-### <a name="work-the-tortoise-and-the-hare"></a>[Watch The Tortoise and the Hare](https://video.twimg.com/amplify_video/2131685113159458816/vid/avc1/1920x1080/s1YKDRJ3yRTqyhDZ.mp4)
-
-By [@ZhengHaoQVQ](https://x.com/ZhengHaoQVQ) · GPT-6.3 Astra · Fable · 0:42
-
-[![The Tortoise and the Hare](../media/the-tortoise-and-the-hare/preview.webp)](https://video.twimg.com/amplify_video/2131685113159458816/vid/avc1/1920x1080/s1YKDRJ3yRTqyhDZ.mp4)
-
-Two unlikely opponents line up to race in a picture-book landscape drawn as a continuous SVG animation.
-
-[Post](https://x.com/ZhengHaoQVQ/status/2131686733419003982)
-
-### <a name="work-the-last-bug"></a>[Watch The Last Bug](https://video.twimg.com/amplify_video/2131599928946520064/vid/avc1/1920x1080/nYcwhiFknSlYQ1CY.mp4)
-
-By [@egao\_dene](https://x.com/egao_dene) · GPT-6.3 Astra · Comedy · 0:24
-
-[![The Last Bug](../media/the-last-bug/preview.webp)](https://video.twimg.com/amplify_video/2131599928946520064/vid/avc1/1920x1080/nYcwhiFknSlYQ1CY.mp4)
-
-It’s 5:59 in the office. What could possibly go wrong when there’s only one last bug to fix?
-
-[Post](https://x.com/egao_dene/status/2131690271704539207)
-
-### <a name="work-mountains-and-rivers-in-one-stroke"></a>[Watch Mountains and Rivers in One Stroke](https://video.twimg.com/amplify_video/2131725455896223744/vid/avc1/1280x600/C91IaQDCr_TPekJY.mp4)
-
-By [@sunnyfionac](https://x.com/sunnyfionac) · GPT-6.3 Astra · Landscape · 0:20
-
-[![Mountains and Rivers in One Stroke](../media/mountains-and-rivers-in-one-stroke/preview.webp)](https://video.twimg.com/amplify_video/2131725455896223744/vid/avc1/1280x600/C91IaQDCr_TPekJY.mp4)
-
-A brushstroke becomes a journey over layered peaks and winding waterways in a Chinese landscape.
-
-[Post](https://x.com/sunnyfionac/status/2131726049620992476)
-
-### <a name="work-a-universe-in-particles"></a>[Watch A Universe in Particles](https://video.twimg.com/amplify_video/2131674291251113984/vid/avc1/1728x720/STAqZcqcvzoO0INE.mp4)
-
-By [@HoweOnAlpha](https://x.com/HoweOnAlpha) · GPT-6.3 Astra · Space · 2:00
-
-[![A Universe in Particles](../media/a-universe-in-particles/preview.webp)](https://video.twimg.com/amplify_video/2131674291251113984/vid/avc1/1728x720/STAqZcqcvzoO0INE.mp4)
-
-Millions of moving points come together to form a universe of glowing nebulae and black holes.
-
-[Post](https://x.com/HoweOnAlpha/status/2131675122142773367)
-
-### <a name="work-the-birth-of-a-cloud"></a>[Watch The Birth of a Cloud](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4)
-
-By [@xlcchun114zp114](https://x.com/xlcchun114zp114) · GPT-6.3 Astra · Science · 1:00
-
-[![The Birth of a Cloud](../media/the-birth-of-a-cloud/preview.webp)](https://video.twimg.com/amplify_video/2131684906703192064/vid/avc1/1920x1080/mXSbC29vB_VSMQfN.mp4)
-
-Follow water from a mountain lake into the sky in a short animated science lesson.
-
-[Post](https://x.com/xlcchun114zp114/status/2131687729834647844)
-
-### <a name="work-the-moon-loop-line"></a>[Watch The Moon Loop Line](https://video.twimg.com/amplify_video/2131707989056995328/vid/avc1/720x1280/3333ISfUOyNKROZ1.mp4)
-
-By [@urea](https://x.com/urea) · GPT-6.3 Astra · Animated short · 0:24
-
-[![The Moon Loop Line](../media/the-moon-loop-line/preview.webp)](https://video.twimg.com/amplify_video/2131707989056995328/vid/avc1/720x1280/3333ISfUOyNKROZ1.mp4)
-
-A short train journey under the moon, scored with music and the rhythm of wheels on the track.
-
-[Post](https://x.com/urea/status/2131708205416014165)
-
-### <a name="work-sunmaker"></a>[Watch Sunmaker](https://video.twimg.com/amplify_video/2131719211559120896/vid/avc1/1718x720/T9Z1bDWdbFsSSkTr.mp4)
-
-By [@LatentCut](https://x.com/LatentCut) · GPT-6.3 Astra · Science fiction · 0:30
-
-[![Sunmaker](../media/sunmaker/preview.webp)](https://video.twimg.com/amplify_video/2131719211559120896/vid/avc1/1718x720/T9Z1bDWdbFsSSkTr.mp4)
-
-A flight through the crowded machinery of a vast structure in space, modeled and rendered in Blender.
-
-[Post](https://x.com/LatentCut/status/2131719770147885432)
-
-### <a name="work-a-pelicans-life"></a>[Watch A Pelican’s Life](https://video.twimg.com/ext_tw_video/2131686455235809280/pu/vid/avc1/1280x720/ieqM759P_tx85Nbd.mp4)
-
-By [@origincoderaiai](https://x.com/origincoderaiai) · GPT-6.3 Astra · Animation · 0:56
-
-[![A Pelican’s Life](../media/a-pelicans-life/preview.webp)](https://video.twimg.com/ext_tw_video/2131686455235809280/pu/vid/avc1/1280x720/ieqM759P_tx85Nbd.mp4)
-
-A pelican hatches, grows up and rides into the future as its world changes from flat drawings into three dimensions.
-
-[Post](https://x.com/origincoderaiai/status/2131686679882719614)
-
-### <a name="work-coastline-63"></a>[Watch Coastline 63](https://video.twimg.com/amplify_video/2131707082554638336/vid/avc1/1280x720/pbh4EjLmhiSt_fd7.mp4)
-
-By [@kinginet88](https://x.com/kinginet88) · GPT-6.3 Astra · Racing film · 0:46
-
-[![Coastline 63](../media/coastline-63/preview.webp)](https://video.twimg.com/amplify_video/2131707082554638336/vid/avc1/1280x720/pbh4EjLmhiSt_fd7.mp4)
-
-A little red rally car takes the long way around a sunlit coast, with the sea just beyond the barriers.
-
-[Post](https://x.com/kinginet88/status/2131707310502457821)
-
-### <a name="work-whales-eye"></a>[Watch Whale’s Eye](https://video.twimg.com/amplify_video/2131712227472535552/vid/avc1/720x1280/rmosRyr6kNFGqjUS.mp4)
-
-By [@lyzbcy](https://x.com/lyzbcy) · GPT-6.3 Astra · Science fiction · 0:15
-
-[![Whale’s Eye](../media/whales-eye/preview.webp)](https://video.twimg.com/amplify_video/2131712227472535552/vid/avc1/720x1280/rmosRyr6kNFGqjUS.mp4)
-
-The motion of a whale and the pull of a black hole meet in a film built around a repeating image.
-
-[Post](https://x.com/lyzbcy/status/2131712399581610044)
-
-### <a name="work-home-at-nightfall"></a>[Watch Home at Nightfall](https://video.twimg.com/amplify_video/2131724549968596992/vid/avc1/1920x810/P7Q0lVDCrvHlx6Sy.mp4)
-
-By [@suandao\_island](https://x.com/suandao_island) · GPT-6.3 Astra · Architecture · 0:24
-
-[![Home at Nightfall](../media/home-at-nightfall/preview.webp)](https://video.twimg.com/amplify_video/2131724549968596992/vid/avc1/1920x810/P7Q0lVDCrvHlx6Sy.mp4)
-
-Walk through the entrance of a Fujian tulou and follow the circular courtyard of this traditional earthen home.
-
-[Post](https://x.com/suandao_island/status/2131724839719411738)
-
-### <a name="work-yingxian-wooden-pagoda"></a>[Watch Yingxian Wooden Pagoda](https://video.twimg.com/amplify_video/2131724962428071936/vid/avc1/1920x810/rboBHi1WtGF_zWSq.mp4)
-
-By [@suandao\_island](https://x.com/suandao_island) · GPT-6.3 Astra · Architecture · 0:36
-
-[![Yingxian Wooden Pagoda](../media/yingxian-wooden-pagoda/preview.webp)](https://video.twimg.com/amplify_video/2131724962428071936/vid/avc1/1920x810/rboBHi1WtGF_zWSq.mp4)
-
-A continuous camera move takes in the timber joinery and Buddhist sculpture of the centuries-old pagoda.
-
-[Post](https://x.com/suandao_island/status/2131725341609898210)
-
-### <a name="work-sanxingdui-the-gaze-of-ancient-shu"></a>[Watch Sanxingdui: The Gaze of Ancient Shu](https://video.twimg.com/amplify_video/2131717001945206785/vid/avc1/1280x720/dW-sg5OGfkp-3kYx.mp4)
-
-By [@fengxia17063046](https://x.com/fengxia17063046) · GPT-6.3 Astra · History · 0:48
-
-[![Sanxingdui: The Gaze of Ancient Shu](../media/sanxingdui-the-gaze-of-ancient-shu/preview.webp)](https://video.twimg.com/amplify_video/2131717001945206785/vid/avc1/1280x720/dW-sg5OGfkp-3kYx.mp4)
-
-A close look at the bronze faces and elaborate forms of the ancient Shu civilization.
-
-[Post](https://x.com/fengxia17063046/status/2131727481707373048)
-
-### <a name="work-the-colosseum"></a>[Watch The Colosseum](https://video.twimg.com/amplify_video/2131728727197593600/vid/avc1/1920x1080/MWTfaEoWgoyClFnX.mp4)
-
-By [@MasonMosen](https://x.com/MasonMosen) · GPT-6.3 Astra · Architecture · 0:30
-
-[![The Colosseum](../media/the-colosseum/preview.webp)](https://video.twimg.com/amplify_video/2131728727197593600/vid/avc1/1920x1080/MWTfaEoWgoyClFnX.mp4)
-
-Circle the tiers of arches on a reconstruction of Rome’s amphitheater, modeled in Blender.
-
-[Post](https://x.com/MasonMosen/status/2131729151136809313)
-
-### <a name="work-dawnline"></a>[Watch Dawnline](https://video.twimg.com/amplify_video/2131737697660317696/vid/avc1/1706x720/wzQTqWUm8-ydLwoT.mp4)
-
-By [@Boris01315514](https://x.com/Boris01315514) · GPT-6.3 Astra · Science fiction · 0:30
-
-[![Dawnline](../media/dawnline/preview.webp)](https://video.twimg.com/amplify_video/2131737697660317696/vid/avc1/1706x720/wzQTqWUm8-ydLwoT.mp4)
-
-A fleet moves into formation above the curve of a planet. The orchestral score and engine sounds were composed for the film.
-
-[Post](https://x.com/Boris01315514/status/2131741714360811980)
-
-### <a name="work-midnight-laundry"></a>[Watch Midnight Laundry](https://video.twimg.com/amplify_video/2131742454315675649/vid/avc1/1280x720/DUG4IP7F318OTNDg.mp4)
-
-By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Music · 0:24
-
-[![Midnight Laundry](../media/midnight-laundry/preview.webp)](https://video.twimg.com/amplify_video/2131742454315675649/vid/avc1/1280x720/DUG4IP7F318OTNDg.mp4)
-
-A row of washing machines turns beneath a pink neon sign in a laundromat after dark.
-
-[Post](https://x.com/221222taexe/status/2131742536721166525)
-
-### <a name="work-orbital-jazz"></a>[Watch Orbital Jazz](https://video.twimg.com/amplify_video/2131742747757555712/vid/avc1/1280x720/1jZ0T4NiuxM12CW8.mp4)
-
-By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Music · 0:20
-
-[![Orbital Jazz](../media/orbital-jazz/preview.webp)](https://video.twimg.com/amplify_video/2131742747757555712/vid/avc1/1280x720/1jZ0T4NiuxM12CW8.mp4)
-
-The planets play a jazz session, spinning along colored orbits to a score composed in Python.
-
-[Post](https://x.com/221222taexe/status/2131742861037338890)
-
-### <a name="work-machine-dreams"></a>[Watch Machine Dreams](https://video.twimg.com/amplify_video/2131742938447437824/vid/avc1/1280x720/mgEvsMouki_wE5uY.mp4)
-
-By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Music · 0:25
-
-[![Machine Dreams](../media/machine-dreams/preview.webp)](https://video.twimg.com/amplify_video/2131742938447437824/vid/avc1/1280x720/mgEvsMouki_wE5uY.mp4)
-
-Glowing gears and mechanical arms move to the beat in an imagined night inside a machine.
-
-[Post](https://x.com/221222taexe/status/2131743008567779529)
-
-### <a name="work-gravity-is-a-lie"></a>[Watch Gravity Is a Lie](https://video.twimg.com/amplify_video/2131745865153089536/vid/avc1/1280x720/0YtRneOZG9u20VlA.mp4)
-
-By [@221222taexe](https://x.com/221222taexe) · GPT-6.3 Astra · Illusion · 0:48
-
-[![Gravity Is a Lie](../media/gravity-is-a-lie/preview.webp)](https://video.twimg.com/amplify_video/2131745865153089536/vid/avc1/1280x720/0YtRneOZG9u20VlA.mp4)
-
-A red ball keeps rolling down a staircase that never ends, accompanied by a scale that always seems to fall.
-
-[Post](https://x.com/221222taexe/status/2131745976893497667)
-
-### <a name="work-a-flowers-flight"></a>[Watch A Flower’s Flight](https://video.twimg.com/amplify_video/2131747039033864192/vid/avc1/1280x720/NInhB34aLk7OHFzQ.mp4)
-
-By [@CHONGGUANG01](https://x.com/CHONGGUANG01) · GPT-6.3 Astra · Animation · 1:21
-
-[![A Flower’s Flight](../media/a-flowers-flight/preview.webp)](https://video.twimg.com/amplify_video/2131747039033864192/vid/avc1/1280x720/NInhB34aLk7OHFzQ.mp4)
-
-Follow a flower in flight, from a close view of its intricate petals to the world beyond.
-
-[Post](https://x.com/CHONGGUANG01/status/2131748112586907739)
-
-### <a name="work-harbor-of-stars"></a>[Watch Harbor of Stars](https://video.twimg.com/amplify_video/2131764836807712768/vid/avc1/1280x720/ZCEJKqPfRDAwaSVu.mp4)
-
-By [@abhi81i](https://x.com/abhi81i) · GPT-6.3 Astra · Science fiction · 2:00
-
-[![Harbor of Stars](../media/harbor-of-stars/preview.webp)](https://video.twimg.com/amplify_video/2131764836807712768/vid/avc1/1280x720/ZCEJKqPfRDAwaSVu.mp4)
-
-Leave a planet behind for a tour of an entire civilization built in orbit.
-
-[Post](https://x.com/abhi81i/status/2131764868399161784)
-
-### <a name="work-firefly-express-moon-crossing"></a>[Watch Firefly Express: Moon Crossing](https://video.twimg.com/amplify_video/2131767599847403520/vid/avc1/1920x1080/fAvhG6sN_aVHGWM7.mp4)
-
-By [@LanzhiAI](https://x.com/LanzhiAI) · GPT-6.3 Astra · Fantasy · 0:36
-
-[![Firefly Express: Moon Crossing](../media/firefly-express-moon-crossing/preview.webp)](https://video.twimg.com/amplify_video/2131767599847403520/vid/avc1/1920x1080/fAvhG6sN_aVHGWM7.mp4)
-
-A nighttime journey through a forest lit by fireflies, rendered shot by shot in C++.
-
-[Post](https://x.com/LanzhiAI/status/2131767998960546229)
-
-## GPT-6.2 Astra
-
-### <a name="work-the-critical-line"></a>[Watch The Critical Line](https://video.twimg.com/amplify_video/2126085143211266048/vid/avc1/1920x1080/3ltjnEAd2pPFBZus.mp4)
-
-By [@aiwithadb](https://x.com/aiwithadb) · GPT-6.2 Astra · Mathematics · 1:30
-
-[![The Critical Line](../media/the-critical-line/preview.webp)](https://video.twimg.com/amplify_video/2126085143211266048/vid/avc1/1920x1080/3ltjnEAd2pPFBZus.mp4)
-
-A visual journey into the Riemann hypothesis, using moving three-dimensional diagrams to explore a problem about prime numbers.
-
-[Post](https://x.com/aiwithadb/status/2126327434790215961)
-
 ## GPT-6 Astra
 
 ### <a name="work-three-dragons"></a>[View still Three Dragons](../media/three-dragons/cover.jpg)
@@ -1519,27 +1541,5 @@ By [@emmanuelguillo](https://x.com/emmanuelguillo) · GPT-6 Astra · Animation �
 Fly over the dome and courtyards of Les Invalides in Paris, modeled in Blender and filmed in Unreal Engine.
 
 [Post](https://x.com/emmanuelguillo/status/2096265936294584788)
-
-## Gemini 4 Neon
-
-### <a name="work-sculpted-shaders"></a>[Watch Sculpted Shaders](https://video.twimg.com/amplify_video/2123256738065547264/vid/avc1/1280x720/Z30OW83l6WNOhj9y.mp4)
-
-By [@IshanJX](https://x.com/IshanJX) · Gemini 4 Neon · Motion graphics · 0:42
-
-[![Sculpted Shaders](../media/sculpted-shaders/preview.webp)](https://video.twimg.com/amplify_video/2123256738065547264/vid/avc1/1280x720/Z30OW83l6WNOhj9y.mp4)
-
-Type and light sweep through a series of rapid camera moves, rendered in a single HTML file.
-
-[Post](https://x.com/IshanJX/status/2123256843313270910)
-
-### <a name="work-from-a-dot"></a>[Watch From a Dot](https://video.twimg.com/amplify_video/2125601707652419584/vid/avc1/1920x1080/hKUd5G-ZgpnLQrSl.mp4)
-
-By [@ediz\_mercan](https://x.com/ediz_mercan) · Gemini 4 Neon · Animation · 0:20
-
-[![From a Dot](../media/from-a-dot/preview.webp)](https://video.twimg.com/amplify_video/2125601707652419584/vid/avc1/1920x1080/hKUd5G-ZgpnLQrSl.mp4)
-
-A lone dot sets an entire system of spinning, intersecting rings in motion.
-
-[Post](https://x.com/ediz_mercan/status/2125602472022393242)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

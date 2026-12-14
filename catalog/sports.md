@@ -2,7 +2,91 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (3)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (8)](#claude-opus-55) · [GPT-6.3 Astra (5)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [GPT-6 Astra (7)](#gpt-6-astra)
+[GPT-6.3 Astra (5)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [Claude Fable 5.2 (3)](#claude-fable-52) · [Claude Opus 5.5 (8)](#claude-opus-55) · [GPT-6 Astra (7)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-snow-rush"></a>[Play Snow Rush](https://jerryliu369.github.io/43gg/?app=snow-rush)
+
+By [JerryLiu369](https://github.com/JerryLiu369) · GPT-6.3 Astra · Skiing
+
+[![Snow Rush](../media/snow-rush/preview.webp)](https://jerryliu369.github.io/43gg/?app=snow-rush)
+
+Tuck into a dip, fly off the next crest and find a clean landing on the slope beyond. Chase your best time on three trails.
+
+**Controls:** Hold Space or press the screen to tuck. Release to jump. Chinese interface.
+
+[Source](https://github.com/JerryLiu369/43gg)
+
+### <a name="work-skyglide"></a>[Play SkyGlide](https://joji228.github.io/SkyGlide/)
+
+By [Joji228](https://github.com/Joji228) · GPT-6.3 Astra · Flight
+
+[![SkyGlide](../media/skyglide/preview.webp)](https://joji228.github.io/SkyGlide/)
+
+Sprint off Mount Olympus. Open your parachute to earn a wingsuit, then skim the cliffs at Kestrel Pass.
+
+**Controls:** Hold Shift and W to launch, then press Space to deploy. WebGL 2, landscape on phones.
+
+[Source](https://github.com/Joji228/SkyGlide)
+
+### <a name="work-through-the-old-station"></a>[Play Through the Old Station](https://spring-flight.magnificentepoch810980.chatgpt.site/)
+
+By [@Hugh96Mh](https://x.com/Hugh96Mh) · GPT-6.3 Astra · Flying
+
+[![Through the Old Station](../media/through-the-old-station/preview.webp)](https://spring-flight.magnificentepoch810980.chatgpt.site/)
+
+Fly a mechanical bee through a rainy city and an old station. Bring the last grain of pollen home to change the ending.
+
+**Controls:** Choose 开始飞行 and steer through the golden rings with the arrow keys. Chinese interface.
+
+[Post](https://x.com/Hugh96Mh/status/2131730567721107938)
+
+### <a name="work-pocket-qb"></a>[Play Pocket QB](https://pocket-qb-game.weathered-boat-4f14.workers.dev/)
+
+By [@alexbbritton22](https://x.com/alexbbritton22) · GPT-6.3 Astra · Sports
+
+[![Pocket QB](../media/pocket-qb/preview.webp)](https://pocket-qb-game.weathered-boat-4f14.workers.dev/)
+
+Read the defense and choose a play for the next down in a pocket-sized football game.
+
+[Footage](https://video.twimg.com/amplify_video/2131802809871839232/vid/avc1/1280x832/nKKRU98RXtQ8JbRi.mp4) · [Post](https://x.com/alexbbritton22/status/2131802898938102259)
+
+### <a name="work-patrol-autumn-flight"></a>[Play Patrol: Autumn Flight](https://patrol-autumn-flight.pages.dev/)
+
+By [@dragono64v](https://x.com/dragono64v) · GPT-6.3 Astra · Flight
+
+[![Patrol: Autumn Flight](../media/patrol-autumn-flight/preview.webp)](https://patrol-autumn-flight.pages.dev/)
+
+Bank a jet over a stretch of ocean framed by rocky islands and a shore lined with autumn trees.
+
+**Controls:** WASD to steer and R to roll.
+
+[Footage](https://video.twimg.com/amplify_video/2131656553602371584/vid/avc1/1338x720/HQX0s54WXww7VKJx.mp4) · [Post](https://x.com/dragono64v/status/2131658169990746173)
+
+## GPT-6.2 Astra
+
+### <a name="work-santa-express-chimney-panic"></a>[Play Santa Express: Chimney Panic!](https://thestringtheories.github.io/Santa-Game/)
+
+By [thestringtheories](https://github.com/thestringtheories) · GPT-6.2 Astra · Flying
+
+[![Santa Express: Chimney Panic!](../media/santa-express-chimney-panic/preview.webp)](https://thestringtheories.github.io/Santa-Game/)
+
+Steer a sleigh over a snowy village. Line up the glowing rings above the chimneys to deliver presents in sixty seconds.
+
+[Source](https://github.com/thestringtheories/Santa-Game)
+
+### <a name="work-spillway-run"></a>[Play Spillway Run](https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/)
+
+By [KostiKoNeuro](https://github.com/KostiKoNeuro) · GPT-6.2 Astra · Mini golf
+
+[![Spillway Run](../media/spillway-run/preview.webp)](https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/)
+
+Bank a putt off the walls of a waterworks or take a chance on the moving drawbridge. A boost belt can send you past the cup.
+
+**Controls:** Drag to aim and release to putt.
+
+[Source](https://github.com/KostiKoNeuro/astra-6-2-solo)
 
 ## Claude Fable 5.2
 
@@ -37,20 +121,6 @@ By [ShaunPrice](https://github.com/ShaunPrice) · Claude Fable 5.2 · Sports
 Play seven a side under the floodlights. A referee keeps track of offsides, cards and penalties.
 
 [Source](https://github.com/ShaunPrice/soccer-3d)
-
-## Claude Fable 5.1
-
-### <a name="work-robo-tennis"></a>[Play Robo Tennis](https://sorrycc.github.io/fable-arcade/games/robot-tennis/)
-
-By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Tennis
-
-[![Robo Tennis](../media/robo-tennis/preview.webp)](https://sorrycc.github.io/fable-arcade/games/robot-tennis/)
-
-Play a best-of-three match on a pastel clay court. Hit flat down the line or lift a lob over your opponent.
-
-**Controls:** Space to serve.
-
-[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis)
 
 ## Claude Opus 5.5
 
@@ -148,90 +218,6 @@ Pump up the sides of a half-pipe between the palms. You have a minute to build h
 
 [Source](https://x.com/AmirMushich/status/2116509069477621819)
 
-## GPT-6.3 Astra
-
-### <a name="work-snow-rush"></a>[Play Snow Rush](https://jerryliu369.github.io/43gg/?app=snow-rush)
-
-By [JerryLiu369](https://github.com/JerryLiu369) · GPT-6.3 Astra · Skiing
-
-[![Snow Rush](../media/snow-rush/preview.webp)](https://jerryliu369.github.io/43gg/?app=snow-rush)
-
-Tuck into a dip, fly off the next crest and find a clean landing on the slope beyond. Chase your best time on three trails.
-
-**Controls:** Hold Space or press the screen to tuck. Release to jump. Chinese interface.
-
-[Source](https://github.com/JerryLiu369/43gg)
-
-### <a name="work-skyglide"></a>[Play SkyGlide](https://joji228.github.io/SkyGlide/)
-
-By [Joji228](https://github.com/Joji228) · GPT-6.3 Astra · Flight
-
-[![SkyGlide](../media/skyglide/preview.webp)](https://joji228.github.io/SkyGlide/)
-
-Sprint off Mount Olympus. Open your parachute to earn a wingsuit, then skim the cliffs at Kestrel Pass.
-
-**Controls:** Hold Shift and W to launch, then press Space to deploy. WebGL 2, landscape on phones.
-
-[Source](https://github.com/Joji228/SkyGlide)
-
-### <a name="work-through-the-old-station"></a>[Play Through the Old Station](https://spring-flight.magnificentepoch810980.chatgpt.site/)
-
-By [@Hugh96Mh](https://x.com/Hugh96Mh) · GPT-6.3 Astra · Flying
-
-[![Through the Old Station](../media/through-the-old-station/preview.webp)](https://spring-flight.magnificentepoch810980.chatgpt.site/)
-
-Fly a mechanical bee through a rainy city and an old station. Bring the last grain of pollen home to change the ending.
-
-**Controls:** Choose 开始飞行 and steer through the golden rings with the arrow keys. Chinese interface.
-
-[Post](https://x.com/Hugh96Mh/status/2131730567721107938)
-
-### <a name="work-pocket-qb"></a>[Play Pocket QB](https://pocket-qb-game.weathered-boat-4f14.workers.dev/)
-
-By [@alexbbritton22](https://x.com/alexbbritton22) · GPT-6.3 Astra · Sports
-
-[![Pocket QB](../media/pocket-qb/preview.webp)](https://pocket-qb-game.weathered-boat-4f14.workers.dev/)
-
-Read the defense and choose a play for the next down in a pocket-sized football game.
-
-[Footage](https://video.twimg.com/amplify_video/2131802809871839232/vid/avc1/1280x832/nKKRU98RXtQ8JbRi.mp4) · [Post](https://x.com/alexbbritton22/status/2131802898938102259)
-
-### <a name="work-patrol-autumn-flight"></a>[Play Patrol: Autumn Flight](https://patrol-autumn-flight.pages.dev/)
-
-By [@dragono64v](https://x.com/dragono64v) · GPT-6.3 Astra · Flight
-
-[![Patrol: Autumn Flight](../media/patrol-autumn-flight/preview.webp)](https://patrol-autumn-flight.pages.dev/)
-
-Bank a jet over a stretch of ocean framed by rocky islands and a shore lined with autumn trees.
-
-**Controls:** WASD to steer and R to roll.
-
-[Footage](https://video.twimg.com/amplify_video/2131656553602371584/vid/avc1/1338x720/HQX0s54WXww7VKJx.mp4) · [Post](https://x.com/dragono64v/status/2131658169990746173)
-
-## GPT-6.2 Astra
-
-### <a name="work-santa-express-chimney-panic"></a>[Play Santa Express: Chimney Panic!](https://thestringtheories.github.io/Santa-Game/)
-
-By [thestringtheories](https://github.com/thestringtheories) · GPT-6.2 Astra · Flying
-
-[![Santa Express: Chimney Panic!](../media/santa-express-chimney-panic/preview.webp)](https://thestringtheories.github.io/Santa-Game/)
-
-Steer a sleigh over a snowy village. Line up the glowing rings above the chimneys to deliver presents in sixty seconds.
-
-[Source](https://github.com/thestringtheories/Santa-Game)
-
-### <a name="work-spillway-run"></a>[Play Spillway Run](https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/)
-
-By [KostiKoNeuro](https://github.com/KostiKoNeuro) · GPT-6.2 Astra · Mini golf
-
-[![Spillway Run](../media/spillway-run/preview.webp)](https://kostikoneuro.github.io/astra-6-2-solo/4-minigolf/game/)
-
-Bank a putt off the walls of a waterworks or take a chance on the moving drawbridge. A boost belt can send you past the cup.
-
-**Controls:** Drag to aim and release to putt.
-
-[Source](https://github.com/KostiKoNeuro/astra-6-2-solo)
-
 ## GPT-6 Astra
 
 ### <a name="work-magic-carpet-wizard"></a>[Play Magic Carpet Wizard](https://threapchills.github.io/MagicCarpetWizard/)
@@ -307,5 +293,19 @@ By [@DantesClown](https://x.com/DantesClown) · GPT-6 Astra · Space shooter coc
 Pilot an Asteroids-style cockpit with four camera views, radar, twin cannons and inertial flight.
 
 [Post](https://x.com/DantesClown/status/2096085439052452064)
+
+## Claude Fable 5.1
+
+### <a name="work-robo-tennis"></a>[Play Robo Tennis](https://sorrycc.github.io/fable-arcade/games/robot-tennis/)
+
+By [sorrycc](https://github.com/sorrycc) · Claude Fable 5.1 · Tennis
+
+[![Robo Tennis](../media/robo-tennis/preview.webp)](https://sorrycc.github.io/fable-arcade/games/robot-tennis/)
+
+Play a best-of-three match on a pastel clay court. Hit flat down the line or lift a lob over your opponent.
+
+**Controls:** Space to serve.
+
+[Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

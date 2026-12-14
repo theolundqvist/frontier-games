@@ -2,7 +2,165 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Fable 5.1 (2)](#claude-fable-51) · [Claude Opus 5.5 (7)](#claude-opus-55) · [GPT-6.3 Astra (10)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [GPT-6 Astra (1)](#gpt-6-astra) · [Gemini 4 Neon (2)](#gemini-4-neon)
+[GPT-6.3 Astra (10)](#gpt-63-astra) · [Gemini 4 Neon (2)](#gemini-4-neon) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Opus 5.5 (7)](#claude-opus-55) · [GPT-6 Astra (1)](#gpt-6-astra) · [Claude Fable 5.1 (2)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-torii-the-forgotten-shrine"></a>[Explore Torii: The Forgotten Shrine](https://afterlight-and-torii.jack07240618.chatgpt.site/torii/)
+
+By [@jackQwe0724](https://x.com/jackQwe0724) · GPT-6.3 Astra · Exploration
+
+[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/torii-the-forgotten-shrine/preview.webp">![Torii: The Forgotten Shrine](previews/torii-the-forgotten-shrine.webp)</picture>](https://afterlight-and-torii.jack07240618.chatgpt.site/torii/)
+
+Climb a rain-soaked stairway beneath red gates. A gap in the cedar branches lets the sun through onto a mountain shrine.
+
+**Controls:** Click Explore. Move with WASD, look with the mouse and press F for a flashlight.
+
+[Footage](https://video.twimg.com/amplify_video/2131799908428726273/vid/avc1/1720x1080/LuZ0U_ABVq4NBzJt.mp4) · [Post](https://x.com/jackQwe0724/status/2131800456435552457)
+
+### <a name="work-cloud-lab"></a>[Explore Cloud Lab](https://cloud-lab-lovis.vercel.app/)
+
+By [@OdinLovis](https://x.com/OdinLovis) · GPT-6.3 Astra · Weather
+
+[![Cloud Lab](../media/cloud-lab/preview.webp)](https://cloud-lab-lovis.vercel.app/)
+
+Move the sun, slice a cloud open and fly through the gap to see how light scatters inside.
+
+[Footage](https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1920x1080/FFGMb35UvlYeUb5M.mp4) · [Post](https://x.com/OdinLovis/status/2131825651758125216)
+
+### <a name="work-mossmere"></a>[Explore Mossmere](https://mossmere.netlify.app/)
+
+By [@emollick](https://x.com/emollick) · GPT-6.3 Astra · Town simulation
+
+[![Mossmere](../media/mossmere/preview.webp)](https://mossmere.netlify.app/)
+
+Follow individual residents through a miniature fantasy city that grows and trades as you watch.
+
+[Footage](https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4) · [Post](https://x.com/emollick/status/2131471744556802165)
+
+### <a name="work-koharu-village"></a>[Explore Koharu Village](https://playkoharu.online/)
+
+By [@paarangatrai](https://x.com/paarangatrai) · GPT-6.3 Astra · Exploration
+
+[![Koharu Village](../media/koharu-village/preview.webp)](https://playkoharu.online/)
+
+Follow a path lined with cherry trees and timber houses through a small Japanese village.
+
+[Footage](https://video.twimg.com/amplify_video/2131495906503757824/vid/avc1/1822x904/rcId6gU1RKUXFbfx.mp4) · [Post](https://x.com/paarangatrai/status/2131496015996019057)
+
+### <a name="work-shuiyue-garden"></a>[Explore Shuiyue Garden](https://skynet2000.github.io/shuiyue-garden/)
+
+By [@skynet\_tiantian](https://x.com/skynet_tiantian) · GPT-6.3 Astra · Landscape
+
+[![Shuiyue Garden](../media/shuiyue-garden/preview.webp)](https://skynet2000.github.io/shuiyue-garden/)
+
+Follow a moonlit path through a Suzhou garden of arched bridges, pavilions and reflected lanterns.
+
+**Controls:** Drag to look around, scroll to zoom and click landmarks. Chinese menus.
+
+[Footage](https://video.twimg.com/amplify_video/2131721513435070464/vid/avc1/1920x1080/_xL90hZQsNYTTrQh.mp4) · [Post](https://x.com/skynet_tiantian/status/2131724497103556907)
+
+### <a name="work-oasis-windrest-plains"></a>[Explore Oasis: Windrest Plains](https://greenland.imunclecow.com/)
+
+By [@WWTLitee](https://x.com/WWTLitee) · GPT-6.3 Astra · Adventure
+
+[![Oasis: Windrest Plains](../media/oasis-windrest-plains/preview.webp)](https://greenland.imunclecow.com/)
+
+Take a backpack into a grassy open world. Follow the little road toward the windmill.
+
+**Controls:** Chinese menus.
+
+[Post](https://x.com/WWTLitee/status/2131607577398300958)
+
+### <a name="work-firework-sketchbook"></a>[Explore Firework Sketchbook](https://fire.bbshare.cc/)
+
+By [@shadouyoua](https://x.com/shadouyoua) · GPT-6.3 Astra · Drawing toy
+
+[![Firework Sketchbook](../media/firework-sketchbook/preview.webp)](https://fire.bbshare.cc/)
+
+Draw a trail across the night sky and watch it burst into a firework of your own design.
+
+[Footage](https://video.twimg.com/amplify_video/2131621801377886208/vid/avc1/1080x1920/hc4qrR6AxSDllc6a.mp4) · [Post](https://x.com/shadouyoua/status/2131622226390843677)
+
+### <a name="work-hyde-street-ball-lab"></a>[Explore Hyde Street Ball Lab](https://hyde-street-ball-lab.notf0208.chatgpt.site/)
+
+By [@notf](https://x.com/notf) · GPT-6.3 Astra · Physics toy
+
+[![Hyde Street Ball Lab](../media/hyde-street-ball-lab/preview.webp)](https://hyde-street-ball-lab.notf0208.chatgpt.site/)
+
+Release a ball at the top of a steep San Francisco street and follow each bounce all the way downhill.
+
+[Footage](https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4) · [Post](https://x.com/notf/status/2131681866696835389)
+
+### <a name="work-baoding-1894"></a>[Explore Baoding, 1894](https://jiegex.com/baoding/)
+
+By [@jev\_chat](https://x.com/jev_chat) · GPT-6.3 Astra · History
+
+[![Baoding, 1894](../media/baoding-1894/preview.webp)](https://jiegex.com/baoding/)
+
+An aerial view gives way to the streets, gates and courtyards of a reconstruction of the walled city.
+
+**Controls:** Chinese menus.
+
+[Footage](https://video.twimg.com/amplify_video/2131637887942963201/vid/avc1/1600x900/acFL5kH9yu9wTWGY.mp4) · [Post](https://x.com/jev_chat/status/2131646467391832409)
+
+### <a name="work-kowloon-rainy-night"></a>[Explore Kowloon: Rainy Night](https://kowloon.dufengyun.xyz/)
+
+By [@agentyun](https://x.com/agentyun) · GPT-6.3 Astra · Interactive city
+
+[![Kowloon: Rainy Night](../media/kowloon-rainy-night/preview.webp)](https://kowloon.dufengyun.xyz/)
+
+Walk through the alleys of Kowloon Walled City in 1994. The entire rainy neighborhood fits in one HTML file.
+
+[Footage](https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4) · [Post](https://x.com/agentyun/status/2131647357418889453)
+
+## Gemini 4 Neon
+
+### <a name="work-endless-painted-world"></a>[Explore Endless Painted World](https://endless-painted-world.georgekenwright.workers.dev/)
+
+By [@GeokenAI](https://x.com/GeokenAI) · Gemini 4 Neon · Art exploration
+
+[![Endless Painted World](../media/endless-painted-world/preview.webp)](https://endless-painted-world.georgekenwright.workers.dev/)
+
+Step from a room into an endless landscape of thick brushstrokes and patches of color.
+
+[Footage](https://video.twimg.com/amplify_video/2123178076800434177/vid/avc1/720x450/Wi9ory36YVMVt_u-.mp4) · [Post](https://x.com/GeokenAI/status/2123178088439959750)
+
+### <a name="work-forest-combat"></a>[Explore Forest Combat](https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/)
+
+By [chan-yuu](https://github.com/chan-yuu) · Gemini 4 Neon · Action demo
+
+[![Forest Combat](../media/forest-combat/preview.webp)](https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/)
+
+A shield fighter faces an ambush in the woods. Build up enough energy to use a spinning attack against the orc chief.
+
+**Controls:** WASD moves, Space dodges. Chinese interface.
+
+[Source](https://github.com/chan-yuu/orc-forest-combat-gemini-4-neon-xhigh)
+
+## GPT-6.2 Astra
+
+### <a name="work-forest-walks"></a>[Explore Forest Walks](https://forest-walks-at-dusk.openai.chatgpt.site/)
+
+By [Thomas Ricouard](https://developers.openai.com/showcase/forest-walks/) · GPT-6.2 Astra · Interactive landscape
+
+[![Forest Walks](../media/forest-walks/preview.webp)](https://forest-walks-at-dusk.openai.chatgpt.site/)
+
+Enter the same forest in three styles. Follow a woodland trail through evening light, chunky pixels or translucent glass.
+
+**Controls:** Choose Enter under one of the three forests. Open the trail guide for controls.
+
+[Creator prompt](https://developers.openai.com/showcase/forest-walks/)
+
+### <a name="work-hamster-colony"></a>[Explore Hamster Colony](https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/)
+
+By [KostiKoNeuro](https://github.com/KostiKoNeuro) · GPT-6.2 Astra · Simulation
+
+[![Hamster Colony](../media/hamster-colony/preview.webp)](https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/)
+
+Follow the daily routines of a colony in a miniature cage, from a trip to the water bottle to a turn on the wheel.
+
+[Source](https://github.com/KostiKoNeuro/astra-6-2-solo)
 
 ## Claude Fable 5.2
 
@@ -180,32 +338,6 @@ Hear Poland’s power grid as a funk band. Sunshine brings up the keytar while t
 
 [Source](https://github.com/gkapusta/advent-of-slop-13-energy-sources)
 
-## Claude Fable 5.1
-
-### <a name="work-coastal-impact"></a>[Explore Coastal Impact](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/)
-
-By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Flood simulation
-
-[![Coastal Impact](../media/coastal-impact/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/)
-
-Raise a wave off the coast of an island. Follow it through the streets and see which neighborhoods stay above water.
-
-**Controls:** Set the wave height and start the simulation.
-
-[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
-
-### <a name="work-vector-crash-lab"></a>[Explore Vector Crash Lab](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/)
-
-By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Physics
-
-[![Vector Crash Lab](../media/vector-crash-lab/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/)
-
-Send a car into a wall, then change its mass, speed or angle and watch the collision again in slow motion.
-
-**Controls:** Choose a barrier and select Run Crash.
-
-[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
-
 ## Claude Opus 5.5
 
 ### <a name="work-paper-plane"></a>[Explore Paper Plane](https://paperplane.varunest.com/)
@@ -286,140 +418,6 @@ Leave your car behind, take off as a felt bird and dive beneath the surface as a
 
 [Source](https://github.com/az9713/opus-5.5-open-world-game)
 
-## GPT-6.3 Astra
-
-### <a name="work-torii-the-forgotten-shrine"></a>[Explore Torii: The Forgotten Shrine](https://afterlight-and-torii.jack07240618.chatgpt.site/torii/)
-
-By [@jackQwe0724](https://x.com/jackQwe0724) · GPT-6.3 Astra · Exploration
-
-[<picture><source media="(prefers-reduced-motion: reduce)" srcset="../media/torii-the-forgotten-shrine/preview.webp">![Torii: The Forgotten Shrine](previews/torii-the-forgotten-shrine.webp)</picture>](https://afterlight-and-torii.jack07240618.chatgpt.site/torii/)
-
-Climb a rain-soaked stairway beneath red gates. A gap in the cedar branches lets the sun through onto a mountain shrine.
-
-**Controls:** Click Explore. Move with WASD, look with the mouse and press F for a flashlight.
-
-[Footage](https://video.twimg.com/amplify_video/2131799908428726273/vid/avc1/1720x1080/LuZ0U_ABVq4NBzJt.mp4) · [Post](https://x.com/jackQwe0724/status/2131800456435552457)
-
-### <a name="work-cloud-lab"></a>[Explore Cloud Lab](https://cloud-lab-lovis.vercel.app/)
-
-By [@OdinLovis](https://x.com/OdinLovis) · GPT-6.3 Astra · Weather
-
-[![Cloud Lab](../media/cloud-lab/preview.webp)](https://cloud-lab-lovis.vercel.app/)
-
-Move the sun, slice a cloud open and fly through the gap to see how light scatters inside.
-
-[Footage](https://video.twimg.com/amplify_video/2131825545273057280/vid/avc1/1920x1080/FFGMb35UvlYeUb5M.mp4) · [Post](https://x.com/OdinLovis/status/2131825651758125216)
-
-### <a name="work-mossmere"></a>[Explore Mossmere](https://mossmere.netlify.app/)
-
-By [@emollick](https://x.com/emollick) · GPT-6.3 Astra · Town simulation
-
-[![Mossmere](../media/mossmere/preview.webp)](https://mossmere.netlify.app/)
-
-Follow individual residents through a miniature fantasy city that grows and trades as you watch.
-
-[Footage](https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4) · [Post](https://x.com/emollick/status/2131471744556802165)
-
-### <a name="work-koharu-village"></a>[Explore Koharu Village](https://playkoharu.online/)
-
-By [@paarangatrai](https://x.com/paarangatrai) · GPT-6.3 Astra · Exploration
-
-[![Koharu Village](../media/koharu-village/preview.webp)](https://playkoharu.online/)
-
-Follow a path lined with cherry trees and timber houses through a small Japanese village.
-
-[Footage](https://video.twimg.com/amplify_video/2131495906503757824/vid/avc1/1822x904/rcId6gU1RKUXFbfx.mp4) · [Post](https://x.com/paarangatrai/status/2131496015996019057)
-
-### <a name="work-shuiyue-garden"></a>[Explore Shuiyue Garden](https://skynet2000.github.io/shuiyue-garden/)
-
-By [@skynet\_tiantian](https://x.com/skynet_tiantian) · GPT-6.3 Astra · Landscape
-
-[![Shuiyue Garden](../media/shuiyue-garden/preview.webp)](https://skynet2000.github.io/shuiyue-garden/)
-
-Follow a moonlit path through a Suzhou garden of arched bridges, pavilions and reflected lanterns.
-
-**Controls:** Drag to look around, scroll to zoom and click landmarks. Chinese menus.
-
-[Footage](https://video.twimg.com/amplify_video/2131721513435070464/vid/avc1/1920x1080/_xL90hZQsNYTTrQh.mp4) · [Post](https://x.com/skynet_tiantian/status/2131724497103556907)
-
-### <a name="work-oasis-windrest-plains"></a>[Explore Oasis: Windrest Plains](https://greenland.imunclecow.com/)
-
-By [@WWTLitee](https://x.com/WWTLitee) · GPT-6.3 Astra · Adventure
-
-[![Oasis: Windrest Plains](../media/oasis-windrest-plains/preview.webp)](https://greenland.imunclecow.com/)
-
-Take a backpack into a grassy open world. Follow the little road toward the windmill.
-
-**Controls:** Chinese menus.
-
-[Post](https://x.com/WWTLitee/status/2131607577398300958)
-
-### <a name="work-firework-sketchbook"></a>[Explore Firework Sketchbook](https://fire.bbshare.cc/)
-
-By [@shadouyoua](https://x.com/shadouyoua) · GPT-6.3 Astra · Drawing toy
-
-[![Firework Sketchbook](../media/firework-sketchbook/preview.webp)](https://fire.bbshare.cc/)
-
-Draw a trail across the night sky and watch it burst into a firework of your own design.
-
-[Footage](https://video.twimg.com/amplify_video/2131621801377886208/vid/avc1/1080x1920/hc4qrR6AxSDllc6a.mp4) · [Post](https://x.com/shadouyoua/status/2131622226390843677)
-
-### <a name="work-hyde-street-ball-lab"></a>[Explore Hyde Street Ball Lab](https://hyde-street-ball-lab.notf0208.chatgpt.site/)
-
-By [@notf](https://x.com/notf) · GPT-6.3 Astra · Physics toy
-
-[![Hyde Street Ball Lab](../media/hyde-street-ball-lab/preview.webp)](https://hyde-street-ball-lab.notf0208.chatgpt.site/)
-
-Release a ball at the top of a steep San Francisco street and follow each bounce all the way downhill.
-
-[Footage](https://video.twimg.com/amplify_video/2131678279841304577/vid/avc1/864x1080/bleF-2ynFUuqZ1sT.mp4) · [Post](https://x.com/notf/status/2131681866696835389)
-
-### <a name="work-baoding-1894"></a>[Explore Baoding, 1894](https://jiegex.com/baoding/)
-
-By [@jev\_chat](https://x.com/jev_chat) · GPT-6.3 Astra · History
-
-[![Baoding, 1894](../media/baoding-1894/preview.webp)](https://jiegex.com/baoding/)
-
-An aerial view gives way to the streets, gates and courtyards of a reconstruction of the walled city.
-
-**Controls:** Chinese menus.
-
-[Footage](https://video.twimg.com/amplify_video/2131637887942963201/vid/avc1/1600x900/acFL5kH9yu9wTWGY.mp4) · [Post](https://x.com/jev_chat/status/2131646467391832409)
-
-### <a name="work-kowloon-rainy-night"></a>[Explore Kowloon: Rainy Night](https://kowloon.dufengyun.xyz/)
-
-By [@agentyun](https://x.com/agentyun) · GPT-6.3 Astra · Interactive city
-
-[![Kowloon: Rainy Night](../media/kowloon-rainy-night/preview.webp)](https://kowloon.dufengyun.xyz/)
-
-Walk through the alleys of Kowloon Walled City in 1994. The entire rainy neighborhood fits in one HTML file.
-
-[Footage](https://video.twimg.com/amplify_video/2131646226911358976/vid/avc1/1280x720/G--PTy_0rlufGqp4.mp4) · [Post](https://x.com/agentyun/status/2131647357418889453)
-
-## GPT-6.2 Astra
-
-### <a name="work-forest-walks"></a>[Explore Forest Walks](https://forest-walks-at-dusk.openai.chatgpt.site/)
-
-By [Thomas Ricouard](https://developers.openai.com/showcase/forest-walks/) · GPT-6.2 Astra · Interactive landscape
-
-[![Forest Walks](../media/forest-walks/preview.webp)](https://forest-walks-at-dusk.openai.chatgpt.site/)
-
-Enter the same forest in three styles. Follow a woodland trail through evening light, chunky pixels or translucent glass.
-
-**Controls:** Choose Enter under one of the three forests. Open the trail guide for controls.
-
-[Creator prompt](https://developers.openai.com/showcase/forest-walks/)
-
-### <a name="work-hamster-colony"></a>[Explore Hamster Colony](https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/)
-
-By [KostiKoNeuro](https://github.com/KostiKoNeuro) · GPT-6.2 Astra · Simulation
-
-[![Hamster Colony](../media/hamster-colony/preview.webp)](https://kostikoneuro.github.io/astra-6-2-solo/5-hamsters/game/)
-
-Follow the daily routines of a colony in a miniature cage, from a trip to the water bottle to a turn on the wheel.
-
-[Source](https://github.com/KostiKoNeuro/astra-6-2-solo)
-
 ## GPT-6 Astra
 
 ### <a name="work-golden-hour-gp"></a>[Explore Golden Hour GP](https://golden-hour-gp.mindblown.ai/)
@@ -434,28 +432,30 @@ Follow a kart from the chase camera, then switch to a helicopter view and watch 
 
 [Footage](https://video.twimg.com/amplify_video/2097059956147286016/vid/avc1/1398x720/yfAJJ_HJGr0C_4fu.mp4) · [Post](https://x.com/mindblown_ai/status/2097060846912565382)
 
-## Gemini 4 Neon
+## Claude Fable 5.1
 
-### <a name="work-endless-painted-world"></a>[Explore Endless Painted World](https://endless-painted-world.georgekenwright.workers.dev/)
+### <a name="work-coastal-impact"></a>[Explore Coastal Impact](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/)
 
-By [@GeokenAI](https://x.com/GeokenAI) · Gemini 4 Neon · Art exploration
+By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Flood simulation
 
-[![Endless Painted World](../media/endless-painted-world/preview.webp)](https://endless-painted-world.georgekenwright.workers.dev/)
+[![Coastal Impact](../media/coastal-impact/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/03-tsunami-simulator/dist/)
 
-Step from a room into an endless landscape of thick brushstrokes and patches of color.
+Raise a wave off the coast of an island. Follow it through the streets and see which neighborhoods stay above water.
 
-[Footage](https://video.twimg.com/amplify_video/2123178076800434177/vid/avc1/720x450/Wi9ory36YVMVt_u-.mp4) · [Post](https://x.com/GeokenAI/status/2123178088439959750)
+**Controls:** Set the wave height and start the simulation.
 
-### <a name="work-forest-combat"></a>[Explore Forest Combat](https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/)
+[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
-By [chan-yuu](https://github.com/chan-yuu) · Gemini 4 Neon · Action demo
+### <a name="work-vector-crash-lab"></a>[Explore Vector Crash Lab](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/)
 
-[![Forest Combat](../media/forest-combat/preview.webp)](https://chan-yuu.github.io/orc-forest-combat-gemini-4-neon-xhigh/)
+By [Cryptopiy](https://github.com/Cryptopiy) · Claude Fable 5.1 · Physics
 
-A shield fighter faces an ambush in the woods. Build up enough energy to use a spinning attack against the orc chief.
+[![Vector Crash Lab](../media/vector-crash-lab/preview.webp)](https://cryptopiy.github.io/Claude-Fable-5.1-AI-Games/games/02-car-crash-lab/dist/)
 
-**Controls:** WASD moves, Space dodges. Chinese interface.
+Send a car into a wall, then change its mass, speed or angle and watch the collision again in slow motion.
 
-[Source](https://github.com/chan-yuu/orc-forest-combat-gemini-4-neon-xhigh)
+**Controls:** Choose a barrier and select Run Crash.
+
+[Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

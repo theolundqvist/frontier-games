@@ -2,7 +2,95 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (18)](#claude-fable-52) · [Claude Fable 5.1 (1)](#claude-fable-51) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6.3 Astra (6)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [GPT-6 Astra (5)](#gpt-6-astra)
+[GPT-6.3 Astra (6)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (18)](#claude-fable-52) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6 Astra (5)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
+
+## GPT-6.3 Astra
+
+### <a name="work-pick-stars"></a>[Play Pick Stars](https://pick-stars.shiningbanjo2.chatgpt.site/)
+
+By [@pickstars123](https://x.com/pickstars123) · GPT-6.3 Astra · Puzzle
+
+[![Pick Stars](../media/pick-stars/preview.webp)](https://pick-stars.shiningbanjo2.chatgpt.site/)
+
+Slide two halves of a landscape together until the fragments of a star line up.
+
+**Controls:** Drag the two halves together. Chinese menus.
+
+[Post](https://x.com/pickstars123/status/2131751687966831060)
+
+### <a name="work-echo-corridor-of-memory"></a>[Play Echo: Corridor of Memory](https://futsalife24-bot.github.io/echo-play/)
+
+By [@futsalOORer](https://x.com/futsalOORer) · GPT-6.3 Astra · Puzzle
+
+[![Echo: Corridor of Memory](../media/echo-corridor-of-memory/preview.webp)](https://futsalife24-bot.github.io/echo-play/)
+
+Record a minute of movement and rewind. Get your past self to help you through the gate.
+
+**Controls:** Japanese menus.
+
+[Post](https://x.com/futsalOORer/status/2131525983291478266)
+
+### <a name="work-keyflow"></a>[Play Keyflow](https://keyfloow.netlify.app/)
+
+By [@hassanhorbane](https://x.com/hassanhorbane) · GPT-6.3 Astra · Typing
+
+[![Keyflow](../media/keyflow/preview.webp)](https://keyfloow.netlify.app/)
+
+Catch letters as they cross a glowing line. Switch between seven modes, from rhythm challenges to touch-typing practice.
+
+**Controls:** Use the arrow keys and Enter to select a mode, then type the letters shown. Keyboard required.
+
+[Footage](https://video.twimg.com/amplify_video/2131917456151060480/vid/avc1/1080x1920/OKOSoU7rSYZvQxv8.mp4) · [Post](https://x.com/hassanhorbane/status/2131917626687336501)
+
+### <a name="work-the-way-home"></a>[Play The Way Home](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Music puzzle
+
+[![The Way Home](../media/the-way-home/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html)
+
+Trace magic circles through a flooded ruin. On the way home, the melody plays backward and casts spells at your pursuer.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-the-starwhale-express"></a>[Play The Starwhale Express](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html)
+
+By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Matching
+
+[![The Starwhale Express](../media/the-starwhale-express/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html)
+
+Feed matching ores into a flying locomotive on an eighteen-stop trip. Each new carriage changes which colors you need.
+
+**Controls:** Mouse. Japanese menus.
+
+[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
+
+### <a name="work-boba-soda-factory"></a>[Play Boba Soda Factory](https://jerryliu369.github.io/43gg/?app=boba-soda)
+
+By [JerryLiu369](https://github.com/JerryLiu369) · GPT-6.3 Astra · Puzzle
+
+[![Boba Soda Factory](../media/boba-soda-factory/preview.webp)](https://jerryliu369.github.io/43gg/?app=boba-soda)
+
+Connect matching bubbles to fill the order. Close a loop to clear an entire color, or build pressure for a burst of soda.
+
+**Controls:** Drag across three or more matching bubbles. Chinese interface.
+
+[Source](https://github.com/JerryLiu369/43gg)
+
+## GPT-6.2 Astra
+
+### <a name="work-reverse-polish-notation"></a>[Play Reverse Polish Notation](https://p.migdal.pl/advent-of-slop-08-learning-languages/)
+
+By [Piotr Migdał](https://github.com/stared) · GPT-6.2 Astra · Word puzzle
+
+[![Reverse Polish Notation](../media/reverse-polish-notation/preview.webp)](https://p.migdal.pl/advent-of-slop-08-learning-languages/)
+
+Arrange fridge magnets to change who eats the apple. The same trick turns a row of numbers into a working calculation.
+
+**Controls:** Drag or tap the magnets. Choose a numbered sticker to change puzzles.
+
+[Source](https://github.com/stared/advent-of-slop-08-learning-languages)
 
 ## Claude Fable 5.2
 
@@ -210,20 +298,6 @@ A combination lock has three worn numbers. Listen for a tired click as you turn 
 
 [Source](https://github.com/MiaAI-Lab/Claude-Fable-5.2-HTML-Files)
 
-## Claude Fable 5.1
-
-### <a name="work-sql-boss-battle"></a>[Play SQL Boss Battle](https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/)
-
-By [raishaldhawan23](https://github.com/raishaldhawan23) · Claude Fable 5.1 · Puzzle
-
-[![SQL Boss Battle](../media/sql-boss-battle/preview.webp)](https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/)
-
-Eight monsters lurk in an online shop’s database. Find the missing orders and fix double-counted sales to get past them.
-
-**Controls:** Choose Campaign for the puzzles or Warehouse Run for the lane-switching game.
-
-[Source](https://github.com/raishaldhawan23/SQL-Boss-Battle-Game-)
-
 ## Claude Opus 5.5
 
 ### <a name="work-bubble-reef"></a>[Play Bubble Reef](https://openvglab.github.io/awesome-opus5.5-frontend-showcases/svg/bubble-reef.svg)
@@ -378,94 +452,6 @@ Guide a small flame through a stone maze to a golden spool. Most of the passages
 
 [Source](https://github.com/MiaAI-Lab/Claude-Opus-5.5-100-HTML-Files)
 
-## GPT-6.3 Astra
-
-### <a name="work-pick-stars"></a>[Play Pick Stars](https://pick-stars.shiningbanjo2.chatgpt.site/)
-
-By [@pickstars123](https://x.com/pickstars123) · GPT-6.3 Astra · Puzzle
-
-[![Pick Stars](../media/pick-stars/preview.webp)](https://pick-stars.shiningbanjo2.chatgpt.site/)
-
-Slide two halves of a landscape together until the fragments of a star line up.
-
-**Controls:** Drag the two halves together. Chinese menus.
-
-[Post](https://x.com/pickstars123/status/2131751687966831060)
-
-### <a name="work-echo-corridor-of-memory"></a>[Play Echo: Corridor of Memory](https://futsalife24-bot.github.io/echo-play/)
-
-By [@futsalOORer](https://x.com/futsalOORer) · GPT-6.3 Astra · Puzzle
-
-[![Echo: Corridor of Memory](../media/echo-corridor-of-memory/preview.webp)](https://futsalife24-bot.github.io/echo-play/)
-
-Record a minute of movement and rewind. Get your past self to help you through the gate.
-
-**Controls:** Japanese menus.
-
-[Post](https://x.com/futsalOORer/status/2131525983291478266)
-
-### <a name="work-keyflow"></a>[Play Keyflow](https://keyfloow.netlify.app/)
-
-By [@hassanhorbane](https://x.com/hassanhorbane) · GPT-6.3 Astra · Typing
-
-[![Keyflow](../media/keyflow/preview.webp)](https://keyfloow.netlify.app/)
-
-Catch letters as they cross a glowing line. Switch between seven modes, from rhythm challenges to touch-typing practice.
-
-**Controls:** Use the arrow keys and Enter to select a mode, then type the letters shown. Keyboard required.
-
-[Footage](https://video.twimg.com/amplify_video/2131917456151060480/vid/avc1/1080x1920/OKOSoU7rSYZvQxv8.mp4) · [Post](https://x.com/hassanhorbane/status/2131917626687336501)
-
-### <a name="work-the-way-home"></a>[Play The Way Home](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Music puzzle
-
-[![The Way Home](../media/the-way-home/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game33/index.html)
-
-Trace magic circles through a flooded ruin. On the way home, the melody plays backward and casts spells at your pursuer.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-the-starwhale-express"></a>[Play The Starwhale Express](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html)
-
-By [shioa2006-game](https://github.com/shioa2006-game) · GPT-6.3 Astra · Matching
-
-[![The Starwhale Express](../media/the-starwhale-express/preview.webp)](https://shioa2006-game.github.io/ONE_PROMPT_WORLDS/game35/index.html)
-
-Feed matching ores into a flying locomotive on an eighteen-stop trip. Each new carriage changes which colors you need.
-
-**Controls:** Mouse. Japanese menus.
-
-[Source](https://github.com/shioa2006-game/ONE_PROMPT_WORLDS)
-
-### <a name="work-boba-soda-factory"></a>[Play Boba Soda Factory](https://jerryliu369.github.io/43gg/?app=boba-soda)
-
-By [JerryLiu369](https://github.com/JerryLiu369) · GPT-6.3 Astra · Puzzle
-
-[![Boba Soda Factory](../media/boba-soda-factory/preview.webp)](https://jerryliu369.github.io/43gg/?app=boba-soda)
-
-Connect matching bubbles to fill the order. Close a loop to clear an entire color, or build pressure for a burst of soda.
-
-**Controls:** Drag across three or more matching bubbles. Chinese interface.
-
-[Source](https://github.com/JerryLiu369/43gg)
-
-## GPT-6.2 Astra
-
-### <a name="work-reverse-polish-notation"></a>[Play Reverse Polish Notation](https://p.migdal.pl/advent-of-slop-08-learning-languages/)
-
-By [Piotr Migdał](https://github.com/stared) · GPT-6.2 Astra · Word puzzle
-
-[![Reverse Polish Notation](../media/reverse-polish-notation/preview.webp)](https://p.migdal.pl/advent-of-slop-08-learning-languages/)
-
-Arrange fridge magnets to change who eats the apple. The same trick turns a row of numbers into a working calculation.
-
-**Controls:** Drag or tap the magnets. Choose a numbered sticker to change puzzles.
-
-[Source](https://github.com/stared/advent-of-slop-08-learning-languages)
-
 ## GPT-6 Astra
 
 ### <a name="work-bonkshot"></a>[Play Bonkshot](https://bonkshot.com/)
@@ -527,5 +513,19 @@ A lone knight has a board to itself. Visit as many squares as you can without la
 **Controls:** Click a gold square to move.
 
 [Source](https://github.com/MiaAI-Lab/GPT-6-Astra-100-HTML-Files)
+
+## Claude Fable 5.1
+
+### <a name="work-sql-boss-battle"></a>[Play SQL Boss Battle](https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/)
+
+By [raishaldhawan23](https://github.com/raishaldhawan23) · Claude Fable 5.1 · Puzzle
+
+[![SQL Boss Battle](../media/sql-boss-battle/preview.webp)](https://raishaldhawan23.github.io/SQL-Boss-Battle-Game-/)
+
+Eight monsters lurk in an online shop’s database. Find the missing orders and fix double-counted sales to get past them.
+
+**Controls:** Choose Campaign for the puzzles or Warehouse Run for the lane-switching game.
+
+[Source](https://github.com/raishaldhawan23/SQL-Boss-Battle-Game-)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

@@ -5,14 +5,15 @@ import { writeCatalog } from "./catalog.mjs";
 const games = parse(readFileSync("data/games.yaml", "utf8"));
 const ratings = parse(readFileSync("data/ratings.yaml", "utf8"));
 const videos = parse(readFileSync("data/videos.yaml", "utf8"));
+// The README and gallery filters follow public model releases, newest first.
 const MODELS = {
-  "claude-fable-5.2": "Claude Fable 5.2",
-  "claude-fable-5.1": "Claude Fable 5.1",
-  "claude-opus-5.5": "Claude Opus 5.5",
   "gpt-6.3-astra": "GPT-6.3 Astra",
-  "gpt-6.2-astra": "GPT-6.2 Astra",
-  "gpt-6-astra": "GPT-6 Astra",
   "gemini-4-neon": "Gemini 4 Neon",
+  "gpt-6.2-astra": "GPT-6.2 Astra",
+  "claude-fable-5.2": "Claude Fable 5.2",
+  "claude-opus-5.5": "Claude Opus 5.5",
+  "gpt-6-astra": "GPT-6 Astra",
+  "claude-fable-5.1": "Claude Fable 5.1",
 };
 for (const g of games) {
   if (!Object.hasOwn(MODELS, g.model)) throw new Error(`${g.id}: unknown model ${g.model}`);

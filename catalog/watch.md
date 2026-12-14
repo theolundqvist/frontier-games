@@ -2,7 +2,943 @@
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
-[Claude Fable 5.2 (57)](#claude-fable-52) · [Claude Opus 5.5 (87)](#claude-opus-55) · [GPT-6.3 Astra (68)](#gpt-63-astra) · [GPT-6.2 Astra (12)](#gpt-62-astra) · [GPT-6 Astra (54)](#gpt-6-astra) · [Gemini 4 Neon (13)](#gemini-4-neon)
+[GPT-6.3 Astra (68)](#gpt-63-astra) · [Gemini 4 Neon (13)](#gemini-4-neon) · [GPT-6.2 Astra (12)](#gpt-62-astra) · [Claude Fable 5.2 (57)](#claude-fable-52) · [Claude Opus 5.5 (87)](#claude-opus-55) · [GPT-6 Astra (54)](#gpt-6-astra)
+
+## GPT-6.3 Astra
+
+### <a name="work-neon-gates"></a>[Watch Neon Gates](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
+
+By [@Avenoxai](https://x.com/Avenoxai) · GPT-6.3 Astra · Flight
+
+[![Neon Gates](../media/neon-gates/preview.webp)](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
+
+Bank through glowing gates in a metallic canyon drawn entirely in Three.js.
+
+[Post](https://x.com/Avenoxai/status/2131502600424149452)
+
+### <a name="work-aftershock"></a>[Watch Aftershock](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4)
+
+By [@mattshumer\_](https://x.com/mattshumer_) · GPT-6.3 Astra · Destruction
+
+[![Aftershock](../media/aftershock/preview.webp)](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4)
+
+Send cars and pieces of the street flying through the air as the buildings around you break apart.
+
+[Post](https://x.com/mattshumer_/status/2131474253505573013)
+
+### <a name="work-sunwind-aurelia"></a>[Watch Sunwind: Aurelia](https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4)
+
+By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Cycling
+
+[![Sunwind: Aurelia](../media/sunwind-aurelia/preview.webp)](https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4)
+
+Take a bicycle out into an open countryside of sunflower fields, lakes and winding tracks.
+
+[Post](https://x.com/TokenGremlin/status/2131553197080576035)
+
+### <a name="work-farmstead"></a>[Watch Farmstead](https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4)
+
+By [@cagyjan1](https://x.com/cagyjan1) · GPT-6.3 Astra · Farming
+
+[![Farmstead](../media/farmstead/preview.webp)](https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4)
+
+Leave a little wooden cottage to tend the crops on a farm built from geometry generated in Blender.
+
+[Post](https://x.com/cagyjan1/status/2131612331314688254)
+
+### <a name="work-subway-after-dark"></a>[Watch Subway After Dark](https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/1920x1080/tf4lQWd-QjsmPe36.mp4)
+
+By [@bijanbowen](https://x.com/bijanbowen) · GPT-6.3 Astra · Action
+
+[![Subway After Dark](../media/subway-after-dark/preview.webp)](https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/1920x1080/tf4lQWd-QjsmPe36.mp4)
+
+Explore an underground station built from a single reference picture, with the trains just beyond the platform.
+
+[Post](https://x.com/bijanbowen/status/2131609575136890897)
+
+### <a name="work-tree-toppers"></a>[Watch Tree Toppers](https://video.twimg.com/amplify_video/2131887985255706624/vid/avc1/1080x1350/EE7mBxFI2ttlVOf7.mp4)
+
+By [@JoshDaws](https://x.com/JoshDaws) · GPT-6.3 Astra · Platformer
+
+[![Tree Toppers](../media/tree-toppers/preview.webp)](https://video.twimg.com/amplify_video/2131887985255706624/vid/avc1/1080x1350/EE7mBxFI2ttlVOf7.mp4)
+
+A toy soldier climbs a Christmas tree one ornament at a time. Bounce from a drum to a cable car on the way up.
+
+[Post](https://x.com/JoshDaws/status/2131888120065069135)
+
+### <a name="work-coastal-highway"></a>[Watch Coastal Highway](https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4)
+
+By [@SadAlbert10](https://x.com/SadAlbert10) · GPT-6.3 Astra · Racing
+
+[![Coastal Highway](../media/coastal-highway/preview.webp)](https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4)
+
+Follow a winding road in a sports car, with the sun hanging low over the guardrail.
+
+[Post](https://x.com/SadAlbert10/status/2131618042371354793)
+
+### <a name="work-sunflower-drive"></a>[Watch Sunflower Drive](https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4)
+
+By [@looper\_in\_time](https://x.com/looper_in_time) · GPT-6.3 Astra · Driving
+
+[![Sunflower Drive](../media/sunflower-drive/preview.webp)](https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4)
+
+Take a red car along a narrow road through a landscape of thick, swirling brushstrokes.
+
+[Post](https://x.com/looper_in_time/status/2131687745214914763)
+
+### <a name="work-shibuya-after-rain"></a>[Watch Shibuya After Rain](https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4)
+
+By [@SuguruKun\_ai](https://x.com/SuguruKun_ai) · GPT-6.3 Astra · Driving
+
+[![Shibuya After Rain](../media/shibuya-after-rain/preview.webp)](https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4)
+
+Take a car from Shibuya Crossing up Dogenzaka. A pursuit winds through a rain-slick district populated by hundreds of vehicles.
+
+[Post](https://x.com/SuguruKun_ai/status/2131953259095204072)
+
+### <a name="work-wasteland-convoy"></a>[Watch Wasteland Convoy](https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/1920x1080/vP4FDEq--SZokysU.mp4)
+
+By [@kodavid](https://x.com/kodavid) · GPT-6.3 Astra · Driving
+
+[![Wasteland Convoy](../media/wasteland-convoy/preview.webp)](https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/1920x1080/vP4FDEq--SZokysU.mp4)
+
+Follow a convoy across a dusty plain, steering by the black columns of smoke on the horizon.
+
+[Post](https://x.com/kodavid/status/2131500124484653397)
+
+### <a name="work-mount-royal-run"></a>[Watch Mount Royal Run](https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/1920x1080/VUbP42iAN1z2c4gD.mp4)
+
+By [@KrisLachance](https://x.com/KrisLachance) · GPT-6.3 Astra · Snowboarding
+
+[![Mount Royal Run](../media/mount-royal-run/preview.webp)](https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/1920x1080/VUbP42iAN1z2c4gD.mp4)
+
+Drop in at the cross on Mount Royal, hop the lookout railing and ride down Peel Street into the middle of Montreal.
+
+[Post](https://x.com/KrisLachance/status/2131879754135408709)
+
+### <a name="work-the-occupied-village"></a>[Watch The Occupied Village](https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/1346x720/2cG6BYo9nt7YQNqM.mp4)
+
+By [@MrTacticalX](https://x.com/MrTacticalX) · GPT-6.3 Astra · Action
+
+[![The Occupied Village](../media/the-occupied-village/preview.webp)](https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/1346x720/2cG6BYo9nt7YQNqM.mp4)
+
+A first-person trip through the streets of a village caught in the Second World War.
+
+[Post](https://x.com/MrTacticalX/status/2131566945082163321)
+
+### <a name="work-corvin-56"></a>[Watch Corvin ’56](https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4)
+
+By [@bella\_artur](https://x.com/bella_artur) · GPT-6.3 Astra · Historical action
+
+[![Corvin ’56](../media/corvin-56/preview.webp)](https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4)
+
+Walk into the streets of Budapest during the Hungarian Revolution of 1956.
+
+[Post](https://x.com/bella_artur/status/2131719671632306414)
+
+### <a name="work-the-violet-vault"></a>[Watch The Violet Vault](https://video.twimg.com/amplify_video/2131711701128982528/vid/avc1/1920x1080/R1FyOJhMFu0Rvb2b.mp4)
+
+By [@Qusai\_Allaham](https://x.com/Qusai_Allaham) · GPT-6.3 Astra · Dungeon crawler
+
+[![The Violet Vault](../media/the-violet-vault/preview.webp)](https://video.twimg.com/amplify_video/2131711701128982528/vid/avc1/1920x1080/R1FyOJhMFu0Rvb2b.mp4)
+
+A tiny explorer picks a path through a crumbling maze. Spiders, broken pillars and purple light spill across the floor.
+
+[Post](https://x.com/Qusai_Allaham/status/2131713794342621625)
+
+### <a name="work-xenoguard"></a>[Watch Xenoguard](https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/1392x720/CkQRz10foNpM22nv.mp4)
+
+By [@alexcooldev](https://x.com/alexcooldev) · GPT-6.3 Astra · Tower defense
+
+[![Xenoguard](../media/xenoguard/preview.webp)](https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/1392x720/CkQRz10foNpM22nv.mp4)
+
+Two portals feed a figure-eight road. Place towers where their ranges overlap to keep ten waves away from the crystal.
+
+[Post](https://x.com/alexcooldev/status/2131840938893087001)
+
+### <a name="work-ion-ruins"></a>[Watch Ion Ruins](https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4)
+
+By [@DeryaTR\_](https://x.com/DeryaTR_) · GPT-6.3 Astra · Platformer
+
+[![Ion Ruins](../media/ion-ruins/preview.webp)](https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4)
+
+Jump between moss-covered ledges above deep water in a side-scrolling alien landscape.
+
+[Post](https://x.com/DeryaTR_/status/2131516075418567002)
+
+### <a name="work-the-red-knight"></a>[Watch The Red Knight](https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4)
+
+By [@intheworldofai](https://x.com/intheworldofai) · GPT-6.3 Astra · Action RPG
+
+[![The Red Knight](../media/the-red-knight/preview.webp)](https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4)
+
+A knight in a red cloak crosses an autumn wood. Surviving the first phase of a boss fight only gets you halfway there.
+
+[Post](https://x.com/intheworldofai/status/2131610999903920218)
+
+### <a name="work-pocket-atlas"></a>[Watch Pocket Atlas](https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4)
+
+By [@yorkeccak](https://x.com/yorkeccak) · GPT-6.3 Astra · Pool
+
+[![Pocket Atlas](../media/pocket-atlas/preview.webp)](https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4)
+
+Sink six balls on tables shaped like places. A bank shot that works in Texas is a different proposition in Vietnam.
+
+[Post](https://x.com/yorkeccak/status/2131731409853370508)
+
+### <a name="work-stormbreak-cove"></a>[Watch Stormbreak Cove](https://video.twimg.com/amplify_video/2131500908701732864/vid/avc1/1664x1080/TxVaXZOKxM1trkqB.mp4)
+
+By [@johnfurr538500](https://x.com/johnfurr538500) · GPT-6.3 Astra · Golf
+
+[![Stormbreak Cove](../media/stormbreak-cove/preview.webp)](https://video.twimg.com/amplify_video/2131500908701732864/vid/avc1/1664x1080/TxVaXZOKxM1trkqB.mp4)
+
+The first hole is a par three across a rocky inlet. A gust off the water can push a tee shot well off course.
+
+[Post](https://x.com/johnfurr538500/status/2131501203842371800)
+
+### <a name="work-startup-kid-maple-lane"></a>[Watch Startup Kid: Maple Lane](https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/1346x720/Rpdv9n688MyXvNWM.mp4)
+
+By [@itsdavemartin](https://x.com/itsdavemartin) · GPT-6.3 Astra · Management
+
+[![Startup Kid: Maple Lane](../media/startup-kid-maple-lane/preview.webp)](https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/1346x720/Rpdv9n688MyXvNWM.mp4)
+
+Try running a business in a neighborhood of market stalls, small shops and passing customers.
+
+[Post](https://x.com/itsdavemartin/status/2131731302869336080)
+
+### <a name="work-le-epic-social-democracy-congress"></a>[Watch Le Epic Social Democracy Congress](https://video.twimg.com/amplify_video/2131719825776951296/vid/avc1/1274x716/9olcz4xHTkf7cfbn.mp4)
+
+By [@misebo2001](https://x.com/misebo2001) · GPT-6.3 Astra · Adventure
+
+[![Le Epic Social Democracy Congress](../media/le-epic-social-democracy-congress/preview.webp)](https://video.twimg.com/amplify_video/2131719825776951296/vid/avc1/1274x716/9olcz4xHTkf7cfbn.mp4)
+
+Play as Ferdinand Lassalle and recruit new comrades among the delegates at a colorful political congress.
+
+[Post](https://x.com/misebo2001/status/2131720258503471555)
+
+### <a name="work-warszawa-2047"></a>[Watch Warszawa 2047](https://video.twimg.com/amplify_video/2131693639139004416/vid/avc1/1280x720/7yhQga0DSLSEiNEY.mp4)
+
+By [@Paul\_\_Crow](https://x.com/Paul__Crow) · GPT-6.3 Astra · Survival
+
+[![Warszawa 2047](../media/warszawa-2047/preview.webp)](https://video.twimg.com/amplify_video/2131693639139004416/vid/avc1/1280x720/7yhQga0DSLSEiNEY.mp4)
+
+An alien invasion hits Warsaw. Rescue people on Marszałkowska Street as the city falls apart around you.
+
+[Post](https://x.com/Paul__Crow/status/2131694913859268853)
+
+### <a name="work-ink-blade"></a>[Watch Ink Blade](https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/1920x1080/Gu4rjqG5CYN9ZQc2.mp4)
+
+By [@dynamicwangs](https://x.com/dynamicwangs) · GPT-6.3 Astra · Roguelike
+
+[![Ink Blade](../media/ink-blade/preview.webp)](https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/1920x1080/Gu4rjqG5CYN9ZQc2.mp4)
+
+Move through a bamboo grove painted in gray ink. Each swing leaves a different streak as leaves tumble across the path.
+
+[Post](https://x.com/dynamicwangs/status/2131907466749448477)
+
+### <a name="work-neon-heights-dead-air"></a>[Watch Neon Heights: Dead Air](https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4)
+
+By [@DeryaTR\_](https://x.com/DeryaTR_) · GPT-6.3 Astra · Platformer
+
+[![Neon Heights: Dead Air](../media/neon-heights-dead-air/preview.webp)](https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4)
+
+A luminous fish glides through the skyline while a tiny runner jumps between rooftops and chains together relays.
+
+[Post](https://x.com/DeryaTR_/status/2131489960997916872)
+
+### <a name="work-shiftforge"></a>[Watch Shiftforge](https://video.twimg.com/amplify_video/2131849892561883136/vid/avc1/1920x1080/CGfjoXOXrNymWPOF.mp4)
+
+By [@AravSrinivas](https://x.com/AravSrinivas) · GPT-6.3 Astra · Action
+
+[![Shiftforge](../media/shiftforge/preview.webp)](https://video.twimg.com/amplify_video/2131849892561883136/vid/avc1/1920x1080/CGfjoXOXrNymWPOF.mp4)
+
+Switch between a vehicle and a walking robot. Clear each planet to unlock the next of six worlds.
+
+[Post](https://x.com/AravSrinivas/status/2131850007171244512)
+
+### <a name="work-rift-circuit"></a>[Watch Rift Circuit](https://video.twimg.com/amplify_video/2131783850023952385/vid/avc1/720x1558/QAW4LrzvqDJjOcke.mp4)
+
+By [@MelihKarakelle](https://x.com/MelihKarakelle) · GPT-6.3 Astra · Racing
+
+[![Rift Circuit](../media/rift-circuit/preview.webp)](https://video.twimg.com/amplify_video/2131783850023952385/vid/avc1/720x1558/QAW4LrzvqDJjOcke.mp4)
+
+Thread a little pink pod through Scorch Pass. Colored rivals are real players, white ones are bots.
+
+[Post](https://x.com/MelihKarakelle/status/2131783967187890384)
+
+### <a name="work-skyrift"></a>[Watch Skyrift](https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/1468x720/pVxAKx835lxSE5B2.mp4)
+
+By [@lucian\_\_03](https://x.com/lucian__03) · GPT-6.3 Astra · Flight
+
+[![Skyrift](../media/skyrift/preview.webp)](https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/1468x720/pVxAKx835lxSE5B2.mp4)
+
+Pilot a small craft between the rock walls and glowing arches of a flooded canyon.
+
+[Post](https://x.com/lucian__03/status/2131674140650426604)
+
+### <a name="work-dockyard-duel"></a>[Watch Dockyard Duel](https://video.twimg.com/amplify_video/2131863265709899776/vid/avc1/1280x720/rCzmra4X2STh8ALf.mp4)
+
+By [@random\_9a3f2](https://x.com/random_9a3f2) · GPT-6.3 Astra · Arena
+
+[![Dockyard Duel](../media/dockyard-duel/preview.webp)](https://video.twimg.com/amplify_video/2131863265709899776/vid/avc1/1280x720/rCzmra4X2STh8ALf.mp4)
+
+Two rivals dash between containers beneath a giant ring in the sky. The first player to five points takes the match.
+
+[Post](https://x.com/random_9a3f2/status/2131863485554237772)
+
+### <a name="work-gilt-tide"></a>[Watch Gilt Tide](https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4)
+
+By [@shub0414](https://x.com/shub0414) · GPT-6.3 Astra · Driving
+
+[![Gilt Tide](../media/gilt-tide/preview.webp)](https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4)
+
+The first job is to lose a patrol on the beachfront. The city has 35 different models built with Python in Blender.
+
+[Post](https://x.com/shub0414/status/2131727201284571562)
+
+### <a name="work-ridge-07"></a>[Watch Ridge 07](https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4)
+
+By [@fekdaoui](https://x.com/fekdaoui) · GPT-6.3 Astra · Rally
+
+[![Ridge 07](../media/ridge-07/preview.webp)](https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4)
+
+Race six pickups through a dusty pass. Squeeze between a rival and a row of power poles to take the lead.
+
+[Post](https://x.com/fekdaoui/status/2131727164479361045)
+
+### <a name="work-twisted-together-2"></a>[Watch Twisted Together 2](https://video.twimg.com/amplify_video/2131821187252830208/vid/avc1/1280x720/vkQY03su_nVP89Ph.mp4)
+
+By [@GameDevMicah](https://x.com/GameDevMicah) · GPT-6.3 Astra · Co-op
+
+[![Twisted Together 2](../media/twisted-together-2/preview.webp)](https://video.twimg.com/amplify_video/2131821187252830208/vid/avc1/1280x720/vkQY03su_nVP89Ph.mp4)
+
+Steer two tornadoes through a town. The list of dares includes making three waterspouts and tossing seven sheep into the air.
+
+[Post](https://x.com/GameDevMicah/status/2131821298028552269)
+
+### <a name="work-shiba-express"></a>[Watch Shiba Express](https://video.twimg.com/amplify_video/2131833221826666496/vid/avc1/1920x1080/R_koVkJKoIyBcvj5.mp4)
+
+By [@Smallzero](https://x.com/Smallzero) · GPT-6.3 Astra · Racing
+
+[![Shiba Express](../media/shiba-express/preview.webp)](https://video.twimg.com/amplify_video/2131833221826666496/vid/avc1/1920x1080/R_koVkJKoIyBcvj5.mp4)
+
+Tune a coupe, then drive it through a city in changing weather. Keep an eye on how much damage the car takes.
+
+[Post](https://x.com/Smallzero/status/2131834082359468240)
+
+### <a name="work-emergence"></a>[Watch Emergence](https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1146x720/tonYllggO-AjG59K.mp4)
+
+By [@aiiii498](https://x.com/aiiii498) · GPT-6.3 Astra · Adventure
+
+[![Emergence](../media/emergence/preview.webp)](https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1146x720/tonYllggO-AjG59K.mp4)
+
+Gather fireflies beneath a golden tree to awaken five stone monuments. The lights reflect in the flooded temple floor.
+
+[Post](https://x.com/aiiii498/status/2131676905854353818)
+
+### <a name="work-the-arcades-night-sprint"></a>[Watch The Arcades: Night Sprint](https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/1280x720/-AL1IwxmrhAehYs2.mp4)
+
+By [@vib3coded](https://x.com/vib3coded) · GPT-6.3 Astra · Racing
+
+[![The Arcades: Night Sprint](../media/the-arcades-night-sprint/preview.webp)](https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/1280x720/-AL1IwxmrhAehYs2.mp4)
+
+Slip into the draft of seven rivals on a rain-soaked street circuit. Pink and blue signs flash by as the pack spreads out.
+
+[Post](https://x.com/vib3coded/status/2131933685738016863)
+
+### <a name="work-shibuya-after-the-fall"></a>[Watch Shibuya: After the Fall](https://video.twimg.com/amplify_video/2131753846968053760/vid/avc1/1280x720/7NJWN-GEUM0X4ZfY.mp4)
+
+By [@medal\_kuro](https://x.com/medal_kuro) · GPT-6.3 Astra · Survival
+
+[![Shibuya: After the Fall](../media/shibuya-after-the-fall/preview.webp)](https://video.twimg.com/amplify_video/2131753846968053760/vid/avc1/1280x720/7NJWN-GEUM0X4ZfY.mp4)
+
+Find your way through a ruined Shibuya. A street map of the station district gives way to a chase across the crossing.
+
+[Post](https://x.com/medal_kuro/status/2131753965520027709)
+
+### <a name="work-cloudcrown-valley"></a>[Watch Cloudcrown Valley](https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4)
+
+By [@lanshu](https://x.com/lanshu) · GPT-6.3 Astra · Adventure
+
+[![Cloudcrown Valley](../media/cloudcrown-valley/preview.webp)](https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4)
+
+Cross a bright valley of orange trees, windmills and tiny roofs surrounded by snow-capped peaks.
+
+[Post](https://x.com/lanshu/status/2131520819851592024)
+
+### <a name="work-riftfall-the-last-beacon"></a>[Watch Riftfall: The Last Beacon](https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4)
+
+By [@Lummox\_eth](https://x.com/Lummox_eth) · GPT-6.3 Astra · Survival
+
+[![Riftfall: The Last Beacon](../media/riftfall-the-last-beacon/preview.webp)](https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4)
+
+Four waves of alien invaders stand between you and the final boss. A black hole hangs over the battlefield.
+
+[Post](https://x.com/Lummox_eth/status/2131767529282376074)
+
+### <a name="work-grid-hour"></a>[Watch Grid Hour](https://video.twimg.com/amplify_video/2131750444653551616/vid/avc1/1920x1080/PxDy4p8c0DAPb2Z5.mp4)
+
+By [@\_0xaryan](https://x.com/_0xaryan) · GPT-6.3 Astra · Racing
+
+[![Grid Hour](../media/grid-hour/preview.webp)](https://video.twimg.com/amplify_video/2131750444653551616/vid/avc1/1920x1080/PxDy4p8c0DAPb2Z5.mp4)
+
+A pack of drivers gathers in the port district at dusk. The prize for winning the daily race is a gold finish for your car.
+
+[Post](https://x.com/_0xaryan/status/2131764358275604868)
+
+### <a name="work-ember-moon"></a>[Watch Ember Moon](https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4)
+
+By [@leo114119](https://x.com/leo114119) · GPT-6.3 Astra · Roguelite
+
+[![Ember Moon](../media/ember-moon/preview.webp)](https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4)
+
+Pick a fighting style and choose one of three upgrades after each stage. The bosses have a second phase.
+
+[Post](https://x.com/leo114119/status/2131731543391437207)
+
+### <a name="work-apex-postcard"></a>[Watch Apex Postcard](https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4)
+
+By [@PenguinWeb3](https://x.com/PenguinWeb3) · GPT-6.3 Astra · Racing
+
+[![Apex Postcard](../media/apex-postcard/preview.webp)](https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4)
+
+Tuck in behind another car for a burst of speed. Eight cars share a three-lap mountain circuit beneath hot-air balloons.
+
+[Post](https://x.com/PenguinWeb3/status/2131724115522531371)
+
+### <a name="work-nekomori-ice"></a>[Watch Nekomori Ice](https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4)
+
+By [@OnwUh12](https://x.com/OnwUh12) · GPT-6.3 Astra · Stacking
+
+[![Nekomori Ice](../media/nekomori-ice/preview.webp)](https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4)
+
+Tap to stack cat-shaped scoops on a waffle cone. Build high enough and the northern lights come into view.
+
+[Post](https://x.com/OnwUh12/status/2131655096811622860)
+
+### <a name="work-apexwave"></a>[Watch Apexwave](https://video.twimg.com/amplify_video/2131651880971546625/vid/avc1/1760x1080/7PYw83qdMwPA935c.mp4)
+
+By [@mylifcc](https://x.com/mylifcc) · GPT-6.3 Astra · Racing
+
+[![Apexwave](../media/apexwave/preview.webp)](https://video.twimg.com/amplify_video/2131651880971546625/vid/avc1/1760x1080/7PYw83qdMwPA935c.mp4)
+
+Choose between the Vortex, Strada and Falcon. Three tracks and seven computer opponents fit in a single offline file.
+
+[Post](https://x.com/mylifcc/status/2131669635221041653)
+
+### <a name="work-beachfront-sprint"></a>[Watch Beachfront Sprint](https://video.twimg.com/amplify_video/2131695013574971392/vid/avc1/1920x1080/5ZcEqTzgKHzRkiTw.mp4)
+
+By [@Xiemaimai610](https://x.com/Xiemaimai610) · GPT-6.3 Astra · Racing
+
+[![Beachfront Sprint](../media/beachfront-sprint/preview.webp)](https://video.twimg.com/amplify_video/2131695013574971392/vid/avc1/1920x1080/5ZcEqTzgKHzRkiTw.mp4)
+
+Palm trees and glass towers line the straight. The pack bunches up at the first corner of this seaside race.
+
+[Post](https://x.com/Xiemaimai610/status/2131695133464973673)
+
+### <a name="work-last-train-out"></a>[Watch Last Train Out](https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4)
+
+By [@0xTanlang](https://x.com/0xTanlang) · GPT-6.3 Astra · Survival
+
+[![Last Train Out](../media/last-train-out/preview.webp)](https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4)
+
+A rescue train is on the way. Make it through a storm and across a city full of zombies in time to board.
+
+[Post](https://x.com/0xTanlang/status/2131767279511805982)
+
+### <a name="work-breakridge"></a>[Watch Breakridge](https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4)
+
+By [@rehan\_shei](https://x.com/rehan_shei) · GPT-6.3 Astra · Destruction
+
+[![Breakridge](../media/breakridge/preview.webp)](https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4)
+
+Punch holes in a neighborhood of blocky buildings. The upper stories come down with the ground floor.
+
+[Post](https://x.com/rehan_shei/status/2131575007763660863)
+
+### <a name="work-sunbreak-gt"></a>[Watch Sunbreak GT](https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4)
+
+By [@0xTanlang](https://x.com/0xTanlang) · GPT-6.3 Astra · Racing
+
+[![Sunbreak GT](../media/sunbreak-gt/preview.webp)](https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4)
+
+Chase the light at dusk, weaving through traffic in a sports car modeled in Blender.
+
+[Post](https://x.com/0xTanlang/status/2131751172973400122)
+
+### <a name="work-drift-park-pro-1"></a>[Watch Drift Park Pro-1](https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4)
+
+By [@Ibrahim68824060](https://x.com/Ibrahim68824060) · GPT-6.3 Astra · Driving
+
+[![Drift Park Pro-1](../media/drift-park-pro-1/preview.webp)](https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4)
+
+Slide into tight parking spaces across thirty levels. Switch camera angles for a better look at the lines.
+
+[Post](https://x.com/Ibrahim68824060/status/2131731397744214426)
+
+### <a name="work-kizil-hat"></a>[Watch Kızıl Hat](https://video.twimg.com/amplify_video/2131749648427610112/vid/avc1/1920x1080/AVjz8y23LCfvpYES.mp4)
+
+By [@omercoskun\_tech](https://x.com/omercoskun_tech) · GPT-6.3 Astra · Action
+
+[![Kızıl Hat](../media/kizil-hat/preview.webp)](https://video.twimg.com/amplify_video/2131749648427610112/vid/avc1/1920x1080/AVjz8y23LCfvpYES.mp4)
+
+Cross an industrial skyline at sunset in a side-scrolling game with a palette of oranges and deep blues.
+
+[Post](https://x.com/omercoskun_tech/status/2131751163162661226)
+
+### <a name="work-ink-circuit"></a>[Watch Ink Circuit](https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4)
+
+By [@leo114119](https://x.com/leo114119) · GPT-6.3 Astra · Racing
+
+[![Ink Circuit](../media/ink-circuit/preview.webp)](https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4)
+
+Collect orbs to color a black-and-white city. Fold the highway into a flat comic panel and unfold it again mid-race.
+
+[Post](https://x.com/leo114119/status/2131720734309277794)
+
+### <a name="work-toyland-star-hunt"></a>[Watch Toyland: Star Hunt](https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4)
+
+By [@M\_MasoodArain](https://x.com/M_MasoodArain) · GPT-6.3 Astra · Collecting
+
+[![Toyland: Star Hunt](../media/toyland-star-hunt/preview.webp)](https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4)
+
+Search a toy box for twenty-four hidden stars. Try the four working rides or strap on a jetpack to reach the high shelves.
+
+[Post](https://x.com/M_MasoodArain/status/2131762455236018307)
+
+### <a name="work-pocket-fleet"></a>[Watch Pocket Fleet](https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/1768x1080/JDUK6zsBpZEV_dcR.mp4)
+
+By [@FEIlXIE](https://x.com/FEIlXIE) · GPT-6.3 Astra · Arcade
+
+[![Pocket Fleet](../media/pocket-fleet/preview.webp)](https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/1768x1080/JDUK6zsBpZEV_dcR.mp4)
+
+An entire fleet fits in your hands. Send little vehicles bouncing across a field full of bright green opponents.
+
+[Post](https://x.com/FEIlXIE/status/2131706593469509779)
+
+### <a name="work-ares-mars-ride"></a>[Watch Ares: Mars Ride](https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4)
+
+By [@DeaglePc](https://x.com/DeaglePc) · GPT-6.3 Astra · Driving
+
+[![Ares: Mars Ride](../media/ares-mars-ride/preview.webp)](https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4)
+
+Ride a rover along a Martian obstacle course. Launch off a ramp, turn in midair and try to land upright.
+
+[Post](https://x.com/DeaglePc/status/2131727399922381299)
+
+### <a name="work-curling"></a>[Watch Curling](https://video.twimg.com/amplify_video/2131674150368362496/vid/avc1/1080x1350/j1RBWVBYokNv4cJx.mp4)
+
+By [@fandaflames](https://x.com/fandaflames) · GPT-6.3 Astra · Sports
+
+[![Curling](../media/curling/preview.webp)](https://video.twimg.com/amplify_video/2131674150368362496/vid/avc1/1080x1350/j1RBWVBYokNv4cJx.mp4)
+
+Place the broom, send a stone down the ice and try to finish closest to the center of the house.
+
+[Post](https://x.com/fandaflames/status/2131674185399222742)
+
+### <a name="work-tidal-coil"></a>[Watch Tidal Coil](https://video.twimg.com/amplify_video/2131556205323816960/vid/avc1/1080x1350/GwTCumX6wFlWU1vW.mp4)
+
+By [@\_nilni](https://x.com/_nilni) · GPT-6.3 Astra · Arcade
+
+[![Tidal Coil](../media/tidal-coil/preview.webp)](https://video.twimg.com/amplify_video/2131556205323816960/vid/avc1/1080x1350/GwTCumX6wFlWU1vW.mp4)
+
+Guide a glowing dragon around a reef, drawing loops as you swim past koi and larger foes.
+
+[Post](https://x.com/_nilni/status/2131556607414976764)
+
+### <a name="work-wildlands-the-lost-valley"></a>[Watch Wildlands: The Lost Valley](https://video.twimg.com/amplify_video/2131687790060732416/vid/avc1/1872x1118/ECIbyOtRJcMqPhRh.mp4)
+
+By [@Saurav\_sah11](https://x.com/Saurav_sah11) · GPT-6.3 Astra · Survival
+
+[![Wildlands: The Lost Valley](../media/wildlands-the-lost-valley/preview.webp)](https://video.twimg.com/amplify_video/2131687790060732416/vid/avc1/1872x1118/ECIbyOtRJcMqPhRh.mp4)
+
+Create a wilderness world and explore its forests and valleys with up to three friends.
+
+[Post](https://x.com/Saurav_sah11/status/2131700115744469145)
+
+### <a name="work-eclipse-racing"></a>[Watch Eclipse Racing](https://video.twimg.com/amplify_video/2131723800790351872/vid/avc1/1280x720/c6bNa_xOEBzeVX6M.mp4)
+
+By [@themianoo](https://x.com/themianoo) · GPT-6.3 Astra · Racing
+
+[![Eclipse Racing](../media/eclipse-racing/preview.webp)](https://video.twimg.com/amplify_video/2131723800790351872/vid/avc1/1280x720/c6bNa_xOEBzeVX6M.mp4)
+
+Race beneath a black sun on eight tracks, past floating buildings and ghost cars reflected in the wet road.
+
+[Post](https://x.com/themianoo/status/2131724162859454897)
+
+### <a name="work-windvale"></a>[Watch Windvale](https://video.twimg.com/amplify_video/2131715560606195712/vid/avc1/1280x720/0RVH47OnbD0lcYuH.mp4)
+
+By [@xiaowo1800](https://x.com/xiaowo1800) · GPT-6.3 Astra · Cycling
+
+[![Windvale](../media/windvale/preview.webp)](https://video.twimg.com/amplify_video/2131715560606195712/vid/avc1/1280x720/0RVH47OnbD0lcYuH.mp4)
+
+Ride a country track through fields of sunflowers. Each bloom you pick up puts the wind at your back.
+
+[Post](https://x.com/xiaowo1800/status/2131716963684765983)
+
+### <a name="work-cherry-drop"></a>[Watch Cherry Drop](https://video.twimg.com/amplify_video/2131724654310199296/vid/avc1/574x870/zHamUXYt09mWjXX8.mp4)
+
+By [@CharlieChow1999](https://x.com/CharlieChow1999) · GPT-6.3 Astra · Arcade
+
+[![Cherry Drop](../media/cherry-drop/preview.webp)](https://video.twimg.com/amplify_video/2131724654310199296/vid/avc1/574x870/zHamUXYt09mWjXX8.mp4)
+
+Drop a cherry into a field of pegs and watch its path zigzag toward the prizes below.
+
+[Post](https://x.com/CharlieChow1999/status/2131724824057979087)
+
+### <a name="work-honeydrop"></a>[Watch Honeydrop](https://video.twimg.com/amplify_video/2131556846817456128/vid/avc1/1080x1350/jt2kfJAAcmbIvDOX.mp4)
+
+By [@\_nilni](https://x.com/_nilni) · GPT-6.3 Astra · Pachinko
+
+[![Honeydrop](../media/honeydrop/preview.webp)](https://video.twimg.com/amplify_video/2131556846817456128/vid/avc1/1080x1350/jt2kfJAAcmbIvDOX.mp4)
+
+Send bees bouncing through a field of flowers and pegs in a pocket-sized incremental game.
+
+[Post](https://x.com/_nilni/status/2131557232110404011)
+
+### <a name="work-lantian-county"></a>[Watch Lantian County](https://video.twimg.com/amplify_video/2131653763052228609/vid/avc1/1486x720/SKNgt0AkcJY08zUL.mp4)
+
+By [@andau\_l43816](https://x.com/andau_l43816) · GPT-6.3 Astra · Driving
+
+[![Lantian County](../media/lantian-county/preview.webp)](https://video.twimg.com/amplify_video/2131653763052228609/vid/avc1/1486x720/SKNgt0AkcJY08zUL.mp4)
+
+Take a car down the broad avenues of a small Chinese city reconstructed from the creator’s memories of home.
+
+[Post](https://x.com/andau_l43816/status/2131656895698260212)
+
+### <a name="work-shenzhen-defender"></a>[Watch Shenzhen Defender](https://video.twimg.com/amplify_video/2131696740474773504/vid/avc1/1920x1080/Mfvp1cC5E3spkXbV.mp4)
+
+By [@goodvbcode](https://x.com/goodvbcode) · GPT-6.3 Astra · Action
+
+[![Shenzhen Defender](../media/shenzhen-defender/preview.webp)](https://video.twimg.com/amplify_video/2131696740474773504/vid/avc1/1920x1080/Mfvp1cC5E3spkXbV.mp4)
+
+A giant robot towers over a rainy Shenzhen. Recognizable city landmarks become the backdrop to the battle.
+
+[Post](https://x.com/goodvbcode/status/2131697154767114269)
+
+### <a name="work-velora-a-musical-odyssey"></a>[Watch Velora: A Musical Odyssey](https://video.twimg.com/amplify_video/2131755010794897408/vid/avc1/720x1564/p_NprM245JXzcvxi.mp4)
+
+By [@pulssart](https://x.com/pulssart) · GPT-6.3 Astra · Music
+
+[![Velora: A Musical Odyssey](../media/velora-a-musical-odyssey/preview.webp)](https://video.twimg.com/amplify_video/2131755010794897408/vid/avc1/720x1564/p_NprM245JXzcvxi.mp4)
+
+Follow a ribbon of light through a changing sky in a short musical flight.
+
+[Post](https://x.com/pulssart/status/2131755294380159194)
+
+### <a name="work-kestrel"></a>[Watch Kestrel](https://video.twimg.com/amplify_video/2131498434951589888/vid/avc1/1280x720/HlCvwvdVEcouOmsP.mp4)
+
+By [@RedcodeDream](https://x.com/RedcodeDream) · GPT-6.3 Astra · Racing
+
+[![Kestrel](../media/kestrel/preview.webp)](https://video.twimg.com/amplify_video/2131498434951589888/vid/avc1/1280x720/HlCvwvdVEcouOmsP.mp4)
+
+Choose a sleek hovercraft and race it around a banked futuristic circuit.
+
+[Post](https://x.com/RedcodeDream/status/2131498459681497367)
+
+### <a name="work-volt-rush-pulse"></a>[Watch Volt Rush: Pulse](https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4)
+
+By [@DistinctLee](https://x.com/DistinctLee) · GPT-6.3 Astra · Racing
+
+[![Volt Rush: Pulse](../media/volt-rush-pulse/preview.webp)](https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4)
+
+Pick an electric car and take it out onto a South African race course.
+
+[Post](https://x.com/DistinctLee/status/2131723255769657829)
+
+### <a name="work-novastrike"></a>[Watch Novastrike](https://video.twimg.com/amplify_video/2131742801117446145/vid/avc1/720x1280/RdoF0aSD9_IDTXNJ.mp4)
+
+By [@cuichunxue1984](https://x.com/cuichunxue1984) · GPT-6.3 Astra · Space flight
+
+[![Novastrike](../media/novastrike/preview.webp)](https://video.twimg.com/amplify_video/2131742801117446145/vid/avc1/720x1280/RdoF0aSD9_IDTXNJ.mp4)
+
+Leave a trail of light as you swing a small spacecraft past a ringed planet.
+
+[Post](https://x.com/cuichunxue1984/status/2131742883409715683)
+
+### <a name="work-mach-canyon"></a>[Watch Mach Canyon](https://video.twimg.com/amplify_video/2131756367015038976/vid/avc1/1920x1080/xpymPiHoNlReVgOU.mp4)
+
+By [@silencehui\_ai](https://x.com/silencehui_ai) · GPT-6.3 Astra · Flight
+
+[![Mach Canyon](../media/mach-canyon/preview.webp)](https://video.twimg.com/amplify_video/2131756367015038976/vid/avc1/1920x1080/xpymPiHoNlReVgOU.mp4)
+
+Thread a jet through glowing rings in a narrow canyon while a synthesized engine rises in pitch.
+
+[Post](https://x.com/silencehui_ai/status/2131756639518875713)
+
+### <a name="work-wreckside"></a>[Watch Wreckside](https://video.twimg.com/amplify_video/2131763974026731521/vid/avc1/1246x720/G8O9EpIuCusjxEDv.mp4)
+
+By [@fuzzyxbt](https://x.com/fuzzyxbt) · GPT-6.3 Astra · Destruction
+
+[![Wreckside](../media/wreckside/preview.webp)](https://video.twimg.com/amplify_video/2131763974026731521/vid/avc1/1246x720/G8O9EpIuCusjxEDv.mp4)
+
+Tear through a city block by block. The streets have names, the bakeries have signs and almost everything breaks.
+
+[Post](https://x.com/fuzzyxbt/status/2131764019664941193)
+
+### <a name="work-angkor-treasure-run"></a>[Watch Angkor Treasure Run](https://video.twimg.com/amplify_video/2131764800954957825/vid/avc1/1080x1920/EdP728-vnI_qGQal.mp4)
+
+By [@hinsopheap](https://x.com/hinsopheap) · GPT-6.3 Astra · Runner
+
+[![Angkor Treasure Run](../media/angkor-treasure-run/preview.webp)](https://video.twimg.com/amplify_video/2131764800954957825/vid/avc1/1080x1920/EdP728-vnI_qGQal.mp4)
+
+Pick a line along a jungle trail, weaving through ruins and collecting treasure as the path narrows.
+
+[Post](https://x.com/hinsopheap/status/2131764899294449704)
+
+## Gemini 4 Neon
+
+### <a name="work-chamonix-ski-simulator"></a>[Watch Chamonix Ski Simulator](https://video.twimg.com/amplify_video/2123825579648516096/vid/avc1/1282x720/EoXIurm8Td5msgYZ.mp4)
+
+By [@GoogleDeepMind](https://x.com/GoogleDeepMind) · Gemini 4 Neon · Skiing
+
+[![Chamonix Ski Simulator](../media/chamonix-ski-simulator/preview.webp)](https://video.twimg.com/amplify_video/2123825579648516096/vid/avc1/1282x720/EoXIurm8Td5msgYZ.mp4)
+
+Carve tracks through the snow on real Mont Blanc terrain and watch for avalanches on the way down.
+
+[Post](https://x.com/GoogleDeepMind/status/2123826572385833119)
+
+### <a name="work-bakery-towers"></a>[Watch Bakery Towers](https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4)
+
+By [@GlitterPixely](https://x.com/GlitterPixely) · Gemini 4 Neon · Platformer
+
+[![Bakery Towers](../media/bakery-towers/preview.webp)](https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4)
+
+Jump between pastel pastries and climb four bakery towers made of tiny colored splats.
+
+[Post](https://x.com/GlitterPixely/status/2123235794747891968)
+
+### <a name="work-tide-atlas"></a>[Watch Tide Atlas](https://video.twimg.com/amplify_video/2125895890963689472/vid/avc1/1280x720/uz9TaEz8rZ4V-rli.mp4)
+
+By [@sonuv\_dev](https://x.com/sonuv_dev) · Gemini 4 Neon · Exploration
+
+[![Tide Atlas](../media/tide-atlas/preview.webp)](https://video.twimg.com/amplify_video/2125895890963689472/vid/avc1/1280x720/uz9TaEz8rZ4V-rli.mp4)
+
+Cross a mirrored sea beneath a black hole. Three observatories hold puzzles about the alignment of the stars.
+
+[Post](https://x.com/sonuv_dev/status/2125895935184240784)
+
+### <a name="work-lumina-fighter-jets"></a>[Watch Lumina Fighter Jets](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
+
+By [@LuminaBench](https://x.com/LuminaBench) · Gemini 4 Neon · Flight
+
+[![Lumina Fighter Jets](../media/lumina-fighter-jets/preview.webp)](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
+
+Leave the runway and take to the sky in a flight game drawn entirely with Three.js.
+
+[Post](https://x.com/LuminaBench/status/2123778055860523447)
+
+### <a name="work-golden-gai"></a>[Watch Golden Gai](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
+
+By [@venturetwins](https://x.com/venturetwins) · Gemini 4 Neon · Mystery
+
+[![Golden Gai](../media/golden-gai/preview.webp)](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
+
+An art dealer is dead. Explore sixteen walkable locations in Tokyo’s Golden Gai to piece together the murder.
+
+[Post](https://x.com/venturetwins/status/2124568183902449764)
+
+### <a name="work-the-turning-stage"></a>[Watch The Turning Stage](https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4)
+
+By [@chongdashu](https://x.com/chongdashu) · Gemini 4 Neon · Action
+
+[![The Turning Stage](../media/the-turning-stage/preview.webp)](https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4)
+
+Follow a fight as the camera moves from a side view into the space behind the fighters.
+
+[Post](https://x.com/chongdashu/status/2124815129057611854)
+
+### <a name="work-soluna"></a>[Watch Soluna](https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4)
+
+By [@OzanTRAI](https://x.com/OzanTRAI) · Gemini 4 Neon · Platformer
+
+[![Soluna](../media/soluna/preview.webp)](https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4)
+
+Each dash changes day into night or back again. Time the switch so the next platform is there when you land.
+
+[Post](https://x.com/OzanTRAI/status/2123169783038235033)
+
+### <a name="work-five-planets"></a>[Watch Five Planets](https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4)
+
+By [@0xBakeer](https://x.com/0xBakeer) · Gemini 4 Neon · Simulation
+
+[![Five Planets](../media/five-planets/preview.webp)](https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4)
+
+Look after five planets in a tiny solar system rendered with procedural shaders and synthesized sound.
+
+[Post](https://x.com/0xBakeer/status/2126341156888092678)
+
+### <a name="work-wolf-companion"></a>[Watch Wolf Companion](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
+
+By [@defileo](https://x.com/defileo) · Gemini 4 Neon · Action RPG
+
+[![Wolf Companion](../media/wolf-companion/preview.webp)](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
+
+Follow a magical wolf into battle and face a boss whose attacks change as the fight progresses.
+
+[Post](https://x.com/defileo/status/2125680336944402750)
+
+### <a name="work-skyway-kart-grand-prix"></a>[Watch Skyway Kart Grand Prix](https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4)
+
+By [@wikiwayne](https://x.com/wikiwayne) · Gemini 4 Neon · Racing
+
+[![Skyway Kart Grand Prix](../media/skyway-kart-grand-prix/preview.webp)](https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4)
+
+Eight karts race over a floating rainbow bridge. The winner gets a gold trophy under checkered fireworks.
+
+[Post](https://x.com/wikiwayne/status/2126753491762970628)
+
+### <a name="work-torchlit-dungeon-explorer"></a>[Watch Torchlit Dungeon Explorer](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
+
+By [@MathiBarea](https://x.com/MathiBarea) · Gemini 4 Neon · Dungeon crawler
+
+[![Torchlit Dungeon Explorer](../media/torchlit-dungeon-explorer/preview.webp)](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
+
+Watch an explorer navigate an isometric dungeon by torchlight, then take over when the route gets tricky.
+
+[Post](https://x.com/MathiBarea/status/2125016726224212386)
+
+### <a name="work-the-green-arena"></a>[Watch The Green Arena](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
+
+By [@AdamHoltererer](https://x.com/AdamHoltererer) · Gemini 4 Neon · Survival
+
+[![The Green Arena](../media/the-green-arena/preview.webp)](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
+
+Circle a grassy clearing as little creatures close in from every direction.
+
+[Post](https://x.com/AdamHoltererer/status/2123189427249742292)
+
+### <a name="work-arctic-survival"></a>[Watch Arctic Survival](https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4)
+
+By [@jony\_palino](https://x.com/jony_palino) · Gemini 4 Neon · Survival
+
+[![Arctic Survival](../media/arctic-survival/preview.webp)](https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4)
+
+Build a camp around a generator and keep it running as the snow closes in.
+
+[Post](https://x.com/jony_palino/status/2127840024557195565)
+
+## GPT-6.2 Astra
+
+### <a name="work-pixel-jet"></a>[Watch Pixel Jet](https://video.twimg.com/amplify_video/2122800013923233792/vid/avc1/1728x1080/xliRfhn8xrpTnfd5.mp4)
+
+By [@vib3coded](https://x.com/vib3coded) · GPT-6.2 Astra · Flight
+
+[![Pixel Jet](../media/pixel-jet/preview.webp)](https://video.twimg.com/amplify_video/2122800013923233792/vid/avc1/1728x1080/xliRfhn8xrpTnfd5.mp4)
+
+Barrel-roll over a lake, skim the clouds and switch to the cockpit view in a pixel-art flight game.
+
+[Post](https://x.com/vib3coded/status/2122800268706259244)
+
+### <a name="work-ascii-skate"></a>[Watch ASCII Skate](https://video.twimg.com/amplify_video/2130249108564692993/vid/avc1/1920x1080/xZGE_ei_q6g_fet9.mp4)
+
+By [@bijanbowen](https://x.com/bijanbowen) · GPT-6.2 Astra · Skating
+
+[![ASCII Skate](../media/ascii-skate/preview.webp)](https://video.twimg.com/amplify_video/2130249108564692993/vid/avc1/1920x1080/xZGE_ei_q6g_fet9.mp4)
+
+String tricks together on a neon half-pipe where every surface is made of colored text characters.
+
+[Post](https://x.com/bijanbowen/status/2130249278014775351)
+
+### <a name="work-twin-suns"></a>[Watch Twin Suns](https://video.twimg.com/amplify_video/2126738548833312768/vid/avc1/1920x1080/5YuRnk5kXXfJqFX1.mp4)
+
+By [@vib3coded](https://x.com/vib3coded) · GPT-6.2 Astra · Racing
+
+[![Twin Suns](../media/twin-suns/preview.webp)](https://video.twimg.com/amplify_video/2126738548833312768/vid/avc1/1920x1080/5YuRnk5kXXfJqFX1.mp4)
+
+Race a spaceship through a desert canyon under two suns, hugging the sand on the tight turns.
+
+[Post](https://x.com/vib3coded/status/2126738851066478899)
+
+### <a name="work-moonlit-passage"></a>[Watch Moonlit Passage](https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4)
+
+By [@Ananth7e](https://x.com/Ananth7e) · GPT-6.2 Astra · Arcade
+
+[![Moonlit Passage](../media/moonlit-passage/preview.webp)](https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4)
+
+Guide a tiny light between the dark silhouettes of a mountain range under a full moon.
+
+[Post](https://x.com/Ananth7e/status/2122764162124353906)
+
+### <a name="work-the-forest-keep"></a>[Watch The Forest Keep](https://video.twimg.com/amplify_video/2116861535880667136/vid/avc1/1280x720/xF-gqvlXI8BYsvYu.mp4)
+
+By [@karanC\_12](https://x.com/karanC_12) · GPT-6.2 Astra · RPG
+
+[![The Forest Keep](../media/the-forest-keep/preview.webp)](https://video.twimg.com/amplify_video/2116861535880667136/vid/avc1/1280x720/xF-gqvlXI8BYsvYu.mp4)
+
+Follow a winding path between the pines toward the towers of a hilltop settlement.
+
+[Post](https://x.com/karanC_12/status/2116895719248536032)
+
+### <a name="work-broken-streets"></a>[Watch Broken Streets](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
+
+By [@Im\_IrushiK](https://x.com/Im_IrushiK) · GPT-6.2 Astra · Action
+
+[![Broken Streets](../media/broken-streets/preview.webp)](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
+
+Move through a ruined city in a first-person simulation that runs from one HTML file.
+
+[Post](https://x.com/Im_IrushiK/status/2127432701825491183)
+
+### <a name="work-into-the-wilderness"></a>[Watch Into the Wilderness](https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4)
+
+By [@xikhar](https://x.com/xikhar) · GPT-6.2 Astra · Survival
+
+[![Into the Wilderness](../media/into-the-wilderness/preview.webp)](https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4)
+
+Fish in a mountain lake, gather wood and start a fire before night falls in the forest.
+
+[Post](https://x.com/xikhar/status/2123124656316219725)
+
+### <a name="work-red-rock-pod-race"></a>[Watch Red Rock Pod Race](https://video.twimg.com/amplify_video/2127930269663371265/vid/avc1/1280x720/1-XFvzVNjS4HCOfQ.mp4)
+
+By [@0xpeepai](https://x.com/0xpeepai) · GPT-6.2 Astra · Racing
+
+[![Red Rock Pod Race](../media/red-rock-pod-race/preview.webp)](https://video.twimg.com/amplify_video/2127930269663371265/vid/avc1/1280x720/1-XFvzVNjS4HCOfQ.mp4)
+
+Two engines tow a tiny cockpit between sandstone spires. An electric arc flashes across the gap as the pod takes a turn.
+
+[Post](https://x.com/0xpeepai/status/2127930347245449468)
+
+### <a name="work-hover-racing"></a>[Watch Hover Racing](https://video.twimg.com/amplify_video/2122765139741212672/vid/avc1/1920x1080/dF5sC--NEGzovPX7.mp4)
+
+By [@AnikaCodes](https://x.com/AnikaCodes) · GPT-6.2 Astra · Racing
+
+[![Hover Racing](../media/hover-racing/preview.webp)](https://video.twimg.com/amplify_video/2122765139741212672/vid/avc1/1920x1080/dF5sC--NEGzovPX7.mp4)
+
+Follow a red hovercraft along a night circuit as the city lights streak past.
+
+[Post](https://x.com/AnikaCodes/status/2122790120759980485)
+
+### <a name="work-neon-avenue"></a>[Watch Neon Avenue](https://video.twimg.com/amplify_video/2124166804977131520/vid/avc1/1920x1440/g5iLSCSVSlsNahJi.mp4)
+
+By [@Catnologix](https://x.com/Catnologix) · GPT-6.2 Astra · Driving
+
+[![Neon Avenue](../media/neon-avenue/preview.webp)](https://video.twimg.com/amplify_video/2124166804977131520/vid/avc1/1920x1440/g5iLSCSVSlsNahJi.mp4)
+
+Pick a driver and take a car onto the rain-slick streets of a city crowded with neon signs.
+
+[Post](https://x.com/Catnologix/status/2124166941396873302)
+
+### <a name="work-lighthouse-tow"></a>[Watch Lighthouse Tow](https://video.twimg.com/amplify_video/2128290489875001344/vid/avc1/1280x720/GPRSWUzG_sgemnu0.mp4)
+
+By [@kaji0x](https://x.com/kaji0x) · GPT-6.2 Astra · Simulation
+
+[![Lighthouse Tow](../media/lighthouse-tow/preview.webp)](https://video.twimg.com/amplify_video/2128290489875001344/vid/avc1/1280x720/GPRSWUzG_sgemnu0.mp4)
+
+Take a four-story lighthouse through a drawbridge without losing it from the back of your tug.
+
+[Post](https://x.com/kaji0x/status/2128291240563089759)
+
+### <a name="work-through-the-pines"></a>[Watch Through the Pines](https://video.twimg.com/amplify_video/2127691157882732544/vid/avc1/1920x1080/6ftg9hxVjZavFQTn.mp4)
+
+By [@RealFedeURU](https://x.com/RealFedeURU) · GPT-6.2 Astra · Platformer
+
+[![Through the Pines](../media/through-the-pines/preview.webp)](https://video.twimg.com/amplify_video/2127691157882732544/vid/avc1/1920x1080/6ftg9hxVjZavFQTn.mp4)
+
+Keep your footing on the roof of a moving train as it winds through a forest of dark pines.
+
+[Post](https://x.com/RealFedeURU/status/2127695413863923845)
 
 ## Claude Fable 5.2
 
@@ -1446,810 +2382,6 @@ Slip through the grass beside a river without attracting a hippo’s attention. 
 
 [Post](https://x.com/loneherd/status/2111253569802506746)
 
-## GPT-6.3 Astra
-
-### <a name="work-neon-gates"></a>[Watch Neon Gates](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
-
-By [@Avenoxai](https://x.com/Avenoxai) · GPT-6.3 Astra · Flight
-
-[![Neon Gates](../media/neon-gates/preview.webp)](https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4)
-
-Bank through glowing gates in a metallic canyon drawn entirely in Three.js.
-
-[Post](https://x.com/Avenoxai/status/2131502600424149452)
-
-### <a name="work-aftershock"></a>[Watch Aftershock](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4)
-
-By [@mattshumer\_](https://x.com/mattshumer_) · GPT-6.3 Astra · Destruction
-
-[![Aftershock](../media/aftershock/preview.webp)](https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4)
-
-Send cars and pieces of the street flying through the air as the buildings around you break apart.
-
-[Post](https://x.com/mattshumer_/status/2131474253505573013)
-
-### <a name="work-sunwind-aurelia"></a>[Watch Sunwind: Aurelia](https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4)
-
-By [@TokenGremlin](https://x.com/TokenGremlin) · GPT-6.3 Astra · Cycling
-
-[![Sunwind: Aurelia](../media/sunwind-aurelia/preview.webp)](https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/1280x720/Rgn_NlEOVj6yCBWQ.mp4)
-
-Take a bicycle out into an open countryside of sunflower fields, lakes and winding tracks.
-
-[Post](https://x.com/TokenGremlin/status/2131553197080576035)
-
-### <a name="work-farmstead"></a>[Watch Farmstead](https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4)
-
-By [@cagyjan1](https://x.com/cagyjan1) · GPT-6.3 Astra · Farming
-
-[![Farmstead](../media/farmstead/preview.webp)](https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4)
-
-Leave a little wooden cottage to tend the crops on a farm built from geometry generated in Blender.
-
-[Post](https://x.com/cagyjan1/status/2131612331314688254)
-
-### <a name="work-subway-after-dark"></a>[Watch Subway After Dark](https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/1920x1080/tf4lQWd-QjsmPe36.mp4)
-
-By [@bijanbowen](https://x.com/bijanbowen) · GPT-6.3 Astra · Action
-
-[![Subway After Dark](../media/subway-after-dark/preview.webp)](https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/1920x1080/tf4lQWd-QjsmPe36.mp4)
-
-Explore an underground station built from a single reference picture, with the trains just beyond the platform.
-
-[Post](https://x.com/bijanbowen/status/2131609575136890897)
-
-### <a name="work-tree-toppers"></a>[Watch Tree Toppers](https://video.twimg.com/amplify_video/2131887985255706624/vid/avc1/1080x1350/EE7mBxFI2ttlVOf7.mp4)
-
-By [@JoshDaws](https://x.com/JoshDaws) · GPT-6.3 Astra · Platformer
-
-[![Tree Toppers](../media/tree-toppers/preview.webp)](https://video.twimg.com/amplify_video/2131887985255706624/vid/avc1/1080x1350/EE7mBxFI2ttlVOf7.mp4)
-
-A toy soldier climbs a Christmas tree one ornament at a time. Bounce from a drum to a cable car on the way up.
-
-[Post](https://x.com/JoshDaws/status/2131888120065069135)
-
-### <a name="work-coastal-highway"></a>[Watch Coastal Highway](https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4)
-
-By [@SadAlbert10](https://x.com/SadAlbert10) · GPT-6.3 Astra · Racing
-
-[![Coastal Highway](../media/coastal-highway/preview.webp)](https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4)
-
-Follow a winding road in a sports car, with the sun hanging low over the guardrail.
-
-[Post](https://x.com/SadAlbert10/status/2131618042371354793)
-
-### <a name="work-sunflower-drive"></a>[Watch Sunflower Drive](https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4)
-
-By [@looper\_in\_time](https://x.com/looper_in_time) · GPT-6.3 Astra · Driving
-
-[![Sunflower Drive](../media/sunflower-drive/preview.webp)](https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4)
-
-Take a red car along a narrow road through a landscape of thick, swirling brushstrokes.
-
-[Post](https://x.com/looper_in_time/status/2131687745214914763)
-
-### <a name="work-shibuya-after-rain"></a>[Watch Shibuya After Rain](https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4)
-
-By [@SuguruKun\_ai](https://x.com/SuguruKun_ai) · GPT-6.3 Astra · Driving
-
-[![Shibuya After Rain](../media/shibuya-after-rain/preview.webp)](https://video.twimg.com/amplify_video/2131953215507927041/vid/avc1/1280x720/JZ2UCrOzvpny3xcp.mp4)
-
-Take a car from Shibuya Crossing up Dogenzaka. A pursuit winds through a rain-slick district populated by hundreds of vehicles.
-
-[Post](https://x.com/SuguruKun_ai/status/2131953259095204072)
-
-### <a name="work-wasteland-convoy"></a>[Watch Wasteland Convoy](https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/1920x1080/vP4FDEq--SZokysU.mp4)
-
-By [@kodavid](https://x.com/kodavid) · GPT-6.3 Astra · Driving
-
-[![Wasteland Convoy](../media/wasteland-convoy/preview.webp)](https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/1920x1080/vP4FDEq--SZokysU.mp4)
-
-Follow a convoy across a dusty plain, steering by the black columns of smoke on the horizon.
-
-[Post](https://x.com/kodavid/status/2131500124484653397)
-
-### <a name="work-mount-royal-run"></a>[Watch Mount Royal Run](https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/1920x1080/VUbP42iAN1z2c4gD.mp4)
-
-By [@KrisLachance](https://x.com/KrisLachance) · GPT-6.3 Astra · Snowboarding
-
-[![Mount Royal Run](../media/mount-royal-run/preview.webp)](https://video.twimg.com/amplify_video/2131875415970951168/vid/avc1/1920x1080/VUbP42iAN1z2c4gD.mp4)
-
-Drop in at the cross on Mount Royal, hop the lookout railing and ride down Peel Street into the middle of Montreal.
-
-[Post](https://x.com/KrisLachance/status/2131879754135408709)
-
-### <a name="work-the-occupied-village"></a>[Watch The Occupied Village](https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/1346x720/2cG6BYo9nt7YQNqM.mp4)
-
-By [@MrTacticalX](https://x.com/MrTacticalX) · GPT-6.3 Astra · Action
-
-[![The Occupied Village](../media/the-occupied-village/preview.webp)](https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/1346x720/2cG6BYo9nt7YQNqM.mp4)
-
-A first-person trip through the streets of a village caught in the Second World War.
-
-[Post](https://x.com/MrTacticalX/status/2131566945082163321)
-
-### <a name="work-corvin-56"></a>[Watch Corvin ’56](https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4)
-
-By [@bella\_artur](https://x.com/bella_artur) · GPT-6.3 Astra · Historical action
-
-[![Corvin ’56](../media/corvin-56/preview.webp)](https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4)
-
-Walk into the streets of Budapest during the Hungarian Revolution of 1956.
-
-[Post](https://x.com/bella_artur/status/2131719671632306414)
-
-### <a name="work-the-violet-vault"></a>[Watch The Violet Vault](https://video.twimg.com/amplify_video/2131711701128982528/vid/avc1/1920x1080/R1FyOJhMFu0Rvb2b.mp4)
-
-By [@Qusai\_Allaham](https://x.com/Qusai_Allaham) · GPT-6.3 Astra · Dungeon crawler
-
-[![The Violet Vault](../media/the-violet-vault/preview.webp)](https://video.twimg.com/amplify_video/2131711701128982528/vid/avc1/1920x1080/R1FyOJhMFu0Rvb2b.mp4)
-
-A tiny explorer picks a path through a crumbling maze. Spiders, broken pillars and purple light spill across the floor.
-
-[Post](https://x.com/Qusai_Allaham/status/2131713794342621625)
-
-### <a name="work-xenoguard"></a>[Watch Xenoguard](https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/1392x720/CkQRz10foNpM22nv.mp4)
-
-By [@alexcooldev](https://x.com/alexcooldev) · GPT-6.3 Astra · Tower defense
-
-[![Xenoguard](../media/xenoguard/preview.webp)](https://video.twimg.com/amplify_video/2131838980983537664/vid/avc1/1392x720/CkQRz10foNpM22nv.mp4)
-
-Two portals feed a figure-eight road. Place towers where their ranges overlap to keep ten waves away from the crystal.
-
-[Post](https://x.com/alexcooldev/status/2131840938893087001)
-
-### <a name="work-ion-ruins"></a>[Watch Ion Ruins](https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4)
-
-By [@DeryaTR\_](https://x.com/DeryaTR_) · GPT-6.3 Astra · Platformer
-
-[![Ion Ruins](../media/ion-ruins/preview.webp)](https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4)
-
-Jump between moss-covered ledges above deep water in a side-scrolling alien landscape.
-
-[Post](https://x.com/DeryaTR_/status/2131516075418567002)
-
-### <a name="work-the-red-knight"></a>[Watch The Red Knight](https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4)
-
-By [@intheworldofai](https://x.com/intheworldofai) · GPT-6.3 Astra · Action RPG
-
-[![The Red Knight](../media/the-red-knight/preview.webp)](https://video.twimg.com/amplify_video/2131610824636518400/vid/avc1/1920x1080/NV6wQ_NZgCVeOZsl.mp4)
-
-A knight in a red cloak crosses an autumn wood. Surviving the first phase of a boss fight only gets you halfway there.
-
-[Post](https://x.com/intheworldofai/status/2131610999903920218)
-
-### <a name="work-pocket-atlas"></a>[Watch Pocket Atlas](https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4)
-
-By [@yorkeccak](https://x.com/yorkeccak) · GPT-6.3 Astra · Pool
-
-[![Pocket Atlas](../media/pocket-atlas/preview.webp)](https://video.twimg.com/amplify_video/2131729044588613632/vid/avc1/1080x1350/HS4S1BOh0vVGKrsO.mp4)
-
-Sink six balls on tables shaped like places. A bank shot that works in Texas is a different proposition in Vietnam.
-
-[Post](https://x.com/yorkeccak/status/2131731409853370508)
-
-### <a name="work-stormbreak-cove"></a>[Watch Stormbreak Cove](https://video.twimg.com/amplify_video/2131500908701732864/vid/avc1/1664x1080/TxVaXZOKxM1trkqB.mp4)
-
-By [@johnfurr538500](https://x.com/johnfurr538500) · GPT-6.3 Astra · Golf
-
-[![Stormbreak Cove](../media/stormbreak-cove/preview.webp)](https://video.twimg.com/amplify_video/2131500908701732864/vid/avc1/1664x1080/TxVaXZOKxM1trkqB.mp4)
-
-The first hole is a par three across a rocky inlet. A gust off the water can push a tee shot well off course.
-
-[Post](https://x.com/johnfurr538500/status/2131501203842371800)
-
-### <a name="work-startup-kid-maple-lane"></a>[Watch Startup Kid: Maple Lane](https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/1346x720/Rpdv9n688MyXvNWM.mp4)
-
-By [@itsdavemartin](https://x.com/itsdavemartin) · GPT-6.3 Astra · Management
-
-[![Startup Kid: Maple Lane](../media/startup-kid-maple-lane/preview.webp)](https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/1346x720/Rpdv9n688MyXvNWM.mp4)
-
-Try running a business in a neighborhood of market stalls, small shops and passing customers.
-
-[Post](https://x.com/itsdavemartin/status/2131731302869336080)
-
-### <a name="work-le-epic-social-democracy-congress"></a>[Watch Le Epic Social Democracy Congress](https://video.twimg.com/amplify_video/2131719825776951296/vid/avc1/1274x716/9olcz4xHTkf7cfbn.mp4)
-
-By [@misebo2001](https://x.com/misebo2001) · GPT-6.3 Astra · Adventure
-
-[![Le Epic Social Democracy Congress](../media/le-epic-social-democracy-congress/preview.webp)](https://video.twimg.com/amplify_video/2131719825776951296/vid/avc1/1274x716/9olcz4xHTkf7cfbn.mp4)
-
-Play as Ferdinand Lassalle and recruit new comrades among the delegates at a colorful political congress.
-
-[Post](https://x.com/misebo2001/status/2131720258503471555)
-
-### <a name="work-warszawa-2047"></a>[Watch Warszawa 2047](https://video.twimg.com/amplify_video/2131693639139004416/vid/avc1/1280x720/7yhQga0DSLSEiNEY.mp4)
-
-By [@Paul\_\_Crow](https://x.com/Paul__Crow) · GPT-6.3 Astra · Survival
-
-[![Warszawa 2047](../media/warszawa-2047/preview.webp)](https://video.twimg.com/amplify_video/2131693639139004416/vid/avc1/1280x720/7yhQga0DSLSEiNEY.mp4)
-
-An alien invasion hits Warsaw. Rescue people on Marszałkowska Street as the city falls apart around you.
-
-[Post](https://x.com/Paul__Crow/status/2131694913859268853)
-
-### <a name="work-ink-blade"></a>[Watch Ink Blade](https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/1920x1080/Gu4rjqG5CYN9ZQc2.mp4)
-
-By [@dynamicwangs](https://x.com/dynamicwangs) · GPT-6.3 Astra · Roguelike
-
-[![Ink Blade](../media/ink-blade/preview.webp)](https://video.twimg.com/amplify_video/2131903261154426880/vid/avc1/1920x1080/Gu4rjqG5CYN9ZQc2.mp4)
-
-Move through a bamboo grove painted in gray ink. Each swing leaves a different streak as leaves tumble across the path.
-
-[Post](https://x.com/dynamicwangs/status/2131907466749448477)
-
-### <a name="work-neon-heights-dead-air"></a>[Watch Neon Heights: Dead Air](https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4)
-
-By [@DeryaTR\_](https://x.com/DeryaTR_) · GPT-6.3 Astra · Platformer
-
-[![Neon Heights: Dead Air](../media/neon-heights-dead-air/preview.webp)](https://video.twimg.com/amplify_video/2131489632105775104/vid/avc1/1920x1080/FvaIHuCPPoRVoVQS.mp4)
-
-A luminous fish glides through the skyline while a tiny runner jumps between rooftops and chains together relays.
-
-[Post](https://x.com/DeryaTR_/status/2131489960997916872)
-
-### <a name="work-shiftforge"></a>[Watch Shiftforge](https://video.twimg.com/amplify_video/2131849892561883136/vid/avc1/1920x1080/CGfjoXOXrNymWPOF.mp4)
-
-By [@AravSrinivas](https://x.com/AravSrinivas) · GPT-6.3 Astra · Action
-
-[![Shiftforge](../media/shiftforge/preview.webp)](https://video.twimg.com/amplify_video/2131849892561883136/vid/avc1/1920x1080/CGfjoXOXrNymWPOF.mp4)
-
-Switch between a vehicle and a walking robot. Clear each planet to unlock the next of six worlds.
-
-[Post](https://x.com/AravSrinivas/status/2131850007171244512)
-
-### <a name="work-rift-circuit"></a>[Watch Rift Circuit](https://video.twimg.com/amplify_video/2131783850023952385/vid/avc1/720x1558/QAW4LrzvqDJjOcke.mp4)
-
-By [@MelihKarakelle](https://x.com/MelihKarakelle) · GPT-6.3 Astra · Racing
-
-[![Rift Circuit](../media/rift-circuit/preview.webp)](https://video.twimg.com/amplify_video/2131783850023952385/vid/avc1/720x1558/QAW4LrzvqDJjOcke.mp4)
-
-Thread a little pink pod through Scorch Pass. Colored rivals are real players, white ones are bots.
-
-[Post](https://x.com/MelihKarakelle/status/2131783967187890384)
-
-### <a name="work-skyrift"></a>[Watch Skyrift](https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/1468x720/pVxAKx835lxSE5B2.mp4)
-
-By [@lucian\_\_03](https://x.com/lucian__03) · GPT-6.3 Astra · Flight
-
-[![Skyrift](../media/skyrift/preview.webp)](https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/1468x720/pVxAKx835lxSE5B2.mp4)
-
-Pilot a small craft between the rock walls and glowing arches of a flooded canyon.
-
-[Post](https://x.com/lucian__03/status/2131674140650426604)
-
-### <a name="work-dockyard-duel"></a>[Watch Dockyard Duel](https://video.twimg.com/amplify_video/2131863265709899776/vid/avc1/1280x720/rCzmra4X2STh8ALf.mp4)
-
-By [@random\_9a3f2](https://x.com/random_9a3f2) · GPT-6.3 Astra · Arena
-
-[![Dockyard Duel](../media/dockyard-duel/preview.webp)](https://video.twimg.com/amplify_video/2131863265709899776/vid/avc1/1280x720/rCzmra4X2STh8ALf.mp4)
-
-Two rivals dash between containers beneath a giant ring in the sky. The first player to five points takes the match.
-
-[Post](https://x.com/random_9a3f2/status/2131863485554237772)
-
-### <a name="work-gilt-tide"></a>[Watch Gilt Tide](https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4)
-
-By [@shub0414](https://x.com/shub0414) · GPT-6.3 Astra · Driving
-
-[![Gilt Tide](../media/gilt-tide/preview.webp)](https://video.twimg.com/amplify_video/2131727068337737728/vid/avc1/1280x720/hbFQIjyUJg9upOIK.mp4)
-
-The first job is to lose a patrol on the beachfront. The city has 35 different models built with Python in Blender.
-
-[Post](https://x.com/shub0414/status/2131727201284571562)
-
-### <a name="work-ridge-07"></a>[Watch Ridge 07](https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4)
-
-By [@fekdaoui](https://x.com/fekdaoui) · GPT-6.3 Astra · Rally
-
-[![Ridge 07](../media/ridge-07/preview.webp)](https://video.twimg.com/amplify_video/2131726968554950657/vid/avc1/1920x1080/DhnXXtSzXYwgDsVv.mp4)
-
-Race six pickups through a dusty pass. Squeeze between a rival and a row of power poles to take the lead.
-
-[Post](https://x.com/fekdaoui/status/2131727164479361045)
-
-### <a name="work-twisted-together-2"></a>[Watch Twisted Together 2](https://video.twimg.com/amplify_video/2131821187252830208/vid/avc1/1280x720/vkQY03su_nVP89Ph.mp4)
-
-By [@GameDevMicah](https://x.com/GameDevMicah) · GPT-6.3 Astra · Co-op
-
-[![Twisted Together 2](../media/twisted-together-2/preview.webp)](https://video.twimg.com/amplify_video/2131821187252830208/vid/avc1/1280x720/vkQY03su_nVP89Ph.mp4)
-
-Steer two tornadoes through a town. The list of dares includes making three waterspouts and tossing seven sheep into the air.
-
-[Post](https://x.com/GameDevMicah/status/2131821298028552269)
-
-### <a name="work-shiba-express"></a>[Watch Shiba Express](https://video.twimg.com/amplify_video/2131833221826666496/vid/avc1/1920x1080/R_koVkJKoIyBcvj5.mp4)
-
-By [@Smallzero](https://x.com/Smallzero) · GPT-6.3 Astra · Racing
-
-[![Shiba Express](../media/shiba-express/preview.webp)](https://video.twimg.com/amplify_video/2131833221826666496/vid/avc1/1920x1080/R_koVkJKoIyBcvj5.mp4)
-
-Tune a coupe, then drive it through a city in changing weather. Keep an eye on how much damage the car takes.
-
-[Post](https://x.com/Smallzero/status/2131834082359468240)
-
-### <a name="work-emergence"></a>[Watch Emergence](https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1146x720/tonYllggO-AjG59K.mp4)
-
-By [@aiiii498](https://x.com/aiiii498) · GPT-6.3 Astra · Adventure
-
-[![Emergence](../media/emergence/preview.webp)](https://video.twimg.com/amplify_video/2131676278772363264/vid/avc1/1146x720/tonYllggO-AjG59K.mp4)
-
-Gather fireflies beneath a golden tree to awaken five stone monuments. The lights reflect in the flooded temple floor.
-
-[Post](https://x.com/aiiii498/status/2131676905854353818)
-
-### <a name="work-the-arcades-night-sprint"></a>[Watch The Arcades: Night Sprint](https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/1280x720/-AL1IwxmrhAehYs2.mp4)
-
-By [@vib3coded](https://x.com/vib3coded) · GPT-6.3 Astra · Racing
-
-[![The Arcades: Night Sprint](../media/the-arcades-night-sprint/preview.webp)](https://video.twimg.com/amplify_video/2131933288650403840/vid/avc1/1280x720/-AL1IwxmrhAehYs2.mp4)
-
-Slip into the draft of seven rivals on a rain-soaked street circuit. Pink and blue signs flash by as the pack spreads out.
-
-[Post](https://x.com/vib3coded/status/2131933685738016863)
-
-### <a name="work-shibuya-after-the-fall"></a>[Watch Shibuya: After the Fall](https://video.twimg.com/amplify_video/2131753846968053760/vid/avc1/1280x720/7NJWN-GEUM0X4ZfY.mp4)
-
-By [@medal\_kuro](https://x.com/medal_kuro) · GPT-6.3 Astra · Survival
-
-[![Shibuya: After the Fall](../media/shibuya-after-the-fall/preview.webp)](https://video.twimg.com/amplify_video/2131753846968053760/vid/avc1/1280x720/7NJWN-GEUM0X4ZfY.mp4)
-
-Find your way through a ruined Shibuya. A street map of the station district gives way to a chase across the crossing.
-
-[Post](https://x.com/medal_kuro/status/2131753965520027709)
-
-### <a name="work-cloudcrown-valley"></a>[Watch Cloudcrown Valley](https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4)
-
-By [@lanshu](https://x.com/lanshu) · GPT-6.3 Astra · Adventure
-
-[![Cloudcrown Valley](../media/cloudcrown-valley/preview.webp)](https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4)
-
-Cross a bright valley of orange trees, windmills and tiny roofs surrounded by snow-capped peaks.
-
-[Post](https://x.com/lanshu/status/2131520819851592024)
-
-### <a name="work-riftfall-the-last-beacon"></a>[Watch Riftfall: The Last Beacon](https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4)
-
-By [@Lummox\_eth](https://x.com/Lummox_eth) · GPT-6.3 Astra · Survival
-
-[![Riftfall: The Last Beacon](../media/riftfall-the-last-beacon/preview.webp)](https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4)
-
-Four waves of alien invaders stand between you and the final boss. A black hole hangs over the battlefield.
-
-[Post](https://x.com/Lummox_eth/status/2131767529282376074)
-
-### <a name="work-grid-hour"></a>[Watch Grid Hour](https://video.twimg.com/amplify_video/2131750444653551616/vid/avc1/1920x1080/PxDy4p8c0DAPb2Z5.mp4)
-
-By [@\_0xaryan](https://x.com/_0xaryan) · GPT-6.3 Astra · Racing
-
-[![Grid Hour](../media/grid-hour/preview.webp)](https://video.twimg.com/amplify_video/2131750444653551616/vid/avc1/1920x1080/PxDy4p8c0DAPb2Z5.mp4)
-
-A pack of drivers gathers in the port district at dusk. The prize for winning the daily race is a gold finish for your car.
-
-[Post](https://x.com/_0xaryan/status/2131764358275604868)
-
-### <a name="work-ember-moon"></a>[Watch Ember Moon](https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4)
-
-By [@leo114119](https://x.com/leo114119) · GPT-6.3 Astra · Roguelite
-
-[![Ember Moon](../media/ember-moon/preview.webp)](https://video.twimg.com/amplify_video/2131716396354813952/vid/avc1/1894x846/cim3Wzd_L1TPnIGz.mp4)
-
-Pick a fighting style and choose one of three upgrades after each stage. The bosses have a second phase.
-
-[Post](https://x.com/leo114119/status/2131731543391437207)
-
-### <a name="work-apex-postcard"></a>[Watch Apex Postcard](https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4)
-
-By [@PenguinWeb3](https://x.com/PenguinWeb3) · GPT-6.3 Astra · Racing
-
-[![Apex Postcard](../media/apex-postcard/preview.webp)](https://video.twimg.com/amplify_video/2131723996424986624/vid/avc1/1270x746/k8I3B3G2r2jh9PgQ.mp4)
-
-Tuck in behind another car for a burst of speed. Eight cars share a three-lap mountain circuit beneath hot-air balloons.
-
-[Post](https://x.com/PenguinWeb3/status/2131724115522531371)
-
-### <a name="work-nekomori-ice"></a>[Watch Nekomori Ice](https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4)
-
-By [@OnwUh12](https://x.com/OnwUh12) · GPT-6.3 Astra · Stacking
-
-[![Nekomori Ice](../media/nekomori-ice/preview.webp)](https://video.twimg.com/amplify_video/2131655052985303040/vid/avc1/1080x1920/LzyQ8ho-vwoVI4Wc.mp4)
-
-Tap to stack cat-shaped scoops on a waffle cone. Build high enough and the northern lights come into view.
-
-[Post](https://x.com/OnwUh12/status/2131655096811622860)
-
-### <a name="work-apexwave"></a>[Watch Apexwave](https://video.twimg.com/amplify_video/2131651880971546625/vid/avc1/1760x1080/7PYw83qdMwPA935c.mp4)
-
-By [@mylifcc](https://x.com/mylifcc) · GPT-6.3 Astra · Racing
-
-[![Apexwave](../media/apexwave/preview.webp)](https://video.twimg.com/amplify_video/2131651880971546625/vid/avc1/1760x1080/7PYw83qdMwPA935c.mp4)
-
-Choose between the Vortex, Strada and Falcon. Three tracks and seven computer opponents fit in a single offline file.
-
-[Post](https://x.com/mylifcc/status/2131669635221041653)
-
-### <a name="work-beachfront-sprint"></a>[Watch Beachfront Sprint](https://video.twimg.com/amplify_video/2131695013574971392/vid/avc1/1920x1080/5ZcEqTzgKHzRkiTw.mp4)
-
-By [@Xiemaimai610](https://x.com/Xiemaimai610) · GPT-6.3 Astra · Racing
-
-[![Beachfront Sprint](../media/beachfront-sprint/preview.webp)](https://video.twimg.com/amplify_video/2131695013574971392/vid/avc1/1920x1080/5ZcEqTzgKHzRkiTw.mp4)
-
-Palm trees and glass towers line the straight. The pack bunches up at the first corner of this seaside race.
-
-[Post](https://x.com/Xiemaimai610/status/2131695133464973673)
-
-### <a name="work-last-train-out"></a>[Watch Last Train Out](https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4)
-
-By [@0xTanlang](https://x.com/0xTanlang) · GPT-6.3 Astra · Survival
-
-[![Last Train Out](../media/last-train-out/preview.webp)](https://video.twimg.com/amplify_video/2131750193246896128/vid/avc1/1920x1080/7tzIzEtIp626UAXE.mp4)
-
-A rescue train is on the way. Make it through a storm and across a city full of zombies in time to board.
-
-[Post](https://x.com/0xTanlang/status/2131767279511805982)
-
-### <a name="work-breakridge"></a>[Watch Breakridge](https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4)
-
-By [@rehan\_shei](https://x.com/rehan_shei) · GPT-6.3 Astra · Destruction
-
-[![Breakridge](../media/breakridge/preview.webp)](https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4)
-
-Punch holes in a neighborhood of blocky buildings. The upper stories come down with the ground floor.
-
-[Post](https://x.com/rehan_shei/status/2131575007763660863)
-
-### <a name="work-sunbreak-gt"></a>[Watch Sunbreak GT](https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4)
-
-By [@0xTanlang](https://x.com/0xTanlang) · GPT-6.3 Astra · Racing
-
-[![Sunbreak GT](../media/sunbreak-gt/preview.webp)](https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4)
-
-Chase the light at dusk, weaving through traffic in a sports car modeled in Blender.
-
-[Post](https://x.com/0xTanlang/status/2131751172973400122)
-
-### <a name="work-drift-park-pro-1"></a>[Watch Drift Park Pro-1](https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4)
-
-By [@Ibrahim68824060](https://x.com/Ibrahim68824060) · GPT-6.3 Astra · Driving
-
-[![Drift Park Pro-1](../media/drift-park-pro-1/preview.webp)](https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4)
-
-Slide into tight parking spaces across thirty levels. Switch camera angles for a better look at the lines.
-
-[Post](https://x.com/Ibrahim68824060/status/2131731397744214426)
-
-### <a name="work-kizil-hat"></a>[Watch Kızıl Hat](https://video.twimg.com/amplify_video/2131749648427610112/vid/avc1/1920x1080/AVjz8y23LCfvpYES.mp4)
-
-By [@omercoskun\_tech](https://x.com/omercoskun_tech) · GPT-6.3 Astra · Action
-
-[![Kızıl Hat](../media/kizil-hat/preview.webp)](https://video.twimg.com/amplify_video/2131749648427610112/vid/avc1/1920x1080/AVjz8y23LCfvpYES.mp4)
-
-Cross an industrial skyline at sunset in a side-scrolling game with a palette of oranges and deep blues.
-
-[Post](https://x.com/omercoskun_tech/status/2131751163162661226)
-
-### <a name="work-ink-circuit"></a>[Watch Ink Circuit](https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4)
-
-By [@leo114119](https://x.com/leo114119) · GPT-6.3 Astra · Racing
-
-[![Ink Circuit](../media/ink-circuit/preview.webp)](https://video.twimg.com/amplify_video/2131713699127926784/vid/avc1/1280x570/vy5wogRZip9qudKI.mp4)
-
-Collect orbs to color a black-and-white city. Fold the highway into a flat comic panel and unfold it again mid-race.
-
-[Post](https://x.com/leo114119/status/2131720734309277794)
-
-### <a name="work-toyland-star-hunt"></a>[Watch Toyland: Star Hunt](https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4)
-
-By [@M\_MasoodArain](https://x.com/M_MasoodArain) · GPT-6.3 Astra · Collecting
-
-[![Toyland: Star Hunt](../media/toyland-star-hunt/preview.webp)](https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4)
-
-Search a toy box for twenty-four hidden stars. Try the four working rides or strap on a jetpack to reach the high shelves.
-
-[Post](https://x.com/M_MasoodArain/status/2131762455236018307)
-
-### <a name="work-pocket-fleet"></a>[Watch Pocket Fleet](https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/1768x1080/JDUK6zsBpZEV_dcR.mp4)
-
-By [@FEIlXIE](https://x.com/FEIlXIE) · GPT-6.3 Astra · Arcade
-
-[![Pocket Fleet](../media/pocket-fleet/preview.webp)](https://video.twimg.com/amplify_video/2131704211381596160/vid/avc1/1768x1080/JDUK6zsBpZEV_dcR.mp4)
-
-An entire fleet fits in your hands. Send little vehicles bouncing across a field full of bright green opponents.
-
-[Post](https://x.com/FEIlXIE/status/2131706593469509779)
-
-### <a name="work-ares-mars-ride"></a>[Watch Ares: Mars Ride](https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4)
-
-By [@DeaglePc](https://x.com/DeaglePc) · GPT-6.3 Astra · Driving
-
-[![Ares: Mars Ride](../media/ares-mars-ride/preview.webp)](https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4)
-
-Ride a rover along a Martian obstacle course. Launch off a ramp, turn in midair and try to land upright.
-
-[Post](https://x.com/DeaglePc/status/2131727399922381299)
-
-### <a name="work-curling"></a>[Watch Curling](https://video.twimg.com/amplify_video/2131674150368362496/vid/avc1/1080x1350/j1RBWVBYokNv4cJx.mp4)
-
-By [@fandaflames](https://x.com/fandaflames) · GPT-6.3 Astra · Sports
-
-[![Curling](../media/curling/preview.webp)](https://video.twimg.com/amplify_video/2131674150368362496/vid/avc1/1080x1350/j1RBWVBYokNv4cJx.mp4)
-
-Place the broom, send a stone down the ice and try to finish closest to the center of the house.
-
-[Post](https://x.com/fandaflames/status/2131674185399222742)
-
-### <a name="work-tidal-coil"></a>[Watch Tidal Coil](https://video.twimg.com/amplify_video/2131556205323816960/vid/avc1/1080x1350/GwTCumX6wFlWU1vW.mp4)
-
-By [@\_nilni](https://x.com/_nilni) · GPT-6.3 Astra · Arcade
-
-[![Tidal Coil](../media/tidal-coil/preview.webp)](https://video.twimg.com/amplify_video/2131556205323816960/vid/avc1/1080x1350/GwTCumX6wFlWU1vW.mp4)
-
-Guide a glowing dragon around a reef, drawing loops as you swim past koi and larger foes.
-
-[Post](https://x.com/_nilni/status/2131556607414976764)
-
-### <a name="work-wildlands-the-lost-valley"></a>[Watch Wildlands: The Lost Valley](https://video.twimg.com/amplify_video/2131687790060732416/vid/avc1/1872x1118/ECIbyOtRJcMqPhRh.mp4)
-
-By [@Saurav\_sah11](https://x.com/Saurav_sah11) · GPT-6.3 Astra · Survival
-
-[![Wildlands: The Lost Valley](../media/wildlands-the-lost-valley/preview.webp)](https://video.twimg.com/amplify_video/2131687790060732416/vid/avc1/1872x1118/ECIbyOtRJcMqPhRh.mp4)
-
-Create a wilderness world and explore its forests and valleys with up to three friends.
-
-[Post](https://x.com/Saurav_sah11/status/2131700115744469145)
-
-### <a name="work-eclipse-racing"></a>[Watch Eclipse Racing](https://video.twimg.com/amplify_video/2131723800790351872/vid/avc1/1280x720/c6bNa_xOEBzeVX6M.mp4)
-
-By [@themianoo](https://x.com/themianoo) · GPT-6.3 Astra · Racing
-
-[![Eclipse Racing](../media/eclipse-racing/preview.webp)](https://video.twimg.com/amplify_video/2131723800790351872/vid/avc1/1280x720/c6bNa_xOEBzeVX6M.mp4)
-
-Race beneath a black sun on eight tracks, past floating buildings and ghost cars reflected in the wet road.
-
-[Post](https://x.com/themianoo/status/2131724162859454897)
-
-### <a name="work-windvale"></a>[Watch Windvale](https://video.twimg.com/amplify_video/2131715560606195712/vid/avc1/1280x720/0RVH47OnbD0lcYuH.mp4)
-
-By [@xiaowo1800](https://x.com/xiaowo1800) · GPT-6.3 Astra · Cycling
-
-[![Windvale](../media/windvale/preview.webp)](https://video.twimg.com/amplify_video/2131715560606195712/vid/avc1/1280x720/0RVH47OnbD0lcYuH.mp4)
-
-Ride a country track through fields of sunflowers. Each bloom you pick up puts the wind at your back.
-
-[Post](https://x.com/xiaowo1800/status/2131716963684765983)
-
-### <a name="work-cherry-drop"></a>[Watch Cherry Drop](https://video.twimg.com/amplify_video/2131724654310199296/vid/avc1/574x870/zHamUXYt09mWjXX8.mp4)
-
-By [@CharlieChow1999](https://x.com/CharlieChow1999) · GPT-6.3 Astra · Arcade
-
-[![Cherry Drop](../media/cherry-drop/preview.webp)](https://video.twimg.com/amplify_video/2131724654310199296/vid/avc1/574x870/zHamUXYt09mWjXX8.mp4)
-
-Drop a cherry into a field of pegs and watch its path zigzag toward the prizes below.
-
-[Post](https://x.com/CharlieChow1999/status/2131724824057979087)
-
-### <a name="work-honeydrop"></a>[Watch Honeydrop](https://video.twimg.com/amplify_video/2131556846817456128/vid/avc1/1080x1350/jt2kfJAAcmbIvDOX.mp4)
-
-By [@\_nilni](https://x.com/_nilni) · GPT-6.3 Astra · Pachinko
-
-[![Honeydrop](../media/honeydrop/preview.webp)](https://video.twimg.com/amplify_video/2131556846817456128/vid/avc1/1080x1350/jt2kfJAAcmbIvDOX.mp4)
-
-Send bees bouncing through a field of flowers and pegs in a pocket-sized incremental game.
-
-[Post](https://x.com/_nilni/status/2131557232110404011)
-
-### <a name="work-lantian-county"></a>[Watch Lantian County](https://video.twimg.com/amplify_video/2131653763052228609/vid/avc1/1486x720/SKNgt0AkcJY08zUL.mp4)
-
-By [@andau\_l43816](https://x.com/andau_l43816) · GPT-6.3 Astra · Driving
-
-[![Lantian County](../media/lantian-county/preview.webp)](https://video.twimg.com/amplify_video/2131653763052228609/vid/avc1/1486x720/SKNgt0AkcJY08zUL.mp4)
-
-Take a car down the broad avenues of a small Chinese city reconstructed from the creator’s memories of home.
-
-[Post](https://x.com/andau_l43816/status/2131656895698260212)
-
-### <a name="work-shenzhen-defender"></a>[Watch Shenzhen Defender](https://video.twimg.com/amplify_video/2131696740474773504/vid/avc1/1920x1080/Mfvp1cC5E3spkXbV.mp4)
-
-By [@goodvbcode](https://x.com/goodvbcode) · GPT-6.3 Astra · Action
-
-[![Shenzhen Defender](../media/shenzhen-defender/preview.webp)](https://video.twimg.com/amplify_video/2131696740474773504/vid/avc1/1920x1080/Mfvp1cC5E3spkXbV.mp4)
-
-A giant robot towers over a rainy Shenzhen. Recognizable city landmarks become the backdrop to the battle.
-
-[Post](https://x.com/goodvbcode/status/2131697154767114269)
-
-### <a name="work-velora-a-musical-odyssey"></a>[Watch Velora: A Musical Odyssey](https://video.twimg.com/amplify_video/2131755010794897408/vid/avc1/720x1564/p_NprM245JXzcvxi.mp4)
-
-By [@pulssart](https://x.com/pulssart) · GPT-6.3 Astra · Music
-
-[![Velora: A Musical Odyssey](../media/velora-a-musical-odyssey/preview.webp)](https://video.twimg.com/amplify_video/2131755010794897408/vid/avc1/720x1564/p_NprM245JXzcvxi.mp4)
-
-Follow a ribbon of light through a changing sky in a short musical flight.
-
-[Post](https://x.com/pulssart/status/2131755294380159194)
-
-### <a name="work-kestrel"></a>[Watch Kestrel](https://video.twimg.com/amplify_video/2131498434951589888/vid/avc1/1280x720/HlCvwvdVEcouOmsP.mp4)
-
-By [@RedcodeDream](https://x.com/RedcodeDream) · GPT-6.3 Astra · Racing
-
-[![Kestrel](../media/kestrel/preview.webp)](https://video.twimg.com/amplify_video/2131498434951589888/vid/avc1/1280x720/HlCvwvdVEcouOmsP.mp4)
-
-Choose a sleek hovercraft and race it around a banked futuristic circuit.
-
-[Post](https://x.com/RedcodeDream/status/2131498459681497367)
-
-### <a name="work-volt-rush-pulse"></a>[Watch Volt Rush: Pulse](https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4)
-
-By [@DistinctLee](https://x.com/DistinctLee) · GPT-6.3 Astra · Racing
-
-[![Volt Rush: Pulse](../media/volt-rush-pulse/preview.webp)](https://video.twimg.com/amplify_video/2131722719083278336/vid/avc1/1920x1080/v-GHkFKd4ro_qR16.mp4)
-
-Pick an electric car and take it out onto a South African race course.
-
-[Post](https://x.com/DistinctLee/status/2131723255769657829)
-
-### <a name="work-novastrike"></a>[Watch Novastrike](https://video.twimg.com/amplify_video/2131742801117446145/vid/avc1/720x1280/RdoF0aSD9_IDTXNJ.mp4)
-
-By [@cuichunxue1984](https://x.com/cuichunxue1984) · GPT-6.3 Astra · Space flight
-
-[![Novastrike](../media/novastrike/preview.webp)](https://video.twimg.com/amplify_video/2131742801117446145/vid/avc1/720x1280/RdoF0aSD9_IDTXNJ.mp4)
-
-Leave a trail of light as you swing a small spacecraft past a ringed planet.
-
-[Post](https://x.com/cuichunxue1984/status/2131742883409715683)
-
-### <a name="work-mach-canyon"></a>[Watch Mach Canyon](https://video.twimg.com/amplify_video/2131756367015038976/vid/avc1/1920x1080/xpymPiHoNlReVgOU.mp4)
-
-By [@silencehui\_ai](https://x.com/silencehui_ai) · GPT-6.3 Astra · Flight
-
-[![Mach Canyon](../media/mach-canyon/preview.webp)](https://video.twimg.com/amplify_video/2131756367015038976/vid/avc1/1920x1080/xpymPiHoNlReVgOU.mp4)
-
-Thread a jet through glowing rings in a narrow canyon while a synthesized engine rises in pitch.
-
-[Post](https://x.com/silencehui_ai/status/2131756639518875713)
-
-### <a name="work-wreckside"></a>[Watch Wreckside](https://video.twimg.com/amplify_video/2131763974026731521/vid/avc1/1246x720/G8O9EpIuCusjxEDv.mp4)
-
-By [@fuzzyxbt](https://x.com/fuzzyxbt) · GPT-6.3 Astra · Destruction
-
-[![Wreckside](../media/wreckside/preview.webp)](https://video.twimg.com/amplify_video/2131763974026731521/vid/avc1/1246x720/G8O9EpIuCusjxEDv.mp4)
-
-Tear through a city block by block. The streets have names, the bakeries have signs and almost everything breaks.
-
-[Post](https://x.com/fuzzyxbt/status/2131764019664941193)
-
-### <a name="work-angkor-treasure-run"></a>[Watch Angkor Treasure Run](https://video.twimg.com/amplify_video/2131764800954957825/vid/avc1/1080x1920/EdP728-vnI_qGQal.mp4)
-
-By [@hinsopheap](https://x.com/hinsopheap) · GPT-6.3 Astra · Runner
-
-[![Angkor Treasure Run](../media/angkor-treasure-run/preview.webp)](https://video.twimg.com/amplify_video/2131764800954957825/vid/avc1/1080x1920/EdP728-vnI_qGQal.mp4)
-
-Pick a line along a jungle trail, weaving through ruins and collecting treasure as the path narrows.
-
-[Post](https://x.com/hinsopheap/status/2131764899294449704)
-
-## GPT-6.2 Astra
-
-### <a name="work-pixel-jet"></a>[Watch Pixel Jet](https://video.twimg.com/amplify_video/2122800013923233792/vid/avc1/1728x1080/xliRfhn8xrpTnfd5.mp4)
-
-By [@vib3coded](https://x.com/vib3coded) · GPT-6.2 Astra · Flight
-
-[![Pixel Jet](../media/pixel-jet/preview.webp)](https://video.twimg.com/amplify_video/2122800013923233792/vid/avc1/1728x1080/xliRfhn8xrpTnfd5.mp4)
-
-Barrel-roll over a lake, skim the clouds and switch to the cockpit view in a pixel-art flight game.
-
-[Post](https://x.com/vib3coded/status/2122800268706259244)
-
-### <a name="work-ascii-skate"></a>[Watch ASCII Skate](https://video.twimg.com/amplify_video/2130249108564692993/vid/avc1/1920x1080/xZGE_ei_q6g_fet9.mp4)
-
-By [@bijanbowen](https://x.com/bijanbowen) · GPT-6.2 Astra · Skating
-
-[![ASCII Skate](../media/ascii-skate/preview.webp)](https://video.twimg.com/amplify_video/2130249108564692993/vid/avc1/1920x1080/xZGE_ei_q6g_fet9.mp4)
-
-String tricks together on a neon half-pipe where every surface is made of colored text characters.
-
-[Post](https://x.com/bijanbowen/status/2130249278014775351)
-
-### <a name="work-twin-suns"></a>[Watch Twin Suns](https://video.twimg.com/amplify_video/2126738548833312768/vid/avc1/1920x1080/5YuRnk5kXXfJqFX1.mp4)
-
-By [@vib3coded](https://x.com/vib3coded) · GPT-6.2 Astra · Racing
-
-[![Twin Suns](../media/twin-suns/preview.webp)](https://video.twimg.com/amplify_video/2126738548833312768/vid/avc1/1920x1080/5YuRnk5kXXfJqFX1.mp4)
-
-Race a spaceship through a desert canyon under two suns, hugging the sand on the tight turns.
-
-[Post](https://x.com/vib3coded/status/2126738851066478899)
-
-### <a name="work-moonlit-passage"></a>[Watch Moonlit Passage](https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4)
-
-By [@Ananth7e](https://x.com/Ananth7e) · GPT-6.2 Astra · Arcade
-
-[![Moonlit Passage](../media/moonlit-passage/preview.webp)](https://video.twimg.com/amplify_video/2122763648179548160/vid/avc1/1280x720/EW1KTlLPtwBunieY.mp4)
-
-Guide a tiny light between the dark silhouettes of a mountain range under a full moon.
-
-[Post](https://x.com/Ananth7e/status/2122764162124353906)
-
-### <a name="work-the-forest-keep"></a>[Watch The Forest Keep](https://video.twimg.com/amplify_video/2116861535880667136/vid/avc1/1280x720/xF-gqvlXI8BYsvYu.mp4)
-
-By [@karanC\_12](https://x.com/karanC_12) · GPT-6.2 Astra · RPG
-
-[![The Forest Keep](../media/the-forest-keep/preview.webp)](https://video.twimg.com/amplify_video/2116861535880667136/vid/avc1/1280x720/xF-gqvlXI8BYsvYu.mp4)
-
-Follow a winding path between the pines toward the towers of a hilltop settlement.
-
-[Post](https://x.com/karanC_12/status/2116895719248536032)
-
-### <a name="work-broken-streets"></a>[Watch Broken Streets](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
-
-By [@Im\_IrushiK](https://x.com/Im_IrushiK) · GPT-6.2 Astra · Action
-
-[![Broken Streets](../media/broken-streets/preview.webp)](https://video.twimg.com/amplify_video/2127432528789401600/vid/avc1/1920x1080/kAL_Hq2a32TTlfKX.mp4)
-
-Move through a ruined city in a first-person simulation that runs from one HTML file.
-
-[Post](https://x.com/Im_IrushiK/status/2127432701825491183)
-
-### <a name="work-into-the-wilderness"></a>[Watch Into the Wilderness](https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4)
-
-By [@xikhar](https://x.com/xikhar) · GPT-6.2 Astra · Survival
-
-[![Into the Wilderness](../media/into-the-wilderness/preview.webp)](https://video.twimg.com/amplify_video/2123124009160339456/vid/avc1/1152x720/3Sh3VNZbgN4v5kIX.mp4)
-
-Fish in a mountain lake, gather wood and start a fire before night falls in the forest.
-
-[Post](https://x.com/xikhar/status/2123124656316219725)
-
-### <a name="work-red-rock-pod-race"></a>[Watch Red Rock Pod Race](https://video.twimg.com/amplify_video/2127930269663371265/vid/avc1/1280x720/1-XFvzVNjS4HCOfQ.mp4)
-
-By [@0xpeepai](https://x.com/0xpeepai) · GPT-6.2 Astra · Racing
-
-[![Red Rock Pod Race](../media/red-rock-pod-race/preview.webp)](https://video.twimg.com/amplify_video/2127930269663371265/vid/avc1/1280x720/1-XFvzVNjS4HCOfQ.mp4)
-
-Two engines tow a tiny cockpit between sandstone spires. An electric arc flashes across the gap as the pod takes a turn.
-
-[Post](https://x.com/0xpeepai/status/2127930347245449468)
-
-### <a name="work-hover-racing"></a>[Watch Hover Racing](https://video.twimg.com/amplify_video/2122765139741212672/vid/avc1/1920x1080/dF5sC--NEGzovPX7.mp4)
-
-By [@AnikaCodes](https://x.com/AnikaCodes) · GPT-6.2 Astra · Racing
-
-[![Hover Racing](../media/hover-racing/preview.webp)](https://video.twimg.com/amplify_video/2122765139741212672/vid/avc1/1920x1080/dF5sC--NEGzovPX7.mp4)
-
-Follow a red hovercraft along a night circuit as the city lights streak past.
-
-[Post](https://x.com/AnikaCodes/status/2122790120759980485)
-
-### <a name="work-neon-avenue"></a>[Watch Neon Avenue](https://video.twimg.com/amplify_video/2124166804977131520/vid/avc1/1920x1440/g5iLSCSVSlsNahJi.mp4)
-
-By [@Catnologix](https://x.com/Catnologix) · GPT-6.2 Astra · Driving
-
-[![Neon Avenue](../media/neon-avenue/preview.webp)](https://video.twimg.com/amplify_video/2124166804977131520/vid/avc1/1920x1440/g5iLSCSVSlsNahJi.mp4)
-
-Pick a driver and take a car onto the rain-slick streets of a city crowded with neon signs.
-
-[Post](https://x.com/Catnologix/status/2124166941396873302)
-
-### <a name="work-lighthouse-tow"></a>[Watch Lighthouse Tow](https://video.twimg.com/amplify_video/2128290489875001344/vid/avc1/1280x720/GPRSWUzG_sgemnu0.mp4)
-
-By [@kaji0x](https://x.com/kaji0x) · GPT-6.2 Astra · Simulation
-
-[![Lighthouse Tow](../media/lighthouse-tow/preview.webp)](https://video.twimg.com/amplify_video/2128290489875001344/vid/avc1/1280x720/GPRSWUzG_sgemnu0.mp4)
-
-Take a four-story lighthouse through a drawbridge without losing it from the back of your tug.
-
-[Post](https://x.com/kaji0x/status/2128291240563089759)
-
-### <a name="work-through-the-pines"></a>[Watch Through the Pines](https://video.twimg.com/amplify_video/2127691157882732544/vid/avc1/1920x1080/6ftg9hxVjZavFQTn.mp4)
-
-By [@RealFedeURU](https://x.com/RealFedeURU) · GPT-6.2 Astra · Platformer
-
-[![Through the Pines](../media/through-the-pines/preview.webp)](https://video.twimg.com/amplify_video/2127691157882732544/vid/avc1/1920x1080/6ftg9hxVjZavFQTn.mp4)
-
-Keep your footing on the roof of a moving train as it winds through a forest of dark pines.
-
-[Post](https://x.com/RealFedeURU/status/2127695413863923845)
-
 ## GPT-6 Astra
 
 ### <a name="work-catan-style-three-js-board-game"></a>[Watch Catan-Style Three.js Board Game](https://video.twimg.com/amplify_video/2097289783454412800/vid/avc1/1440x1080/FS_L0WFmlhraIAVV.mp4)
@@ -2789,137 +2921,5 @@ By [@bbfu0382](https://x.com/bbfu0382) · GPT-6 Astra · Survival
 Set out along a deserted railway through snowy woods in a survival game set in Turkey.
 
 [Post](https://x.com/bbfu0382/status/2095772780692447578)
-
-## Gemini 4 Neon
-
-### <a name="work-chamonix-ski-simulator"></a>[Watch Chamonix Ski Simulator](https://video.twimg.com/amplify_video/2123825579648516096/vid/avc1/1282x720/EoXIurm8Td5msgYZ.mp4)
-
-By [@GoogleDeepMind](https://x.com/GoogleDeepMind) · Gemini 4 Neon · Skiing
-
-[![Chamonix Ski Simulator](../media/chamonix-ski-simulator/preview.webp)](https://video.twimg.com/amplify_video/2123825579648516096/vid/avc1/1282x720/EoXIurm8Td5msgYZ.mp4)
-
-Carve tracks through the snow on real Mont Blanc terrain and watch for avalanches on the way down.
-
-[Post](https://x.com/GoogleDeepMind/status/2123826572385833119)
-
-### <a name="work-bakery-towers"></a>[Watch Bakery Towers](https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4)
-
-By [@GlitterPixely](https://x.com/GlitterPixely) · Gemini 4 Neon · Platformer
-
-[![Bakery Towers](../media/bakery-towers/preview.webp)](https://video.twimg.com/amplify_video/2123233514732634112/vid/avc1/1280x720/g735YuN5s49vcrLJ.mp4)
-
-Jump between pastel pastries and climb four bakery towers made of tiny colored splats.
-
-[Post](https://x.com/GlitterPixely/status/2123235794747891968)
-
-### <a name="work-tide-atlas"></a>[Watch Tide Atlas](https://video.twimg.com/amplify_video/2125895890963689472/vid/avc1/1280x720/uz9TaEz8rZ4V-rli.mp4)
-
-By [@sonuv\_dev](https://x.com/sonuv_dev) · Gemini 4 Neon · Exploration
-
-[![Tide Atlas](../media/tide-atlas/preview.webp)](https://video.twimg.com/amplify_video/2125895890963689472/vid/avc1/1280x720/uz9TaEz8rZ4V-rli.mp4)
-
-Cross a mirrored sea beneath a black hole. Three observatories hold puzzles about the alignment of the stars.
-
-[Post](https://x.com/sonuv_dev/status/2125895935184240784)
-
-### <a name="work-lumina-fighter-jets"></a>[Watch Lumina Fighter Jets](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
-
-By [@LuminaBench](https://x.com/LuminaBench) · Gemini 4 Neon · Flight
-
-[![Lumina Fighter Jets](../media/lumina-fighter-jets/preview.webp)](https://video.twimg.com/amplify_video/2123752394026569728/vid/avc1/1878x1282/YFx_5Dq1Hx17mUif.mp4)
-
-Leave the runway and take to the sky in a flight game drawn entirely with Three.js.
-
-[Post](https://x.com/LuminaBench/status/2123778055860523447)
-
-### <a name="work-golden-gai"></a>[Watch Golden Gai](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
-
-By [@venturetwins](https://x.com/venturetwins) · Gemini 4 Neon · Mystery
-
-[![Golden Gai](../media/golden-gai/preview.webp)](https://video.twimg.com/amplify_video/2124568108753211392/vid/avc1/1280x720/sbpHL0vEv-ZkB5iZ.mp4)
-
-An art dealer is dead. Explore sixteen walkable locations in Tokyo’s Golden Gai to piece together the murder.
-
-[Post](https://x.com/venturetwins/status/2124568183902449764)
-
-### <a name="work-the-turning-stage"></a>[Watch The Turning Stage](https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4)
-
-By [@chongdashu](https://x.com/chongdashu) · Gemini 4 Neon · Action
-
-[![The Turning Stage](../media/the-turning-stage/preview.webp)](https://video.twimg.com/amplify_video/2124814520392769536/vid/avc1/1920x1080/MJRwGaW-AzBomMx5.mp4)
-
-Follow a fight as the camera moves from a side view into the space behind the fighters.
-
-[Post](https://x.com/chongdashu/status/2124815129057611854)
-
-### <a name="work-soluna"></a>[Watch Soluna](https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4)
-
-By [@OzanTRAI](https://x.com/OzanTRAI) · Gemini 4 Neon · Platformer
-
-[![Soluna](../media/soluna/preview.webp)](https://video.twimg.com/ext_tw_video/2123169756249239552/pu/vid/avc1/1308x720/EJCNO9WABNrfhO4G.mp4)
-
-Each dash changes day into night or back again. Time the switch so the next platform is there when you land.
-
-[Post](https://x.com/OzanTRAI/status/2123169783038235033)
-
-### <a name="work-five-planets"></a>[Watch Five Planets](https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4)
-
-By [@0xBakeer](https://x.com/0xBakeer) · Gemini 4 Neon · Simulation
-
-[![Five Planets](../media/five-planets/preview.webp)](https://video.twimg.com/amplify_video/2126340616720121856/vid/avc1/1696x1080/Yfi8Lqu59WSY7HRd.mp4)
-
-Look after five planets in a tiny solar system rendered with procedural shaders and synthesized sound.
-
-[Post](https://x.com/0xBakeer/status/2126341156888092678)
-
-### <a name="work-wolf-companion"></a>[Watch Wolf Companion](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
-
-By [@defileo](https://x.com/defileo) · Gemini 4 Neon · Action RPG
-
-[![Wolf Companion](../media/wolf-companion/preview.webp)](https://video.twimg.com/amplify_video/2125680245437243392/vid/avc1/1920x1080/L9O2ea4bA4eZq8bY.mp4)
-
-Follow a magical wolf into battle and face a boss whose attacks change as the fight progresses.
-
-[Post](https://x.com/defileo/status/2125680336944402750)
-
-### <a name="work-skyway-kart-grand-prix"></a>[Watch Skyway Kart Grand Prix](https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4)
-
-By [@wikiwayne](https://x.com/wikiwayne) · Gemini 4 Neon · Racing
-
-[![Skyway Kart Grand Prix](../media/skyway-kart-grand-prix/preview.webp)](https://video.twimg.com/amplify_video/2126697939921735680/vid/avc1/1920x1080/QseacBbGaP47eIxC.mp4)
-
-Eight karts race over a floating rainbow bridge. The winner gets a gold trophy under checkered fireworks.
-
-[Post](https://x.com/wikiwayne/status/2126753491762970628)
-
-### <a name="work-torchlit-dungeon-explorer"></a>[Watch Torchlit Dungeon Explorer](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
-
-By [@MathiBarea](https://x.com/MathiBarea) · Gemini 4 Neon · Dungeon crawler
-
-[![Torchlit Dungeon Explorer](../media/torchlit-dungeon-explorer/preview.webp)](https://video.twimg.com/amplify_video/2125015194606727168/vid/avc1/1920x1080/PK4dflF6Z-t3eRAQ.mp4)
-
-Watch an explorer navigate an isometric dungeon by torchlight, then take over when the route gets tricky.
-
-[Post](https://x.com/MathiBarea/status/2125016726224212386)
-
-### <a name="work-the-green-arena"></a>[Watch The Green Arena](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
-
-By [@AdamHoltererer](https://x.com/AdamHoltererer) · Gemini 4 Neon · Survival
-
-[![The Green Arena](../media/the-green-arena/preview.webp)](https://video.twimg.com/amplify_video/2123189404072083457/vid/avc1/1280x800/LDR-jBA9BrQyfMl5.mp4)
-
-Circle a grassy clearing as little creatures close in from every direction.
-
-[Post](https://x.com/AdamHoltererer/status/2123189427249742292)
-
-### <a name="work-arctic-survival"></a>[Watch Arctic Survival](https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4)
-
-By [@jony\_palino](https://x.com/jony_palino) · Gemini 4 Neon · Survival
-
-[![Arctic Survival](../media/arctic-survival/preview.webp)](https://video.twimg.com/amplify_video/2127838486027710464/vid/avc1/720x1404/4EQ_udAqzpAYvBrn.mp4)
-
-Build a camp around a generator and keep it running as the snow closes in.
-
-[Post](https://x.com/jony_palino/status/2127840024557195565)
 
 [Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
