@@ -117,7 +117,7 @@ export function writeCatalog(site, models, url, limit) {
     return Object.keys(models).filter((key) => grouped.has(key)).map((key) => [key, grouped.get(key)]);
   };
   const jumps = (buckets) => line(buckets.map(([key, list]) => link(`${models[key]} (${list.length})`, `#${modelAnchor(key)}`)));
-  const nav = "[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)";
+  const nav = "[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)";
   mkdirSync("catalog", { recursive: true });
   for (const [key, list] of pages) {
     const buckets = byModel(list);
@@ -127,7 +127,7 @@ export function writeCatalog(site, models, url, limit) {
   }
 
   const all = byModel(entries);
-  const index = [`# All ${entries.length} works by model`, "[Awesome AI Games](../README.md) · Select a title for its preview, controls and source.", jumps(all)];
+  const index = [`# All ${entries.length} works by model`, "[Frontier Games](../README.md) · Select a title for its preview, controls and source.", jumps(all)];
   for (const [model, list] of all) {
     index.push(`## ${models[model]}`);
     const grouped = Map.groupBy(list, (e) => e.section);

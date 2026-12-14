@@ -1,6 +1,6 @@
 # Films and animations (152)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (33)](#gpt-63-astra) · [Gemini 4 Neon (2)](#gemini-4-neon) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (9)](#claude-fable-52) · [Claude Opus 5.5 (99)](#claude-opus-55) · [GPT-6 Astra (8)](#gpt-6-astra)
 
@@ -1542,4 +1542,4 @@ Fly over the dome and courtyards of Les Invalides in Paris, modeled in Blender a
 
 [Post](https://x.com/emmanuelguillo/status/2096265936294584788)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

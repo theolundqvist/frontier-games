@@ -1,6 +1,6 @@
 # Arcade and platformers (58)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (9)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [Claude Fable 5.2 (20)](#claude-fable-52) · [Claude Opus 5.5 (18)](#claude-opus-55) · [GPT-6 Astra (3)](#gpt-6-astra) · [Claude Fable 5.1 (4)](#claude-fable-51)
 
@@ -688,4 +688,4 @@ The first five levels are a test of reflexes against falling targets. On Mars, t
 
 [Source](https://github.com/loco306/martian-shooter)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

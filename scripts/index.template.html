@@ -25,7 +25,8 @@ button, input, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 2px solid var(--mark); outline-offset: 3px; }
 .wrap { max-width: 1570px; margin: 0 auto; padding: 0 var(--gutter); }
 
-.mast { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; padding-block: 21px; }
+.mast { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 12px; padding-block: 21px; }
+.mast p { width: 100%; margin: 0; color: var(--ink-faint); font-size: 13px; text-wrap: balance; }
 h1 { font-size: 22px; line-height: 1; letter-spacing: -.055em; margin: 0; }
 h1 a { display: flex; align-items: center; gap: 12px; text-decoration: none; }
 .mast nav { display: flex; align-items: center; gap: 20px; }
@@ -206,12 +207,13 @@ dialog::backdrop { background: rgb(0 0 0 / .8); }
 </head>
 <body>
 <header class="wrap mast">
-  <h1><a href="./"><img src="favicon.svg" width="32" height="32" alt="">Awesome AI Games</a></h1>
+  <h1><a href="./"><img src="favicon.svg" width="32" height="32" alt="">__NAME__</a></h1>
   <nav aria-label="Project">
     <a href="?new">New arrivals</a>
     <a href="https://github.com/theolundqvist/frontier-games/issues/new?template=submit.yml">Submit</a>
     <a href="https://github.com/theolundqvist/frontier-games">GitHub ↗</a>
   </nav>
+  <p>__TAGLINE__</p>
 </header>
 <div class="bar"><div class="wrap"><div class="filters" id="filters"></div><input class="search" type="search" placeholder="Search" aria-label="Search games, demos, films, models and creators"></div></div>
 <main id="sections"></main>
@@ -628,8 +630,8 @@ function pageUrl(path) {
 
 function updateListUrl() {
   history.replaceState(null, "", pageUrl(state.creator && `c/${state.creator}/`));
-  document.title = state.creator ? `${state.creator} | Awesome AI Games`
-    : state.model === "all" ? "Awesome AI Games" : `${names[state.model]} | Awesome AI Games`;
+  const label = state.creator || names[state.model];
+  document.title = label ? `${label} | __NAME__` : "__NAME__";
 }
 function showCreator(key) {
   state.creator = key;

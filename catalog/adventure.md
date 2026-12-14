@@ -1,6 +1,6 @@
 # Adventure and RPGs (50)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (13)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (3)](#gpt-62-astra) · [Claude Fable 5.2 (11)](#claude-fable-52) · [Claude Opus 5.5 (16)](#claude-opus-55) · [GPT-6 Astra (5)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
 
@@ -566,4 +566,4 @@ Search the dorms and rail yard, then find an exit before the raid clock runs out
 
 [Source](https://github.com/INONONO66/tarkov-customs)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

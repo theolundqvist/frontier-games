@@ -1,6 +1,6 @@
 # Action and combat (53)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (7)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [Claude Fable 5.2 (10)](#claude-fable-52) · [Claude Opus 5.5 (15)](#claude-opus-55) · [GPT-6 Astra (17)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
 
@@ -592,4 +592,4 @@ Break through the scenery to free hostages. Each rescue adds another hero to the
 
 [Source](https://github.com/abg5f/boom-brigade)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

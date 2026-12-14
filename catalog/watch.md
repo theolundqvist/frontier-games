@@ -1,6 +1,6 @@
 # Game footage and stills (291)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (68)](#gpt-63-astra) · [Gemini 4 Neon (13)](#gemini-4-neon) · [GPT-6.2 Astra (12)](#gpt-62-astra) · [Claude Fable 5.2 (57)](#claude-fable-52) · [Claude Opus 5.5 (87)](#claude-opus-55) · [GPT-6 Astra (54)](#gpt-6-astra)
 
@@ -2922,4 +2922,4 @@ Set out along a deserted railway through snowy woods in a survival game set in T
 
 [Post](https://x.com/bbfu0382/status/2095772780692447578)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

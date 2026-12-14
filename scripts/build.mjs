@@ -71,7 +71,8 @@ writeFileSync("games.json", JSON.stringify(games.map((g) => g.id)));
 writeFileSync("data.js", `export default ${JSON.stringify(site)};\n`);
 
 // Every game and creator gets its own URL with its own meta tags, so search results and link previews show that page's content.
-const TAGLINE = "Play games, explore interactive demos and watch short films made with Claude Fable, Claude Opus, GPT Astra and Gemini Neon.";
+const NAME = "Frontier Games";
+const TAGLINE = "Games, demos and short films made with frontier AI models.";
 const attr = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const json = (o) => JSON.stringify(o).replaceAll("</", "<\\/");
 const person = (g) => ({ "@type": "Person", name: g.creator_name, ...(g.creator_handle && { url: `https://x.com/${g.creator_handle}` }) });
@@ -83,7 +84,7 @@ function head({ path, title, description, image, ld }) {
     `<title>${attr(title)}</title>`,
     `<meta name="description" content="${attr(description)}">`,
     `<link rel="canonical" href="${SITE}${path}">`,
-    `<meta property="og:type" content="website"><meta property="og:site_name" content="Awesome AI Games">`,
+    `<meta property="og:type" content="website"><meta property="og:site_name" content="${NAME}">`,
     `<meta property="og:title" content="${attr(title)}"><meta property="og:description" content="${attr(description)}">`,
     `<meta property="og:url" content="${SITE}${path}"><meta property="og:image" content="${SITE}${image}">`,
     `<meta name="twitter:card" content="summary_large_image">`,
@@ -91,7 +92,9 @@ function head({ path, title, description, image, ld }) {
   ].filter(Boolean).join("\n");
 }
 
-const template = readFileSync("scripts/index.template.html", "utf8").replace("__MODELS__", json(MODELS)).replace("__PAGE_SIZE__", pageSize);
+const template = readFileSync("scripts/index.template.html", "utf8")
+  .replaceAll("__NAME__", NAME).replace("__TAGLINE__", TAGLINE)
+  .replace("__MODELS__", json(MODELS)).replace("__PAGE_SIZE__", pageSize);
 const page = (file, meta, route) => {
   mkdirSync(file.split("/").slice(0, -1).join("/") || ".", { recursive: true });
   writeFileSync(file, template.replace("__HEAD__", head(meta)).replace("__SITE__", json(SITE)).replace("__ROUTE__", json(route)));
@@ -105,12 +108,12 @@ function collection(path, title, description, image, list, route) {
       mainEntity: { "@type": "ItemList", numberOfItems: list.length, itemListElement: list.map((g, i) => ({ "@type": "ListItem", position: i + 1, url: `${SITE}g/${g.id}/`, name: g.title })) } },
   }, route);
 }
-collection("", "Awesome AI Games: games, demos and films made with Claude, GPT and Gemini", TAGLINE, "og.jpg", byDate, null);
+collection("", NAME, TAGLINE, "og.jpg", byDate, null);
 rmSync("m", { recursive: true, force: true });
 for (const [model, list] of Map.groupBy(site, (g) => g.model)) {
   const path = `m/${model}/`, name = MODELS[model];
   const description = `Explore ${list.length} projects made with ${name}, including ${list.slice(0, 3).map((g) => g.title).join(", ")}.`;
-  collection(path, `${name} | Awesome AI Games`, description, `media/${list[0].id}/cover.jpg`, list, { model });
+  collection(path, `${name} | ${NAME}`, description, `media/${list[0].id}/cover.jpg`, list, { model });
   collections.push([path, list.map((g) => g.date).filter(Boolean).sort().at(-1)]);
 }
 
@@ -118,7 +121,7 @@ rmSync("g", { recursive: true, force: true });
 rmSync("c", { recursive: true, force: true });
 for (const g of site) {
   page(`g/${g.id}/index.html`, {
-    path: `g/${g.id}/`, title: `${g.title}, made with ${g.model_name} | Awesome AI Games`, description: g.description, image: `media/${g.id}/cover.jpg`,
+    path: `g/${g.id}/`, title: `${g.title}, made with ${g.model_name} | ${NAME}`, description: g.description, image: `media/${g.id}/cover.jpg`,
     ld: { "@type": g.kind === "film" ? "Movie" : g.kind === "demo" ? "CreativeWork" : "VideoGame", name: g.title, description: g.description, url: `${SITE}g/${g.id}/`,
       image: `${SITE}media/${g.id}/cover.jpg`, datePublished: g.date, author: person(g), ...(g.genre && { genre: g.genre }),
       ...(!g.kind && g.play_url && { gamePlatform: "Web browser" }), ...(g.post_url && { sameAs: g.post_url }) },
@@ -129,7 +132,7 @@ for (const [key, list] of creators) {
   const g = list[0], n = list.length;
   const models = new Intl.ListFormat("en").format(new Set(list.map((x) => x.model_name)));
   page(`c/${key}/index.html`, {
-    path: `c/${key}/`, title: `${byName(g)}: ${n} ${n === 1 ? "entry" : "entries"} made with ${models} | Awesome AI Games`,
+    path: `c/${key}/`, title: `${byName(g)}: ${n} ${n === 1 ? "entry" : "entries"} made with ${models} | ${NAME}`,
     description: `${list.map((x) => x.title).join(", ")}. Made by ${g.creator_name} with ${models}.`, image: `media/${[...list].sort((a, b) => (b.post_likes ?? 0) - (a.post_likes ?? 0))[0].id}/cover.jpg`,
     ld: { "@type": "ProfilePage", name: byName(g), url: `${SITE}c/${key}/`, mainEntity: person(g) },
   }, { creator: key });

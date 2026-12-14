@@ -1,6 +1,6 @@
 # Puzzles and words (44)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (6)](#gpt-63-astra) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (18)](#claude-fable-52) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6 Astra (5)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
 
@@ -528,4 +528,4 @@ Eight monsters lurk in an online shop’s database. Find the missing orders and 
 
 [Source](https://github.com/raishaldhawan23/SQL-Boss-Battle-Game-)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

@@ -1,6 +1,6 @@
 # Flight and sports (26)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (5)](#gpt-63-astra) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [Claude Fable 5.2 (3)](#claude-fable-52) · [Claude Opus 5.5 (8)](#claude-opus-55) · [GPT-6 Astra (7)](#gpt-6-astra) · [Claude Fable 5.1 (1)](#claude-fable-51)
 
@@ -308,4 +308,4 @@ Play a best-of-three match on a pastel clay court. Hit flat down the line or lif
 
 [Creator prompt](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis#prompt) · [Source](https://github.com/sorrycc/fable-arcade/tree/main/games/robot-tennis)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

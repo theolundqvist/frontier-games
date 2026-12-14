@@ -1,6 +1,6 @@
 # Download or build (3)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 ## Claude Opus 5.5
 
@@ -44,4 +44,4 @@ String together an ollie, a rail grind and a manual on a New York block in the e
 
 [Footage](https://www.youtube.com/watch?v=ux6Lafw7en0&t=693)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

@@ -1,6 +1,6 @@
 # Strategy and building (64)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (8)](#gpt-63-astra) · [GPT-6.2 Astra (5)](#gpt-62-astra) · [Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Opus 5.5 (26)](#claude-opus-55) · [GPT-6 Astra (10)](#gpt-6-astra) · [Claude Fable 5.1 (2)](#claude-fable-51)
 
@@ -734,4 +734,4 @@ Start in Pinewild with a pickaxe. Build a workbench, smelt iron and look for the
 
 [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

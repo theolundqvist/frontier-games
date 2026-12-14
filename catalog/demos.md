@@ -1,6 +1,6 @@
 # Demo recordings (62)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (22)](#gpt-63-astra) · [Gemini 4 Neon (3)](#gemini-4-neon) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Opus 5.5 (13)](#claude-opus-55) · [GPT-6 Astra (7)](#gpt-6-astra)
 
@@ -636,4 +636,4 @@ Move through an underwater enclosure of glass and metal, with the seabed stretch
 
 [Post](https://x.com/naveedullah600/status/2095809708712198478)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

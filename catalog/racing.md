@@ -1,6 +1,6 @@
 # Racing and driving (46)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (5)](#gpt-63-astra) · [Gemini 4 Neon (1)](#gemini-4-neon) · [GPT-6.2 Astra (1)](#gpt-62-astra) · [Claude Fable 5.2 (13)](#claude-fable-52) · [Claude Opus 5.5 (11)](#claude-opus-55) · [GPT-6 Astra (12)](#gpt-6-astra) · [Claude Fable 5.1 (3)](#claude-fable-51)
 
@@ -522,4 +522,4 @@ Walk to the dispatch depot and pick up the orange van. A timed delivery gets har
 
 [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)

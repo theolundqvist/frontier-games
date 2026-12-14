@@ -1,6 +1,6 @@
 # All 890 works by model
 
-[Awesome AI Games](../README.md) · Select a title for its preview, controls and source.
+[Frontier Games](../README.md) · Select a title for its preview, controls and source.
 
 [GPT-6.3 Astra (186)](#gpt-63-astra) · [Gemini 4 Neon (24)](#gemini-4-neon) · [GPT-6.2 Astra (33)](#gpt-62-astra) · [Claude Fable 5.2 (186)](#claude-fable-52) · [Claude Opus 5.5 (317)](#claude-opus-55) · [GPT-6 Astra (129)](#gpt-6-astra) · [Claude Fable 5.1 (15)](#claude-fable-51)
 

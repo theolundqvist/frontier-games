@@ -1,6 +1,6 @@
 # Interactive demos (40)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
 
 [GPT-6.3 Astra (10)](#gpt-63-astra) · [Gemini 4 Neon (2)](#gemini-4-neon) · [GPT-6.2 Astra (2)](#gpt-62-astra) · [Claude Fable 5.2 (16)](#claude-fable-52) · [Claude Opus 5.5 (7)](#claude-opus-55) · [GPT-6 Astra (1)](#gpt-6-astra) · [Claude Fable 5.1 (2)](#claude-fable-51)
 
@@ -458,4 +458,4 @@ Send a car into a wall, then change its mass, speed or angle and watch the colli
 
 [Source](https://github.com/Cryptopiy/Claude-Fable-5.1-AI-Games)
 
-[Awesome AI Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
+[Frontier Games](../README.md) · [Genres](../README.md#browser-games) · [All by model](README.md)
